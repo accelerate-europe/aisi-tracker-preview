@@ -1,0 +1,1579 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "title": "AI Security Institutes tracker",
+    "version": "1.2.2-dev",
+    "as_of": "2026-11-30",
+    "license": "CC BY 4.0",
+    "license_note": "Quotations from sources remain with their rights holders and are reproduced as quotations; the licence covers our own compilation, text and data.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.3.0-state-pages",
+      "commit": "b7d5703f90af40b5e1b1041fac0dcbe132a4526e",
+      "built": "2026-11-30T23:57:15Z"
+    }
+  },
+  "jurisdictions": [
+    {
+      "id": "GB",
+      "name": "United Kingdom",
+      "status": "established",
+      "status_since": "2023-11-02",
+      "institute": "gb-aisi",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gb.html"
+    },
+    {
+      "id": "FR",
+      "name": "France",
+      "status": "established",
+      "status_since": "2025-01-31",
+      "institute": "fr-inesia",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/fr.html"
+    },
+    {
+      "id": "DE",
+      "name": "Germany",
+      "status": "established",
+      "status_since": "2026-08-31",
+      "institute": "de-aisi",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/de.html"
+    },
+    {
+      "id": "ES",
+      "name": "Spain",
+      "status": "planned",
+      "status_since": "2026-09-21",
+      "institute": "es-isia",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/es.html"
+    },
+    {
+      "id": "NO",
+      "name": "Norway",
+      "status": "proposed",
+      "status_since": "2026-10-07",
+      "institute": "no-ki-norge",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/no.html"
+    },
+    {
+      "id": "NL",
+      "name": "Netherlands",
+      "status": "exploring",
+      "status_since": "2026-06-01",
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/nl.html"
+    },
+    {
+      "id": "SE",
+      "name": "Sweden",
+      "status": "exploring",
+      "status_since": "2024-11-26",
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/se.html"
+    },
+    {
+      "id": "CH",
+      "name": "Switzerland",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ch.html"
+    },
+    {
+      "id": "IT",
+      "name": "Italy",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/it.html"
+    },
+    {
+      "id": "PL",
+      "name": "Poland",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/pl.html"
+    },
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ie.html"
+    },
+    {
+      "id": "AT",
+      "name": "Austria",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/at.html"
+    },
+    {
+      "id": "FI",
+      "name": "Finland",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/fi.html"
+    },
+    {
+      "id": "DK",
+      "name": "Denmark",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/dk.html"
+    },
+    {
+      "id": "BE",
+      "name": "Belgium",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/be.html"
+    },
+    {
+      "id": "CZ",
+      "name": "Czechia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cz.html"
+    },
+    {
+      "id": "EE",
+      "name": "Estonia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ee.html"
+    },
+    {
+      "id": "PT",
+      "name": "Portugal",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/pt.html"
+    },
+    {
+      "id": "IS",
+      "name": "Iceland",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/is.html"
+    },
+    {
+      "id": "LI",
+      "name": "Liechtenstein",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/li.html"
+    },
+    {
+      "id": "LU",
+      "name": "Luxembourg",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/lu.html"
+    },
+    {
+      "id": "GR",
+      "name": "Greece",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gr.html"
+    },
+    {
+      "id": "HR",
+      "name": "Croatia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/hr.html"
+    },
+    {
+      "id": "SI",
+      "name": "Slovenia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/si.html"
+    },
+    {
+      "id": "SK",
+      "name": "Slovakia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sk.html"
+    },
+    {
+      "id": "HU",
+      "name": "Hungary",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/hu.html"
+    },
+    {
+      "id": "RO",
+      "name": "Romania",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ro.html"
+    },
+    {
+      "id": "BG",
+      "name": "Bulgaria",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bg.html"
+    },
+    {
+      "id": "LT",
+      "name": "Lithuania",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/lt.html"
+    },
+    {
+      "id": "LV",
+      "name": "Latvia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/lv.html"
+    },
+    {
+      "id": "CY",
+      "name": "Cyprus",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cy.html"
+    },
+    {
+      "id": "MT",
+      "name": "Malta",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mt.html"
+    },
+    {
+      "id": "EU",
+      "name": "European Union",
+      "status": "established",
+      "status_since": "2024-02-21",
+      "institute": "eu-ai-office",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/eu.html"
+    },
+    {
+      "id": "US",
+      "name": "United States",
+      "status": "established",
+      "status_since": "2024-02-07",
+      "institute": "us-caissi",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/us.html"
+    },
+    {
+      "id": "CA",
+      "name": "Canada",
+      "status": "established",
+      "status_since": "2024-11-12",
+      "institute": "ca-caisi",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ca.html"
+    },
+    {
+      "id": "JP",
+      "name": "Japan",
+      "status": "established",
+      "status_since": "2024-02-14",
+      "institute": "jp-aisi",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/jp.html"
+    },
+    {
+      "id": "KR",
+      "name": "South Korea",
+      "status": "established",
+      "status_since": "2024-11-27",
+      "institute": "kr-aisi",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/kr.html"
+    },
+    {
+      "id": "SG",
+      "name": "Singapore",
+      "status": "established",
+      "status_since": "2024-05-22",
+      "institute": "sg-aisi",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sg.html"
+    },
+    {
+      "id": "AU",
+      "name": "Australia",
+      "status": "established",
+      "status_since": "2026",
+      "institute": "au-aisi",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/au.html"
+    },
+    {
+      "id": "CN",
+      "name": "People's Republic of China",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cn.html"
+    },
+    {
+      "id": "TW",
+      "name": "Taiwan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tw.html"
+    },
+    {
+      "id": "MY",
+      "name": "Malaysia",
+      "status": "established",
+      "status_since": "2026-07-28",
+      "institute": "my-aisafe",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/my.html"
+    },
+    {
+      "id": "ID",
+      "name": "Indonesia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/id.html"
+    },
+    {
+      "id": "TH",
+      "name": "Thailand",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/th.html"
+    },
+    {
+      "id": "VN",
+      "name": "Vietnam",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/vn.html"
+    },
+    {
+      "id": "PH",
+      "name": "Philippines",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ph.html"
+    },
+    {
+      "id": "NZ",
+      "name": "New Zealand",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/nz.html"
+    },
+    {
+      "id": "MN",
+      "name": "Mongolia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mn.html"
+    },
+    {
+      "id": "PG",
+      "name": "Papua New Guinea",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/pg.html"
+    },
+    {
+      "id": "BN",
+      "name": "Brunei",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bn.html"
+    },
+    {
+      "id": "KH",
+      "name": "Cambodia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/kh.html"
+    },
+    {
+      "id": "LA",
+      "name": "Laos",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/la.html"
+    },
+    {
+      "id": "MM",
+      "name": "Myanmar",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mm.html"
+    },
+    {
+      "id": "TL",
+      "name": "Timor-Leste",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tl.html"
+    },
+    {
+      "id": "KP",
+      "name": "North Korea",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/kp.html"
+    },
+    {
+      "id": "FJ",
+      "name": "Fiji",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/fj.html"
+    },
+    {
+      "id": "FM",
+      "name": "Federated States of Micronesia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/fm.html"
+    },
+    {
+      "id": "KI",
+      "name": "Kiribati",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ki.html"
+    },
+    {
+      "id": "MH",
+      "name": "Marshall Islands",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mh.html"
+    },
+    {
+      "id": "NR",
+      "name": "Nauru",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/nr.html"
+    },
+    {
+      "id": "PW",
+      "name": "Palau",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/pw.html"
+    },
+    {
+      "id": "SB",
+      "name": "Solomon Islands",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sb.html"
+    },
+    {
+      "id": "TO",
+      "name": "Tonga",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/to.html"
+    },
+    {
+      "id": "TV",
+      "name": "Tuvalu",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tv.html"
+    },
+    {
+      "id": "VU",
+      "name": "Vanuatu",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/vu.html"
+    },
+    {
+      "id": "WS",
+      "name": "Samoa",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ws.html"
+    },
+    {
+      "id": "AD",
+      "name": "Andorra",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ad.html"
+    },
+    {
+      "id": "AL",
+      "name": "Albania",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/al.html"
+    },
+    {
+      "id": "AM",
+      "name": "Armenia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/am.html"
+    },
+    {
+      "id": "AZ",
+      "name": "Azerbaijan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/az.html"
+    },
+    {
+      "id": "BA",
+      "name": "Bosnia and Herzegovina",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ba.html"
+    },
+    {
+      "id": "BY",
+      "name": "Belarus",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/by.html"
+    },
+    {
+      "id": "GE",
+      "name": "Georgia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ge.html"
+    },
+    {
+      "id": "KG",
+      "name": "Kyrgyzstan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/kg.html"
+    },
+    {
+      "id": "KZ",
+      "name": "Kazakhstan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/kz.html"
+    },
+    {
+      "id": "MC",
+      "name": "Monaco",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mc.html"
+    },
+    {
+      "id": "MD",
+      "name": "Moldova",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/md.html"
+    },
+    {
+      "id": "ME",
+      "name": "Montenegro",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/me.html"
+    },
+    {
+      "id": "MK",
+      "name": "North Macedonia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mk.html"
+    },
+    {
+      "id": "RS",
+      "name": "Serbia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/rs.html"
+    },
+    {
+      "id": "RU",
+      "name": "Russia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ru.html"
+    },
+    {
+      "id": "SM",
+      "name": "San Marino",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sm.html"
+    },
+    {
+      "id": "TJ",
+      "name": "Tajikistan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tj.html"
+    },
+    {
+      "id": "TM",
+      "name": "Turkmenistan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tm.html"
+    },
+    {
+      "id": "TR",
+      "name": "Turkey",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tr.html"
+    },
+    {
+      "id": "UA",
+      "name": "Ukraine",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ua.html"
+    },
+    {
+      "id": "UZ",
+      "name": "Uzbekistan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/uz.html"
+    },
+    {
+      "id": "AG",
+      "name": "Antigua and Barbuda",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ag.html"
+    },
+    {
+      "id": "AR",
+      "name": "Argentina",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ar.html"
+    },
+    {
+      "id": "BB",
+      "name": "Barbados",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bb.html"
+    },
+    {
+      "id": "BO",
+      "name": "Bolivia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bo.html"
+    },
+    {
+      "id": "BR",
+      "name": "Brazil",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/br.html"
+    },
+    {
+      "id": "BS",
+      "name": "The Bahamas",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bs.html"
+    },
+    {
+      "id": "BZ",
+      "name": "Belize",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bz.html"
+    },
+    {
+      "id": "CL",
+      "name": "Chile",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cl.html"
+    },
+    {
+      "id": "CO",
+      "name": "Colombia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/co.html"
+    },
+    {
+      "id": "CR",
+      "name": "Costa Rica",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cr.html"
+    },
+    {
+      "id": "CU",
+      "name": "Cuba",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cu.html"
+    },
+    {
+      "id": "DM",
+      "name": "Dominica",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/dm.html"
+    },
+    {
+      "id": "DO",
+      "name": "Dominican Republic",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/do.html"
+    },
+    {
+      "id": "EC",
+      "name": "Ecuador",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ec.html"
+    },
+    {
+      "id": "GD",
+      "name": "Grenada",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gd.html"
+    },
+    {
+      "id": "GT",
+      "name": "Guatemala",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gt.html"
+    },
+    {
+      "id": "GY",
+      "name": "Guyana",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gy.html"
+    },
+    {
+      "id": "HN",
+      "name": "Honduras",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/hn.html"
+    },
+    {
+      "id": "HT",
+      "name": "Haiti",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ht.html"
+    },
+    {
+      "id": "JM",
+      "name": "Jamaica",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/jm.html"
+    },
+    {
+      "id": "KN",
+      "name": "Saint Kitts and Nevis",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/kn.html"
+    },
+    {
+      "id": "LC",
+      "name": "Saint Lucia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/lc.html"
+    },
+    {
+      "id": "MX",
+      "name": "Mexico",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mx.html"
+    },
+    {
+      "id": "NI",
+      "name": "Nicaragua",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ni.html"
+    },
+    {
+      "id": "PA",
+      "name": "Panama",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/pa.html"
+    },
+    {
+      "id": "PE",
+      "name": "Peru",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/pe.html"
+    },
+    {
+      "id": "PY",
+      "name": "Paraguay",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/py.html"
+    },
+    {
+      "id": "SR",
+      "name": "Suriname",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sr.html"
+    },
+    {
+      "id": "SV",
+      "name": "El Salvador",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sv.html"
+    },
+    {
+      "id": "TT",
+      "name": "Trinidad and Tobago",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tt.html"
+    },
+    {
+      "id": "UY",
+      "name": "Uruguay",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/uy.html"
+    },
+    {
+      "id": "VC",
+      "name": "Saint Vincent and the Grenadines",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/vc.html"
+    },
+    {
+      "id": "VE",
+      "name": "Venezuela",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ve.html"
+    },
+    {
+      "id": "IN",
+      "name": "India",
+      "status": "established",
+      "status_since": "2025",
+      "institute": "in-aisi",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/in.html"
+    },
+    {
+      "id": "AE",
+      "name": "United Arab Emirates",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ae.html"
+    },
+    {
+      "id": "SA",
+      "name": "Saudi Arabia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sa.html"
+    },
+    {
+      "id": "IL",
+      "name": "Israel",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/il.html"
+    },
+    {
+      "id": "QA",
+      "name": "Qatar",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/qa.html"
+    },
+    {
+      "id": "EG",
+      "name": "Egypt",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/eg.html"
+    },
+    {
+      "id": "MA",
+      "name": "Morocco",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ma.html"
+    },
+    {
+      "id": "TN",
+      "name": "Tunisia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tn.html"
+    },
+    {
+      "id": "JO",
+      "name": "Jordan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/jo.html"
+    },
+    {
+      "id": "PK",
+      "name": "Pakistan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/pk.html"
+    },
+    {
+      "id": "BD",
+      "name": "Bangladesh",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bd.html"
+    },
+    {
+      "id": "LK",
+      "name": "Sri Lanka",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/lk.html"
+    },
+    {
+      "id": "BH",
+      "name": "Bahrain",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bh.html"
+    },
+    {
+      "id": "IR",
+      "name": "Iran",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ir.html"
+    },
+    {
+      "id": "AF",
+      "name": "Afghanistan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/af.html"
+    },
+    {
+      "id": "BT",
+      "name": "Bhutan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bt.html"
+    },
+    {
+      "id": "DJ",
+      "name": "Djibouti",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/dj.html"
+    },
+    {
+      "id": "DZ",
+      "name": "Algeria",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/dz.html"
+    },
+    {
+      "id": "IQ",
+      "name": "Iraq",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/iq.html"
+    },
+    {
+      "id": "KW",
+      "name": "Kuwait",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/kw.html"
+    },
+    {
+      "id": "LB",
+      "name": "Lebanon",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/lb.html"
+    },
+    {
+      "id": "LY",
+      "name": "Libya",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ly.html"
+    },
+    {
+      "id": "MV",
+      "name": "Maldives",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mv.html"
+    },
+    {
+      "id": "NP",
+      "name": "Nepal",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/np.html"
+    },
+    {
+      "id": "OM",
+      "name": "Oman",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/om.html"
+    },
+    {
+      "id": "SY",
+      "name": "Syria",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sy.html"
+    },
+    {
+      "id": "YE",
+      "name": "Yemen",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ye.html"
+    },
+    {
+      "id": "AO",
+      "name": "Angola",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ao.html"
+    },
+    {
+      "id": "BF",
+      "name": "Burkina Faso",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bf.html"
+    },
+    {
+      "id": "BI",
+      "name": "Burundi",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bi.html"
+    },
+    {
+      "id": "BJ",
+      "name": "Benin",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bj.html"
+    },
+    {
+      "id": "BW",
+      "name": "Botswana",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/bw.html"
+    },
+    {
+      "id": "CD",
+      "name": "Democratic Republic of the Congo",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cd.html"
+    },
+    {
+      "id": "CF",
+      "name": "Central African Republic",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cf.html"
+    },
+    {
+      "id": "CG",
+      "name": "Republic of the Congo",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cg.html"
+    },
+    {
+      "id": "CI",
+      "name": "Ivory Coast",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ci.html"
+    },
+    {
+      "id": "CM",
+      "name": "Cameroon",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cm.html"
+    },
+    {
+      "id": "CV",
+      "name": "Cape Verde",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/cv.html"
+    },
+    {
+      "id": "ER",
+      "name": "Eritrea",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/er.html"
+    },
+    {
+      "id": "ET",
+      "name": "Ethiopia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/et.html"
+    },
+    {
+      "id": "GA",
+      "name": "Gabon",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ga.html"
+    },
+    {
+      "id": "GH",
+      "name": "Ghana",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gh.html"
+    },
+    {
+      "id": "GM",
+      "name": "The Gambia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gm.html"
+    },
+    {
+      "id": "GN",
+      "name": "Guinea",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gn.html"
+    },
+    {
+      "id": "GQ",
+      "name": "Equatorial Guinea",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gq.html"
+    },
+    {
+      "id": "GW",
+      "name": "Guinea-Bissau",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/gw.html"
+    },
+    {
+      "id": "KE",
+      "name": "Kenya",
+      "status": "planned",
+      "status_since": "2025-03-27",
+      "institute": "ke-ai-safety-institute",
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ke.html"
+    },
+    {
+      "id": "KM",
+      "name": "Comoros",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/km.html"
+    },
+    {
+      "id": "LR",
+      "name": "Liberia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/lr.html"
+    },
+    {
+      "id": "LS",
+      "name": "Lesotho",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ls.html"
+    },
+    {
+      "id": "MG",
+      "name": "Madagascar",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mg.html"
+    },
+    {
+      "id": "ML",
+      "name": "Mali",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ml.html"
+    },
+    {
+      "id": "MR",
+      "name": "Mauritania",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mr.html"
+    },
+    {
+      "id": "MU",
+      "name": "Mauritius",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mu.html"
+    },
+    {
+      "id": "MW",
+      "name": "Malawi",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mw.html"
+    },
+    {
+      "id": "MZ",
+      "name": "Mozambique",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/mz.html"
+    },
+    {
+      "id": "NA",
+      "name": "Namibia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/na.html"
+    },
+    {
+      "id": "NE",
+      "name": "Niger",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ne.html"
+    },
+    {
+      "id": "NG",
+      "name": "Nigeria",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ng.html"
+    },
+    {
+      "id": "RW",
+      "name": "Rwanda",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/rw.html"
+    },
+    {
+      "id": "SC",
+      "name": "Seychelles",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sc.html"
+    },
+    {
+      "id": "SD",
+      "name": "Sudan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sd.html"
+    },
+    {
+      "id": "SL",
+      "name": "Sierra Leone",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sl.html"
+    },
+    {
+      "id": "SN",
+      "name": "Senegal",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sn.html"
+    },
+    {
+      "id": "SO",
+      "name": "Somalia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/so.html"
+    },
+    {
+      "id": "SS",
+      "name": "South Sudan",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ss.html"
+    },
+    {
+      "id": "ST",
+      "name": "São Tomé and Príncipe",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/st.html"
+    },
+    {
+      "id": "SZ",
+      "name": "Eswatini",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/sz.html"
+    },
+    {
+      "id": "TD",
+      "name": "Chad",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/td.html"
+    },
+    {
+      "id": "TG",
+      "name": "Togo",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tg.html"
+    },
+    {
+      "id": "TZ",
+      "name": "Tanzania",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/tz.html"
+    },
+    {
+      "id": "UG",
+      "name": "Uganda",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/ug.html"
+    },
+    {
+      "id": "ZA",
+      "name": "South Africa",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/za.html"
+    },
+    {
+      "id": "ZM",
+      "name": "Zambia",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/zm.html"
+    },
+    {
+      "id": "ZW",
+      "name": "Zimbabwe",
+      "status": "none_identified",
+      "status_since": null,
+      "institute": null,
+      "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/b7d5703f90/state/zw.html"
+    }
+  ]
+}
