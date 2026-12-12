@@ -1,0 +1,12 @@
+{
+  "notice": "This build is unpublished. Do not cite it.",
+  "branch": "mock-country",
+  "commit": "005b1559dec713329d2ce5cdee8869d29484c355",
+  "built": "2026-12-10T10:29:26Z",
+  "as_of": "2026-12-09",
+  "version": "1.4.1-dev",
+  "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/48525335108",
+  "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+  "title": "Country pages v2.10 (draft, not for merge)",
+  "entry": "mock/country/index.html"
+}

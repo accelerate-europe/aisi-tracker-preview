@@ -1,0 +1,10 @@
+{
+  "notice": "This build is unpublished. Do not cite it.",
+  "branch": "code-1212-polish",
+  "commit": "de60de8a1c668b0be1390d096c97fad255e97516",
+  "built": "2026-12-12T14:10:52Z",
+  "as_of": "2026-12-12",
+  "version": "1.5.1-dev",
+  "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/48983506254",
+  "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/"
+}

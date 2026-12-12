@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Ecuador | AI Security Institutes tracker</title><meta content="Ecuador: None identified. Record from the AI Security Institutes tracker, version 1.5.1-dev, data as of 11 December 2026." name="description"/><meta content="Ecuador: None identified. Record from the AI Security Institutes tracker, version 1.5.1-dev, data as of 11 December 2026." property="og:description"/><meta content="Ecuador: None identified. Record from the AI Security Institutes tracker, version 1.5.1-dev, data as of 11 December 2026." name="twitter:description"/><meta content="Ecuador | AI Security Institutes tracker" property="og:title"/>
+<meta content="website" property="og:type"/>
+<meta content="AI Security Institutes tracker" property="og:site_name"/>
+
+
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="AI Security Institutes worldwide. Accelerate Europe, compiled by Jason Hoelscher-Obermaier." property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="Ecuador | AI Security Institutes tracker" name="twitter:title"/>
+<link href="../api/v1/jurisdictions/EC.json" rel="alternate" title="This record (JSON)" type="application/json"/><link href="../favicon.svg" rel="icon" type="image/svg+xml"/><script id="theme-boot">document.documentElement.setAttribute("data-js", ""); document.documentElement.toggleAttribute("data-mac", /Mac|iPhone|iPad|iPod/.test(navigator.platform)); try { var t = localStorage.getItem("aisi-theme"); if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t); } catch (e) {}</script><link as="font" crossorigin="" href="../assets/fonts/inter-v20-latin.woff2" rel="preload" type="font/woff2"/><link as="font" crossorigin="" href="../assets/fonts/source-sans-3-v20-latin.woff2" rel="preload" type="font/woff2"/><link href="style.css?v=9628d72065" rel="stylesheet"/><meta content="noindex, nofollow" name="robots"/><style>
+.preview-banner { box-sizing: border-box; margin: 0; color: var(--ink, inherit);
+  background: color-mix(in srgb, var(--ink, #1A1A1A) 4%, var(--ground, #FAF7F2));
+  border-bottom: 1px solid color-mix(in srgb, var(--ink, #1A1A1A) 60%, var(--ground, #FAF7F2));
+  font: var(--type-meta, .875rem/1.5 "Segoe UI", Arial, sans-serif); text-align: left; }
+.preview-banner .pv-col { box-sizing: border-box; max-width: var(--pv-measure); margin-inline: auto; padding-inline: var(--pv-gutter); }
+.preview-banner .measure, .preview-banner .pv-col { container: pv / inline-size; }
+.preview-banner .pv-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; grid-template-areas: "title id index actions";
+  column-gap: var(--sp-4, 1rem); align-items: baseline; padding-block: var(--sp-2, .5rem); }
+.preview-banner .pv-title { grid-area: title; font-weight: 600; white-space: nowrap; }
+/* In both layouts the identity clips rather than overlaps the link beside it: the branch shrinks first (shrink factor 100), to 2ch at least, and only then the build part. */
+.preview-banner .pv-id { grid-area: id; color: var(--muted, inherit); display: flex; min-width: 0; white-space: nowrap; overflow: hidden; }
+.preview-banner .pv-branch { overflow: hidden; text-overflow: ellipsis; min-width: 2ch; flex: 0 100 auto; }
+.preview-banner .pv-build { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.preview-banner .pv-index { grid-area: index; white-space: nowrap; }
+.preview-banner .pv-details .pv-index-item { display: none; }
+.preview-banner .pv-actions { grid-area: actions; display: flex; gap: var(--sp-4, 1rem); align-items: baseline; white-space: nowrap; }
+.preview-banner .pv-toggle { font: inherit; color: var(--link, var(--ink, #1A1A1A)); background: none; border: 0; padding: 0; margin: 0; cursor: pointer;
+  text-decoration: underline; text-decoration-thickness: var(--underline-width, auto); text-underline-offset: var(--underline-offset, .2em);
+  text-decoration-color: var(--underline-colour, var(--link-line, #8F8880)); }
+.preview-banner .pv-toggle:focus-visible { text-decoration-color: currentColor; }
+@media (hover: hover) { .preview-banner .pv-toggle:hover { text-decoration-color: currentColor; } }
+.preview-banner .pv-toggle::after { content: " +"; }
+.preview-banner .pv-toggle[aria-expanded="true"]::after { content: " \2212"; }
+.preview-banner .pv-toggle:focus-visible { outline: 2px solid var(--focus, var(--link, currentColor)); outline-offset: 2px; }
+.preview-banner .pv-details { list-style: none; margin: 0; padding: 0 0 var(--sp-2, .5rem); }
+.preview-banner .pv-details[hidden] { display: none; }
+/* Preview chrome inside the page: what the preview adds or replaces, in the band's look, so page and preview stay
+   distinguishable. */
+.cite.pv-chrome, .pv-draft-note.pv-chrome { background: color-mix(in srgb, var(--ink, #1A1A1A) 4%, var(--ground, #FAF7F2)); padding-block: var(--sp-2, .5rem); user-select: auto; }
+/* The marker: once the band has scrolled away, one short fixed line in the corner keeps the build identifiable on
+   screen and in screenshots. Nothing else on the page is fixed there (the theme switch is in the header). */
+.preview-banner .pv-marker { position: fixed; right: max(var(--sp-4, 1rem), env(safe-area-inset-right)); bottom: max(var(--sp-4, 1rem), env(safe-area-inset-bottom));
+  z-index: 40; display: inline-flex; align-items: baseline; max-width: min(60vw, 20rem); box-sizing: border-box; margin: 0;
+  padding: .125rem var(--sp-3, .75rem); border: 1px solid color-mix(in srgb, var(--ink, #1A1A1A) 60%, var(--ground, #FAF7F2)); border-radius: 999px;
+  background: color-mix(in srgb, var(--ink, #1A1A1A) 4%, var(--ground, #FAF7F2)); color: var(--ink, CanvasText);
+  font: var(--type-meta, .875rem/1.5 "Segoe UI", Arial, sans-serif); white-space: nowrap; cursor: pointer; }
+.preview-banner .pv-marker[hidden], .preview-banner .pv-marker.pv-away { display: none; }
+.preview-banner .pv-marker:focus-visible { outline: 2px solid var(--focus, var(--link, currentColor)); outline-offset: 2px; }
+@media print { .preview-banner .pv-marker { display: none; } }
+@container pv (max-width: 40rem) {
+  /* On a phone the label and the actions fill the first line and the identity keeps the whole second line; the link to
+     all previews moves into Details. */
+  .preview-banner .pv-row { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title actions" "id id"; }
+  .preview-banner .pv-actions { justify-self: end; }
+  .preview-banner .pv-row .pv-index { display: none; }
+  .preview-banner .pv-details .pv-index-item { display: list-item; }
+  .preview-banner .pv-build { flex: none; } /* nothing beside the identity here: only the branch is cut, as before */
+}
+</style><script>
+(function () {
+  function frozen(link) {
+    const logical = link.dataset.previewPath;
+    const depth = logical.split('/').length - 1;
+    const site = new URL('../'.repeat(depth) || './', location.href);
+    const parent = /\/b\/[0-9a-f]{10}\/$/.test(site.pathname) ? '../../' : '../';
+    const target = new URL(parent + 'b/' + link.dataset.previewFrozen + '/' + logical, site);
+    target.hash = location.hash;
+    link.href = target.href;
+  }
+  function all() { document.querySelectorAll('[data-preview-frozen]').forEach(frozen); }
+  ['click', 'auxclick', 'contextmenu', 'focusin', 'pointerover'].forEach(function (type) {
+    document.addEventListener(type, function (event) {
+      const link = event.target.closest && event.target.closest('[data-preview-frozen]');
+      if (link) frozen(link);
+    }, true);
+  });
+  document.addEventListener('DOMContentLoaded', all);
+  window.addEventListener('hashchange', all);
+  // Details: a button with aria-expanded; delegated, since hydration replaces the band.
+  document.addEventListener('click', function (event) {
+    const toggle = event.target.closest && event.target.closest('.preview-banner .pv-toggle');
+    if (!toggle) return;
+    const open = toggle.getAttribute('aria-expanded') !== 'true';
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.closest('.preview-banner').querySelector('.pv-details').hidden = !open;
+  });
+  // The marker shows only while the band is out of view; it brings the band back with Details open. It stays hidden
+  // without this script, and steps aside while the focused element sits under it.
+  function band() { return document.querySelector('body > .preview-banner'); }
+  function place() {
+    const b = band(), marker = b && b.querySelector('.pv-marker');
+    if (!marker) return;
+    marker.hidden = b.getBoundingClientRect().bottom > 0;
+    marker.classList.remove('pv-away');
+    const focused = document.activeElement;
+    if (marker.hidden || !focused || focused === document.body || marker.contains(focused)) return;
+    const m = marker.getBoundingClientRect(), f = focused.getBoundingClientRect();
+    if (f.right > m.left && f.left < m.right && f.bottom > m.top && f.top < m.bottom) marker.classList.add('pv-away');
+  }
+  let frame = 0;
+  function soon() { if (!frame) frame = requestAnimationFrame(function () { frame = 0; place(); }); }
+  window.addEventListener('scroll', soon, { passive: true });
+  window.addEventListener('resize', soon);
+  document.addEventListener('DOMContentLoaded', function () {
+    place();
+    new MutationObserver(soon).observe(document.body, { childList: true }); // hydration replaces the band
+  });
+  document.addEventListener('click', function (event) {
+    const marker = event.target.closest && event.target.closest('.preview-banner .pv-marker');
+    if (!marker) return;
+    const b = marker.closest('.preview-banner'), toggle = b.querySelector('.pv-toggle');
+    toggle.setAttribute('aria-expanded', 'true');
+    b.querySelector('.pv-details').hidden = false;
+    window.scrollTo(0, 0);
+    b.scrollIntoView({ block: 'start' });
+    toggle.focus({ preventScroll: true });
+    place();
+  });
+  document.addEventListener('focusin', place);
+  document.addEventListener('focusout', soon);
+})();
+</script></head><body class="state-page"><aside aria-label="Preview build" class="preview-banner pv-chrome gutter"><div class="measure"><div class="pv-row"><span class="pv-title">Preview, not published</span><span class="pv-id"><span class="pv-branch" title="code-1212-state-pages">code-1212-state-pages</span><span class="pv-build"> · fd4c8b60f6 · 12 Dec 2026, 15:07 CET</span></span><a class="pv-index" href="https://accelerate-europe.github.io/aisi-tracker-preview/">All previews</a><span class="pv-actions"><a href="mailto:contact@accelerate-europe.org?subject=Preview%20feedback%3A%20Ecuador%20%7C%20AI%20Security%20Institutes%20tracker&amp;body=https%3A%2F%2Faccelerate-europe.github.io%2Faisi-tracker-preview%2Fb%2Ffd4c8b60f6%2Fstate%2Fec.html%0D%0A%0D%0AWhat%20would%20you%20change%20before%20using%20this%20page%20in%20a%20briefing%3F%0D%0A%0D%0A%0D%0AWhat%20is%20missing%2C%20wrong%20or%20confusing%3F%0D%0A">Feedback</a><button aria-controls="preview-details" aria-expanded="false" class="pv-toggle" type="button">Details</button></span></div><ul class="pv-details" hidden="" id="preview-details"><li class="pv-index-item"><a href="https://accelerate-europe.github.io/aisi-tracker-preview/">All previews</a></li><li>Data as of 11 Dec 2026</li><li><a href="https://github.com/accelerate-europe/aisi-tracker/actions/runs/48983301715">CI run for this build</a></li><li><a data-preview-frozen="fd4c8b60f6" data-preview-path="state/ec.html" href="#">Link to this exact build</a></li><li><a data-preview-published="" href="https://aisi.accelerate-europe.org/">Published site</a></li></ul></div><button aria-label="Preview · code-1212-state-pages · fd4c8b60f6: show the build details" class="pv-marker" hidden="" type="button">Preview · <span class="pv-branch">code-1212-state-pages</span> · fd4c8b60f6</button></aside><header class="masthead"><div class="topbar gutter"><div class="measure">
+<a class="wordmark" href="https://accelerate-europe.org/"><span class="wm">Accelerate Europe</span><sup aria-hidden="true">★</sup></a>
+</div></div><nav aria-label="Site" class="secnav gutter"><div class="measure"><a aria-label="Back to the tracker" class="navtitle" href="../index.html#world"><span class="long">AI Security Institutes</span><span class="short">AISIs</span></a><button aria-label="Theme: follows system" class="btn ico i-theme theme-toggle" id="theme-toggle" type="button"></button></div></nav><div class="panel gutter"><div class="measure"><div class="state-heading"><h1 id="state-name">Ecuador</h1><span class="smark"><i aria-hidden="true" class="sw st-none_identified"><svg aria-hidden="true" focusable="false" viewbox="0 0 100 100"><circle class="dot-ground status-none-ground" cx="50" cy="50" r="27.599999999999998"></circle><circle class="status-none" cx="50" cy="50" data-layout-r="46" r="27.599999999999998"></circle></svg></i><span>None identified</span></span></div><p class="updated">Updated 11 December 2026 · v1.5.1-dev</p></div></div></header><main class="gutter"><div class="measure"><div class="cards minis"><article aria-labelledby="state-name" class="card mini" data-j="EC" id="c-ec"><p class="running-text">The National Assembly archived a comprehensive AI bill on 15 September 2026 and admitted a separate AI-governance bill on 28 September; El Diario counted 12 AI-related initiatives on 27 <span class="cite-glue">October.<span class="cites"><button aria-expanded="false" aria-haspopup="dialog" aria-label="Sources 1 to 3" class="cite-group" data-source-ids="ec-eldiario-leyes ec-an-bill-98762 ec-an-bill-119270" type="button">1–3</button><span class="cite-fallback"><a aria-label="Source 1: Ecuador seeks to define rules for artificial intelligence use: these are the proposed laws" class="cn" data-source-id="ec-eldiario-leyes" href="https://www.eldiario.ec/ecuador/ecuador-reglas-leyes-inteligencia-artificial-27102026/">1</a>,<a aria-label="Source 2: Bill for the Promotion and Development of Artificial Intelligence (unified), legislative file" class="cn" data-source-id="ec-an-bill-98762" href="https://www.asambleanacional.gob.ec/es/multimedios-legislativos/98762-proyecto-de-ley-para-el-fomento-y">2</a>,<a aria-label="Source 3: Organic Bill on the development, ethical use and governance of artificial intelligence in Ecuador, legislative file" class="cn" data-source-id="ec-an-bill-119270" href="https://www.asambleanacional.gob.ec/es/multimedios-legislativos/119270-proyecto-de-ley-organica-para-el">3</a></span></span></span></p><div class="how"><p class="gl">How we checked</p><p class="running-text">The telecommunications ministry issued a national AI strategy by a ministerial agreement dated 22 December 2025, published in the official gazette on 19 January 2026, and presented it on 10 March 2026. The Assembly committee's report on the archived bill describes a governance system of the telecommunications ministry as lead body, a control authority whose function would fall to the data protection superintendency (SPDP), and a national ethics and algorithmic governance council; the bill text was not read directly.</p><p class="running-text">The National Assembly confirms that the comprehensive AI bill was archived on 15 September 2026. Searches covered indexed public English and Spanish sources for a government-designated AI safety institute with a remit to evaluate advanced models. The Assembly's 30 September report says a resolution directed the Education Committee to begin considering the bill admitted on 28 September and allowed it to combine related <span class="cite-glue">proposals.<span class="cites"><button aria-expanded="false" aria-haspopup="dialog" aria-label="Sources 2 to 8" class="cite-group" data-source-ids="ec-an-bill-98762 ec-an-bill-119270 negative-second-ec-2026 ec-an-2026-09-30-education ec-ro-206-mintel-acuerdo-2025-0030 ec-mintel-strategy-launch-2026 ec-an-ia-archive-report-2026" type="button">2–8</button><span class="cite-fallback"><a aria-label="Source 2: Bill for the Promotion and Development of Artificial Intelligence (unified), legislative file" class="cn" data-source-id="ec-an-bill-98762" href="https://www.asambleanacional.gob.ec/es/multimedios-legislativos/98762-proyecto-de-ley-para-el-fomento-y">2</a>,<a aria-label="Source 3: Organic Bill on the development, ethical use and governance of artificial intelligence in Ecuador, legislative file" class="cn" data-source-id="ec-an-bill-119270" href="https://www.asambleanacional.gob.ec/es/multimedios-legislativos/119270-proyecto-de-ley-organica-para-el">3</a>,<a aria-label="Source 4: Session No. 123: plenary shelved AI bill and approved report on Segura EP" class="cn" data-source-id="negative-second-ec-2026" href="https://www.asambleanacional.gob.ec/es/node/119939">4</a>,<a aria-label="Source 5: Education Committee takes up a proposal to regulate the development and ethical use of artificial intelligence" class="cn" data-source-id="ec-an-2026-09-30-education" href="https://www.asambleanacional.gob.ec/es/noticia/119810-comision-de-educacion-conoce-propuesta-para-regular-el">5</a>,<a aria-label="Source 6: Registro Oficial, Primer Suplemento No. 206, 19 de enero de 2026 (Acuerdo MINTEL-MINTEL-2025-0030)" class="cn" data-source-id="ec-ro-206-mintel-acuerdo-2025-0030" href="https://www.telecomunicaciones.gob.ec/wp-content/uploads/2026/02/Registro_Oficial_Ano_l_Primer_Suplemento_No_206_del_19_de_enero_de_2026.pdf">6</a>,<a aria-label="Source 7: Gobierno de Daniel Noboa presenta la Estrategia para la Inteligencia Artificial en Ecuador" class="cn" data-source-id="ec-mintel-strategy-launch-2026" href="https://www.telecomunicaciones.gob.ec/gobierno-de-daniel-noboa-presenta-la-estrategia-para-la-inteligencia-artificial-en-ecuador/">7</a>,<a aria-label="Source 8: Informe para primer debate (archivo): Proyecto de Ley para el Fomento y Desarrollo de la Inteligencia Artificial" class="cn" data-source-id="ec-an-ia-archive-report-2026" href="https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-19130/2248.%20Proyecto%20de%20Ley%20para%20el%20Fomento%20y%20Desarrollo%20de%20la%20Inteligencia%20Artificial%20(As.%20Karina%20Subia%20-%20453516)/informe_archivo_ia_31-08-26-signed-signed-signed-signed-signed-signed-signed-signed-signed-1.pdf">8</a></span></span></span></p></div><div class="foot"><details class="srcs"><summary class="source-footer-line"><span class="source-count">9 sources</span></summary><ol class="prose-panel quiet-links"><li class="running-text" data-source-id="ec-eldiario-leyes"><a class="standalone source-title ext" href="https://www.eldiario.ec/ecuador/ecuador-reglas-leyes-inteligencia-artificial-27102026/">Ecuador seeks to define rules for artificial intelligence use: these are the proposed <span class="ext-tail">laws</span></a> <span class="original small" lang="es">Ecuador busca definir reglas para el uso de la inteligencia artificial: estas son las propuestas de ley</span>, El Diario Ecuador, <span class="date-text">27 Oct 2026</span><span class="reread running-text">Last re-read <span class="date-text">7 Dec 2026</span>.</span></li><li class="running-text" data-source-id="ec-an-bill-98762"><a class="standalone source-title ext" href="https://www.asambleanacional.gob.ec/es/multimedios-legislativos/98762-proyecto-de-ley-para-el-fomento-y">Bill for the Promotion and Development of Artificial Intelligence (unified), legislative <span class="ext-tail">file</span></a> <span class="original small" lang="es">Proyecto de Ley para el Fomento y Desarrollo de la Inteligencia Artificial (unificado)</span>, Asamblea Nacional del Ecuador<span class="reread running-text">Last re-read <span class="date-text">7 Dec 2026</span>.</span></li><li class="running-text" data-source-id="ec-an-bill-119270"><a class="standalone source-title ext" href="https://www.asambleanacional.gob.ec/es/multimedios-legislativos/119270-proyecto-de-ley-organica-para-el">Organic Bill on the development, ethical use and governance of artificial intelligence in Ecuador, legislative <span class="ext-tail">file</span></a> <span class="original small" lang="es">Proyecto de Ley Orgánica para el desarrollo, uso ético y gobernanza de la inteligencia artificial en el Ecuador</span>, Asamblea Nacional del Ecuador<span class="reread running-text">Last re-read <span class="date-text">7 Dec 2026</span>.</span></li><li class="running-text" data-source-id="negative-second-ec-2026"><a class="standalone source-title ext" href="https://www.asambleanacional.gob.ec/es/node/119939">Session No. 123: plenary shelved AI bill and approved report on Segura <span class="ext-tail">EP</span></a> <span class="original small" lang="es">Sesión N.º 123: Pleno archivó proyecto de ley sobre IA y aprobó informe sobre Segura EP</span>, Asamblea Nacional del Ecuador<span class="reread running-text">Last re-read <span class="date-text">7 Dec 2026</span>.</span></li><li class="running-text" data-source-id="ec-an-2026-09-30-education"><a class="standalone source-title ext" href="https://www.asambleanacional.gob.ec/es/noticia/119810-comision-de-educacion-conoce-propuesta-para-regular-el">Education Committee takes up a proposal to regulate the development and ethical use of artificial intell<span class="ext-tail">igence</span></a> <span class="original small" lang="es">Comisión de Educación conoce propuesta para regular el desarrollo y uso ético de la inteligencia artificial</span>, Asamblea Nacional del Ecuador, <span class="date-text">30 Sep 2026</span><span class="reread running-text">Last re-read <span class="date-text">7 Dec 2026</span>.</span></li><li class="running-text" data-source-id="ec-ro-206-mintel-acuerdo-2025-0030"><a class="standalone source-title ext" href="https://www.telecomunicaciones.gob.ec/wp-content/uploads/2026/02/Registro_Oficial_Ano_l_Primer_Suplemento_No_206_del_19_de_enero_de_2026.pdf" lang="es">Registro Oficial, Primer Suplemento No. 206, 19 de enero de 2026 (Acuerdo MINTEL-MINTEL-<span class="digit-run">2025-0030</span><span class="ext-tail">)</span></a>, Registro Oficial del Ecuador, copy hosted by the Ministry of Telecommunications (MINTEL), <span class="date-text">19 Jan 2026</span><span class="reread running-text">Last re-read <span class="date-text">7 Dec 2026</span>.</span></li><li class="running-text" data-source-id="ec-mintel-strategy-launch-2026"><a class="standalone source-title ext" href="https://www.telecomunicaciones.gob.ec/gobierno-de-daniel-noboa-presenta-la-estrategia-para-la-inteligencia-artificial-en-ecuador/" lang="es">Gobierno de Daniel Noboa presenta la Estrategia para la Inteligencia Artificial en E<span class="ext-tail">cuador</span></a>, Ministerio de Telecomunicaciones y de la Sociedad de la Información (MINTEL), <span class="date-text">10 Mar 2026</span><span class="reread running-text">Last re-read <span class="date-text">7 Dec 2026</span>.</span></li><li class="running-text" data-source-id="ec-an-ia-archive-report-2026"><a class="standalone source-title ext" href="https://www.asambleanacional.gob.ec/sites/default/files/private/asambleanacional/filesasambleanacionalnameuid-19130/2248.%20Proyecto%20de%20Ley%20para%20el%20Fomento%20y%20Desarrollo%20de%20la%20Inteligencia%20Artificial%20(As.%20Karina%20Subia%20-%20453516)/informe_archivo_ia_31-08-26-signed-signed-signed-signed-signed-signed-signed-signed-signed-1.pdf" lang="es">Informe para primer debate (archivo): Proyecto de Ley para el Fomento y Desarrollo de la Inteligencia Arti<span class="ext-tail">ficial</span></a>, Asamblea Nacional del Ecuador, <span class="date-text">31 Aug 2026</span><span class="reread running-text">Last re-read <span class="date-text">7 Dec 2026</span>.</span></li><li class="running-text" data-source-id="ov-wikipedia"><a class="standalone source-title ext" href="https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute">Artificial intelligence safety ins<span class="ext-tail">titute</span></a>, Wikipedia, <span class="date-text">7 Jul 2024</span><span class="sep-gap"> </span><span class="archive-copy trailing-qualifier"><span class="qualifier-text"><a class="archive" href="https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute">archived copy</a></span></span></li></ol><p class="source-after running-text"><span class="meta-item"><span>Checked <span class="date-text">16 Oct 2026</span></span></span><span class="sep-gap"> </span><span class="meta-item"><a class="correction ext" href="https://github.com/accelerate-europe/aisi-tracker/issues/new?template=correction.yml&amp;title=Correction%3A%20Ecuador%20(EC)&amp;record=Ecuador%20(EC)">Suggest a corr<span class="ext-tail">ection</span></a></span></p></details><a class="standalone state-dl ico i-dl" data-tip="JSON, for scripts and research" download="EC.json" href="../api/v1/jurisdictions/EC.json"><span class="vh">Ecuador: JSON, for scripts and research</span></a></div></article></div><p class="running-text"><a download="" href="../api/v1/jurisdictions/EC.json">Download this record (JSON)</a> · <a href="https://github.com/accelerate-europe/aisi-tracker/issues/new?template=correction.yml&amp;title=Correction%3A%20Ecuador%20(EC)&amp;record=Ecuador%20(EC)">Suggest a correction</a> · <a href="../index.html#world">See it on the tracker</a> · <a href="../method.html">Full method</a></p><p class="cite running-text pv-chrome" id="cite">This build is unpublished. Do not cite it.</p></div></main><footer class="gutter"><div class="measure">
+<div class="foot-id">
+<a class="wordmark" href="https://accelerate-europe.org/"><span class="wm">Accelerate Europe</span><sup aria-hidden="true">★</sup></a>
+<div id="foot"><p class="running-text"><span class="meta-item">Compiled by Jason Hoelscher-Obermaier (Accelerate Europe)</span><span class="sep-gap"> </span><span class="meta-item">Code: MIT; data, page text and documentation: CC BY 4.0</span><span class="sep-gap"> </span><span class="meta-item"><a href="../method.html">Full method</a></span><span class="sep-gap"> </span><span class="meta-item"><a class="foot-feed ico i-feed" data-tip="Atom feed of developments, publications and releases, for a feed reader" href="../feed.xml">Follow news</a></span></p><p class="running-text">The licence covers our own compilation, text and data.</p><p class="running-text">Quotations from sources remain with their rights holders.</p></div>
+</div>
+</div></footer><script>(function () { var b = document.getElementById("theme-toggle"), NEXT = { system: "light", light: "dark", dark: "system" }, NAME = { system: "follows system", light: "light", dark: "dark" }; function now() { var t = document.documentElement.getAttribute("data-theme"); return t === "light" || t === "dark" ? t : "system"; } function sync() { var t = now(); b.setAttribute("aria-label", "Theme: " + NAME[t]); b.title = "Theme: " + NAME[t] + ". Click for " + NEXT[t]; } b.addEventListener("click", function () { var next = NEXT[now()]; if (next === "system") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", next); try { if (next === "system") localStorage.removeItem("aisi-theme"); else localStorage.setItem("aisi-theme", next); } catch (e) {} sync(); }); sync(); })();</script><script>(function () {
+  var opened = [];
+  window.addEventListener("beforeprint", function () {
+    document.querySelectorAll("details:not([open])").forEach(function (fold) { opened.push(fold); fold.open = true; });
+  });
+  window.addEventListener("afterprint", function () {
+    opened.forEach(function (fold) { fold.open = false; }); opened = [];
+  });
+})();</script></body></html>
