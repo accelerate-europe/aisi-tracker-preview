@@ -1,0 +1,474 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "2.0.0-dev",
+    "as_of": "2026-12-04",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-2.0.0-preview-b",
+      "commit": "2bc7e96d43ad5b476d82a96cff34caa90f04ba18",
+      "built": "2026-12-05T16:28:32Z"
+    }
+  },
+  "aisi_json_pointer": "/institutes/15",
+  "record": {
+    "id": "pl-nask-aisrc",
+    "name": "NASK AI Safety Research Centre",
+    "name_local": "Ośrodek Badań nad Bezpieczeństwem Sztucznej Inteligencji",
+    "short_name": "NASK centre",
+    "jurisdiction_id": "PL",
+    "host": "NASK National Research Institute",
+    "legal_form": "unknown",
+    "mandate": "Researches the safety of increasingly advanced AI systems, including with OpenAI, as the centre that serves as the Polish AI Safety Institute.",
+    "mandate_short": "Researching the safety of advanced AI systems.",
+    "check": {
+      "last_checked": "2026-12-03",
+      "method": "individual"
+    },
+    "source_ids": [
+      "pl-nask",
+      "pl-nask-openai-2026",
+      "pl-openai-nask-2026",
+      "pl-r8-resolution130"
+    ],
+    "head": {
+      "state": "not_published",
+      "notes": "Preview only, not a full record: searched the NASK and OpenAI partnership texts of 23 October 2026 on 3 December 2026 for a named head of the centre; the research pass of that day found more in NASK's own pages, which this preview does not record."
+    },
+    "reports_to": {
+      "state": "not_published",
+      "notes": "Preview only, not a full record: searched the NASK and OpenAI partnership texts of 23 October 2026 on 3 December 2026 for the body the centre reports to; the research pass of that day found more in NASK's own pages, which this preview does not record."
+    },
+    "national_partners": {
+      "state": "not_published",
+      "notes": "Preview only, not a full record: searched the NASK and OpenAI partnership texts of 23 October 2026 on 3 December 2026 for national partners of the centre; the research pass of that day found more in NASK's own pages, which this preview does not record."
+    },
+    "testing_capacity": {
+      "state": "not_published",
+      "source_ids": [
+        "pl-nask-openai-2026",
+        "pl-openai-nask-2026"
+      ],
+      "searches": [
+        {
+          "date": "2026-12-03",
+          "query": "NASK AI Safety Research Centre testing of models in the recorded NASK and OpenAI texts",
+          "language": "en",
+          "sources_read": [
+            "https://www.nask.pl/aktualnosci/jedyna-taka-umowa-w-ue-partnerstwo-nask-i-openai-w-obszarze-bezpieczenstwa-sztucznej-inteligencji",
+            "https://openai.com/index/openai-nask-ai-safety-security-partnership/"
+          ]
+        }
+      ],
+      "notes": "OpenAI says the centre and OpenAI will collaborate on AI safety research, exploring ways to evaluate increasingly capable AI systems; this preview records no test by the centre.",
+      "citations": {
+        "state": [],
+        "searches": [],
+        "notes": [
+          "pl-openai-nask-2026"
+        ],
+        "display": [
+          "pl-openai-nask-2026"
+        ]
+      }
+    },
+    "model_access": {
+      "source_ids": [
+        "pl-openai-nask-2026"
+      ],
+      "searches": [
+        {
+          "date": "2026-12-03",
+          "query": "NASK AI Safety Research Centre access to developers' models in the recorded NASK and OpenAI texts",
+          "language": "en",
+          "sources_read": [
+            "https://www.nask.pl/aktualnosci/jedyna-taka-umowa-w-ue-partnerstwo-nask-i-openai-w-obszarze-bezpieczenstwa-sztucznej-inteligencji",
+            "https://openai.com/index/openai-nask-ai-safety-security-partnership/"
+          ]
+        }
+      ],
+      "notes": "The NASK and OpenAI agreement of 23 October 2026 is for joint AI safety research, exploring ways to evaluate increasingly capable AI systems.",
+      "value": "none_found",
+      "citations": {
+        "searches": [],
+        "notes": [
+          "pl-openai-nask-2026"
+        ],
+        "value": [],
+        "display": [
+          "pl-openai-nask-2026"
+        ]
+      }
+    },
+    "staffing_model": {
+      "code": "not_published",
+      "source_ids": [
+        "pl-nask"
+      ],
+      "searches": [
+        {
+          "date": "2026-12-03",
+          "query": "NASK AI Safety Research Centre staffing in the recorded NASK and OpenAI texts",
+          "language": "en",
+          "sources_read": [
+            "https://www.nask.pl/aktualnosci/jedyna-taka-umowa-w-ue-partnerstwo-nask-i-openai-w-obszarze-bezpieczenstwa-sztucznej-inteligencji",
+            "https://openai.com/index/openai-nask-ai-safety-security-partnership/"
+          ]
+        }
+      ],
+      "notes": "The centre was set up within NASK; this preview does not record its staff.",
+      "citations": {
+        "code": [],
+        "searches": [],
+        "notes": [
+          "pl-nask"
+        ],
+        "display": [
+          "pl-nask"
+        ]
+      }
+    },
+    "outputs": [],
+    "agreements": [],
+    "funding": [],
+    "placement": {
+      "host_type": "public_research_body",
+      "source_ids": [
+        "pl-nask"
+      ],
+      "citations": {
+        "host_type": [],
+        "display": []
+      }
+    },
+    "status": "established",
+    "status_basis": "acting",
+    "announced": null,
+    "functions": [
+      {
+        "code": "model_testing",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "evaluation_methods",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "research",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "standards_guidance",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "regulatory_enforcement",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "regulatory_support",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "risk_monitoring",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "foresight",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "policy_advice",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "incident_response",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "international_cooperation",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "convening",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "capacity_building",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "talent",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "adoption",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "public_access_continuity",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "certification",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      },
+      {
+        "code": "sandbox",
+        "value": "not_coded",
+        "claim_ids": [],
+        "since": null,
+        "newest": null
+      }
+    ],
+    "operating": [],
+    "intervals": {
+      "announced_to_established": null,
+      "established_to_first_qualifying_activity": null,
+      "announced_to_first_qualifying_activity": null
+    },
+    "citations": {
+      "id": [],
+      "name": [
+        "pl-nask"
+      ],
+      "name_local": [],
+      "short_name": [],
+      "jurisdiction_id": [],
+      "host": [],
+      "legal_form": [],
+      "mandate": [
+        "pl-nask-openai-2026",
+        "pl-openai-nask-2026"
+      ],
+      "mandate_short": [
+        "pl-nask-openai-2026",
+        "pl-openai-nask-2026"
+      ],
+      "check": [],
+      "head": [],
+      "reports_to": [],
+      "national_partners": [],
+      "testing_capacity": [
+        "pl-openai-nask-2026"
+      ],
+      "model_access": [
+        "pl-openai-nask-2026"
+      ],
+      "staffing_model": [
+        "pl-nask"
+      ],
+      "outputs": [],
+      "agreements": [],
+      "funding": [],
+      "placement": [],
+      "status": [
+        "pl-nask-openai-2026"
+      ],
+      "status_basis": [],
+      "announced": [],
+      "functions": [],
+      "operating": [],
+      "intervals": [],
+      "display": [
+        "pl-nask",
+        "pl-nask-openai-2026",
+        "pl-openai-nask-2026"
+      ],
+      "form": [],
+      "inst": [
+        "pl-nask"
+      ],
+      "institute": [
+        "pl-nask"
+      ],
+      "established": [],
+      "announced_to_established": [],
+      "established_to_first_qualifying_activity": [],
+      "announced_to_first_qualifying_activity": []
+    },
+    "display": {
+      "intervals": {
+        "status_since": null,
+        "known_activity": null
+      },
+      "comparison_funding": null,
+      "budget": null,
+      "staff": null,
+      "total_staff": null,
+      "technical_staff": null,
+      "funding_records": {},
+      "funding_ids": [],
+      "staff_records": {},
+      "staff_ids": [],
+      "related_funding_ids": [],
+      "operating": {
+        "since": null,
+        "first_lineage": null,
+        "items": []
+      },
+      "rows": {
+        "head": {
+          "state": "not_published",
+          "text": null,
+          "cited": []
+        },
+        "reports_to": {
+          "state": "not_published",
+          "text": null,
+          "cited": []
+        },
+        "partners": {
+          "state": "not_published",
+          "items": [],
+          "fold_items": [],
+          "tail": null,
+          "cited": []
+        }
+      },
+      "source_links": [
+        "pl-nask",
+        "pl-r8-resolution130",
+        "pl-nask-openai-2026",
+        "pl-openai-nask-2026"
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "pl-nask",
+      "title": "Powstanie Ośrodka Badań nad Bezpieczeństwem Sztucznej Inteligencji w NASK",
+      "title_en": "Establishment of the Artificial Intelligence Safety Research Centre at NASK",
+      "url": "https://www.gov.pl/web/cyfryzacja/powstanie-osrodka-badan-nad-bezpieczenstwem-sztucznej-inteligencji-w-nask",
+      "archive_url": "https://web.archive.org/web/20260218053853/https://www.gov.pl/web/cyfryzacja/powstanie-osrodka-badan-nad-bezpieczenstwem-sztucznej-inteligencji-w-nask",
+      "excerpts": [
+        {
+          "text": "w NASK powstał Ośrodek Badań nad Bezpieczeństwem Sztucznej Inteligencji.",
+          "gloss": "An AI Safety Research Centre was established within NASK.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-11-30",
+            "since": null
+          },
+          "supports": [
+            "/record/name",
+            "/record/staffing_model/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pl-nask-openai-2026",
+      "title": "Jedyna taka umowa w UE. Partnerstwo NASK i OpenAI w obszarze bezpieczeństwa sztucznej inteligencji",
+      "title_en": "The only agreement of its kind in the EU: NASK and OpenAI partner on artificial intelligence safety",
+      "url": "https://www.nask.pl/aktualnosci/jedyna-taka-umowa-w-ue-partnerstwo-nask-i-openai-w-obszarze-bezpieczenstwa-sztucznej-inteligencji",
+      "excerpts": [
+        {
+          "text": "Po stronie NASK współpracę poprowadzi Ośrodek Badań nad Bezpieczeństwem Sztucznej Inteligencji, który pełni funkcję polskiego Instytutu Bezpieczeństwa Sztucznej Inteligencji (AISI). Wspólnie z OpenAI będzie badać bezpieczeństwo coraz bardziej zaawansowanych systemów AI.",
+          "gloss": "On NASK's side the cooperation will be led by the AI Safety Research Centre, which serves as the Polish Artificial Intelligence Safety Institute (AISI). Together with OpenAI it will research the safety of increasingly advanced AI systems.",
+          "accessed": "2026-11-10",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-11-30",
+            "since": null
+          },
+          "supports": [
+            "/record/mandate",
+            "/record/mandate_short"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pl-openai-nask-2026",
+      "title": "OpenAI and Poland’s NASK partner to advance AI safety and security",
+      "url": "https://openai.com/index/openai-nask-ai-safety-security-partnership/",
+      "archive_url": "http://web.archive.org/web/20261029085646/https://openai.com/index/openai-nask-ai-safety-security-partnership/",
+      "excerpts": [
+        {
+          "text": "Through the agreement, NASK’s AI Safety Research Center – serving as the Polish Artificial Intelligence Safety Institute (AISI) – and OpenAI will collaborate on AI safety research, exploring ways to evaluate increasingly capable AI systems",
+          "anchors": [
+            {
+              "text": "OpenAI and Poland’s NASK National Research Institute have signed an agreement to explore collaboration on AI safety, security and technical research.",
+              "kind": "definition"
+            }
+          ],
+          "accessed": "2026-11-10",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/mandate",
+            "/record/mandate_short",
+            "/record/testing_capacity/notes",
+            "/record/model_access/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pl-r8-resolution130",
+      "title": "UCHWAŁA NR 130 RADY MINISTRÓW z dnia 9 czerwca 2026 r. w sprawie przyjęcia strategii dotyczącej informatyzacji państwa",
+      "title_en": "Council of Ministers Resolution 130 of 9 June 2026 adopting the State Digitalisation Strategy",
+      "url": "https://monitorpolski.gov.pl/M2026000062001.pdf",
+      "excerpts": []
+    }
+  ]
+}

@@ -1,0 +1,2033 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-18",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.7.0-state-pages",
+      "commit": "9b4f2b6343c1b9c4be44298bf60c30216d212b40",
+      "built": "2026-12-18T10:10:44Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/8",
+  "record": {
+    "id": "IT",
+    "name": "Italy",
+    "kind": "state",
+    "europe_scope": true,
+    "eu_member": true,
+    "population": {
+      "value": 58943464,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "institute_id": null,
+    "related_bodies": [
+      {
+        "name": "Agenzia per la cybersicurezza nazionale (ACN)",
+        "name_en": "National Cybersecurity Agency (ACN)",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "it-dlgs179-2026",
+          "it-dlgs179-2026-art5",
+          "it-dlgs179-2026-art6",
+          "it-gu-law132-2025-art20",
+          "it-law132-article20",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance",
+          "single_point_of_contact"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-d0f364f988eb57f3ae4326d78d0df766",
+        "designation_note": "Article 20(2), Law 132/2025, designated ACN in these roles, effective 10 October 2025. The legislative decree of October 2026 lists it again as a national market-surveillance authority.",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "it-gu-law132-2025-art20"
+          ],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "it-law132-article20",
+            "it-dlgs179-2026-art5",
+            "it-gu-law132-2025-art20"
+          ],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026-art5",
+            "it-gu-law132-2025-art20"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026",
+            "it-dlgs179-2026-art5",
+            "it-dlgs179-2026-art6",
+            "it-gu-law132-2025-art20"
+          ]
+        }
+      },
+      {
+        "name": "Agenzia per l'Italia digitale (AgID)",
+        "name_en": "Agency for Digital Italy (AgID)",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "it-dlgs179-2026",
+          "it-dlgs179-2026-art4",
+          "it-gu-law132-2025-art20",
+          "it-law132-article20",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-86ccb972e5f052fb83f1cd9a4847f890",
+        "designation_note": "Article 20(2), Law 132/2025, designated AgID in this role. Article 4 of the legislative decree of October 2026 names it the national notifying authority again.",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "it-gu-law132-2025-art20"
+          ],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "it-law132-article20",
+            "it-dlgs179-2026-art4",
+            "it-gu-law132-2025-art20"
+          ],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026-art4",
+            "it-gu-law132-2025-art20"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026",
+            "it-dlgs179-2026-art4",
+            "it-gu-law132-2025-art20"
+          ]
+        }
+      },
+      {
+        "name": "Banca d'Italia",
+        "name_en": "Bank of Italy",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "it-dlgs179-2026",
+          "it-dlgs179-2026-art5",
+          "it-gu-law132-2025-art20",
+          "it-law132-article20",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "decree",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-cfb18691f52652f9b1cf8001f6aa073a",
+        "designation_note": "Article 20, Law 132/2025, kept the market surveillance role of the Banca d'Italia, CONSOB and IVASS under Article 74(6) of the AI Act.",
+        "role": "The legislative decree makes it a national market-surveillance authority under the AI Regulation, as the competent authority for high-risk AI systems used in providing loans or other financial services governed by the consolidated banking law.",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "it-dlgs179-2026-art5"
+          ],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "it-law132-article20",
+            "it-gu-law132-2025-art20"
+          ],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026-art5",
+            "it-gu-law132-2025-art20"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026",
+            "it-dlgs179-2026-art5",
+            "it-gu-law132-2025-art20"
+          ]
+        }
+      },
+      {
+        "name": "CONSOB",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "it-dlgs179-2026",
+          "it-dlgs179-2026-art5",
+          "it-gu-law132-2025-art20",
+          "it-law132-article20",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "decree",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-51b3a2a2081650b98424fc5125a8ce28",
+        "designation_note": "Article 20, Law 132/2025, kept the market surveillance role of the Banca d'Italia, CONSOB and IVASS under Article 74(6) of the AI Act.",
+        "role": "The legislative decree makes it a national market-surveillance authority under the AI Regulation, as the competent authority for high-risk AI systems used in providing financial services governed by the consolidated law on financial intermediation.",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "it-dlgs179-2026-art5"
+          ],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "it-law132-article20",
+            "it-gu-law132-2025-art20"
+          ],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026-art5",
+            "it-gu-law132-2025-art20"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026",
+            "it-dlgs179-2026-art5",
+            "it-gu-law132-2025-art20"
+          ]
+        }
+      },
+      {
+        "name": "IVASS",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "it-dlgs179-2026",
+          "it-dlgs179-2026-art5",
+          "it-gu-law132-2025-art20",
+          "it-law132-article20",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "decree",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-4e74849e95025a8a87dd5a67d9253985",
+        "designation_note": "Article 20, Law 132/2025, kept the market surveillance role of the Banca d'Italia, CONSOB and IVASS under Article 74(6) of the AI Act.",
+        "role": "The legislative decree makes it a national market-surveillance authority under the AI Regulation, as the competent authority for high-risk AI systems used in insurance or reinsurance business and in distributing insurance products governed by the Private Insurance Code.",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "it-dlgs179-2026-art5"
+          ],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "it-law132-article20",
+            "it-gu-law132-2025-art20"
+          ],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026-art5",
+            "it-gu-law132-2025-art20"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "it-law132-article20",
+            "it-dlgs179-2026",
+            "it-dlgs179-2026-art5",
+            "it-gu-law132-2025-art20"
+          ]
+        }
+      },
+      {
+        "name": "Garante per la protezione dei dati personali",
+        "name_en": "Italian Data Protection Authority",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "it-dlgs179-2026",
+          "it-dlgs179-2026-art5",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "decree",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-9542f4c8ca8d43fba362f5198c45c7e6",
+        "role": "The legislative decree makes it a national market-surveillance authority under the AI Regulation, limited to what Article 74(8) of that regulation provides.",
+        "citations": {
+          "name": [
+            "it-dlgs179-2026-art5"
+          ],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "it-dlgs179-2026-art5"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "it-dlgs179-2026-art5"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "it-dlgs179-2026",
+            "it-dlgs179-2026-art5"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2027-10-16",
+      "reason": "Routine yearly re-check of a state where an institute is plausible (in Europe, the G20 or the OECD, or a signatory of the Bletchley Declaration)."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. Recorded English and national or official-language queries and retrieved primary governance evidence support medium confidence. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-11-07",
+          "scope": "Read Legislative Decree 179/2026 (Articles 4 to 6 and its entry into force) for the AI Act authorities: the decree is now their designation basis, the financial supervisors have their own sectors and the Garante is added; Law 132/2025 is kept as history. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English and Italian, with the digital innovation ministry's news pages (articles newest 11 September, press releases 23 July, interventions 22 September). No qualifying item was found, and the listing showed no items in the window. The current text and history of Article 20 of Law 132/2025 could not be read on Normattiva, so its status check is not advanced. Partial check, not a full record re-check."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Italy AI safety institute government frontier model evaluation",
+          "source_ids": [
+            "gb-approach-2024",
+            "catalogue-gb-37",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "it",
+          "national_or_official": true,
+          "query": "Italia istituto sicurezza intelligenza artificiale valutazione modelli",
+          "source_ids": [
+            "gb-approach-2024",
+            "catalogue-gb-37",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded it query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. Preserved result batches, using 1-based positions in check.searches: IT-search = searches 1, 2 (en, it). Each multi-query batch has only a combined returned result set; its source_ids cannot be attributed to individual queries. Historical query dates are recorded as 17 October 2026 in the phase6 search-boundary ledger.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "it-law132-article20"
+      ],
+      "governance_note": "Article 20 allocates AI Act notifying and market-surveillance roles to AgID and ACN; these regulatory functions do not establish a qualifying institute.",
+      "why_none": "We found no Italian body tasked with testing advanced AI models. What we did find: the Agency for Digital Italy and the National Cybersecurity Agency (designated national AI authorities by a 2025 law), four further market surveillance authorities under the EU AI Act (the Bank of Italy, CONSOB, IVASS and the data protection authority), and a coordinating committee at the Prime Minister's Office (set up by the same law).",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-15",
+          "languages": [
+            "it",
+            "en"
+          ],
+          "places": [
+            "the Official Gazette",
+            "the labour ministry's site",
+            "AgID's site",
+            "AI4I's site",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ]
+    },
+    "source_ids": [
+      "it-gu-law132-2025-art20",
+      "it-law132-article20",
+      "negative-second-it-2026",
+      "ai-act-tracker",
+      "it-dlgs179-2026",
+      "it-dlgs179-2026-art4",
+      "it-dlgs179-2026-art5",
+      "it-dlgs179-2026-art6",
+      "it-dlgs179-2026-art15",
+      "it-dlgs179-2026-art16",
+      "it-dm173-2025",
+      "it-gu-agid-lg-ia-pa-2026",
+      "it-agid-lg-adozione-ia-pa-2026",
+      "it-dlgs179-2026-art1",
+      "it-dlgs179-2026-art30",
+      "it-dl34-2019-art36"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "039",
+      "subregion": "Southern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "status_confidence": "medium",
+    "iso3": "ITA",
+    "m49": "380",
+    "wikidata": "Q38",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "claims": [
+      {
+        "id": "claims-c510dde35bf44ac5b67c5081f3fadac8",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-cfb18691f52652f9b1cf8001f6aa073a",
+        "text": "The legislative decree makes it a national market-surveillance authority under the AI Regulation, as the competent authority for high-risk AI systems used in providing loans or other financial services governed by the consolidated banking law.",
+        "source_ids": [
+          "it-dlgs179-2026-art5"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-15",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "it-dlgs179-2026-art5"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "it-dlgs179-2026-art5"
+          ]
+        }
+      },
+      {
+        "id": "claims-e22fda0962444fb484341b399dd083c0",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-51b3a2a2081650b98424fc5125a8ce28",
+        "text": "The legislative decree makes it a national market-surveillance authority under the AI Regulation, as the competent authority for high-risk AI systems used in providing financial services governed by the consolidated law on financial intermediation.",
+        "source_ids": [
+          "it-dlgs179-2026-art5"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-15",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "it-dlgs179-2026-art5"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "it-dlgs179-2026-art5"
+          ]
+        }
+      },
+      {
+        "id": "claims-6a6ef170229346458d09a39c3dee79c9",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-4e74849e95025a8a87dd5a67d9253985",
+        "text": "The legislative decree makes it a national market-surveillance authority under the AI Regulation, as the competent authority for high-risk AI systems used in insurance or reinsurance business and in distributing insurance products governed by the Private Insurance Code.",
+        "source_ids": [
+          "it-dlgs179-2026-art5"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-15",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "it-dlgs179-2026-art5"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "it-dlgs179-2026-art5"
+          ]
+        }
+      },
+      {
+        "id": "claims-3d356c439f29421d96cd6dc9c19bc484",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-9542f4c8ca8d43fba362f5198c45c7e6",
+        "text": "The legislative decree makes it a national market-surveillance authority under the AI Regulation, limited to what Article 74(8) of that regulation provides.",
+        "source_ids": [
+          "it-dlgs179-2026-art5"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-15",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "it-dlgs179-2026-art5"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "it-dlgs179-2026-art5"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-15",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "note": "ACN exercises the supervisory and inspection powers that the AI Act provides.",
+          "searched": "Legislative Decree 179/2026 and Law 132/2025, in full; the founding law of the AI institute AI4I (Decree-Law 73/2021, article 62-bis); searches for national AI model testing.",
+          "source_ids": [
+            "it-dlgs179-2026-art15"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "it-dlgs179-2026-art15"
+            ],
+            "searched": [],
+            "display": [
+              "it-dlgs179-2026-art15"
+            ]
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [],
+          "searched": "Legislative Decree 179/2026 and Law 132/2025, in full; the founding law of AI4I; searches for national AI test methods and tools.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [],
+          "searched": "Legislative Decree 179/2026 and Law 132/2025, in full; the founding law of AI4I, which sets it up for applied research and technology transfer; searches for national AI risk research.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-23d5e6ac5c634fc2922d86bc09739e6b",
+              "body_id": "related_bodies-86ccb972e5f052fb83f1cd9a4847f890",
+              "name": "Agenzia per l'Italia digitale (AgID)",
+              "name_en": "Agency for Digital Italy (AgID)",
+              "short": "AgID",
+              "basis": "activity",
+              "citations": {
+                "name": [
+                  "it-gu-agid-lg-ia-pa-2026"
+                ],
+                "display": [
+                  "it-gu-agid-lg-ia-pa-2026"
+                ]
+              }
+            }
+          ],
+          "note": "AgID's guidelines are addressed to the bodies covered by Article 2(2) of the Digital Administration Code.",
+          "source_ids": [
+            "it-gu-agid-lg-ia-pa-2026",
+            "it-agid-lg-adozione-ia-pa-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "it-gu-agid-lg-ia-pa-2026"
+            ],
+            "note": [
+              "it-agid-lg-adozione-ia-pa-2026"
+            ],
+            "display": [
+              "it-gu-agid-lg-ia-pa-2026",
+              "it-agid-lg-adozione-ia-pa-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [
+            {
+              "id": "bodies-71f71d13d7014b8cb9f9f9bb646b7de2",
+              "body_id": "related_bodies-d0f364f988eb57f3ae4326d78d0df766",
+              "name": "Agenzia per la cybersicurezza nazionale (ACN)",
+              "name_en": "National Cybersecurity Agency (ACN)",
+              "short": "ACN",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art15"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art15"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a5994f9a00714e2f9b7f5c6d6b84704c",
+              "body_id": "related_bodies-cfb18691f52652f9b1cf8001f6aa073a",
+              "name": "Banca d'Italia",
+              "name_en": "Bank of Italy",
+              "basis": "mandate",
+              "claim_id": "claims-c510dde35bf44ac5b67c5081f3fadac8",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art5"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art5"
+                ]
+              }
+            },
+            {
+              "id": "bodies-f9c6e4a0688942398a07da3429583edc",
+              "body_id": "related_bodies-51b3a2a2081650b98424fc5125a8ce28",
+              "name": "CONSOB",
+              "short": "CONSOB",
+              "basis": "mandate",
+              "claim_id": "claims-e22fda0962444fb484341b399dd083c0",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art5"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art5"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a341b98f623844a3be2a41bffa22a93d",
+              "body_id": "related_bodies-4e74849e95025a8a87dd5a67d9253985",
+              "name": "IVASS",
+              "short": "IVASS",
+              "basis": "mandate",
+              "claim_id": "claims-6a6ef170229346458d09a39c3dee79c9",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art5"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art5"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a0697680148f4fffa788c2de98e3bcc0",
+              "body_id": "related_bodies-9542f4c8ca8d43fba362f5198c45c7e6",
+              "name": "Garante per la protezione dei dati personali",
+              "name_en": "Italian Data Protection Authority",
+              "basis": "mandate",
+              "claim_id": "claims-3d356c439f29421d96cd6dc9c19bc484",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art5"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art5"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "it-dlgs179-2026-art5",
+            "it-dlgs179-2026-art15"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "it-dlgs179-2026-art15"
+            ],
+            "display": [
+              "it-dlgs179-2026-art15"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-ef8bd90ff2de4336afd347b741de857c",
+              "body_id": "related_bodies-86ccb972e5f052fb83f1cd9a4847f890",
+              "name": "Agenzia per l'Italia digitale (AgID)",
+              "name_en": "Agency for Digital Italy (AgID)",
+              "short": "AgID",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art4"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art4"
+                ]
+              }
+            },
+            {
+              "id": "bodies-394e07abccd345fc910073a56c16f849",
+              "name": "Comitato di coordinamento presso la Presidenza del Consiglio dei ministri",
+              "name_en": "Coordination Committee at the Presidency of the Council of Ministers",
+              "basis": "mandate",
+              "short": "Comitato di coordinamento",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art1"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art1"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "it-dlgs179-2026-art4",
+            "it-dlgs179-2026-art1"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "it-dlgs179-2026-art4",
+              "it-dlgs179-2026-art1"
+            ],
+            "display": [
+              "it-dlgs179-2026-art4",
+              "it-dlgs179-2026-art1"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [
+            {
+              "id": "bodies-e022be9edcba4d4d8ad6f913aee3e41a",
+              "name": "Osservatorio sull'adozione di sistemi di intelligenza artificiale nel mondo del lavoro",
+              "name_en": "Observatory on the Adoption of AI Systems in the World of Work",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dm173-2025"
+                ],
+                "display": [
+                  "it-dm173-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "it-dm173-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "it-dm173-2025"
+            ],
+            "display": [
+              "it-dm173-2025"
+            ]
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [
+            {
+              "id": "bodies-d28a12d09c374c408948e27bccecbf5b",
+              "name": "Osservatorio sull'adozione di sistemi di intelligenza artificiale nel mondo del lavoro",
+              "name_en": "Observatory on the Adoption of AI Systems in the World of Work",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dm173-2025"
+                ],
+                "display": [
+                  "it-dm173-2025"
+                ]
+              }
+            }
+          ],
+          "note": "A ministerial decree of 15 December 2025 tasks the observatory with forecasting labour-market trends by analysing the changes that come from adopting AI.",
+          "source_ids": [
+            "it-dm173-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "it-dm173-2025"
+            ],
+            "note": [
+              "it-dm173-2025"
+            ],
+            "display": [
+              "it-dm173-2025"
+            ]
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-7fdad23d61b044e59a8652ce3f7b9134",
+              "name": "Osservatorio sull'adozione di sistemi di intelligenza artificiale nel mondo del lavoro",
+              "name_en": "Observatory on the Adoption of AI Systems in the World of Work",
+              "note": "The observatory is tasked with defining a strategy on the use of AI in the world of work.",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dm173-2025"
+                ],
+                "note": [
+                  "it-dm173-2025"
+                ],
+                "display": [
+                  "it-dm173-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "it-dm173-2025",
+            "it-gu-law132-2025-art19"
+          ],
+          "note": "The national AI strategy is prepared and updated by the unit of the Presidency of the Council of Ministers responsible for technological innovation and digital transition, in agreement with the national AI authorities.",
+          "citations": {
+            "code": [],
+            "bodies": [
+              "it-dm173-2025"
+            ],
+            "note": [
+              "it-gu-law132-2025-art19"
+            ],
+            "display": [
+              "it-dm173-2025",
+              "it-gu-law132-2025-art19"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [
+            {
+              "id": "bodies-6d6bb641590347bcadcc7e0a9456101e",
+              "body_id": "related_bodies-d0f364f988eb57f3ae4326d78d0df766",
+              "name": "Agenzia per la cybersicurezza nazionale (ACN)",
+              "name_en": "National Cybersecurity Agency (ACN)",
+              "short": "ACN",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art16"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art16"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a28a53e63574441baa19347695fd3539",
+              "body_id": "related_bodies-cfb18691f52652f9b1cf8001f6aa073a",
+              "name": "Banca d'Italia",
+              "name_en": "Bank of Italy",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art5"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art5"
+                ]
+              }
+            },
+            {
+              "id": "bodies-66d4850e002c4a22aff294f5d211cdb9",
+              "body_id": "related_bodies-51b3a2a2081650b98424fc5125a8ce28",
+              "name": "CONSOB",
+              "short": "CONSOB",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art5"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art5"
+                ]
+              }
+            },
+            {
+              "id": "bodies-2aa38c48544a469ab547a6f9c2858896",
+              "body_id": "related_bodies-4e74849e95025a8a87dd5a67d9253985",
+              "name": "IVASS",
+              "short": "IVASS",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art5"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art5"
+                ]
+              }
+            },
+            {
+              "id": "bodies-b809cf069ea9413fa591d1063df1e9d8",
+              "body_id": "related_bodies-9542f4c8ca8d43fba362f5198c45c7e6",
+              "name": "Garante per la protezione dei dati personali",
+              "name_en": "Italian Data Protection Authority",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dlgs179-2026-art5"
+                ],
+                "display": [
+                  "it-dlgs179-2026-art5"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "it-dlgs179-2026-art16",
+            "it-dlgs179-2026-art5",
+            "r5-eu-ai-act-article74"
+          ],
+          "note": "Market surveillance authorities receive serious-incident reports (AI Act, art. 73).",
+          "citations": {
+            "code": [],
+            "bodies": [
+              "it-dlgs179-2026-art5",
+              "it-dlgs179-2026-art16"
+            ],
+            "note": [
+              "r5-eu-ai-act-article74"
+            ],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "it-dlgs179-2026-art5",
+              "it-dlgs179-2026-art16"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "searched": "Legislative Decree 179/2026 and Law 132/2025, in full; the statute of the cyber security agency ACN (Decree-Law 82/2021, article 7); searches for national AI certification. AgID's role as notifying authority for conformity assessment bodies is under Regulator support.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [
+            {
+              "id": "bodies-718b479c641940eca7980fdca7f095a1",
+              "body_id": "related_bodies-86ccb972e5f052fb83f1cd9a4847f890",
+              "name": "Agenzia per l'Italia digitale (AgID)",
+              "name_en": "Agency for Digital Italy (AgID)",
+              "short": "AgID",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-gu-law132-2025-art20"
+                ],
+                "display": [
+                  "it-gu-law132-2025-art20"
+                ]
+              }
+            },
+            {
+              "id": "bodies-3dd278c3828043a5bc8b1380f56ac25d",
+              "body_id": "related_bodies-d0f364f988eb57f3ae4326d78d0df766",
+              "name": "Agenzia per la cybersicurezza nazionale (ACN)",
+              "name_en": "National Cybersecurity Agency (ACN)",
+              "short": "ACN",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-gu-law132-2025-art20"
+                ],
+                "display": [
+                  "it-gu-law132-2025-art20"
+                ]
+              }
+            },
+            {
+              "id": "bodies-28b2853c36404567b2c8d6de7b081b04",
+              "body_id": "related_bodies-cfb18691f52652f9b1cf8001f6aa073a",
+              "name": "Banca d'Italia",
+              "name_en": "Bank of Italy",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dl34-2019-art36"
+                ],
+                "display": [
+                  "it-dl34-2019-art36"
+                ]
+              }
+            },
+            {
+              "id": "bodies-98063b9ddcc648a690d88fec6faaa9b3",
+              "body_id": "related_bodies-51b3a2a2081650b98424fc5125a8ce28",
+              "name": "CONSOB",
+              "short": "CONSOB",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dl34-2019-art36"
+                ],
+                "display": [
+                  "it-dl34-2019-art36"
+                ]
+              }
+            },
+            {
+              "id": "bodies-cdf841c94f274ae7b2ba050cf5283e64",
+              "body_id": "related_bodies-4e74849e95025a8a87dd5a67d9253985",
+              "name": "IVASS",
+              "short": "IVASS",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "it-dl34-2019-art36"
+                ],
+                "display": [
+                  "it-dl34-2019-art36"
+                ]
+              }
+            }
+          ],
+          "note": "AgID and ACN are to set the rules for access to the Italian AI sandbox, its management and its operation by a joint decree, and the FinTech sandbox keeps its rules and competence for testing AI systems in banking, finance and insurance.",
+          "source_ids": [
+            "it-gu-law132-2025-art20",
+            "it-dlgs179-2026-art30",
+            "it-dl34-2019-art36",
+            "it-dlgs179-2026-art26"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "it-gu-law132-2025-art20",
+              "it-dl34-2019-art36"
+            ],
+            "note": [
+              "it-dlgs179-2026-art30",
+              "it-dlgs179-2026-art26"
+            ],
+            "display": [
+              "it-gu-law132-2025-art20",
+              "it-dlgs179-2026-art30",
+              "it-dl34-2019-art36",
+              "it-dlgs179-2026-art26"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/9b4f2b6343/state/it.html",
+    "summary": "No qualifying institute identified as of October 2026. National Cybersecurity Agency (ACN) is Italy's AI Act single point of contact and market-surveillance authority, designated by law. It is one of six AI Act bodies recorded for Italy.",
+    "notes": "Last full check: by 16 Oct 2026, searching in Italian and English.\n\nOn 15 Dec 2026 we searched the Official Gazette, the labour ministry's site, AgID's site, AI4I's site and web search in Italian and English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "europe_scope": [],
+      "eu_member": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "institute_id": [],
+      "related_bodies": [
+        "eu-ai-act-authorities-2026",
+        "it-law132-article20",
+        "it-dlgs179-2026-art4",
+        "it-dlgs179-2026-art5",
+        "it-gu-law132-2025-art20"
+      ],
+      "next_check": [],
+      "check": [],
+      "region": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "claims": [
+        "it-dlgs179-2026-art5"
+      ],
+      "function_coverage": [
+        "r5-eu-ai-act-article74",
+        "it-dlgs179-2026-art4",
+        "it-dlgs179-2026-art5",
+        "it-gu-law132-2025-art20",
+        "it-dlgs179-2026-art15",
+        "it-dlgs179-2026-art16",
+        "it-dm173-2025",
+        "it-gu-agid-lg-ia-pa-2026",
+        "it-agid-lg-adozione-ia-pa-2026",
+        "it-dlgs179-2026-art1",
+        "it-dlgs179-2026-art30",
+        "it-dl34-2019-art36",
+        "it-gu-law132-2025-art19",
+        "it-dlgs179-2026-art26"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "eu-ai-act-authorities-2026",
+        "it-law132-article20",
+        "r5-eu-ai-act-article74",
+        "it-dlgs179-2026-art4",
+        "it-dlgs179-2026-art5",
+        "it-gu-law132-2025-art20",
+        "it-dlgs179-2026-art15",
+        "it-dlgs179-2026-art16",
+        "it-dm173-2025",
+        "it-gu-agid-lg-ia-pa-2026",
+        "it-agid-lg-adozione-ia-pa-2026",
+        "it-dlgs179-2026-art1",
+        "it-dlgs179-2026-art30",
+        "it-dl34-2019-art36",
+        "it-gu-law132-2025-art19",
+        "it-dlgs179-2026-art26"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "eu-ai-act-authorities-2026",
+        "it-gu-law132-2025-art20"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "eu-ai-act-authorities-2026",
+        "it-law132-article20",
+        "negative-second-it-2026",
+        "r5-eu-ai-act-article74",
+        "it-dlgs179-2026",
+        "it-dlgs179-2026-art4",
+        "it-dlgs179-2026-art5",
+        "it-dlgs179-2026-art6",
+        "it-gu-law132-2025-art20",
+        "it-dlgs179-2026-art15",
+        "it-dlgs179-2026-art16",
+        "it-dm173-2025",
+        "it-gu-agid-lg-ia-pa-2026",
+        "it-agid-lg-adozione-ia-pa-2026",
+        "it-dlgs179-2026-art1",
+        "it-dlgs179-2026-art30",
+        "it-dl34-2019-art36",
+        "it-gu-law132-2025-art19",
+        "it-dlgs179-2026-art26"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "catalogue-gb-37",
+      "title": "AISI Frontier AI Trends Report (2025)",
+      "url": "https://www.aisi.gov.uk/frontier-ai-trends-report",
+      "excerpts": []
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": [
+        {
+          "text": "Italy Agenzia per la cybersicurezza nazionale",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state",
+            "/record/related_bodies/1/designation_state",
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/3/designation_state",
+            "/record/related_bodies/4/designation_state",
+            "/record/related_bodies/5/designation_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,IT,2025,58943464",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gb-approach-2024",
+      "title": "AI Safety Institute approach to evaluations",
+      "url": "https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations",
+      "archive_url": "https://web.archive.org/web/20261017042410/https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations",
+      "excerpts": []
+    },
+    {
+      "id": "it-agid-lg-adozione-ia-pa-2026",
+      "title": "Linee Guida per l'adozione di IA nella Pubblica Amministrazione",
+      "title_en": "Guidelines for the adoption of AI in the public administration",
+      "url": "https://www.agid.gov.it/sites/agid/files/2026-11/Linee_guida_Adozione_IA_nella_PA.pdf",
+      "excerpts": [
+        {
+          "text": "Le presenti Linee Guida per l’adozione di sistemi di Intelligenza Artificiale nella Pubblica Amministrazione (di seguito Linee Guida) sono rivolte ai soggetti di cui all’articolo 2, comma 2, del CAD.",
+          "gloss": "These Guidelines for the adoption of Artificial Intelligence systems in the Public Administration (the Guidelines) are addressed to the bodies referred to in Article 2(2) of the CAD.",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-dl34-2019-art36",
+      "title": "Decreto-legge 30 aprile 2019, n. 34, art. 36 (testo vigente)",
+      "title_en": "Decree-Law No. 34 of 30 April 2019, Article 36 (text in force)",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2019-04-30;34~art36",
+      "excerpts": [
+        {
+          "text": "la Banca d'Italia, la CONSOB e l'IVASS, nell'ambito delle proprie competenze e delle materie seguite, adottano i provvedimenti per l'ammissione alla sperimentazione delle attività di cui al comma 2-bis e ogni altra iniziativa ad essi propedeutica",
+          "gloss": "the Bank of Italy, CONSOB and IVASS, within their remits and the matters they oversee, adopt the measures for admission to the testing of the activities referred to in paragraph 2-bis and any other preparatory initiative",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/2/name",
+            "/record/function_coverage/cells/11/bodies/3/name",
+            "/record/function_coverage/cells/11/bodies/4/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-dlgs179-2026",
+      "title": "Decreto legislativo 7 ottobre 2026, n. 179",
+      "title_en": "Legislative Decree No. 179 of 7 October 2026",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.dataPubblicazioneGazzetta=2026-10-08&atto.codiceRedazionale=26G00200",
+      "excerpts": []
+    },
+    {
+      "id": "it-dlgs179-2026-art1",
+      "title": "Decreto legislativo 7 ottobre 2026, n. 179, art. 1",
+      "title_en": "Legislative Decree No. 179 of 7 October 2026, Article 1",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00200&art.dataPubblicazioneGazzetta=2026-10-08&art.flagTipoArticolo=0&art.idArticolo=1&art.idGruppo=1&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": [
+        {
+          "text": "«Comitato di coordinamento»: il comitato istituito presso la Presidenza del Consiglio dei ministri, ai sensi dell'articolo 20, comma 3, della legge 23 settembre 2025, n. 132, al fine di assicurare il coordinamento e la collaborazione tra le Autorita' Nazionali",
+          "gloss": "'Coordination Committee': the committee set up at the Presidency of the Council of Ministers under Article 20(3) of Law No. 132 of 23 September 2025, to ensure coordination and collaboration between the National Authorities",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-dlgs179-2026-art15",
+      "title": "Decreto legislativo 7 ottobre 2026, n. 179, art. 15",
+      "title_en": "Legislative Decree No. 179 of 7 October 2026, Article 15",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00200&art.dataPubblicazioneGazzetta=2026-10-08&art.flagTipoArticolo=0&art.idArticolo=15&art.idGruppo=5&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": [
+        {
+          "text": "l'ACN esercita i poteri di vigilanza e ispettivi previsti dal regolamento IA",
+          "gloss": "ACN exercises the supervisory and inspection powers provided by the AI Regulation",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-dlgs179-2026-art16",
+      "title": "Decreto legislativo 7 ottobre 2026, n. 179, art. 16",
+      "title_en": "Legislative Decree No. 179 of 7 October 2026, Article 16",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00200&art.dataPubblicazioneGazzetta=2026-10-08&art.flagTipoArticolo=0&art.idArticolo=16&art.idGruppo=5&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": [
+        {
+          "text": "Il procedimento relativo alle misure di cui al comma 1 e' avviato a seguito di segnalazione di incidenti gravi ai sensi dell'articolo 73 del regolamento IA",
+          "gloss": "The procedure for the measures referred to in paragraph 1 is opened following reports of serious incidents under Article 73 of the AI Regulation",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Misure di vigilanza dell'Agenzia per la cybersicurezza nazionale",
+              "kind": "provision",
+              "gloss": "Supervisory measures of the National Cybersecurity Agency"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-dlgs179-2026-art26",
+      "title": "Decreto legislativo 7 ottobre 2026, n. 179, art. 26",
+      "title_en": "Legislative Decree No. 179 of 7 October 2026, Article 26",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00200&art.dataPubblicazioneGazzetta=2026-10-08&art.flagTipoArticolo=0&art.idArticolo=26&art.idGruppo=7&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": [
+        {
+          "text": "Le modalita' di accesso, di gestione e di funzionamento dello Spazio di sperimentazione italiano, di cui al primo periodo, sono stabilite con decreto adottato in forma congiunta dai direttori generali dell'AgID e dell'ACN",
+          "gloss": "The arrangements for access to, management of and operation of the Italian sandbox referred to in the first sentence are set by a decree adopted jointly by the directors-general of AgID and ACN",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-dlgs179-2026-art30",
+      "title": "Decreto legislativo 7 ottobre 2026, n. 179, art. 30",
+      "title_en": "Legislative Decree No. 179 of 7 October 2026, Article 30",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00200&art.dataPubblicazioneGazzetta=2026-10-08&art.flagTipoArticolo=0&art.idArticolo=30&art.idGruppo=7&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": [
+        {
+          "text": "Ferme restando la disciplina e la competenza dello spazio di sperimentazione FinTech per quanto riguarda la sperimentazione di sistemi di IA applicati a prodotti, servizi o processi dei settori bancario, finanziario o assicurativo",
+          "gloss": "Without prejudice to the rules and competence of the FinTech sandbox as regards the testing of AI systems applied to products, services or processes in the banking, financial or insurance sectors",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-dlgs179-2026-art4",
+      "title": "Decreto legislativo 7 ottobre 2026, n. 179, art. 4",
+      "title_en": "Legislative Decree No. 179 of 7 October 2026, Article 4",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00200&art.dataPubblicazioneGazzetta=2026-10-08&art.flagTipoArticolo=0&art.idArticolo=4&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": [
+        {
+          "text": "l'AgID e' l'autorita' nazionale di notifica",
+          "gloss": "AgID is the national notifying authority",
+          "accessed": "2026-11-07",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note"
+          ]
+        },
+        {
+          "text": "l'AgID e' l'autorita' nazionale di notifica, responsabile della predisposizione e dell'attuazione delle procedure necessarie per la valutazione, la designazione e la notifica degli organismi di valutazione della conformita' e per il loro monitoraggio",
+          "gloss": "AgID is the national notifying authority, responsible for setting up and running the procedures needed to assess, designate and notify conformity assessment bodies and to monitor them",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-08",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-dlgs179-2026-art5",
+      "title": "Decreto legislativo 7 ottobre 2026, n. 179, art. 5",
+      "title_en": "Legislative Decree No. 179 of 7 October 2026, Article 5",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00200&art.dataPubblicazioneGazzetta=2026-10-08&art.flagTipoArticolo=0&art.idArticolo=5&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": [
+        {
+          "text": "sono autorita' nazionali di vigilanza del mercato ai sensi del medesimo regolamento",
+          "gloss": "are national market surveillance authorities under the same Regulation",
+          "accessed": "2026-11-07",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note",
+            "/record/related_bodies/2/designation_basis",
+            "/record/related_bodies/3/designation_basis",
+            "/record/related_bodies/4/designation_basis",
+            "/record/related_bodies/5/designation_basis"
+          ]
+        },
+        {
+          "text": "a) l'ACN, per la vigilanza del mercato sui sistemi di IA",
+          "gloss": "(a) ACN, for market surveillance of AI systems",
+          "accessed": "2026-11-07",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note"
+          ]
+        },
+        {
+          "text": "la Banca d'Italia, quale autorita' competente sui sistemi di IA ad alto rischio utilizzati nell'erogazione di finanziamenti o di altri servizi finanziari disciplinati ai sensi del testo unico delle leggi in materia bancaria e creditizia",
+          "gloss": "the Banca d'Italia, as the authority competent for high-risk AI systems used in providing loans or other financial services governed by the Consolidated Law on Banking and Credit",
+          "accessed": "2026-11-07",
+          "anchors": [
+            {
+              "text": "sono autorita' nazionali di vigilanza del mercato ai sensi del medesimo regolamento",
+              "kind": "heading",
+              "gloss": "are national market-surveillance authorities under the same regulation"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_basis",
+            "/record/claims/0/text",
+            "/record/function_coverage/cells/9/bodies/1/name"
+          ]
+        },
+        {
+          "text": "la CONSOB, quale autorita' competente sui sistemi di IA ad alto rischio utilizzati nell'erogazione dei servizi finanziari disciplinati ai sensi del testo unico delle disposizioni in materia di intermediazione finanziaria",
+          "gloss": "CONSOB, as the authority competent for high-risk AI systems used in providing financial services governed by the Consolidated Law on Financial Intermediation",
+          "accessed": "2026-11-07",
+          "anchors": [
+            {
+              "text": "sono autorita' nazionali di vigilanza del mercato ai sensi del medesimo regolamento",
+              "kind": "heading",
+              "gloss": "are national market-surveillance authorities under the same regulation"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/3/designation_basis",
+            "/record/claims/1/text",
+            "/record/function_coverage/cells/9/bodies/2/name"
+          ]
+        },
+        {
+          "text": "l'IVASS, quale autorita' competente sui sistemi di IA ad alto rischio utilizzati nell'esercizio dell'attivita' assicurativa o riassicurativa e di distribuzione di prodotti assicurativi disciplinati ai sensi del codice delle assicurazioni private",
+          "gloss": "IVASS, as the authority competent for high-risk AI systems used in insurance or reinsurance business and in the distribution of insurance products governed by the Private Insurance Code",
+          "accessed": "2026-11-07",
+          "anchors": [
+            {
+              "text": "sono autorita' nazionali di vigilanza del mercato ai sensi del medesimo regolamento",
+              "kind": "heading",
+              "gloss": "are national market-surveillance authorities under the same regulation"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/4/designation_basis",
+            "/record/claims/2/text",
+            "/record/function_coverage/cells/9/bodies/3/name"
+          ]
+        },
+        {
+          "text": "il Garante per la protezione dei dati personali, limitatamente a quanto previsto dall'articolo 74, paragrafo 8, del regolamento IA",
+          "gloss": "the Italian Data Protection Authority, limited to what Article 74(8) of the AI Regulation provides",
+          "accessed": "2026-11-07",
+          "anchors": [
+            {
+              "text": "sono autorita' nazionali di vigilanza del mercato ai sensi del medesimo regolamento",
+              "kind": "heading",
+              "gloss": "are national market-surveillance authorities under the same regulation"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/5/designation_basis",
+            "/record/related_bodies/5/name",
+            "/record/claims/3/text",
+            "/record/function_coverage/cells/9/bodies/4/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-dlgs179-2026-art6",
+      "title": "Decreto legislativo 7 ottobre 2026, n. 179, art. 6",
+      "title_en": "Legislative Decree No. 179 of 7 October 2026, Article 6",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00200&art.dataPubblicazioneGazzetta=2026-10-08&art.flagTipoArticolo=0&art.idArticolo=6&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": []
+    },
+    {
+      "id": "it-dm173-2025",
+      "title": "Decreto ministeriale n. 173 del 15 dicembre 2025",
+      "title_en": "Ministerial Decree No. 173 of 15 December 2025",
+      "url": "https://lavoro.gov.it/documenti-e-norme/dm-173-del-15122025",
+      "excerpts": [
+        {
+          "text": "la previsione delle tendenze del mercato del lavoro, mediante l'analisi dei cambiamenti derivanti dall'adozione dell'intelligenza artificiale",
+          "gloss": "forecasting labour-market trends by analysing the changes that come from adopting AI",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Istituzione dell'Osservatorio sull'adozione di sistemi di intelligenza artificiale nel mondo del lavoro",
+              "gloss": "Establishment of the Observatory on the adoption of AI systems in the world of work",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/note",
+            "/record/function_coverage/cells/7/bodies/0/name"
+          ]
+        },
+        {
+          "text": "con il compito di definire una strategia sull'utilizzo dell'intelligenza artificiale in ambito lavorativo, monitorare l'impatto sul mercato del lavoro",
+          "gloss": "with the task of defining a strategy on the use of artificial intelligence at work and monitoring the impact on the labour market",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Istituzione dell'Osservatorio sull'adozione di sistemi di intelligenza artificiale nel mondo del lavoro",
+              "gloss": "Establishment of the Observatory on the adoption of AI systems in the world of work",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "L'Osservatorio si esprime, altresì, su ogni altra questione segnalata dal Ministro del lavoro e delle politiche sociali.",
+          "gloss": "The Observatory also gives its view on any other question that the Minister of Labour and Social Policies raises with it.",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Istituzione dell'Osservatorio sull'adozione di sistemi di intelligenza artificiale nel mondo del lavoro",
+              "gloss": "Establishment of the Observatory on the adoption of AI systems in the world of work",
+              "kind": "definition"
+            },
+            {
+              "text": "Funzioni dell'Osservatorio",
+              "kind": "provision",
+              "gloss": "Functions of the Observatory"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name"
+          ]
+        },
+        {
+          "text": "raccogliere e analizzare dati sull'adozione e l'uso dell'IA nei diversi settori lavorativi in Italia e monitorare le tendenze tecnologiche e le innovazioni emergenti nel campo dell'IA",
+          "gloss": "collecting and analysing data on the adoption and use of AI in the various sectors of work in Italy, and monitoring technological trends and emerging innovations in AI",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Istituzione dell'Osservatorio sull'adozione di sistemi di intelligenza artificiale nel mondo del lavoro",
+              "gloss": "Establishment of the Observatory on the adoption of AI systems in the world of work",
+              "kind": "definition"
+            },
+            {
+              "text": "Funzioni dell'Osservatorio",
+              "kind": "provision",
+              "gloss": "Functions of the Observatory"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-gu-agid-lg-ia-pa-2026",
+      "title": "Adozione delle linee guida per l'adozione di intelligenza artificiale nella pubblica amministrazione (26A05983)",
+      "title_en": "Adoption of the guidelines for adopting artificial intelligence in the public administration",
+      "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=26A05983&atto.dataPubblicazioneGazzetta=2026-11-16&tipoSerie=serie_generale&tipoVigenza=originario",
+      "excerpts": [
+        {
+          "text": "Sul sito istituzionale dell'Agenzia per l'Italia digitale sono state pubblicate, ai sensi dell'art. 71 del decreto legislativo 7 marzo 2005, n. 82 e successive modificazioni ed integrazioni, le «Linee guida per l'adozione di intelligenza artificiale nella pubblica amministrazione»",
+          "gloss": "The 'Guidelines for the adoption of artificial intelligence in the public administration' have been published on the institutional website of the Agency for Digital Italy, under Article 71 of Legislative Decree No. 82 of 7 March 2005 as amended",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-gu-law132-2025-art19",
+      "title": "Legge 23 settembre 2025, n. 132, articolo 19",
+      "title_en": "Law No. 132 of 23 September 2025, Article 19",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=25G00143&art.dataPubblicazioneGazzetta=2025-09-25&art.flagTipoArticolo=0&art.idArticolo=19&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": [
+        {
+          "text": "La strategia nazionale per l'intelligenza artificiale e' predisposta e aggiornata dalla struttura della Presidenza del Consiglio dei ministri competente in materia di innovazione tecnologica e transizione digitale, d'intesa con le Autorita' nazionali per l'intelligenza artificiale",
+          "gloss": "The national AI strategy is prepared and updated by the unit of the Presidency of the Council of Ministers responsible for technological innovation and digital transition, in agreement with the national AI authorities",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-gu-law132-2025-art20",
+      "title": "Legge 23 settembre 2025, n. 132, articolo 20 (Gazzetta Ufficiale, Serie Generale n. 223, 25 settembre 2025)",
+      "title_en": "Law No. 132 of 23 September 2025, Article 20 (Official Gazette)",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=25G00143&art.dataPubblicazioneGazzetta=2025-09-25&art.flagTipoArticolo=0&art.idArticolo=20&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1",
+      "excerpts": [
+        {
+          "text": "autorita' di vigilanza del mercato e punto di contatto unico",
+          "accessed": "2026-11-10",
+          "gloss": "Market surveillance authority and single point of contact.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note"
+          ]
+        },
+        {
+          "text": "ferma restando l'attribuzione alla Banca d'Italia, alla CONSOB e all'IVASS del ruolo di autorita' di vigilanza del mercato ai sensi e secondo quanto previsto dall'articolo 74",
+          "accessed": "2026-11-10",
+          "gloss": "without prejudice to the role of market surveillance authority assigned to the Banca d'Italia, CONSOB and IVASS under and as provided by Article 74",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_note",
+            "/record/related_bodies/3/designation_note",
+            "/record/related_bodies/4/designation_note"
+          ]
+        },
+        {
+          "text": "designata quale autorita' di notifica ai sensi dell'articolo 70 del medesimo regolamento",
+          "accessed": "2026-11-10",
+          "gloss": "designated as notifying authority under Article 70 of the same Regulation",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note"
+          ]
+        },
+        {
+          "text": "l'ACN e' designata quale autorita' di vigilanza del mercato e punto di contatto unico con le istituzioni dell'Unione europea ai sensi del medesimo articolo 70",
+          "gloss": "ACN is designated as market surveillance authority and single point of contact with the institutions of the European Union under the same Article 70",
+          "accessed": "2026-11-10",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_basis"
+          ]
+        },
+        {
+          "text": "l'AgID e' designata quale autorita' di notifica ai sensi dell'articolo 70 del medesimo regolamento",
+          "gloss": "AgID is designated as notifying authority under Article 70 of the same regulation",
+          "accessed": "2026-11-10",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_basis"
+          ]
+        },
+        {
+          "text": "l'AgID e l'ACN, ciascuna per quanto di rispettiva competenza, assicurano l'istituzione e la gestione congiunta di spazi di sperimentazione finalizzati alla realizzazione di sistemi di intelligenza artificiale conformi alla normativa nazionale e dell'Unione europea",
+          "gloss": "AgID and ACN, each within its remit, ensure the establishment and joint management of sandboxes for building AI systems that comply with national and EU law",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/0/name",
+            "/record/function_coverage/cells/11/bodies/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-law132-article20",
+      "title": "Legge 23 settembre 2025, n. 132, articolo 20",
+      "title_en": "Law No. 132 of 23 September 2025, Article 20",
+      "url": "https://def.giustiziatributaria.gov.it/DocTribFrontend/executePrintArticolo.do?articolo=Articolo+20&codiceOrdinamento=0000000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B727C8823-31DE-4724-AFD5-1A4EC58809B3%7D",
+      "excerpts": [
+        {
+          "text": "autorità di vigilanza del mercato e punto di contatto unico",
+          "gloss": "Market surveillance authority and single point of contact.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note"
+          ]
+        },
+        {
+          "text": "ferma restando l'attribuzione alla Banca d'Italia, alla CONSOB e all'IVASS del ruolo di autorità di vigilanza del mercato ai sensi e secondo quanto previsto dall' articolo 74",
+          "gloss": "without prejudice to the attribution to the Banca d'Italia, CONSOB and IVASS of the role of market surveillance authority under and as provided by Article 74",
+          "accessed": "2026-11-07",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_note",
+            "/record/related_bodies/3/designation_note",
+            "/record/related_bodies/4/designation_note"
+          ]
+        },
+        {
+          "text": "designata quale autorità di notifica ai sensi dell'articolo 70 del medesimo regolamento",
+          "gloss": "designated as notifying authority under Article 70 of the same Regulation",
+          "accessed": "2026-11-07",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative-second-it-2026",
+      "title": "Documentazione Economica e Finanziaria - Dettaglio Articolo",
+      "title_en": "Economic and Financial Documentation: Article Detail",
+      "url": "https://def.finanze.it/DocTribFrontend/getAttoNormativoDetail.do?ACTION=getArticolo&codiceOrdinamento=0000000000000200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000&id=%7B727C8823-31DE-4724-AFD5-1A4EC58809B3%7D",
+      "excerpts": []
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred.",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Article 73 Reporting of serious incidents"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

@@ -1,0 +1,949 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-18",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.7.0-state-pages",
+      "commit": "d4c1ec0ee400068e42542635a3caf056ab4ae9fe",
+      "built": "2026-12-18T17:44:28Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/15",
+  "record": {
+    "id": "CZ",
+    "name": "Czechia",
+    "kind": "state",
+    "europe_scope": true,
+    "eu_member": true,
+    "population": {
+      "value": 10909500,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "institute_id": null,
+    "next_check": {
+      "date": "2027-10-16",
+      "reason": "Routine yearly re-check of a state where an institute is plausible (in Europe, the G20 or the OECD, or a signatory of the Bletchley Declaration)."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. Recorded English and national or official-language queries and retrieved primary governance evidence support medium confidence. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English and Czech, with the industry ministry's press release listing (newest 5 November). Left for review: the cabinet's approval on 9 November of the AI Act implementation bill, which proposes roles for the telecoms regulator ČTÚ, the central bank and the data protection authority and allocates sandboxes, and the creation of a Government AI Council, both from a separate ministry release of 9 November. The bill is not yet enacted, and no qualifying AI safety institute was identified. Partial check, not a full record re-check."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Czechia \"AI safety institute\" government",
+          "source_ids": [
+            "cz-cas-ai-implementation-plan-2025",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "cs",
+          "national_or_official": true,
+          "query": "Česko institut bezpečnosti umělé inteligence strategie",
+          "source_ids": [
+            "cz-cas-ai-implementation-plan-2025",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded cs query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. Preserved result batches, using 1-based positions in check.searches: CZ-search = searches 1, 2 (en, cs). Each multi-query batch has only a combined returned result set; its source_ids cannot be attributed to individual queries. Historical query dates are recorded as 17 October 2026 in the phase6 search-boundary ledger.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "cz-ctu-ai-department-2026"
+      ],
+      "governance_note": "The regulator describes its new AI department and supervisory powers dependent on legislation; this supports the regulatory setup rather than an evaluation institute.",
+      "why_none": "We found no Czech body tasked with testing advanced AI models. What we did find: the Czech Telecommunication Office (proposed in a government bill as the main market surveillance authority under the EU AI Act), and a separate AI supervision department at the Office (opened in September 2026).",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-15",
+          "languages": [
+            "cs",
+            "en"
+          ],
+          "places": [
+            "the government's and ministries' sites",
+            "the agencies' sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ]
+    },
+    "source_ids": [
+      "cz-ctu-ai-department-2026",
+      "cz-cas-ai-implementation-plan-2025",
+      "ai-act-tracker",
+      "eu-ai-act-authorities-2026",
+      "cz-mpo-ai-council-bill-2026",
+      "cz-mpo-ai-act-gestor-2025",
+      "cz-ctu-digimajak-ai",
+      "cz-uv-ai-public-admin-guide-2026",
+      "cz-nukib-frontier-models-2026"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "151",
+      "subregion": "Eastern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "status_confidence": "medium",
+    "iso3": "CZE",
+    "m49": "203",
+    "wikidata": "Q213",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "related_bodies": [
+      {
+        "name": "Český telekomunikační úřad (ČTÚ)",
+        "name_en": "Czech Telecommunication Office (ČTÚ)",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "cz-ctu-ai-department-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance",
+          "single_point_of_contact"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-37a2089a60165502bdc297538657f264",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "cz-ctu-ai-department-2026"
+          ]
+        }
+      },
+      {
+        "name": "Úřad pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ)",
+        "name_en": "Office for Technical Standardisation, Metrology and State Testing (ÚNMZ)",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "cz-cas-ai-implementation-plan-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-e4c8fb3e338f53ceac078210be4fd4a1",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "cz-cas-ai-implementation-plan-2025"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-15",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "searched": "The 2025 AI Act implementation plan and the 2026 bill; the supervisory authority's AI pages; searches for national AI model testing.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [],
+          "searched": "The National AI Strategy and the implementation plan; the agencies' AI pages; searches for national AI test methods and benchmarks.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [],
+          "searched": "The National AI Strategy; searches for national AI risk research.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-e465266b1c0043a191925a5585991e72",
+              "body_id": "related_bodies-37a2089a60165502bdc297538657f264",
+              "name": "Český telekomunikační úřad (ČTÚ)",
+              "name_en": "Czech Telecommunication Office (ČTÚ)",
+              "basis": "activity",
+              "citations": {
+                "name": [
+                  "cz-ctu-digimajak-ai"
+                ],
+                "display": [
+                  "cz-ctu-digimajak-ai"
+                ]
+              }
+            },
+            {
+              "id": "bodies-047d2053c2ae41b8b3dccd70dde24abc",
+              "name": "Úřad vlády České republiky",
+              "name_en": "Office of the Government of the Czech Republic",
+              "basis": "activity",
+              "citations": {
+                "name": [
+                  "cz-uv-ai-public-admin-guide-2026"
+                ],
+                "display": [
+                  "cz-uv-ai-public-admin-guide-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "cz-ctu-digimajak-ai",
+            "cz-uv-ai-public-admin-guide-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "cz-ctu-digimajak-ai",
+              "cz-uv-ai-public-admin-guide-2026"
+            ],
+            "display": [
+              "cz-ctu-digimajak-ai",
+              "cz-uv-ai-public-admin-guide-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [],
+          "note": "Under an implementing bill the government has approved, the Czech Telecommunication Office would be the main supervisory authority and single point of contact for the AI Act.",
+          "searched": "The 2025 AI Act implementation plan and the 2026 bill; searches for designated market surveillance authorities.",
+          "source_ids": [
+            "cz-mpo-ai-council-bill-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "cz-mpo-ai-council-bill-2026"
+            ],
+            "searched": [],
+            "display": [
+              "cz-mpo-ai-council-bill-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-4716f0064f7e471fbe8ca9fb60339326",
+              "name": "Ministerstvo průmyslu a obchodu",
+              "name_en": "Ministry of Industry and Trade",
+              "short": "MPO",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "cz-mpo-ai-act-gestor-2025"
+                ],
+                "display": [
+                  "cz-mpo-ai-act-gestor-2025"
+                ]
+              }
+            }
+          ],
+          "note": "Under the government's 2025 AI Act implementation plan, ÚNMZ is to be the notifying authority.",
+          "source_ids": [
+            "cz-mpo-ai-act-gestor-2025",
+            "cz-cas-ai-implementation-plan-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "cz-mpo-ai-act-gestor-2025"
+            ],
+            "note": [
+              "cz-cas-ai-implementation-plan-2025"
+            ],
+            "display": [
+              "cz-cas-ai-implementation-plan-2025",
+              "cz-mpo-ai-act-gestor-2025"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [],
+          "searched": "NÚKIB's reports; the National AI Strategy; searches for national AI risk or capability monitoring.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [
+            {
+              "id": "bodies-7a49727bbc4e4dcabb8eccd3f3fbc611",
+              "name": "Národní úřad pro kybernetickou a informační bezpečnost",
+              "name_en": "National Cyber and Information Security Agency",
+              "short": "NÚKIB",
+              "basis": "activity",
+              "citations": {
+                "name": [
+                  "cz-nukib-frontier-models-2026"
+                ],
+                "display": [
+                  "cz-nukib-frontier-models-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "cz-nukib-frontier-models-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "cz-nukib-frontier-models-2026"
+            ],
+            "display": [
+              "cz-nukib-frontier-models-2026"
+            ]
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-d5e5d41c52d4400f9f0607a9e7f75e67",
+              "name": "Rada vlády pro umělou inteligenci",
+              "name_en": "Government Council for Artificial Intelligence",
+              "basis": "mandate",
+              "citations": {
+                "name": [
+                  "cz-mpo-ai-council-bill-2026"
+                ],
+                "display": [
+                  "cz-mpo-ai-council-bill-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "cz-mpo-ai-council-bill-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "cz-mpo-ai-council-bill-2026"
+            ],
+            "display": [
+              "cz-mpo-ai-council-bill-2026"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [],
+          "searched": "The 2025 AI Act implementation plan and the 2026 bill; searches for national AI incident reporting.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "searched": "The 2025 AI Act implementation plan; searches for national AI certification and notified bodies.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [],
+          "note": "The government's 2025 AI Act implementation plan makes the Czech Standards Agency responsible for a regulatory sandbox, whose conditions an implementing bill the government has approved would set.",
+          "searched": "The 2025 AI Act implementation plan and the 2026 bill; searches for a national AI regulatory sandbox.",
+          "source_ids": [
+            "cz-cas-ai-implementation-plan-2025",
+            "cz-mpo-ai-council-bill-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "cz-cas-ai-implementation-plan-2025",
+              "cz-mpo-ai-council-bill-2026"
+            ],
+            "searched": [],
+            "display": [
+              "cz-cas-ai-implementation-plan-2025",
+              "cz-mpo-ai-council-bill-2026"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/d4c1ec0ee4/state/cz.html",
+    "summary": "No qualifying institute identified as of October 2026. Czech Telecommunication Office (ČTÚ) is proposed as Czechia's AI Act single point of contact and market-surveillance authority. It is one of two AI Act bodies recorded for Czechia.",
+    "notes": "Last full check: by 16 Oct 2026, searching in Czech and English.\n\nOn 15 Dec 2026 we searched the government's and ministries' sites, the agencies' sites and web search in Czech and English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "europe_scope": [],
+      "eu_member": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "institute_id": [],
+      "next_check": [],
+      "check": [],
+      "region": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "related_bodies": [
+        "eu-ai-act-authorities-2026"
+      ],
+      "function_coverage": [
+        "cz-cas-ai-implementation-plan-2025",
+        "cz-mpo-ai-council-bill-2026",
+        "cz-mpo-ai-act-gestor-2025",
+        "cz-ctu-digimajak-ai",
+        "cz-uv-ai-public-admin-guide-2026",
+        "cz-nukib-frontier-models-2026"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "eu-ai-act-authorities-2026",
+        "cz-cas-ai-implementation-plan-2025",
+        "cz-mpo-ai-council-bill-2026",
+        "cz-mpo-ai-act-gestor-2025",
+        "cz-ctu-digimajak-ai",
+        "cz-uv-ai-public-admin-guide-2026",
+        "cz-nukib-frontier-models-2026"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "eu-ai-act-authorities-2026"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "eu-ai-act-authorities-2026",
+        "cz-ctu-ai-department-2026",
+        "cz-cas-ai-implementation-plan-2025",
+        "cz-mpo-ai-council-bill-2026",
+        "cz-mpo-ai-act-gestor-2025",
+        "cz-ctu-digimajak-ai",
+        "cz-uv-ai-public-admin-guide-2026",
+        "cz-nukib-frontier-models-2026"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "cz-cas-ai-implementation-plan-2025",
+      "title": "Vláda schválila klíčový dokument pro rozvoj i bezpečnost AI v Česku",
+      "title_en": "Government approved key document for AI development and safety in Czechia",
+      "url": "https://agenturacas.gov.cz/vlada-schvalila-klicovy-dokument-pro-rozvoj-i-bezpecnost-ai-v-cesku/",
+      "excerpts": [
+        {
+          "text": "Působí jako oznamující orgán, který bude jmenovat a oznamovat subjekty posuzování shody a monitorovat jejich činnost v souladu s požadavky AI Aktu.",
+          "accessed": "2026-12-15",
+          "gloss": "It acts as notifying authority, which will designate and notify conformity assessment bodies and monitor their activity in line with the AI Act's requirements.",
+          "anchors": [
+            {
+              "text": "Úřad pro technickou normalizaci, metrologii a státní zkušebnictví (ÚNMZ):",
+              "kind": "definition",
+              "gloss": "Office for Technical Standardisation, Metrology and State Testing (ÚNMZ):"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/note"
+          ]
+        },
+        {
+          "text": "Zodpovídá za vytvoření a správu regulatorního sandboxu, který podpoří inovace a testování AI technologií.",
+          "accessed": "2026-12-15",
+          "gloss": "It is responsible for creating and running a regulatory sandbox that will support innovation and the testing of AI technologies.",
+          "anchors": [
+            {
+              "text": "Česká agentura pro standardizaci (ČAS):",
+              "kind": "definition",
+              "gloss": "Czech Standards Agency (ČAS):"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        },
+        {
+          "text": "Tím se v ČR stane ÚNMZ, který bude nad subjekty posuzování shody vykonávat dozor a registrovat je (oznamovat)",
+          "gloss": "In Czechia this will be ÚNMZ, which will supervise the conformity assessment bodies and register (notify) them",
+          "anchors": [
+            {
+              "text": "rozhodne tzv. „oznamující orgán“.",
+              "kind": "provision",
+              "gloss": "the so-called notifying authority decides."
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cz-ctu-ai-department-2026",
+      "title": "ČTÚ od září posiluje dohled nad umělou inteligencí",
+      "title_en": "ČTÚ strengthens oversight of artificial intelligence from September",
+      "url": "https://ctu.gov.cz/tiskova-zprava-ctu-od-zari-posiluje-dohled-nad-umelou-inteligenci-nove-oddeleni-povede-anna",
+      "excerpts": []
+    },
+    {
+      "id": "cz-ctu-digimajak-ai",
+      "title": "Dohled nad umělou inteligencí",
+      "title_en": "Supervision of artificial intelligence",
+      "url": "https://digimajak.ctu.gov.cz/dohled-nad-umelou-inteligenci/",
+      "excerpts": [
+        {
+          "text": "ČTÚ v tomto směru upozorňuje, že podle čl. 50 odst. 5 AI Aktu je třeba využívat jasné a rozlišitelné způsoby označení.",
+          "accessed": "2026-12-15",
+          "gloss": "In this respect ČTÚ points out that, under Article 50(5) of the AI Act, clear and distinguishable forms of labelling must be used.",
+          "anchors": [
+            {
+              "text": "Naproti tomu povinnost zavádějícího subjektu podle čl. 50 odst. 4 se vztahuje toliko na tzv. deep fake a texty zveřejňované za účelem informování veřejnosti o záležitostech veřejného zájmu",
+              "kind": "provision",
+              "gloss": "By contrast, the deployer's obligation under Article 50(4) applies only to so-called deep fakes and texts published to inform the public on matters of public interest"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cz-mpo-ai-act-gestor-2025",
+      "title": "Další krok k rozvoji umělé inteligence v Česku: vláda schválila návrh na zajištění implementace AI Aktu, novým gestorem je MPO",
+      "title_en": "Next step for AI in Czechia: the government approved the AI Act implementation proposal, with the Ministry of Industry and Trade as the new lead",
+      "url": "https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/dalsi-krok-k-rozvoji-umele-inteligence-v-cesku--vlada-schvalila-navrh-na-zajisteni-implementace-ai-aktu--novym-gestorem-je-mpo--287763/",
+      "excerpts": [
+        {
+          "text": "Ministerstvo bude jako gestor koordinovat implementaci AI Aktu v České republice",
+          "accessed": "2026-12-15",
+          "gloss": "As lead body, the ministry will coordinate the implementation of the AI Act in the Czech Republic",
+          "anchors": [
+            {
+              "text": "Ministerstvo průmyslu a obchodu (MPO)",
+              "kind": "definition",
+              "gloss": "Ministry of Industry and Trade (MPO)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cz-mpo-ai-council-bill-2026",
+      "title": "Vláda podpořila rozvoj umělé inteligence zřízením nové rady a schválením návrhu zákona",
+      "title_en": "The government supported the development of artificial intelligence by setting up a new council and approving a bill",
+      "url": "https://mpo.gov.cz/cz/rozcestnik/pro-media/tiskove-zpravy/vlada-podporila-rozvoj-umele-inteligence-zrizenim-nove-rady-a-schvalenim-navrhu-zakona--295239/",
+      "excerpts": [
+        {
+          "text": "Hlavním dozorovým orgánem a jednotným kontaktním místem bude Český telekomunikační úřad.",
+          "accessed": "2026-12-15",
+          "gloss": "The Czech Telecommunication Office will be the main supervisory authority and single point of contact.",
+          "anchors": [
+            {
+              "text": "Návrh zákona o implementaci předpisu Evropské unie v oblasti umělé inteligence",
+              "kind": "provision",
+              "gloss": "The bill implementing the European Union's AI legislation"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-11",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/note"
+          ]
+        },
+        {
+          "text": "Rada bude koordinovat plnění Národní strategie umělé inteligence a připravovat návrhy zásadních rozhodnutí pro vládu.",
+          "accessed": "2026-12-15",
+          "gloss": "The council will coordinate the implementation of the National AI Strategy and prepare proposals for key decisions for the government.",
+          "anchors": [
+            {
+              "text": "Radu vlády pro umělou inteligenci povede předseda vlády.",
+              "kind": "provision",
+              "gloss": "The Government Council for Artificial Intelligence will be chaired by the Prime Minister."
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-11",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name"
+          ]
+        },
+        {
+          "text": "Zákon vymezí odpovědnost dozorových orgánů a podmínky pro kontrolované testování nových AI řešení prostřednictvím takzvaného regulačního sandboxu.",
+          "accessed": "2026-12-15",
+          "gloss": "The law will set out the responsibility of the supervisory authorities and the conditions for controlled testing of new AI solutions through a so-called regulatory sandbox.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-11",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        },
+        {
+          "text": "Zřídila Radu vlády pro umělou inteligenci a schválila návrh zákona, který v Česku zajistí uplatňování evropského aktu o umělé inteligenci a AI omnibusu.",
+          "gloss": "It set up the Government Council for Artificial Intelligence and approved a bill that will ensure the application of the European AI Act and the AI omnibus in Czechia.",
+          "anchors": [
+            {
+              "text": "Vláda schválila dva návrhy Ministerstva průmyslu a obchodu (MPO)",
+              "kind": "provision",
+              "gloss": "The government approved two proposals of the Ministry of Industry and Trade (MPO)"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-11",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/note",
+            "/record/function_coverage/cells/11/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cz-nukib-frontier-models-2026",
+      "title": "Nové AI frontier modely",
+      "title_en": "New AI frontier models",
+      "url": "https://nukib.gov.cz/download/publikace/analyzy/AI%20frontier%20modely%20.pdf",
+      "excerpts": [
+        {
+          "text": "Je téměř jisté (90–100 %), že nejpozději v horizontu jednoho roku dojde k širokému uvedení dalších komerčních modelů s těmito schopnostmi v oblasti kybernetické bezpečnosti.",
+          "accessed": "2026-12-15",
+          "gloss": "It is almost certain (90–100%) that within one year at the latest further commercial models with these cyber security capabilities will be widely released.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cz-uv-ai-public-admin-guide-2026",
+      "title": "Etické a odpovědné využívání AI ve veřejné správě",
+      "title_en": "Ethical and responsible use of AI in public administration",
+      "url": "https://vlada.gov.cz/assets/Statni_sluzba/Dokumenty/Ostatni_dokumenty/Pruvodce-pro-eticke-a-odpovedne-vyuzivani-AI-ve-VS.pdf",
+      "excerpts": [
+        {
+          "text": "Průvodce nabízí praktická a obecně použitelná doporučení, jak využívat AI",
+          "gloss": "The guide offers practical and generally applicable recommendations on how to use AI",
+          "anchors": [
+            {
+              "text": "Kolektiv autorů z organizací: Sekce pro státní službu Úřadu vlády České republiky - garant",
+              "kind": "provision",
+              "gloss": "Authors from the following organisations: State Service Section of the Office of the Government of the Czech Republic (guarantor)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name"
+          ]
+        },
+        {
+          "text": "Není to závazný předpis, ale opora pro organizace veřejné správy různého typu a velikosti.",
+          "accessed": "2026-12-15",
+          "gloss": "It is not a binding regulation but support for public administration organisations of different types and sizes.",
+          "anchors": [
+            {
+              "text": "Kolektiv autorů z organizací: Sekce pro státní službu Úřadu vlády České republiky - garant",
+              "kind": "provision",
+              "gloss": "Authors from the following organisations: State Service Section of the Office of the Government of the Czech Republic (guarantor)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": [
+        {
+          "text": "For Single Points of Contact marked with *, the national designation decision is still pending final adoption.",
+          "accessed": "2026-11-10",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state",
+            "/record/related_bodies/1/designation_state"
+          ]
+        },
+        {
+          "text": "Czech Republic *Český telekomunikační úřad",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state",
+            "/record/related_bodies/1/designation_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,CZ,2025,10909500",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

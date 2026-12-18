@@ -1,0 +1,317 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-18",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.7.0-state-pages",
+      "commit": "801ca0f6d2d0775703a66e8661cfa8fca7e5fb3b",
+      "built": "2026-12-18T17:56:51Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/67",
+  "record": {
+    "id": "AL",
+    "name": "Albania",
+    "institute_id": null,
+    "summary": "No qualifying institute identified. The agency AKSHI has an AI Directorate and describes a national AI strategy and methodology and alignment with the EU AI Act, but no testing or safety body.",
+    "related_bodies": [
+      {
+        "name": "AKSHI AI Directorate",
+        "role": "It is a directorate of the National Agency for Information Society (AKSHI). No model-evaluation mandate was stated.",
+        "counts_as_aisi": false,
+        "kind": "other",
+        "id": "related_bodies-330c48d8be855d1ab71dcccd58d4348c",
+        "source_ids": [
+          "al-akshi-ai-rights"
+        ],
+        "citations": {
+          "name": [
+            "al-akshi-ai-rights"
+          ],
+          "role": [],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "al-akshi-ai-rights"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "al-akshi-ai-rights"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2027-03-31",
+      "reason": "Check for an AI law or authority."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. No retained English query. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "English searches for a national AI safety, security or evaluation institute, commitment, proposal or study. English search excerpts pointed to an official AI draft-law consultation and strategy planning, without a qualifying institute or institute-specific commitment. Those newly surfaced pages were not opened in this pass. The selected AKSHI governance page and its fallback text copy were inaccessible, so no fresh reading of that source is claimed. Partial check only; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "Read the related body's role against the saved AKSHI copies after the weekly sweep flagged it: the agency's article of 19 November 2025 attributes the work on alignment with the EU AI Act to the agency, presented by its director for the digital agenda, not to the AI Directorate, so the role no longer credits the directorate with it. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-16",
+          "scope": "Added the Assembly's decision on the virtual Minister of Artificial Intelligence from a fresh copy. The consultation pages for the draft AI law and the draft AI strategy and the President's decree on the Council of Europe convention refused automated access, so they are not used. Partial check, not a full record re-check."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "sq",
+          "national_or_official": true,
+          "query": "Shqipëria institut siguria inteligjencës artificiale vlerësimi modeleve qeveria",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "\"Albania\" national AI safety security institute evaluation proposal government",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded sq query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. English queries were also run on 17 October 2026; the previously recorded national or official-language coverage and its limits are unchanged.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "al-akshi-ai-rights"
+      ],
+      "governance_note": "AKSHI describes the national AI strategy and AI governance methodology, including alignment with the EU AI Act; a generic site-search page is not the substantive evidence.",
+      "why_none": "We found no Albanian body tasked with testing advanced AI models. What we did find: a National AI Methodology for responsible AI use, a National AI Strategy and alignment with the EU AI Act, named by the National Agency for Information Society as the pillars of national AI policy."
+    },
+    "source_ids": [
+      "al-akshi-ai-rights",
+      "al-akshi-ai-search",
+      "al-kuvendi-decision-62-2025"
+    ],
+    "notes": "By the Assembly's decision No. 62/2025 of 18 September 2025, the Prime Minister is also responsible for setting up and running 'Diella', the virtual Minister of Artificial Intelligence. Diella is an AI system, not an institute.",
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "039",
+      "subregion": "Southern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "population": {
+      "value": 2349580,
+      "year": 2025,
+      "source_ids": [
+        "wb-pop"
+      ],
+      "citations": {
+        "value": [],
+        "year": [],
+        "display": []
+      }
+    },
+    "europe_scope": false,
+    "kind": "state",
+    "status_confidence": "medium",
+    "iso3": "ALB",
+    "m49": "008",
+    "wikidata": "Q222",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/801ca0f6d2/state/al.html",
+    "citations": {
+      "id": [],
+      "name": [],
+      "institute_id": [],
+      "summary": [
+        "al-akshi-ai-rights"
+      ],
+      "related_bodies": [
+        "al-akshi-ai-rights"
+      ],
+      "next_check": [],
+      "check": [],
+      "notes": [
+        "al-kuvendi-decision-62-2025"
+      ],
+      "region": [],
+      "population": [],
+      "europe_scope": [],
+      "kind": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "status": [],
+      "page": [],
+      "display": [
+        "al-akshi-ai-rights",
+        "al-kuvendi-decision-62-2025"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "al-akshi-ai-rights"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": true,
+      "advisory": false,
+      "source_links": [
+        "al-akshi-ai-rights",
+        "al-akshi-ai-search",
+        "al-kuvendi-decision-62-2025"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "al-akshi-ai-rights",
+      "title": "Inteligjenca Artificiale dhe të drejtat e njeriut, AKSHI: Ekosistem i sigurt dhe i harmonizuar me standardet e BE-së",
+      "title_en": "Artificial intelligence and human rights, AKSHI: a safe ecosystem aligned with EU standards",
+      "url": "https://akshi.gov.al/ai-dhe-te-drejtat-e-njeriut-akshi-ekostistem-i-sigurt-dhe-i-harmonizuar-me-standardet-e-be-se/",
+      "archive_url": "https://web.archive.org/web/20260819191914/https://akshi.gov.al/ai-dhe-te-drejtat-e-njeriut-akshi-ekostistem-i-sigurt-dhe-i-harmonizuar-me-standardet-e-be-se/",
+      "excerpts": [
+        {
+          "text": "te Strategjia Kombëtare për Inteligjencën Artificiale, që përcakton drejtimet e zhvillimit të ekosistemit kombëtar të AI-së",
+          "gloss": "The National AI Strategy defines directions for development of the country's AI ecosystem.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "source_gone",
+            "last_found": "2026-11-30",
+            "since": "2026-12-14"
+          },
+          "supports": [
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "Specialist, Drejtoria e Inteligjencës Artificiale",
+          "gloss": "Specialist, Directorate of Artificial Intelligence",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "al-akshi-ai-search",
+      "title": "AKSHI site search: inteligjenca artificiale",
+      "title_en": "AKSHI site search: artificial intelligence",
+      "url": "https://akshi.gov.al/?s=inteligjenca+artificiale",
+      "archive_url": "https://web.archive.org/web/20261017013231/https://akshi.gov.al/?s=inteligjenca+artificiale",
+      "excerpts": []
+    },
+    {
+      "id": "al-kuvendi-decision-62-2025",
+      "title": "Vendim nr. 62/2025 për miratimin e përbërjes dhe programit politik të Këshillit të Ministrave",
+      "title_en": "Decision No. 62/2025 approving the composition and political programme of the Council of Ministers",
+      "url": "https://kuvendiwebfiles.blob.core.windows.net/webfiles/202510011029331193Vendim%20nr.%2062%20dt.%2018.9.2025.pdf",
+      "excerpts": [
+        {
+          "text": "Kryeministri ushtron edhe përgjegjësitë për ngritjen dhe funksionimin e Ministrit virtual të Inteligjencës Artificiale “Diella”.",
+          "gloss": "The Prime Minister also exercises responsibility for setting up and running the virtual Minister of Artificial Intelligence “Diella”.",
+          "accessed": "2026-12-16",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/notes"
+          ]
+        },
+        {
+          "text": "asistentja digjitale “Diella” është projektuar për të përfunduar automatikisht procese të tëra shërbimesh publike.",
+          "gloss": "the digital assistant “Diella” is designed to complete entire public service processes automatically.",
+          "accessed": "2026-12-16",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wb-pop",
+      "title": "Population, total (SP.POP.TOTL)",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "archive_url": "https://web.archive.org/web/20261011235042/https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}
