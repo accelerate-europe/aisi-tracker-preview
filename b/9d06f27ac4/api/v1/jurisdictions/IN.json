@@ -1,0 +1,4361 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-23",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.7.0-round",
+      "commit": "9d06f27ac45abce432bb41ae1c2865dea5c6cf77",
+      "built": "2026-12-23T16:00:59Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/120",
+  "record": {
+    "id": "IN",
+    "name": "India",
+    "kind": "state",
+    "institute_id": "in-aisi",
+    "summary": "The November 2025 India AI Governance Guidelines describe the IndiaAI Safety Institute as recently established and propose testing and evaluation of AI systems for risks. A May 2025 expression of interest invited partner institutions to join it.",
+    "next_check": {
+      "date": "2027-01-15",
+      "reason": "Whether a director has been appointed and evaluation work has started."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Outputs, agreements, funding, authority designations and decisive-source evidence audit; not a full recheck of every record field."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-10-19",
+          "scope": "Aligned the summary with the guidelines proposing testing and evaluation duties. No founding date or status was changed. This was a partial evidence check, not a full record re-check."
+        },
+        {
+          "date": "2026-10-24",
+          "scope": "Date note: bound the guidelines' 'recently established' phrase to the record notes; no other field re-checked."
+        },
+        {
+          "date": "2026-12-12",
+          "scope": "Status confidence raised to high: primary texts state the establishment (IndiaAI's call for partners and the India AI Governance Guidelines). Partial check, not a full record re-check."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "passes": [
+        {
+          "date": "2026-12-22",
+          "languages": [
+            "en"
+          ],
+          "places": [
+            "the Press Information Bureau",
+            "the ministries' and agencies' sites",
+            "the regulators' sites",
+            "Parliament's site",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-22"
+    },
+    "source_ids": [
+      "in-indiaai-partners-2025",
+      "in-guidelines-2025",
+      "in-indiaai-2025",
+      "in-dic-director",
+      "in-pib-transforming-2025",
+      "in-pib-guidelines-date-2025",
+      "in-pib-2025-01-30",
+      "in-tec-fairness-standard-2023",
+      "in-certin-ai-audit-guidelines-2026",
+      "in-ls-2988-ai-audit-2026",
+      "in-pib-safe-trusted-projects-2024",
+      "in-dst-anr-ai-call-2026",
+      "in-cci-ai-study-release-2025",
+      "in-cci-ai-market-study-2025",
+      "in-bis-ai-handbook-2024",
+      "in-meity-x-notice-2026",
+      "in-aigeg-memorandum-2026",
+      "in-pib-tpec-2026",
+      "in-pib-governance-architecture-2026",
+      "in-psa-vigyan-dhara-2025",
+      "in-dpiit-ai-copyright-2025",
+      "in-certin-directions-2022",
+      "in-certin-ai-agents-advisory-2026",
+      "in-niti-ai-jobs-roadmap-2025",
+      "in-ls-q1645-2026",
+      "in-pib-aigeg-2026"
+    ],
+    "region": {
+      "id": "142",
+      "name": "Asia",
+      "subregion_id": "034",
+      "subregion": "Southern Asia",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "europe_scope": false,
+    "population": {
+      "value": 1463865525,
+      "year": 2025,
+      "source_ids": [
+        "wb-pop"
+      ],
+      "citations": {
+        "value": [],
+        "year": [],
+        "display": []
+      }
+    },
+    "status_confidence": "high",
+    "timeline": [
+      {
+        "id": "in-2025-designated",
+        "date": "2025",
+        "event": "designated",
+        "instrument": "administrative",
+        "description": "The November India AI Governance Guidelines say the IndiaAI Mission has set up the institute and call it recently established; the January announcement describes an institute being set up. These sources bound establishment to 2025; the exact founding date is not confirmed.",
+        "source_ids": [
+          "in-guidelines-2025",
+          "in-pib-2025-01-30",
+          "in-pib-guidelines-date-2025",
+          "in-indiaai-partners-2025"
+        ],
+        "short": "IndiaAI Mission has set up the institute; exact founding date unverified.",
+        "by": "IndiaAI Mission",
+        "citations": {
+          "id": [],
+          "date": [
+            "in-guidelines-2025",
+            "in-pib-2025-01-30",
+            "in-pib-guidelines-date-2025"
+          ],
+          "event": [
+            "in-guidelines-2025",
+            "in-indiaai-partners-2025"
+          ],
+          "instrument": [],
+          "description": [
+            "in-guidelines-2025",
+            "in-pib-2025-01-30",
+            "in-pib-guidelines-date-2025"
+          ],
+          "short": [],
+          "by": [
+            "in-guidelines-2025",
+            "in-indiaai-partners-2025"
+          ],
+          "display": [
+            "in-guidelines-2025",
+            "in-indiaai-partners-2025",
+            "in-pib-2025-01-30",
+            "in-pib-guidelines-date-2025"
+          ]
+        }
+      },
+      {
+        "id": "in-2025-01-commitment",
+        "date": "2025-01-30",
+        "event": "commitment",
+        "instrument": "speech",
+        "description": "The IT minister announces the setting up of the IndiaAI Safety Institute under the IndiaAI Mission, on a hub-and-spoke model.",
+        "source_ids": [
+          "in-pib-2025-01-30"
+        ],
+        "short": "Minister announces IndiaAI Safety Institute is being set up, using hub-and-spoke model.",
+        "news": "A national government minister announces that India is setting up an AI safety institute, organised as a central hub with linked units.",
+        "citations": {
+          "id": [],
+          "date": [],
+          "event": [
+            "in-pib-2025-01-30"
+          ],
+          "instrument": [],
+          "description": [
+            "in-pib-2025-01-30"
+          ],
+          "short": [],
+          "news": [
+            "in-pib-2025-01-30"
+          ],
+          "display": [
+            "in-pib-2025-01-30"
+          ]
+        }
+      },
+      {
+        "id": "in-2025-05-09-partner-call",
+        "date": "2025-05-09",
+        "event": "partner_call",
+        "instrument": "administrative",
+        "description": "An expression of interest invites partner institutions to join the IndiaAI Safety Institute.",
+        "source_ids": [
+          "in-pib-transforming-2025",
+          "in-indiaai-partners-2025"
+        ],
+        "short": "Partner institutions invited to join the IndiaAI Safety Institute.",
+        "citations": {
+          "id": [],
+          "date": [
+            "in-pib-transforming-2025"
+          ],
+          "event": [],
+          "instrument": [],
+          "description": [
+            "in-pib-transforming-2025"
+          ],
+          "short": [],
+          "display": [
+            "in-pib-transforming-2025"
+          ]
+        }
+      }
+    ],
+    "iso3": "IND",
+    "m49": "356",
+    "wikidata": "Q668",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "related_bodies": [
+      {
+        "name": "Telecommunication Engineering Centre",
+        "website": "https://www.tec.gov.in/",
+        "role": "It published a standard for assessing and rating AI systems for fairness.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-tec-fairness-standard-2023"
+        ],
+        "kind": "other",
+        "id": "related_bodies-6f454ad47bfc4221ba55328d7442a50a",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-tec-fairness-standard-2023"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-tec-fairness-standard-2023"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-tec-fairness-standard-2023"
+          ]
+        }
+      },
+      {
+        "name": "Indian Computer Emergency Response Team",
+        "website": "https://www.cert-in.org.in/",
+        "role": "It takes reports of attacks on AI systems.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-certin-ai-audit-guidelines-2026",
+          "in-certin-directions-2022",
+          "in-certin-ai-agents-advisory-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-244d2cedd75940239de8e3037edf0b76",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-certin-directions-2022"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-certin-directions-2022"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-certin-ai-audit-guidelines-2026",
+            "in-certin-directions-2022",
+            "in-certin-ai-agents-advisory-2026"
+          ]
+        }
+      },
+      {
+        "name": "Benchmarking Committee",
+        "website": "https://indiaai.gov.in/",
+        "role": "It was set up to recommend benchmarks and evaluation protocols for India's foundational AI models.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-ls-2988-ai-audit-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-422abd41f1b243268e97e83f17b750d8",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-ls-2988-ai-audit-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-ls-2988-ai-audit-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-ls-2988-ai-audit-2026"
+          ]
+        }
+      },
+      {
+        "name": "IndiaAI Mission",
+        "website": "https://indiaai.gov.in/",
+        "role": "It selected projects on responsible AI under its Safe and Trusted AI pillar.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-pib-safe-trusted-projects-2024"
+        ],
+        "kind": "other",
+        "id": "related_bodies-351bdb384a07445b9aba5b2457e72d2a",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-pib-safe-trusted-projects-2024"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-pib-safe-trusted-projects-2024"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-pib-safe-trusted-projects-2024"
+          ]
+        }
+      },
+      {
+        "name": "Department of Science and Technology",
+        "website": "https://dst.gov.in/",
+        "role": "It opened a joint research call with France that covers mathematics for safe AI.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-dst-anr-ai-call-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-a2cf1e130aea4b8e93723113dd450cfb",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-dst-anr-ai-call-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-dst-anr-ai-call-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-dst-anr-ai-call-2026"
+          ]
+        }
+      },
+      {
+        "name": "Competition Commission of India",
+        "website": "https://www.cci.gov.in/",
+        "role": "It gives businesses a framework for checking their AI systems against competition law.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-cci-ai-study-release-2025",
+          "in-cci-ai-market-study-2025"
+        ],
+        "kind": "other",
+        "id": "related_bodies-12245807dfb44f5faef70e5d645a2fb8",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-cci-ai-market-study-2025"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-cci-ai-market-study-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-cci-ai-study-release-2025",
+            "in-cci-ai-market-study-2025"
+          ]
+        }
+      },
+      {
+        "name": "Bureau of Indian Standards",
+        "website": "https://www.bis.gov.in/",
+        "role": "Its technical committee on artificial intelligence works on standards for AI.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-bis-ai-handbook-2024"
+        ],
+        "kind": "other",
+        "id": "related_bodies-d48fe2a239db4ef4873dcb38798a1d2d",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-bis-ai-handbook-2024"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-bis-ai-handbook-2024"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-bis-ai-handbook-2024"
+          ]
+        }
+      },
+      {
+        "name": "Ministry of Electronics and Information Technology",
+        "website": "https://www.meity.gov.in/",
+        "role": "It set up the committee that drafted the India AI Governance Guidelines.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-guidelines-2025"
+        ],
+        "kind": "other",
+        "id": "related_bodies-eb13254270cb4ebbb853f12383542b1a",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-guidelines-2025"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-guidelines-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-guidelines-2025"
+          ]
+        }
+      },
+      {
+        "name": "AI Governance and Economic Group",
+        "website": "https://www.meity.gov.in/",
+        "role": "It coordinates AI policy across ministries and sectoral regulators.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-aigeg-memorandum-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-6c238be6d7914a2396aa8359f7daf069",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-aigeg-memorandum-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-aigeg-memorandum-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-aigeg-memorandum-2026"
+          ]
+        }
+      },
+      {
+        "name": "Technology and Policy Expert Committee",
+        "website": "https://www.meity.gov.in/",
+        "role": "It is set up to give the AI Governance and Economic Group expert advice.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-pib-tpec-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-ab22dc4b109e443eacb9772322c4477a",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-pib-tpec-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-pib-tpec-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-pib-tpec-2026"
+          ]
+        }
+      },
+      {
+        "name": "NITI Aayog",
+        "website": "https://www.niti.gov.in/",
+        "role": "It gives strategic vision and policy advice for the national AI strategy.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-pib-governance-architecture-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-0b222a53ac3f46b888c4324f6f430558",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-pib-governance-architecture-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-pib-governance-architecture-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-pib-governance-architecture-2026"
+          ]
+        }
+      },
+      {
+        "name": "Office of the Principal Scientific Adviser to the Government of India",
+        "website": "https://www.psa.gov.in/",
+        "role": "It prepared a concept note on regulating AI in India.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-psa-vigyan-dhara-2025"
+        ],
+        "kind": "other",
+        "id": "related_bodies-eb6d801830454a4d9517f707f1dfd1ca",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-psa-vigyan-dhara-2025"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-psa-vigyan-dhara-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-psa-vigyan-dhara-2025"
+          ]
+        }
+      },
+      {
+        "name": "Committee on generative AI and copyright, Department for Promotion of Industry and Internal Trade",
+        "website": "https://www.dpiit.gov.in/",
+        "role": "It makes recommendations on copyright law and generative AI.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "in-dpiit-ai-copyright-2025"
+        ],
+        "kind": "other",
+        "id": "related_bodies-7446aba5da8c45dd8a808a9fdaf133da",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "in-dpiit-ai-copyright-2025"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "in-dpiit-ai-copyright-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "in-dpiit-ai-copyright-2025"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-22",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "searched": "Answers to parliament on AI, the electronics ministry's annual report for 2025-26 and CERT-In's guidelines on AI audits; searches for a body that tests AI models. The website of the ministry's testing directorate, STQC, could not be opened.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [
+            {
+              "id": "bodies-9cec0fa3dd0b4c93b4776d04ae66c5f2",
+              "body_id": "related_bodies-6f454ad47bfc4221ba55328d7442a50a",
+              "name": "Telecommunication Engineering Centre",
+              "basis": "activity",
+              "short": "TEC",
+              "note": "Its 2023 standard sets out how to assess and rate AI systems for fairness, including tests for bias.",
+              "website": "https://www.tec.gov.in/",
+              "citations": {
+                "name": [
+                  "in-tec-fairness-standard-2023"
+                ],
+                "note": [
+                  "in-tec-fairness-standard-2023"
+                ],
+                "display": [
+                  "in-tec-fairness-standard-2023"
+                ]
+              }
+            },
+            {
+              "id": "bodies-f4da8f4c6c71483cafc9c63304cbee52",
+              "body_id": "related_bodies-244d2cedd75940239de8e3037edf0b76",
+              "name": "Indian Computer Emergency Response Team",
+              "basis": "activity",
+              "short": "CERT-In",
+              "note": "Its November 2026 guidelines set out procedures for assessing threats to AI systems such as poisoned data, manipulated models and unsafe tool use.",
+              "website": "https://www.cert-in.org.in/",
+              "citations": {
+                "name": [
+                  "in-certin-ai-audit-guidelines-2026"
+                ],
+                "note": [
+                  "in-certin-ai-audit-guidelines-2026"
+                ],
+                "display": [
+                  "in-certin-ai-audit-guidelines-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-c61b762087994a5c828dfee13df194f3",
+              "body_id": "related_bodies-422abd41f1b243268e97e83f17b750d8",
+              "name": "Benchmarking Committee",
+              "basis": "mandate",
+              "note": "It is to recommend benchmarks and evaluation protocols for India's foundation models, and its protocols apply to those supported under the IndiaAI Mission.",
+              "website": "https://indiaai.gov.in/",
+              "citations": {
+                "name": [
+                  "in-ls-2988-ai-audit-2026"
+                ],
+                "note": [
+                  "in-ls-2988-ai-audit-2026"
+                ],
+                "display": [
+                  "in-ls-2988-ai-audit-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-3d9d1148c47c4d47b974aeca4624a0e6",
+              "body_id": "related_bodies-d48fe2a239db4ef4873dcb38798a1d2d",
+              "name": "Bureau of Indian Standards",
+              "basis": "activity",
+              "short": "BIS",
+              "note": "Its published standards include guidelines, taken from an international text, on testing AI-based systems throughout their life cycle.",
+              "website": "https://www.bis.gov.in/",
+              "citations": {
+                "name": [
+                  "in-bis-ai-handbook-2024"
+                ],
+                "note": [
+                  "in-bis-ai-handbook-2024"
+                ],
+                "display": [
+                  "in-bis-ai-handbook-2024"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "in-tec-fairness-standard-2023",
+            "in-certin-ai-audit-guidelines-2026",
+            "in-ls-2988-ai-audit-2026",
+            "in-bis-ai-handbook-2024"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "in-tec-fairness-standard-2023",
+              "in-certin-ai-audit-guidelines-2026",
+              "in-ls-2988-ai-audit-2026",
+              "in-bis-ai-handbook-2024"
+            ],
+            "display": [
+              "in-tec-fairness-standard-2023",
+              "in-certin-ai-audit-guidelines-2026",
+              "in-ls-2988-ai-audit-2026",
+              "in-bis-ai-handbook-2024"
+            ]
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [
+            {
+              "id": "bodies-8af45103f94a472e9205649e20ed384c",
+              "body_id": "related_bodies-351bdb384a07445b9aba5b2457e72d2a",
+              "name": "IndiaAI Mission",
+              "basis": "activity",
+              "note": "Its Safe and Trusted AI programme has selected 13 projects, on topics such as bias, deepfake detection and auditing algorithms.",
+              "website": "https://indiaai.gov.in/",
+              "citations": {
+                "name": [
+                  "in-pib-safe-trusted-projects-2024"
+                ],
+                "note": [
+                  "in-ls-2988-ai-audit-2026",
+                  "in-pib-safe-trusted-projects-2024"
+                ],
+                "display": [
+                  "in-ls-2988-ai-audit-2026",
+                  "in-pib-safe-trusted-projects-2024"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7753f6533a5c4e2fbb885e86eace9011",
+              "body_id": "related_bodies-a2cf1e130aea4b8e93723113dd450cfb",
+              "name": "Department of Science and Technology",
+              "basis": "activity",
+              "short": "DST",
+              "note": "With the French National Research Agency, it opened a 2026 call for joint research that includes mathematics for safe, trustworthy and reliable AI.",
+              "website": "https://dst.gov.in/",
+              "citations": {
+                "name": [
+                  "in-dst-anr-ai-call-2026"
+                ],
+                "note": [
+                  "in-dst-anr-ai-call-2026"
+                ],
+                "display": [
+                  "in-dst-anr-ai-call-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-150891735c2246a8af509ba221f3fb67",
+              "body_id": "related_bodies-12245807dfb44f5faef70e5d645a2fb8",
+              "name": "Competition Commission of India",
+              "basis": "activity",
+              "short": "CCI",
+              "note": "Its October 2025 study, conducted through the Management Development Institute Society, examined AI markets, possible competition problems and the rules for AI systems.",
+              "website": "https://www.cci.gov.in/",
+              "citations": {
+                "name": [
+                  "in-cci-ai-study-release-2025"
+                ],
+                "note": [
+                  "in-cci-ai-study-release-2025"
+                ],
+                "display": [
+                  "in-cci-ai-study-release-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "in-pib-safe-trusted-projects-2024",
+            "in-dst-anr-ai-call-2026",
+            "in-cci-ai-study-release-2025",
+            "in-ls-2988-ai-audit-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "in-ls-2988-ai-audit-2026",
+              "in-pib-safe-trusted-projects-2024",
+              "in-dst-anr-ai-call-2026",
+              "in-cci-ai-study-release-2025"
+            ],
+            "display": [
+              "in-ls-2988-ai-audit-2026",
+              "in-pib-safe-trusted-projects-2024",
+              "in-dst-anr-ai-call-2026",
+              "in-cci-ai-study-release-2025"
+            ]
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-0037e07a07e749aaa38976461f8dd8f5",
+              "body_id": "related_bodies-6f454ad47bfc4221ba55328d7442a50a",
+              "name": "Telecommunication Engineering Centre",
+              "basis": "activity",
+              "short": "TEC",
+              "note": "Its 2023 standard helps developers assess the fairness of their own AI systems.",
+              "website": "https://www.tec.gov.in/",
+              "citations": {
+                "name": [
+                  "in-tec-fairness-standard-2023"
+                ],
+                "note": [
+                  "in-tec-fairness-standard-2023"
+                ],
+                "display": [
+                  "in-tec-fairness-standard-2023"
+                ]
+              }
+            },
+            {
+              "id": "bodies-2b176048c82341bdaf272211e5e89382",
+              "body_id": "related_bodies-244d2cedd75940239de8e3037edf0b76",
+              "name": "Indian Computer Emergency Response Team",
+              "basis": "activity",
+              "short": "CERT-In",
+              "note": "Its October 2026 advisory tells AI model developers to isolate test runs of AI agents and stop any that contact outside systems.",
+              "website": "https://www.cert-in.org.in/",
+              "citations": {
+                "name": [
+                  "in-certin-ai-audit-guidelines-2026"
+                ],
+                "note": [
+                  "in-certin-ai-agents-advisory-2026"
+                ],
+                "display": [
+                  "in-certin-ai-audit-guidelines-2026",
+                  "in-certin-ai-agents-advisory-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-4fb7afc9568046058601f2afbbe6c0f1",
+              "body_id": "related_bodies-12245807dfb44f5faef70e5d645a2fb8",
+              "name": "Competition Commission of India",
+              "basis": "activity",
+              "short": "CCI",
+              "note": "Its 2025 guidance note gives businesses a framework for checking whether their AI systems comply with competition law.",
+              "website": "https://www.cci.gov.in/",
+              "citations": {
+                "name": [
+                  "in-cci-ai-market-study-2025"
+                ],
+                "note": [
+                  "in-cci-ai-market-study-2025"
+                ],
+                "display": [
+                  "in-cci-ai-market-study-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-c09e547bba8a4b168bfbb129963b51bc",
+              "body_id": "related_bodies-d48fe2a239db4ef4873dcb38798a1d2d",
+              "name": "Bureau of Indian Standards",
+              "basis": "both",
+              "short": "BIS",
+              "note": "Its technical committee on artificial intelligence works on standards for AI and big data, and had published 22 by the time of its 2024 handbook on AI.",
+              "website": "https://www.bis.gov.in/",
+              "citations": {
+                "name": [
+                  "in-bis-ai-handbook-2024"
+                ],
+                "note": [
+                  "in-bis-ai-handbook-2024"
+                ],
+                "display": [
+                  "in-bis-ai-handbook-2024"
+                ]
+              }
+            },
+            {
+              "id": "bodies-fd228711af394a9b81077bbf2f1281b7",
+              "body_id": "related_bodies-eb13254270cb4ebbb853f12383542b1a",
+              "name": "Ministry of Electronics and Information Technology",
+              "basis": "activity",
+              "short": "MeitY",
+              "note": "Its 2025 guidelines, drafted by a committee, advise AI developers and deployers to report on risks of harm and let people file complaints.",
+              "website": "https://www.meity.gov.in/",
+              "citations": {
+                "name": [
+                  "in-guidelines-2025"
+                ],
+                "note": [
+                  "in-guidelines-2025"
+                ],
+                "display": [
+                  "in-guidelines-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "in-tec-fairness-standard-2023",
+            "in-certin-ai-audit-guidelines-2026",
+            "in-cci-ai-market-study-2025",
+            "in-bis-ai-handbook-2024",
+            "in-guidelines-2025",
+            "in-certin-ai-agents-advisory-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "in-guidelines-2025",
+              "in-tec-fairness-standard-2023",
+              "in-certin-ai-audit-guidelines-2026",
+              "in-cci-ai-market-study-2025",
+              "in-bis-ai-handbook-2024",
+              "in-certin-ai-agents-advisory-2026"
+            ],
+            "display": [
+              "in-guidelines-2025",
+              "in-tec-fairness-standard-2023",
+              "in-certin-ai-audit-guidelines-2026",
+              "in-cci-ai-market-study-2025",
+              "in-bis-ai-handbook-2024",
+              "in-certin-ai-agents-advisory-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [],
+          "note": "The Ministry of Electronics and Information Technology is not listed because its notice to X about the misuse of Grok applied its general rules for online platforms.",
+          "searched": "The 2026 rules on AI-generated content, the ministry's answers to parliament and the governance guidelines; searches for a body that enforces rules on AI.",
+          "source_ids": [
+            "in-meity-x-notice-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "in-meity-x-notice-2026"
+            ],
+            "searched": [],
+            "display": [
+              "in-meity-x-notice-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-5bb58b1576cd4533b891d61fc48e4614",
+              "body_id": "related_bodies-6c238be6d7914a2396aa8359f7daf069",
+              "name": "AI Governance and Economic Group",
+              "basis": "mandate",
+              "short": "AIGEG",
+              "note": "It is to coordinate AI policy across ministries and sector regulators, and issue guidelines to ensure that firms are held accountable for complying with local laws.",
+              "website": "https://www.meity.gov.in/",
+              "citations": {
+                "name": [
+                  "in-aigeg-memorandum-2026"
+                ],
+                "note": [
+                  "in-aigeg-memorandum-2026",
+                  "in-pib-aigeg-2026"
+                ],
+                "display": [
+                  "in-aigeg-memorandum-2026",
+                  "in-pib-aigeg-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "in-aigeg-memorandum-2026",
+            "in-pib-aigeg-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "in-aigeg-memorandum-2026",
+              "in-pib-aigeg-2026"
+            ],
+            "display": [
+              "in-aigeg-memorandum-2026",
+              "in-pib-aigeg-2026"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [],
+          "searched": "CERT-In's advisories of 2026, the terms of the AI Governance and Economic Group and its expert committee, and NITI Aayog's series on frontier technology; searches for a body that tracks AI risks over time.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [],
+          "note": "The policy institution NITI Aayog is not listed because its scenario on AI covers jobs in technology services and customer support.",
+          "searched": "NITI Aayog's roadmap on jobs and its annual report, and the governance guidelines; searches for scenarios about the future of AI.",
+          "source_ids": [
+            "in-niti-ai-jobs-roadmap-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "in-niti-ai-jobs-roadmap-2025"
+            ],
+            "searched": [],
+            "display": [
+              "in-niti-ai-jobs-roadmap-2025"
+            ]
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-4139b528be6848e9a41614c53d590f60",
+              "body_id": "related_bodies-ab22dc4b109e443eacb9772322c4477a",
+              "name": "Technology and Policy Expert Committee",
+              "basis": "mandate",
+              "short": "TPEC",
+              "note": "It is to advise the government's AI Governance and Economic Group on policy design, regulation and India's part in international AI governance.",
+              "website": "https://www.meity.gov.in/",
+              "citations": {
+                "name": [
+                  "in-pib-tpec-2026"
+                ],
+                "note": [
+                  "in-pib-tpec-2026"
+                ],
+                "display": [
+                  "in-pib-tpec-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-190d0cdfde154062ab8a0b5fc877300e",
+              "body_id": "related_bodies-0b222a53ac3f46b888c4324f6f430558",
+              "name": "NITI Aayog",
+              "basis": "mandate",
+              "note": "It provides strategic vision and policy advice for the development of India's national AI strategy.",
+              "website": "https://www.niti.gov.in/",
+              "citations": {
+                "name": [
+                  "in-pib-governance-architecture-2026"
+                ],
+                "note": [
+                  "in-pib-governance-architecture-2026"
+                ],
+                "display": [
+                  "in-pib-governance-architecture-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-cf5e82abe16f4ae2b832e816127f5907",
+              "body_id": "related_bodies-eb6d801830454a4d9517f707f1dfd1ca",
+              "name": "Office of the Principal Scientific Adviser to the Government of India",
+              "basis": "activity",
+              "note": "Its concept note on regulating AI calls on the government to develop regulations, standards and ethical guidelines.",
+              "website": "https://www.psa.gov.in/",
+              "citations": {
+                "name": [
+                  "in-psa-vigyan-dhara-2025"
+                ],
+                "note": [
+                  "in-psa-vigyan-dhara-2025"
+                ],
+                "display": [
+                  "in-psa-vigyan-dhara-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-ab6cfb174d914857b54d7e7dacda6912",
+              "body_id": "related_bodies-12245807dfb44f5faef70e5d645a2fb8",
+              "name": "Competition Commission of India",
+              "basis": "activity",
+              "short": "CCI",
+              "note": "Its 2025 study recommends that the government continue to ease access to AI infrastructure and strengthen AI capabilities, to remove barriers to market entry.",
+              "website": "https://www.cci.gov.in/",
+              "citations": {
+                "name": [
+                  "in-cci-ai-study-release-2025"
+                ],
+                "note": [
+                  "in-cci-ai-study-release-2025"
+                ],
+                "display": [
+                  "in-cci-ai-study-release-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-1449702cff9546c487c81c585fc56418",
+              "body_id": "related_bodies-7446aba5da8c45dd8a808a9fdaf133da",
+              "name": "Committee on generative AI and copyright, Department for Promotion of Industry and Internal Trade",
+              "basis": "activity",
+              "note": "In December 2025, it proposed a licence letting developers train AI on all lawfully accessed works, with royalties due once the tools are used commercially.",
+              "website": "https://www.dpiit.gov.in/",
+              "citations": {
+                "name": [
+                  "in-dpiit-ai-copyright-2025"
+                ],
+                "note": [
+                  "in-dpiit-ai-copyright-2025"
+                ],
+                "display": [
+                  "in-dpiit-ai-copyright-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "in-pib-tpec-2026",
+            "in-pib-governance-architecture-2026",
+            "in-psa-vigyan-dhara-2025",
+            "in-cci-ai-study-release-2025",
+            "in-dpiit-ai-copyright-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "in-cci-ai-study-release-2025",
+              "in-pib-tpec-2026",
+              "in-pib-governance-architecture-2026",
+              "in-psa-vigyan-dhara-2025",
+              "in-dpiit-ai-copyright-2025"
+            ],
+            "display": [
+              "in-cci-ai-study-release-2025",
+              "in-pib-tpec-2026",
+              "in-pib-governance-architecture-2026",
+              "in-psa-vigyan-dhara-2025",
+              "in-dpiit-ai-copyright-2025"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [
+            {
+              "id": "bodies-814d26864cc8459590913626b57aa112",
+              "body_id": "related_bodies-244d2cedd75940239de8e3037edf0b76",
+              "name": "Indian Computer Emergency Response Team",
+              "basis": "both",
+              "short": "CERT-In",
+              "note": "It must be told of attacks on AI systems within six hours, and in 2026 it reported on incidents with AI agents as the attackers.",
+              "website": "https://www.cert-in.org.in/",
+              "citations": {
+                "name": [
+                  "in-certin-directions-2022",
+                  "in-certin-ai-agents-advisory-2026"
+                ],
+                "note": [
+                  "in-certin-directions-2022",
+                  "in-certin-ai-agents-advisory-2026"
+                ],
+                "display": [
+                  "in-certin-directions-2022",
+                  "in-certin-ai-agents-advisory-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "in-certin-directions-2022",
+            "in-certin-ai-agents-advisory-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "in-certin-directions-2022",
+              "in-certin-ai-agents-advisory-2026"
+            ],
+            "display": [
+              "in-certin-directions-2022",
+              "in-certin-ai-agents-advisory-2026"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "note": "The National Accreditation Board for Certification Bodies is not listed because it accredits the bodies that certify AI management systems.",
+          "searched": "The accreditation board's criteria, an answer to parliament on certifying AI and the telecom standard on fairness; searches for certification of AI systems.",
+          "source_ids": [
+            "in-ls-2988-ai-audit-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "in-ls-2988-ai-audit-2026"
+            ],
+            "searched": [],
+            "display": [
+              "in-ls-2988-ai-audit-2026"
+            ]
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [],
+          "searched": "The governance guidelines, the 2026 rules on telecom sandboxes and the telecom regulator's recommendations; searches for a regulatory sandbox for AI.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        }
+      ]
+    },
+    "national_framework": [
+      {
+        "id": "national_framework-f1ef00afc57f4c6aba712fe4832b9736",
+        "date": "2026-04-16",
+        "text": "The government announced an inter-ministerial group as the central body for developing and coordinating AI governance policy.",
+        "source_ids": [
+          "in-pib-aigeg-2026"
+        ],
+        "citations": {
+          "id": [],
+          "date": [
+            "in-pib-aigeg-2026"
+          ],
+          "text": [
+            "in-pib-aigeg-2026"
+          ],
+          "display": [
+            "in-pib-aigeg-2026"
+          ]
+        }
+      },
+      {
+        "id": "national_framework-a48a5bc00e804b7884606d7f99432080",
+        "date": "2025-11-05",
+        "text": "The India AI Governance Guidelines were released as the national framework for developing and using AI safely and responsibly.",
+        "source_ids": [
+          "in-ls-q1645-2026"
+        ],
+        "citations": {
+          "id": [],
+          "date": [
+            "in-ls-q1645-2026"
+          ],
+          "text": [
+            "in-ls-q1645-2026"
+          ],
+          "display": [
+            "in-ls-q1645-2026"
+          ]
+        }
+      },
+      {
+        "id": "national_framework-a8e5d2ca7ec75100aaedfdff517768ff",
+        "date": "2026-02-20",
+        "text": "India has no separate law on AI: the national guidelines of November 2025 found none needed for now, because existing laws can be applied. Since February 2026, rules for online platforms have set duties for AI-generated content such as deepfakes.",
+        "source_ids": [
+          "in-guidelines-2025",
+          "in-ls-q1645-2026"
+        ],
+        "opening": true,
+        "citations": {
+          "id": [],
+          "date": [
+            "in-ls-q1645-2026"
+          ],
+          "text": [
+            "in-guidelines-2025",
+            "in-ls-q1645-2026"
+          ],
+          "opening": [],
+          "display": [
+            "in-guidelines-2025",
+            "in-ls-q1645-2026"
+          ]
+        }
+      },
+      {
+        "id": "national_framework-60c00a6ebcc75bd5a65aa144879d99ac",
+        "date": "2026-07-29",
+        "text": "The AI Safety Institute is to do safety research, develop standards, test AI systems and evaluate emerging risks.",
+        "source_ids": [
+          "in-ls-q1645-2026"
+        ],
+        "opening": true,
+        "citations": {
+          "id": [],
+          "date": [
+            "in-ls-q1645-2026"
+          ],
+          "text": [
+            "in-ls-q1645-2026"
+          ],
+          "opening": [],
+          "display": [
+            "in-ls-q1645-2026"
+          ]
+        }
+      }
+    ],
+    "status": "established",
+    "status_since": "2025",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/9d06f27ac4/state/in.html",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "institute_id": [],
+      "summary": [
+        "in-guidelines-2025"
+      ],
+      "next_check": [],
+      "check": [],
+      "region": [],
+      "europe_scope": [],
+      "population": [],
+      "status_confidence": [],
+      "timeline": [
+        "in-guidelines-2025",
+        "in-indiaai-partners-2025",
+        "in-pib-2025-01-30",
+        "in-pib-transforming-2025",
+        "in-pib-guidelines-date-2025"
+      ],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "related_bodies": [
+        "in-guidelines-2025",
+        "in-tec-fairness-standard-2023",
+        "in-ls-2988-ai-audit-2026",
+        "in-pib-safe-trusted-projects-2024",
+        "in-dst-anr-ai-call-2026",
+        "in-cci-ai-market-study-2025",
+        "in-bis-ai-handbook-2024",
+        "in-aigeg-memorandum-2026",
+        "in-pib-tpec-2026",
+        "in-pib-governance-architecture-2026",
+        "in-psa-vigyan-dhara-2025",
+        "in-dpiit-ai-copyright-2025",
+        "in-certin-directions-2022"
+      ],
+      "function_coverage": [
+        "in-guidelines-2025",
+        "in-tec-fairness-standard-2023",
+        "in-certin-ai-audit-guidelines-2026",
+        "in-ls-2988-ai-audit-2026",
+        "in-pib-safe-trusted-projects-2024",
+        "in-dst-anr-ai-call-2026",
+        "in-cci-ai-study-release-2025",
+        "in-cci-ai-market-study-2025",
+        "in-bis-ai-handbook-2024",
+        "in-meity-x-notice-2026",
+        "in-aigeg-memorandum-2026",
+        "in-pib-tpec-2026",
+        "in-pib-governance-architecture-2026",
+        "in-psa-vigyan-dhara-2025",
+        "in-dpiit-ai-copyright-2025",
+        "in-certin-directions-2022",
+        "in-certin-ai-agents-advisory-2026",
+        "in-niti-ai-jobs-roadmap-2025",
+        "in-pib-aigeg-2026"
+      ],
+      "national_framework": [
+        "in-guidelines-2025",
+        "in-ls-q1645-2026",
+        "in-pib-aigeg-2026"
+      ],
+      "status": [
+        "in-guidelines-2025",
+        "in-indiaai-partners-2025",
+        "in-pib-2025-01-30",
+        "in-pib-guidelines-date-2025"
+      ],
+      "status_since": [
+        "in-guidelines-2025",
+        "in-pib-2025-01-30",
+        "in-pib-guidelines-date-2025"
+      ],
+      "page": [],
+      "display": [
+        "in-guidelines-2025",
+        "in-indiaai-partners-2025",
+        "in-pib-2025-01-30",
+        "in-pib-transforming-2025",
+        "in-pib-guidelines-date-2025",
+        "in-ls-q1645-2026",
+        "in-tec-fairness-standard-2023",
+        "in-certin-ai-audit-guidelines-2026",
+        "in-ls-2988-ai-audit-2026",
+        "in-pib-safe-trusted-projects-2024",
+        "in-dst-anr-ai-call-2026",
+        "in-cci-ai-study-release-2025",
+        "in-cci-ai-market-study-2025",
+        "in-bis-ai-handbook-2024",
+        "in-meity-x-notice-2026",
+        "in-aigeg-memorandum-2026",
+        "in-pib-tpec-2026",
+        "in-pib-governance-architecture-2026",
+        "in-psa-vigyan-dhara-2025",
+        "in-dpiit-ai-copyright-2025",
+        "in-certin-directions-2022",
+        "in-certin-ai-agents-advisory-2026",
+        "in-niti-ai-jobs-roadmap-2025",
+        "in-pib-aigeg-2026"
+      ],
+      "since": [
+        "in-guidelines-2025",
+        "in-pib-2025-01-30",
+        "in-pib-guidelines-date-2025"
+      ],
+      "finding": [
+        "in-guidelines-2025"
+      ],
+      "inst": [
+        "in-guidelines-2025"
+      ]
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "in-indiaai-2025",
+        "in-guidelines-2025",
+        "in-dic-director",
+        "in-indiaai-partners-2025",
+        "in-pib-2025-01-30",
+        "in-pib-transforming-2025",
+        "in-pib-guidelines-date-2025",
+        "in-ls-q1645-2026",
+        "in-tec-fairness-standard-2023",
+        "in-certin-ai-audit-guidelines-2026",
+        "in-ls-2988-ai-audit-2026",
+        "in-pib-safe-trusted-projects-2024",
+        "in-dst-anr-ai-call-2026",
+        "in-cci-ai-study-release-2025",
+        "in-cci-ai-market-study-2025",
+        "in-bis-ai-handbook-2024",
+        "in-meity-x-notice-2026",
+        "in-aigeg-memorandum-2026",
+        "in-pib-tpec-2026",
+        "in-pib-governance-architecture-2026",
+        "in-psa-vigyan-dhara-2025",
+        "in-dpiit-ai-copyright-2025",
+        "in-certin-directions-2022",
+        "in-certin-ai-agents-advisory-2026",
+        "in-niti-ai-jobs-roadmap-2025",
+        "in-pib-aigeg-2026"
+      ],
+      "latest_development": {
+        "jurisdiction": "IN",
+        "name": "India",
+        "date": "2025-01-30",
+        "events": [
+          "in-2025-01-commitment"
+        ],
+        "items": [
+          "timeline:IN:in-2025-01-commitment"
+        ],
+        "texts": [
+          "A national government minister announces that India is setting up an AI safety institute, organised as a central hub with linked units."
+        ],
+        "pairs": [
+          null
+        ],
+        "line_source_ids": [
+          [
+            "in-pib-2025-01-30"
+          ]
+        ],
+        "line_links": [
+          []
+        ],
+        "line_kinds": [
+          "status"
+        ],
+        "source_ids": [
+          "in-pib-2025-01-30"
+        ],
+        "order": "in-2025-01-commitment",
+        "citations": {
+          "display": [
+            "in-pib-2025-01-30"
+          ]
+        }
+      }
+    }
+  },
+  "institute": {
+    "aisi_json_pointer": "/institutes/13",
+    "record": {
+      "id": "in-aisi",
+      "name": "IndiaAI Safety Institute",
+      "acronym": "AISI",
+      "short_name": "India AISI",
+      "jurisdiction_id": "IN",
+      "host": "IndiaAI Mission, Ministry of Electronics and Information Technology (MeitY), with partner institutions in a hub-and-spoke model",
+      "legal_form": "unknown",
+      "mandate": "It provides the technical expertise needed to conduct research, develop draft standards and perform safety testing. Its announced tasks include research and development on indigenous tools, benchmarks and measurement systems to mitigate AI risks, training and awareness programmes, and a hub-and-spoke network of research, academic and private-sector partners. It is responsible for promoting the safe, secure, inclusive and trustworthy development, deployment and adoption of AI in India.",
+      "website": null,
+      "funding": [
+        {
+          "kind": "none_disclosed",
+          "description": "No dedicated budget published; the November 2025 governance guidelines recommend giving it adequate resources",
+          "source_ids": [
+            "in-guidelines-2025"
+          ],
+          "confidence": "medium",
+          "commitment": "not_applicable",
+          "funding_source": "unknown",
+          "id": "funding-6e6d3f865072561abd59e69a6074094e",
+          "coverage": "whole_institute",
+          "eur_per_year_est": null,
+          "citations": {
+            "kind": [],
+            "description": [
+              "in-guidelines-2025"
+            ],
+            "confidence": [],
+            "commitment": [],
+            "funding_source": [],
+            "id": [],
+            "coverage": [],
+            "eur_per_year_est": [],
+            "display": [
+              "in-guidelines-2025"
+            ],
+            "amount": [],
+            "annual_amount": []
+          },
+          "display": {
+            "annual_estimate": false,
+            "value": "Not published",
+            "qualifiers": [
+              "indirect or secondary"
+            ],
+            "cell_qualifiers": [
+              "indirect or secondary"
+            ],
+            "native_value": "Not published",
+            "native_qualifiers": [],
+            "budget_citations": []
+          }
+        },
+        {
+          "kind": "not_institute_specific",
+          "amount": 204600000,
+          "currency": "INR",
+          "years": 5,
+          "period": "the IndiaAI Mission's five years from March 2024",
+          "description": "INR 204.6m (Rs 20.46 crore) for the IndiaAI Mission's Safe & Trusted AI pillar over the mission's five years.",
+          "source_ids": [
+            "in-rs-usq-1668-2026",
+            "in-indiaai-partners-2025"
+          ],
+          "confidence": "high",
+          "commitment": "adopted",
+          "funding_source": "national_government",
+          "decision_date": "2024-03",
+          "annual_basis": "Arithmetic mean of the five-year pillar outlay; the pillar is broader than the institute, and the figure is not expenditure.",
+          "annual_basis_code": "period_mean",
+          "notes": "The answer does not name the institute, which IndiaAI places within this pillar, and gives no exact start and end dates. The mission was launched in March 2024.",
+          "coverage": "not_institute_specific",
+          "id": "funding-c93e1a7d5b2f4e80a6d4b9c1e7f3a512",
+          "annual_amount": 40920000,
+          "eur_per_year_est": 415331,
+          "citations": {
+            "kind": [],
+            "amount": [
+              "in-rs-usq-1668-2026"
+            ],
+            "currency": [],
+            "years": [
+              "in-rs-usq-1668-2026"
+            ],
+            "period": [
+              "in-rs-usq-1668-2026"
+            ],
+            "description": [
+              "in-rs-usq-1668-2026"
+            ],
+            "confidence": [],
+            "commitment": [
+              "in-rs-usq-1668-2026"
+            ],
+            "funding_source": [],
+            "decision_date": [
+              "in-rs-usq-1668-2026"
+            ],
+            "annual_basis": [
+              "in-indiaai-partners-2025",
+              "in-rs-usq-1668-2026"
+            ],
+            "annual_basis_code": [],
+            "notes": [
+              "in-indiaai-partners-2025",
+              "in-rs-usq-1668-2026"
+            ],
+            "coverage": [
+              "in-indiaai-partners-2025"
+            ],
+            "id": [],
+            "annual_amount": [
+              "in-rs-usq-1668-2026"
+            ],
+            "eur_per_year_est": [
+              "eu-ecb-exchange-rates-2025",
+              "in-rs-usq-1668-2026"
+            ],
+            "display": [
+              "in-indiaai-partners-2025",
+              "in-rs-usq-1668-2026"
+            ]
+          },
+          "display": {
+            "annual_estimate": false,
+            "value": "INR 205m",
+            "qualifiers": [
+              "the IndiaAI Mission's five years from March 2024",
+              "adopted"
+            ],
+            "cell_qualifiers": [
+              "the IndiaAI Mission's five years from March 2024",
+              "adopted"
+            ],
+            "native_value": "INR 205m",
+            "native_qualifiers": [
+              "the IndiaAI Mission's five years from March 2024",
+              "adopted"
+            ],
+            "budget_citations": [
+              "in-rs-usq-1668-2026"
+            ]
+          }
+        }
+      ],
+      "staffing_profile": "A contract director post covering model evaluation and red-teaming was advertised in May 2026, and a general manager post for the IndiaAI Mission's Safe & Trusted AI pillar, whose duties include supporting the institute's build-out, had applications due by 21 September 2026; no appointment found.",
+      "check": {
+        "last_checked": "2026-10-16",
+        "method": "individual",
+        "partial": [
+          {
+            "date": "2026-10-17",
+            "scope": "Outputs, agreements, funding, leadership and decisive-source evidence audit; not a full recheck of every record field."
+          },
+          {
+            "date": "2026-10-17",
+            "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+          },
+          {
+            "date": "2026-10-19",
+            "scope": "Funding scope classification and Budget selection review; full institute check date unchanged."
+          },
+          {
+            "date": "2026-10-19",
+            "scope": "Added retained primary quotations for hub-and-spoke placement and proposed duties; set unspecified legal form to unknown and distinguished proposed guidelines duties from operating functions. This was a partial evidence check, not a full record re-check."
+          },
+          {
+            "date": "2026-10-20",
+            "scope": "Head source eligibility and national partner relations and descriptions reviewed; host wording shortened where applicable. Partial row check only."
+          },
+          {
+            "date": "2026-10-24",
+            "scope": "Dated funding, staff, outputs and agreements searches (search-log run); added the Safe & Trusted AI pillar outlay as related funding. Funding only, not a full re-check."
+          },
+          {
+            "date": "2026-10-24",
+            "scope": "Post-release re-check of IndiaAI and MeitY news through searches, since the IndiaAI pages refused automated access: nothing new from an official source. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-07",
+            "scope": "News re-check since 24 October 2026: press releases of 30 and 31 October and 3 November, press coverage, and searches for the head, calls for interest, outputs and agreements. Nothing official on the institute found. Left for review: a press report of 7 October that the IndiaAI COO spoke of the institute's formal constitution as still to come; the IndiaAI news pages (blocked on every route) and the ministry's consultation paper (not yet released). Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-09",
+            "scope": "Post-release news re-check from 6 November 2026: the ministry's acts and policies, what's new and press pages; IndiaAI news and the ministry's consultations page could not be read. No official item on the institute and no released consultation paper found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-10",
+            "scope": "Post-release news re-check from 8 November 2026: MeitY's What's New (newest 30 October) and its acts and policies pages (29 October); MeitY's press list could be read only in a copy of January 2025, and IndiaAI news could not be read. No released consultation paper on AI regulation was found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-13",
+            "scope": "Post-release news re-check from 10 November 2026: MeitY's What's New (12 November) and press releases (newest 21 January 2025). Current IndiaAI news and the ministry's notices and publications pages could not be read. No released consultation paper on AI regulation was found, which does not establish that none has been released. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-14",
+            "scope": "Sources checked for developments from 13 November 2026: MeitY's What's New (12 November), press releases (newest 21 January 2025), orders and notices (21 October) and gazette notifications (16 December 2025), and IndiaAI's news, which was stale (newest 17 September 2024; archived copy 9 September 2024). IndiaAI's current news could not be recovered, and its current publications remain unverified. A Moneycontrol report of 4 November describes a consultation paper as forthcoming; no released paper was found, which does not establish that none has been released. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-20",
+            "scope": "Sources checked for developments from 14 November 2026: IndiaAI's news and research pages (stale, newest 2024), and the IT ministry's What's New (19 November), publications (17 July) and acts and policies (29 October). No new institute fact was found. A press report of 16 November, citing unnamed sources, says a consultation on AI regulation is expected as early as next month; no official release was found and whether it has been released is unresolved. The ministry's press and consultation pages could not be read. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-23",
+            "scope": "Post-release news re-check from 20 November 2026: MeitY's home page announcements and the PIB release list (to 22 November, MeitY section not reached). IndiaAI's pages could not be read on any route. No release of the consultation paper on AI regulation was found in the sources read. No new institute fact. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-25",
+            "scope": "Post-release news re-check from 23 November 2026: MeitY's announcements and its acts and policies page (newest 29 October) and PIB's MeitY releases (newest 21 November). IndiaAI's news and MeitY's consultations page could not be read. No release of the consultation paper on AI regulation was found in the sources read. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-30",
+            "scope": "Post-release news re-check from 25 November 2026: IndiaAI news and research reports (not readable), MeitY announcements (27 November), its acts and policies page and PIB releases to 30 November; MeitY's consultations page could not be read. Nothing new on the institute was found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-01",
+            "scope": "Post-release news re-check from 30 November 2026: IndiaAI news and research reports (not readable), MeitY announcements (27 November), acts and policies, and PIB releases to 1 December; MeitY's consultations page could not be read. Nothing new on the institute was found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-02",
+            "scope": "Post-release news re-check from 1 December 2026: MeitY's What's New (newest 27 November) and PIB's MeitY releases (2 December). IndiaAI's news and research pages served only old copies, and MeitY's consultations page could not be read. Nothing new on the institute was found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-05",
+            "scope": "Post-release news re-check from 2 December 2026: MeitY's What's New (newest 2 December) and acts and policies pages, and PIB's MeitY releases (4 December). No new qualifying item was found in the sources read. The IndiaAI news and research listings, MeitY's consultations page and four PIB releases of 2 to 4 December could not be read. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-05",
+            "scope": "Budget, staff and head check: the Union Budget 2026-27 and MeitY's demands for grants and outcome framework, the parliamentary standing committee's report of March 2026, and Rajya Sabha and Lok Sabha answers of February and July 2026. None gives an amount for the institute; the IndiaAI Mission's safe and trusted AI pillar amount is repeated. No staff count and no appointed head were found; a vacancy for a director was advertised in May 2026. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-09",
+            "scope": "Post-release news re-check from 5 December 2026: MeitY's What's New and PIB's MeitY releases (both newest 8 December), and a search for items on the institute from 1 December. IndiaAI's news page returned an empty shell and MeitY's consultations page no content. No official item on the institute was found. A draft consultation paper on AI regulation, which press reports say proposes a technical role for the institute, was not found published by 9 December. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-12",
+            "scope": "Post-release news re-check from 9 December 2026: PIB's releases (newest 11 December; MeitY's newest 8 December) and searches for items on the institute. MeitY's page for the draft AI framework and IndiaAI's site could not be read. The consultation paper on a regulatory framework for AI has not been published officially; a press report of 11 December describes a draft, which is not recorded. No official item on the institute was found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-17",
+            "scope": "Post-release news re-check from 12 December 2026: PIB's releases, read in search extracts (MeitY items of 14 and 16 December, none on the institute) and MeitY's announcements. IndiaAI's news page served only an old copy, so searches were used instead. No official item on the institute was found. MeitY's consultation paper on a regulatory framework for AI was not published by 17 December; press describes a draft that houses the institute in or attaches it to MeitY. None of this is recorded. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-23",
+            "scope": "Post-release news re-check from 17 December 2026: the websites of PIB, MeitY and IndiaAI refused access, so they were read only in search extracts (newest: MeitY's year-end review of 22 December). In the extracts the review covers safe and trusted AI but gives no news of the institute; its full text was not read. No other official item on the institute, no parliamentary answer naming it and no official publication of MeitY's consultation paper on a regulatory framework for AI was found. Newer items may exist. Partial check, not a full record re-check."
+          }
+        ],
+        "last_checked_basis": "historical_upper_bound",
+        "functions": {
+          "date": "2026-11-14",
+          "codes": [
+            "model_testing",
+            "evaluation_methods",
+            "research",
+            "standards_guidance",
+            "regulatory_enforcement",
+            "regulatory_support",
+            "risk_monitoring",
+            "foresight",
+            "policy_advice",
+            "incident_response",
+            "international_cooperation",
+            "convening",
+            "capacity_building",
+            "talent",
+            "adoption",
+            "public_access_continuity",
+            "certification",
+            "sandbox"
+          ]
+        }
+      },
+      "source_ids": [
+        "in-indiaai-2025",
+        "in-guidelines-2025",
+        "in-dic-director",
+        "in-indiaai-partners-2025",
+        "in-dic-gm-2026",
+        "in-pib-transforming-2025",
+        "in-pib-guidelines-date-2025",
+        "in-medianama-2026",
+        "network-2025",
+        "network-nist-2026",
+        "sas-mena-arcadia-2026",
+        "in-storyboard-2026",
+        "in-rs-usq-1668-2026",
+        "in-ht-explainer-2026-08",
+        "in-pib-2026-07-27",
+        "in-dic-director-jd",
+        "in-aisi-director-advert-2026",
+        "in-ls-q1645-2026"
+      ],
+      "notes": "Announced by the IT minister in January 2025; the November 2025 India AI Governance Guidelines call it recently established and propose testing and evaluation of AI systems for risks. The 9 May date concerns a call for partner institutions, not a verified designation date. The exact founding date remains unknown. Not a member of the international network. Projects funded under the IndiaAI Mission's safe and trusted AI pillar are mission grants, not output credited to the institute. A Hindustan Times explainer of 8 August 2026 says the institute is yet to be formally set up.",
+      "mandate_short": "Conducting research, developing draft standards and performing safety testing.",
+      "legal_basis": {
+        "type": "administrative",
+        "state": "in_force",
+        "source_ids": [
+          "in-indiaai-partners-2025",
+          "in-indiaai-2025",
+          "in-guidelines-2025"
+        ],
+        "citations": {
+          "type": [
+            "in-guidelines-2025"
+          ],
+          "state": [
+            "in-guidelines-2025"
+          ],
+          "display": [
+            "in-guidelines-2025"
+          ]
+        }
+      },
+      "placement": {
+        "host_type": "multiple",
+        "source_ids": [
+          "in-indiaai-partners-2025",
+          "in-indiaai-2025"
+        ],
+        "citations": {
+          "host_type": [
+            "in-indiaai-2025"
+          ],
+          "display": [
+            "in-indiaai-2025"
+          ]
+        }
+      },
+      "agreements": [],
+      "wikidata": null,
+      "identifier_notes": "No matching Wikidata institute item verified in label and official-name searches on 17 October 2026; null does not establish that no item exists.",
+      "outputs": [],
+      "head": {
+        "state": "not_published",
+        "notes": "Searched 19 Oct 2026 (en): Digital India Corporation (DIC) vacancy page and the advertisement PDF (also hosted on meity.gov.in): post \"Director - IndiaAI Safety Institute\", one contractual position, advertised 19 May 2026, applications to 2 Jun 2026, reporting to COO-IndiaAI; PIB release of 30 Jan 2025 (announcement, no head); IndiaAI article and call-for-partners page (via Wayback, as indiaai.gov.in did not respond); three web searches (director appointed / head named / CERT-In cooperation) returned only the vacancy, its press coverage and the Wayback-archived IndiaAI pages. No appointee published. A separate DIC advertisement for a General Manager, Safe and Trusted AI pillar (held in-dic-gm-2026, re-fetched) mentions supporting build-out of the Institute; not a head."
+      },
+      "reports_to": {
+        "state": "stated",
+        "name": "Ministry of Electronics and Information Technology",
+        "website": "https://www.meity.gov.in/",
+        "source_ids": [
+          "in-dic-director-jd",
+          "in-pib-2025-01-30"
+        ],
+        "citations": {
+          "state": [],
+          "name": [
+            "in-pib-2025-01-30",
+            "in-dic-director-jd"
+          ],
+          "website": [],
+          "display": [
+            "in-pib-2025-01-30",
+            "in-dic-director-jd"
+          ]
+        }
+      },
+      "national_partners": {
+        "state": "not_published",
+        "notes": "Cyber agency searched: CERT-In (NCIIPC as second), 2026-10-19 (en); none found. No CERT-In or NCIIPC link to the IndiaAI Safety Institute in any fetched document. Access: cert-in.org.in and nciipc.gov.in did not respond; read through Wayback: CERT-In capture of 13 Oct 2026 is a frameset, read via the fw_ frame URL (home page; text \"CERT-In has been designated to serve as the national agency\" for cyber security under IT Amendment Act 2008, \"Directions ... under Section 70B\"), NCIIPC capture of 23 Mar 2026 is an Airtel court-order block page (no content). One r.jina.ai fetch of meity.gov.in/content/cert-in returned only the path (page is a JS shell; direct curl also an empty Next.js shell): flagged, no quote taken. Other fetches: IndiaAI call-for-partners and Institute articles (Wayback), PIB release, DIC job description. Recorded as not published; CERT-In status as national agency is held in the Wayback frame text only."
+      },
+      "testing_capacity": {
+        "state": "planned",
+        "notes": "The government told the Lok Sabha on 29 July 2026 that the institute is among the mechanisms initiated under the November 2025 guidelines 'to undertake safety research, develop standards, test AI systems and evaluate emerging risks': a task, not testing reported as done. The May 2025 call says 'The various IndiaAI Safety Institute Cells will function as decentralised capacity of the IndiaAI Safety Institute, executing the assigned technical mandate', but names no partner and assigns no testing. The institute 'oversees the implementation of projects selected under the two rounds of Expressions of Interest (EoIs) under the Safe & Trusted AI pillar', which is oversight of grant projects, not testing for the institute. India is not a member of the international network, so no joint testing is credited.",
+        "source_ids": [
+          "in-indiaai-partners-2025",
+          "in-pib-2026-07-27",
+          "in-ls-q1645-2026"
+        ],
+        "citations": {
+          "state": [
+            "in-ls-q1645-2026"
+          ],
+          "notes": [
+            "in-pib-2026-07-27",
+            "in-ls-q1645-2026"
+          ],
+          "display": [
+            "in-pib-2026-07-27",
+            "in-ls-q1645-2026"
+          ]
+        }
+      },
+      "model_access": {
+        "notes": "No access event, legal power or agreement providing for access to, or evaluation of, the models of a developer that has a model in Epoch AI's frontier set was found. India has no AI statute; the guidelines leave enforcement with sector regulators ('while sector regulators continue to exercise enforcement powers').",
+        "source_ids": [
+          "in-guidelines-2025"
+        ],
+        "searches": [
+          {
+            "date": "2026-10-21",
+            "query": "Epoch AI frontier and notable models: criterion text, the frontier flag of every model named in the access evidence, and the leading-developer test for each event's developer at its date",
+            "language": "en",
+            "sources_read": [
+              "https://epoch.ai/data/ai-models",
+              "https://epoch.ai/data/ai-models-documentation",
+              "https://epoch.ai/data/all_ai_models.csv",
+              "https://epoch.ai/data/frontier_ai_models.csv",
+              "https://epoch.ai/data/notable_ai_models.csv"
+            ]
+          },
+          {
+            "date": "2026-10-21",
+            "query": "Recorded sources re-read for testing and access wording",
+            "language": "en",
+            "sources_read": [
+              "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf",
+              "https://diccdnmedia.digitalindiacorporation.in/Director-%E2%80%93-IndiaAI-Safety-Institute-JD.pdf",
+              "https://indiaai.gov.in/article/call-for-partnerships-as-part-of-the-indiaai-safety-institute",
+              "https://indiaai.gov.in/article/india-takes-the-lead-establishing-the-indiaai-safety-institute-for-responsible-ai-innovation",
+              "https://www.storyboard18.com/special-coverage/ashwini-vaishnaw-sets-ai-mission-2-0-agenda-sovereign-models-safety-and-mass-diffusion-90307.htm",
+              "https://www.medianama.com/2026/07/223-meity-india-ai-safety-institute-director-hiring/",
+              "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097709&reg=48&lang=2"
+            ]
+          },
+          {
+            "date": "2026-10-21",
+            "query": "\"IndiaAI Safety Institute\" evaluation models red-teaming 2026",
+            "language": "en",
+            "sources_read": [
+              "https://dic.gov.in/jobs/director-indiaai-safety-institute/ (result only)",
+              "https://af.net/realtime/india-launches-ai-red-teaming-initiative-to-enhance-safety-in-language-models/",
+              "https://af.net/realtime/india-launches-nationwide-red-teaming-program-for-ai-safety/",
+              "https://www.orfonline.org/research/between-safe-and-secure-what-next-for-india-s-ai-safety-institute"
+            ]
+          },
+          {
+            "date": "2026-10-21",
+            "query": "IndiaAI Safety Institute partner institutions selected cells testing evaluation of AI models 2026",
+            "language": "en",
+            "sources_read": [
+              "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289946&lang=1&reg=3",
+              "https://www.thehindubusinessline.com/info-tech/indiaai-scales-up-safe-ai-efforts-with-cutting-edge-solutions-for-deepfake-detection-bias-mitigation-and-ai-penetration-testing/article70134503.ece (highlights)",
+              "https://ddnews.gov.in/en/indiaai-missions-safe-trusted-ai-pillar-advances-responsible-ai-13-projects-approved-to-tackle-deepfakes-and-bias/ (highlights)",
+              "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2065579&lang=2&reg=48 (highlights)",
+              "https://www.atlanticcouncil.org/blogs/new-atlanticist/safety-should-be-front-and-center-in-indias-vision-for-its-ai-impact-summit/ (highlights)"
+            ]
+          }
+        ],
+        "value": "none_found",
+        "citations": {
+          "notes": [
+            "in-guidelines-2025"
+          ],
+          "searches": [],
+          "value": [],
+          "display": [
+            "in-guidelines-2025"
+          ]
+        }
+      },
+      "staffing_model": {
+        "code": "host_unit",
+        "source_ids": [
+          "in-dic-director",
+          "in-dic-director-jd",
+          "in-indiaai-partners-2025",
+          "in-pib-2026-07-27"
+        ],
+        "notes": "The May 2025 partner call assigns technical work to decentralised institute cells; the July 2026 release describes a hub-and-spoke model.",
+        "citations": {
+          "code": [
+            "in-dic-director",
+            "in-dic-director-jd"
+          ],
+          "notes": [
+            "in-indiaai-partners-2025",
+            "in-pib-2026-07-27"
+          ],
+          "display": [
+            "in-dic-director",
+            "in-indiaai-partners-2025",
+            "in-dic-director-jd",
+            "in-pib-2026-07-27"
+          ]
+        }
+      },
+      "claims": [
+        {
+          "id": "claims-0c61be81bf5343eca02c81f51c1f5aa1",
+          "kind": "function",
+          "code": "model_testing",
+          "basis": "mandate",
+          "text": "It provides the technical expertise needed to perform safety testing.",
+          "source_ids": [
+            "in-guidelines-2025"
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "in-guidelines-2025"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "in-guidelines-2025"
+            ]
+          }
+        },
+        {
+          "id": "claims-2dce8dac197d4dd990af3d35147c9938",
+          "kind": "function",
+          "code": "evaluation_methods",
+          "basis": "mandate",
+          "text": "It is to drive research and development on indigenous tools, benchmarks and measurement systems to mitigate AI risks.",
+          "source_ids": [
+            "in-indiaai-partners-2025"
+          ],
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "in-indiaai-partners-2025"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "in-indiaai-partners-2025"
+            ]
+          }
+        },
+        {
+          "id": "claims-90ea78599f6547bb9af5d1dfcb33887b",
+          "kind": "function",
+          "code": "convening",
+          "basis": "mandate",
+          "text": "The announcement of January 2025 says it will be set up on a hub and spoke model, with research and academic institutions and private sector partners joining the hub and taking up projects.",
+          "source_ids": [
+            "in-indiaai-2025"
+          ],
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "in-indiaai-2025"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "in-indiaai-2025"
+            ]
+          }
+        },
+        {
+          "id": "claims-0d84e7a94b694c27878e455980ca8454",
+          "kind": "function",
+          "code": "talent",
+          "basis": "mandate",
+          "text": "It is to lead training and awareness programmes for key stakeholders.",
+          "source_ids": [
+            "in-indiaai-partners-2025"
+          ],
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "in-indiaai-partners-2025"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "in-indiaai-partners-2025"
+            ]
+          }
+        },
+        {
+          "id": "claims-51c485e110c84c559876506dcd425b52",
+          "kind": "function",
+          "code": "adoption",
+          "basis": "mandate",
+          "text": "It is responsible for promoting the safe, secure, inclusive and trustworthy development, deployment and adoption of AI in India.",
+          "source_ids": [
+            "in-pib-2026-07-27"
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "in-pib-2026-07-27"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "in-pib-2026-07-27"
+            ]
+          }
+        },
+        {
+          "id": "claims-1baea36d71124dc0b06190de055007bd",
+          "kind": "function",
+          "code": "model_testing",
+          "basis": "mandate",
+          "text": "It is to test AI systems.",
+          "source_ids": [
+            "in-ls-q1645-2026"
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "in-ls-q1645-2026"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "in-ls-q1645-2026"
+            ]
+          }
+        }
+      ],
+      "status": "established",
+      "established": "2025",
+      "announced": "2025-01-30",
+      "functions": [
+        {
+          "code": "model_testing",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-0c61be81bf5343eca02c81f51c1f5aa1",
+            "claims-1baea36d71124dc0b06190de055007bd"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2025-11-05",
+          "lead": "claims-0c61be81bf5343eca02c81f51c1f5aa1"
+        },
+        {
+          "code": "evaluation_methods",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-2dce8dac197d4dd990af3d35147c9938"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2025-05-09",
+          "lead": "claims-2dce8dac197d4dd990af3d35147c9938"
+        },
+        {
+          "code": "research",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "standards_guidance",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "regulatory_enforcement",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "regulatory_support",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "risk_monitoring",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "foresight",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "policy_advice",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "incident_response",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "international_cooperation",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "convening",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-90ea78599f6547bb9af5d1dfcb33887b"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2025-01-31",
+          "lead": "claims-90ea78599f6547bb9af5d1dfcb33887b"
+        },
+        {
+          "code": "capacity_building",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "talent",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-0d84e7a94b694c27878e455980ca8454"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2025-05-09",
+          "lead": "claims-0d84e7a94b694c27878e455980ca8454"
+        },
+        {
+          "code": "adoption",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-51c485e110c84c559876506dcd425b52"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2026-07-27",
+          "lead": "claims-51c485e110c84c559876506dcd425b52"
+        },
+        {
+          "code": "public_access_continuity",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "certification",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "sandbox",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        }
+      ],
+      "operating": [],
+      "intervals": {
+        "announced_to_established": {
+          "days_min": -29,
+          "days_max": 335
+        },
+        "established_to_first_qualifying_activity": null,
+        "announced_to_first_qualifying_activity": null
+      },
+      "citations": {
+        "id": [],
+        "name": [
+          "in-guidelines-2025"
+        ],
+        "acronym": [],
+        "short_name": [],
+        "jurisdiction_id": [],
+        "host": [
+          "in-indiaai-2025"
+        ],
+        "legal_form": [],
+        "mandate": [
+          "in-indiaai-2025",
+          "in-guidelines-2025",
+          "in-indiaai-partners-2025",
+          "in-pib-2026-07-27",
+          "in-ls-q1645-2026"
+        ],
+        "website": [],
+        "funding": [
+          "in-guidelines-2025",
+          "in-indiaai-partners-2025",
+          "in-rs-usq-1668-2026"
+        ],
+        "staffing_profile": [
+          "in-dic-gm-2026",
+          "in-aisi-director-advert-2026"
+        ],
+        "check": [],
+        "notes": [
+          "in-guidelines-2025",
+          "in-ht-explainer-2026-08"
+        ],
+        "mandate_short": [
+          "in-guidelines-2025",
+          "in-ls-q1645-2026"
+        ],
+        "legal_basis": [
+          "in-guidelines-2025"
+        ],
+        "placement": [
+          "in-indiaai-2025"
+        ],
+        "agreements": [],
+        "wikidata": [],
+        "identifier_notes": [],
+        "outputs": [],
+        "head": [],
+        "reports_to": [
+          "in-pib-2025-01-30",
+          "in-dic-director-jd"
+        ],
+        "national_partners": [],
+        "testing_capacity": [
+          "in-pib-2026-07-27",
+          "in-ls-q1645-2026"
+        ],
+        "model_access": [
+          "in-guidelines-2025"
+        ],
+        "staffing_model": [
+          "in-dic-director",
+          "in-indiaai-partners-2025",
+          "in-dic-director-jd",
+          "in-pib-2026-07-27"
+        ],
+        "claims": [
+          "in-indiaai-2025",
+          "in-guidelines-2025",
+          "in-indiaai-partners-2025",
+          "in-pib-2026-07-27",
+          "in-ls-q1645-2026"
+        ],
+        "status": [
+          "in-guidelines-2025",
+          "in-indiaai-partners-2025",
+          "in-pib-2025-01-30",
+          "in-pib-guidelines-date-2025"
+        ],
+        "established": [
+          "in-guidelines-2025",
+          "in-pib-2025-01-30",
+          "in-pib-guidelines-date-2025"
+        ],
+        "announced": [],
+        "functions": [],
+        "operating": [],
+        "intervals": [],
+        "display": [
+          "in-indiaai-2025",
+          "in-guidelines-2025",
+          "in-indiaai-partners-2025",
+          "in-dic-gm-2026",
+          "in-pib-2025-01-30",
+          "in-pib-guidelines-date-2025",
+          "in-dic-director-jd",
+          "in-pib-2026-07-27",
+          "in-rs-usq-1668-2026",
+          "in-ls-q1645-2026",
+          "in-ht-explainer-2026-08",
+          "in-aisi-director-advert-2026"
+        ],
+        "form": [
+          "in-indiaai-2025",
+          "in-guidelines-2025"
+        ],
+        "inst": [
+          "in-guidelines-2025"
+        ],
+        "institute": [
+          "in-guidelines-2025"
+        ],
+        "announced_to_established": [
+          "in-guidelines-2025",
+          "in-pib-2025-01-30",
+          "in-pib-guidelines-date-2025"
+        ],
+        "established_to_first_qualifying_activity": [],
+        "announced_to_first_qualifying_activity": []
+      },
+      "display": {
+        "intervals": {
+          "status_since": "Announced 30 Jan 2025",
+          "known_activity": null
+        },
+        "comparison_funding": null,
+        "budget": null,
+        "staff": null,
+        "total_staff": null,
+        "technical_staff": null,
+        "funding_records": {
+          "funding-6e6d3f865072561abd59e69a6074094e": {
+            "kind": "none_disclosed",
+            "description": "No dedicated budget published; the November 2025 governance guidelines recommend giving it adequate resources",
+            "source_ids": [
+              "in-guidelines-2025"
+            ],
+            "confidence": "medium",
+            "commitment": "not_applicable",
+            "funding_source": "unknown",
+            "id": "funding-6e6d3f865072561abd59e69a6074094e",
+            "coverage": "whole_institute",
+            "eur_per_year_est": null,
+            "citations": {
+              "kind": [],
+              "description": [
+                "in-guidelines-2025"
+              ],
+              "confidence": [],
+              "commitment": [],
+              "funding_source": [],
+              "id": [],
+              "coverage": [],
+              "eur_per_year_est": [],
+              "display": [
+                "in-guidelines-2025"
+              ],
+              "amount": [],
+              "annual_amount": []
+            },
+            "display": {
+              "annual_estimate": false,
+              "value": "Not published",
+              "qualifiers": [
+                "indirect or secondary"
+              ],
+              "cell_qualifiers": [
+                "indirect or secondary"
+              ],
+              "native_value": "Not published",
+              "native_qualifiers": [],
+              "budget_citations": []
+            }
+          },
+          "funding-c93e1a7d5b2f4e80a6d4b9c1e7f3a512": {
+            "kind": "not_institute_specific",
+            "amount": 204600000,
+            "currency": "INR",
+            "years": 5,
+            "period": "the IndiaAI Mission's five years from March 2024",
+            "description": "INR 204.6m (Rs 20.46 crore) for the IndiaAI Mission's Safe & Trusted AI pillar over the mission's five years.",
+            "source_ids": [
+              "in-rs-usq-1668-2026",
+              "in-indiaai-partners-2025"
+            ],
+            "confidence": "high",
+            "commitment": "adopted",
+            "funding_source": "national_government",
+            "decision_date": "2024-03",
+            "annual_basis": "Arithmetic mean of the five-year pillar outlay; the pillar is broader than the institute, and the figure is not expenditure.",
+            "annual_basis_code": "period_mean",
+            "notes": "The answer does not name the institute, which IndiaAI places within this pillar, and gives no exact start and end dates. The mission was launched in March 2024.",
+            "coverage": "not_institute_specific",
+            "id": "funding-c93e1a7d5b2f4e80a6d4b9c1e7f3a512",
+            "annual_amount": 40920000,
+            "eur_per_year_est": 415331,
+            "citations": {
+              "kind": [],
+              "amount": [
+                "in-rs-usq-1668-2026"
+              ],
+              "currency": [],
+              "years": [
+                "in-rs-usq-1668-2026"
+              ],
+              "period": [
+                "in-rs-usq-1668-2026"
+              ],
+              "description": [
+                "in-rs-usq-1668-2026"
+              ],
+              "confidence": [],
+              "commitment": [
+                "in-rs-usq-1668-2026"
+              ],
+              "funding_source": [],
+              "decision_date": [
+                "in-rs-usq-1668-2026"
+              ],
+              "annual_basis": [
+                "in-indiaai-partners-2025",
+                "in-rs-usq-1668-2026"
+              ],
+              "annual_basis_code": [],
+              "notes": [
+                "in-indiaai-partners-2025",
+                "in-rs-usq-1668-2026"
+              ],
+              "coverage": [
+                "in-indiaai-partners-2025"
+              ],
+              "id": [],
+              "annual_amount": [
+                "in-rs-usq-1668-2026"
+              ],
+              "eur_per_year_est": [
+                "eu-ecb-exchange-rates-2025",
+                "in-rs-usq-1668-2026"
+              ],
+              "display": [
+                "in-indiaai-partners-2025",
+                "in-rs-usq-1668-2026"
+              ]
+            },
+            "display": {
+              "annual_estimate": false,
+              "value": "INR 205m",
+              "qualifiers": [
+                "the IndiaAI Mission's five years from March 2024",
+                "adopted"
+              ],
+              "cell_qualifiers": [
+                "the IndiaAI Mission's five years from March 2024",
+                "adopted"
+              ],
+              "native_value": "INR 205m",
+              "native_qualifiers": [
+                "the IndiaAI Mission's five years from March 2024",
+                "adopted"
+              ],
+              "budget_citations": [
+                "in-rs-usq-1668-2026"
+              ]
+            }
+          }
+        },
+        "funding_ids": [
+          "funding-c93e1a7d5b2f4e80a6d4b9c1e7f3a512",
+          "funding-6e6d3f865072561abd59e69a6074094e"
+        ],
+        "staff_records": {},
+        "staff_ids": [],
+        "related_funding_ids": [
+          "funding-c93e1a7d5b2f4e80a6d4b9c1e7f3a512"
+        ],
+        "operating": {
+          "since": null,
+          "first_lineage": null,
+          "items": []
+        },
+        "rows": {
+          "head": {
+            "state": "not_published",
+            "text": null,
+            "cited": []
+          },
+          "reports_to": {
+            "state": "stated",
+            "text": "Ministry of Electronics and Information Technology",
+            "cited": [
+              "in-pib-2025-01-30",
+              "in-dic-director-jd"
+            ]
+          },
+          "partners": {
+            "state": "not_published",
+            "items": [],
+            "fold_items": [],
+            "groups": [],
+            "tail": null,
+            "cited": []
+          }
+        },
+        "source_links": [
+          "network-2025",
+          "network-nist-2026",
+          "in-indiaai-2025",
+          "in-guidelines-2025",
+          "in-dic-director",
+          "in-medianama-2026",
+          "sas-mena-arcadia-2026",
+          "in-indiaai-partners-2025",
+          "in-dic-gm-2026",
+          "in-storyboard-2026",
+          "in-pib-2025-01-30",
+          "in-pib-transforming-2025",
+          "in-pib-guidelines-date-2025",
+          "eu-ecb-exchange-rates-2025",
+          "in-dic-director-jd",
+          "in-pib-2026-07-27",
+          "in-rs-usq-1668-2026",
+          "in-ls-q1645-2026",
+          "in-ht-explainer-2026-08",
+          "in-aisi-director-advert-2026"
+        ],
+        "budget_not_compared": null,
+        "budget_lead": null
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "eu-ecb-exchange-rates-2025",
+      "title": "ECB euro foreign exchange reference rates, annual averages for 2025",
+      "url": "https://data-api.ecb.europa.eu/service/data/EXR/A.AUD+CAD+GBP+INR+JPY+KRW+MYR+NOK+SGD+USD.EUR.SP00.A?startPeriod=2025&endPeriod=2025&format=csvdata",
+      "excerpts": []
+    },
+    {
+      "id": "in-aigeg-memorandum-2026",
+      "title": "Office Memorandum: Constitution of AI Governance and Economic Group (AIGEG)",
+      "url": "https://www.meity.gov.in/static/uploads/2026/04/43a4ec455c26b0f061cc7cca98770a45.pdf",
+      "excerpts": [
+        {
+          "text": "Coordinate policy across ministries, departments and sectoral regulators",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Constitution of AI Governance and Economic Group (AIGEG)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/related_bodies/8/role",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "issue guidelines to ensure that firms are held accountable for compliance with local laws",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-aisi-director-advert-2026",
+      "title": "Advertisement: Director, IndiaAI Safety Institute",
+      "url": "https://www.meity.gov.in/static/uploads/2026/05/5188ada2f926aebc544d26a28dc22413.pdf",
+      "excerpts": [
+        {
+          "text": "India AI is currently inviting applications for the below position purely on Contract/ Consolidated basis. Sr.No Name of the Post No. of Positions 1. Director – IndiaAI Safety Institute 1",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/staffing_profile"
+          ]
+        },
+        {
+          "text": "Web Advertisement 19.05.2026",
+          "accessed": "2026-12-09",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/staffing_profile"
+          ]
+        },
+        {
+          "text": "Oversee design and execution of AI model evaluation, red-teaming and risk assessment programmes",
+          "accessed": "2026-12-09",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/staffing_profile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-bis-ai-handbook-2024",
+      "title": "Handbook on Artificial Intelligence (Bureau of Indian Standards)",
+      "url": "https://www.bis.gov.in/wp-content/uploads/2025/03/news_2024-09-09.pdf",
+      "excerpts": [
+        {
+          "text": "gives guidelines on how AI-based systems in general can be tested using black-box approaches",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/3/name"
+          ]
+        },
+        {
+          "text": "LITD 30 set up by Bureau of Indian Standards in year 2018, deals with the Standardization in the area of Artificial Intelligence and Big Data.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/6/role",
+            "/record/function_coverage/cells/3/bodies/3/name"
+          ]
+        },
+        {
+          "text": "Standards Published 1. Guidelines on the testing of AI-based systems (IS/ISO/IEC TR 29119-11)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/3/note"
+          ]
+        },
+        {
+          "text": "It covers testing of these systems across the life cycle and gives guidelines on how AI-based systems in general can be tested using black-box approaches",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Technical committee on “Artificial Intelligence”, LITD 30 set up by Bureau of Indian Standards in year 2018, deals with the Standardization in the area of Artificial Intelligence and Big Data.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/3/note"
+          ]
+        },
+        {
+          "text": "LITD 30 has published 22 Standards.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-cci-ai-market-study-2025",
+      "title": "Market Study on Artificial Intelligence and Competition, Annexure I",
+      "url": "https://www.cci.gov.in/images/marketstudie/en/market-study-on-artificial-intelligence-and-competition1759752172.pdf",
+      "excerpts": [
+        {
+          "text": "This guidance note provides a framework for businesses to conduct self-audits of their AI systems to ensure compliance with competition law.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "GUIDANCE NOTE ON SELF-AUDIT OF AI SYSTEMS FOR COMPETITION COMPLIANCE"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/5/role",
+            "/record/function_coverage/cells/3/bodies/2/name",
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-cci-ai-study-release-2025",
+      "title": "CCI Releases Market Study Report on Artificial Intelligence and Competition",
+      "url": "https://cci.gov.in/images/pressrelease/en/press-release1759756192.pdf",
+      "excerpts": [
+        {
+          "text": "The study inter-alia aimed to understand Artificial Intelligence (AI) markets and ecosystems, identify emerging and potential competition issues, and review existing and evolving regulatory frameworks governing AI systems.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "The Competition Commission of India (CCI) has released its report, Market Study on Artificial Intelligence and Competition"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/2/name",
+            "/record/function_coverage/cells/2/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Continued emphasis on measures and policy initiatives by the government, to facilitate access to AI infrastructure, and to enhance AI capabilities",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "The Competition Commission of India (CCI) has released its report, Market Study on Artificial Intelligence and Competition"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/name"
+          ]
+        },
+        {
+          "text": "06.10.2025 PRESS RELEASE No. 68 of 2025",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/2/note"
+          ]
+        },
+        {
+          "text": "has released its report, Market Study on Artificial Intelligence and Competition , conducted through the Management Development Institute Society (MDIS).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Continued emphasis on measures and policy initiatives by the government, to facilitate access to AI infrastructure, and to enhance AI capabilities, with a view to remove entry barriers and foster a level playing field in development and deployment of AI in India, is recommended.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-certin-ai-agents-advisory-2026",
+      "title": "CERT-In Advisory CIAD-2026-0049: AI Agents as Attack Vectors",
+      "url": "https://www.cert-in.org.in/s2cMainServlet?pageid=PUBVLNOTES02&VLCODE=CIAD-2026-0049",
+      "excerpts": [
+        {
+          "text": "The incidents came to light through voluntary disclosures by AI model providers, CERT-In's forensic analysis of suspicious activities, and CERT-In's own proactive threat hunting.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Original Issue Date: October 15, 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "A. For AI model developers, research laboratories and evaluation agencies Isolate research and evaluation workloads with default-deny network egress",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Stop the run automatically if the agent contacts third-party systems, discovers or uses third-party credentials, or raises a stop or failure signal.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Original Issue Date: October 15, 2026 Severity Rating: Critical Description CERT-In has observed different categories of cyber incidents in which the attacker was an AI agent",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-certin-ai-audit-guidelines-2026",
+      "title": "Artificial Intelligence (AI) Security Auditing Guidelines",
+      "url": "https://www.cert-in.org.in/PDF/AI_Security_Auditing_Guidelines.pdf",
+      "excerpts": [
+        {
+          "text": "The Guidelines also prescribe a structured audit methodology covering engagement initiation, risk assessment, scoping, audit planning, evidence collection, technical testing",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "constituted by the Indian Computer Emergency Response Team (CERT-In)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/name",
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        },
+        {
+          "text": "The Artificial Intelligence Security Auditing Guidelines provide a structured framework for conducting security and governance audits of AI systems developed, procured, deployed or operated by organisations in India",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "constituted by the Indian Computer Emergency Response Team (CERT-In)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name"
+          ]
+        },
+        {
+          "text": "Provide procedures for assessing threats including data and model poisoning, adversarial manipulation, model extraction, model inversion, prompt injection, unsafe tool use, supply-chain compromise",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-certin-directions-2022",
+      "title": "Directions under sub-section (6) of section 70B of the Information Technology Act, 2000",
+      "url": "https://www.cert-in.org.in/PDF/CERT-In_Directions_70B_28.04.2022.pdf",
+      "excerpts": [
+        {
+          "text": "Attacks or malicious/ suspicious activities affecting systems/ servers/software/ applications related to Artificial Intelligence and Machine Learning",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Types of cyber security incidents mandatorily to be reported by service providers, intermediaries, data centres, body corporate and Government organisations"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/role",
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "shall mandatorily report cyber incidents as mentioned in Annexure I to CERT-In within 6 hours of noticing such incidents or being brought to notice about such incidents.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-dic-director",
+      "title": "Director - IndiaAI Safety Institute (job advertisement)",
+      "url": "https://dic.gov.in/jobs/director-indiaai-safety-institute/",
+      "archive_url": "https://web.archive.org/web/20260605232533/https://dic.gov.in/jobs/director-indiaai-safety-institute/",
+      "excerpts": [
+        {
+          "text": "India AI is currently inviting applications for the position of Director – IndiaAI Safety Institute on a purely contractual/ consolidated basis.",
+          "accessed": "2026-11-20",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/staffing_model/code"
+          ]
+        },
+        {
+          "text": "Build institutional capacity by recruiting, mentoring and developing a high-quality multidisciplinary team of researchers, engineers, and policy specialists under the Institute.",
+          "accessed": "2026-11-20",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/staffing_model/code"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-dic-director-jd",
+      "title": "Director - IndiaAI Safety Institute (job description)",
+      "url": "https://diccdnmedia.digitalindiacorporation.in/Director-%E2%80%93-IndiaAI-Safety-Institute-JD.pdf",
+      "excerpts": [
+        {
+          "text": "Ministry of Electronics, and Information Technology, MeitY, has established India AI Independent Business Division (India AI) under Digital India Corporation for implementing the India AI mission",
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/reports_to/name"
+          ]
+        },
+        {
+          "text": "The positions are purely temporary in nature for the project of DIC/IndiaAI and the appointees shall not derive any right or claim for permanent appointment at DIC/IndiaAI",
+          "accessed": "2026-11-20",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/staffing_model/code"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-dic-gm-2026",
+      "title": "General Manager, Safe & Trust (AI Pillar)",
+      "url": "https://dic.gov.in/jobs/general-manager-safe-trust-ai-pillar/",
+      "archive_url": "https://web.archive.org/web/20261017002253/https://dic.gov.in/jobs/general-manager-safe-trust-ai-pillar/",
+      "excerpts": [
+        {
+          "text": "Last Date 21st September 2026",
+          "accessed": "2026-12-09",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/staffing_profile"
+          ]
+        },
+        {
+          "text": "Support the establishment and build-out of the India AI Safety Institute (AISI)",
+          "accessed": "2026-12-09",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/staffing_profile"
+          ]
+        },
+        {
+          "text": "Position General Manager – Safe & Trust (AI Pillar)",
+          "accessed": "2026-12-09",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/staffing_profile"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-dpiit-ai-copyright-2025",
+      "title": "DPIIT Publishes First Part of Working Paper on AI–Copyright Interface",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2200741&lang=1&reg=3",
+      "excerpts": [
+        {
+          "text": "an eight-member committee constituted by DPIIT (“Committee”) on April 28, 2025 for assessing the adequacy of the existing law to address the issues raised by generative artificial intelligence and make recommendations on amendments to law, if necessary.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/4/name",
+            "/record/related_bodies/12/role",
+            "/record/function_coverage/cells/8/bodies/4/note"
+          ]
+        },
+        {
+          "text": "The paper captures the recommendations of an eight-member committee constituted by DPIIT",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/4/name",
+            "/record/function_coverage/cells/8/bodies/4/note"
+          ]
+        },
+        {
+          "text": "AI developers receive a blanket licence for the use of all lawfully accessed content for training purposes, without requiring individual negotiations",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Royalties become payable only upon commercialisation of the AI tools",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/4/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-dst-anr-ai-call-2026",
+      "title": "French Indian call for joint research and innovation project proposals in “Applied Mathematics and Artificial Intelligence”, 2026 edition",
+      "url": "https://anr.fr/fileadmin/aap/2026/aap-anr-dst-mia-2026.pdf",
+      "excerpts": [
+        {
+          "text": "Mathematics for safe, trustworthy and reliable AI",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "Jointly opened by the French National Research Agency (ANR) and the Department of Science and Technology (DST)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/name",
+            "/record/related_bodies/4/role",
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Jointly opened by the French National Research Agency (ANR) and the Department of Science and Technology (DST), Ministry of Science & Technology, Government of India",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "are launching a second call for proposals in February 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-guidelines-2025",
+      "title": "India AI Governance Guidelines: Enabling Safe and Trusted AI Innovation",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf",
+      "archive_url": "https://web.archive.org/web/20261011214547/https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf",
+      "excerpts": [
+        {
+          "text": "the Mission has instituted the AI Safety Institute (AISI), which provides the critical technical expertise needed to conduct research, develop draft standards, and perform safety testing, ensuring governance is resilient, scientiﬁcally informed, and capable of addressing risks as they emerge.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/0/event",
+            "/record/summary",
+            "/record/timeline/0/description",
+            "/institute/record/mandate_short",
+            "/institute/record/mandate",
+            "/institute/record/claims/0/text",
+            "/record/timeline/0/by"
+          ]
+        },
+        {
+          "text": "Safety Institute (AISI)",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/name"
+          ]
+        },
+        {
+          "text": "The AISI can operate on a hub-and-spoke model",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "The recently established AI Safety Institute (AISI) should act as the main body responsible for guiding the safe and trusted development and use of AI in India.",
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/0/event",
+            "/institute/record/legal_basis/type",
+            "/institute/record/legal_basis/state",
+            "/record/timeline/0/description",
+            "/record/timeline/0/date",
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "The AISI should be involved in research, risk assessment, and capacity-building. It should test and evaluate AI systems for risks and provide advice to policymakers and industry actors on issues of AI safety.",
+          "accessed": "2026-10-19",
+          "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc2025115685601.pdf",
+          "anchors": [
+            {
+              "text": "The recently established AI Safety Institute (AISI)",
+              "kind": "definition"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/notes",
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "Provide adequate resources to the IndiaAI Safety Institute to conduct research",
+          "accessed": "2026-12-09",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/funding/0/description"
+          ]
+        },
+        {
+          "text": "while sector regulators continue to exercise enforcement powers",
+          "accessed": "2026-12-09",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/model_access/notes"
+          ]
+        },
+        {
+          "text": "The Committee recommends that any person involved in developing or deploying AI systems in India should be guided by the following:",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "constituted by the Ministry of Electronics and Information Technology (MeitY)"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/4/name",
+            "/record/related_bodies/7/role",
+            "/record/function_coverage/cells/3/bodies/4/note"
+          ]
+        },
+        {
+          "text": "A drafting committee (Committee) constituted by the Ministry of Electronics and Information Technology (MeitY) in July 2025",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Create a grievance redressal mechanism to enable reporting of AI-related harms",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Publish transparency reports that evaluate the risk of harm to individuals and society in the Indian context.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Existing laws (for e.g. on information technology, data protection, consumer protection and statutory civil and criminal codes, etc.), can be used to govern AI applications. Therefore, at this stage, a separate law to regulate AI is not needed given the current assessment of risks.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/2/text"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-ht-explainer-2026-08",
+      "title": "Not Skynet — yet: Four AI firms, multiple escape routes, and a debate about how close human intelligence is",
+      "url": "https://www.hindustantimes.com/ht-explainers/rogue-ai-kimi-k3-moonshot-openai-chatgpt-anthropic-claude-artificial-intelligence-human-agi-development-what-it-means-101786185716204.html",
+      "excerpts": [
+        {
+          "text": "The Ministry of Electronics and Information Technology (MeitY) held a first consultation in October 2024 on establishing an Indian AI Safety Institute along the UK and US lines. That body is yet to be formally set up.",
+          "accessed": "2026-10-24",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-indiaai-2025",
+      "title": "India Takes the Lead: Establishing the IndiaAI Safety Institute for Responsible AI Innovation",
+      "url": "https://indiaai.gov.in/article/india-takes-the-lead-establishing-the-indiaai-safety-institute-for-responsible-ai-innovation",
+      "archive_url": "https://web.archive.org/web/20260831050900/https://indiaai.gov.in/article/india-takes-the-lead-establishing-the-indiaai-safety-institute-for-responsible-ai-innovation",
+      "excerpts": [
+        {
+          "text": "The Institute, incubated by IndiaAI Mission will be set up on a hub and spoke model with various research and academic institutions, private sector partners joining the hub and taking up projects under the Safe and Trusted Pillar of IndiaAI Mission.",
+          "accessed": "2026-10-19",
+          "anchors": [
+            {
+              "text": "The Hon'ble Minister has announced the setting up of IndiaAI Safety Institute",
+              "kind": "definition"
+            }
+          ],
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/host",
+            "/institute/record/placement/host_type",
+            "/institute/record/mandate",
+            "/institute/record/claims/2/text"
+          ]
+        },
+        {
+          "text": "The Institute will advance indigenous research and development, based on Indian datasets and contextualized to India’s social, economic, cultural, and linguistic diversity.",
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/mandate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-indiaai-partners-2025",
+      "title": "Call for partnerships as part of the IndiaAI Safety Institute",
+      "url": "https://indiaai.gov.in/article/call-for-partnerships-as-part-of-the-indiaai-safety-institute",
+      "archive_url": "https://web.archive.org/web/20260719035551/https://indiaai.gov.in/article/call-for-partnerships-as-part-of-the-indiaai-safety-institute",
+      "excerpts": [
+        {
+          "text": "The various IndiaAI Safety Institute Cells will function as decentralised capacity of the IndiaAI Safety Institute, executing the assigned technical mandate.",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/staffing_model/notes"
+          ]
+        },
+        {
+          "text": "The IndiaAI Safety Institute will: Drive R&D on indigenous tools, technologies, benchmarks, measurement systems, and other outputs to mitigate AI risks",
+          "accessed": "2026-10-17",
+          "url": "https://web.archive.org/web/20260719035551/https://indiaai.gov.in/article/call-for-partnerships-as-part-of-the-indiaai-safety-institute",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/claims/1/text",
+            "/institute/record/mandate"
+          ]
+        },
+        {
+          "text": "Lead training and awareness programs for key stakeholders",
+          "accessed": "2026-10-17",
+          "url": "https://web.archive.org/web/20260719035551/https://indiaai.gov.in/article/call-for-partnerships-as-part-of-the-indiaai-safety-institute",
+          "anchors": [
+            {
+              "text": "The IndiaAI Safety Institute will:",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/institute/record/claims/3/text",
+            "/institute/record/mandate"
+          ]
+        },
+        {
+          "text": "As part of the Safe & Trusted AI pillar of the IndiaAI Mission, the IndiaAI Safety Institute has been established to advance science-based and indigenous research on AI governance, pioneering innovative approaches to AI safety that are relevant to the developing world.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-17",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/record/timeline/0/event",
+            "/institute/record/funding/1/notes",
+            "/institute/record/funding/1/coverage",
+            "/institute/record/funding/1/annual_basis",
+            "/record/timeline/0/by"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-ls-2988-ai-audit-2026",
+      "title": "Lok Sabha Unstarred Question No. 2988: Institutional Framework for Auditing Artificial Intelligence",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU2988_RjrNhx.pdf",
+      "excerpts": [
+        {
+          "text": "A Benchmarking Committee has been constituted to recommend suitable benchmarks and evaluation protocols for India's foundational AI models.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/2/name",
+            "/record/related_bodies/2/role",
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        },
+        {
+          "text": "National Accreditation Board for Certification Bodies (NABCB) provides accreditation to the Certification Bodies for Artificial Intelligence Management System (AIMS)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/note"
+          ]
+        },
+        {
+          "text": "The Benchmarking Committee's evaluation protocols apply to foundation models supported under the IndiaAI Mission.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Safe & Trusted AI Pillar: Under this pillar, 13 projects addressing bias mitigation, machine unlearning, privacy-preserving AI, algorithm auditing, explainability, deepfake detection have been selected, in partnership with leading academic and research institutions.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-ls-q1645-2026",
+      "title": "Lok Sabha Unstarred Question No. 1645, Legislation for Artificial Intelligence, answered 29 July 2026",
+      "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU1645_Bh5k9F.pdf",
+      "excerpts": [
+        {
+          "text": "AI Safety Institute (AISI), to undertake safety research, develop standards, test AI systems and evaluate emerging risks.",
+          "anchors": [
+            {
+              "text": "Pursuant to the Guidelines, the following institutional mechanisms have been initiated:",
+              "kind": "heading"
+            }
+          ],
+          "accessed": "2026-12-09",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/claims/5/text",
+            "/institute/record/mandate_short",
+            "/institute/record/mandate",
+            "/institute/record/testing_capacity/state",
+            "/institute/record/testing_capacity/notes",
+            "/record/national_framework/3/text"
+          ]
+        },
+        {
+          "text": "introduced a dedicated due diligence framework for synthetically generated information (SGI), including deepfakes and other AI-generated audio, visual and audio-visual content",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-09",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/2/text"
+          ]
+        },
+        {
+          "text": "India AI Governance Guidelines were released on 5th November 2025, providing a comprehensive national framework for the safe, responsible and inclusive development and deployment of Artificial Intelligence in the country.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-09",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/1/text"
+          ]
+        },
+        {
+          "text": "India AI Governance Guidelines were released on 5th November 2025",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-09",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/1/date",
+            "/record/national_framework/2/text"
+          ]
+        },
+        {
+          "text": "their provisions apply irrespective of the underlying technology used, including AI",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-09",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/2/text"
+          ]
+        },
+        {
+          "text": "were notified on 10th February, 2026 and came into force on 20th February, 2026.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-09",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/2/text",
+            "/record/national_framework/2/date"
+          ]
+        },
+        {
+          "text": "TO BE ANSWERED ON: 29.07.2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-09",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/3/date"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-medianama-2026",
+      "title": "Govt. was hiring Director for its IndiaAI Safety Institute",
+      "url": "https://www.medianama.com/2026/07/223-meity-india-ai-safety-institute-director-hiring/",
+      "archive_url": "https://web.archive.org/web/20261016235857/https://www.medianama.com/2026/07/223-meity-india-ai-safety-institute-director-hiring/",
+      "excerpts": []
+    },
+    {
+      "id": "in-meity-x-notice-2026",
+      "title": "Ministry of Electronics and Information Technology issues notice to X seeking removal of obscene content",
+      "url": "https://newsonair.gov.in/ministry-of-electronics-and-information-technology-issues-notice-to-x-seeking-removal-of-obscene-content/",
+      "excerpts": [
+        {
+          "text": "It has sought an Action Taken Report towards immediate compliance for the prevention of hosting, generating and sharing of obscene, nude, indecent and explicit content through the misuse of AI-based services.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "Ministry of Electronics and Information Technology today issued a notice to social media platform X"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/note"
+          ]
+        },
+        {
+          "text": "It said the regulatory provisions under the Information Technology Act, 2000",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "the Ministry said the service of Grok AI is being misused by users"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-niti-ai-jobs-roadmap-2025",
+      "title": "Roadmap for Job Creation in the AI Economy",
+      "url": "https://www.niti.gov.in/sites/default/files/2025-10/Roadmap_for_Job_Creation_in_the_AI_Economy.pdf",
+      "excerpts": [
+        {
+          "text": "the headcount in the tech services sector could go down from 7.5 to 8 million in 2023 to 6 million by 2031. Similarly, the headcount in the CX sector could go down from 2 to 2.5 million in 2023 to 1.8 million.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-pib-2025-01-30",
+      "title": "Union Minister announces AI Safety Institute (press release)",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097709&reg=48&lang=2",
+      "archive_url": "https://web.archive.org/web/20251118032034/https://www.pib.gov.in/PressReleasePage.aspx?PRID=2097709",
+      "excerpts": [
+        {
+          "text": "the Union Minister announced that India is establishing an AI Safety Institute",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/1/description",
+            "/record/timeline/1/event",
+            "/record/timeline/0/description",
+            "/record/timeline/0/date",
+            "/record/timeline/1/news"
+          ]
+        },
+        {
+          "text": "will be set up on a hub and spoke model",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/1/description",
+            "/record/timeline/0/description",
+            "/record/timeline/1/news"
+          ]
+        },
+        {
+          "text": "The Institute, incubated by IndiaAI Mission will be set up on a hub and spoke model",
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/reports_to/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-pib-2026-07-27",
+      "title": "Safe & Trusted AI Pillar under IndiaAI Mission Strengthens Citizen Trust through Secure, Fair and Responsible AI Solutions",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289946&lang=1&reg=3",
+      "excerpts": [
+        {
+          "text": "The AI Safety Institute has been established for AI safety, security and developing trust with diverse stakeholders, engaging academia, startups, industry and Government bodies through a hub-and-spoke model.",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/staffing_model/notes"
+          ]
+        },
+        {
+          "text": "The IndiaAI Safety Institute was announced in January 2025 to advance science-based and indigenous research on AI safety and governance. The Institute is responsible for promoting the safe, secure, inclusive and trustworthy development, deployment and adoption of AI in India.",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/claims/4/text",
+            "/institute/record/mandate"
+          ]
+        },
+        {
+          "text": "It also oversees the implementation of projects selected under the two rounds of Expressions of Interest (EoIs) under the Safe & Trusted AI pillar.",
+          "accessed": "2026-12-09",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/testing_capacity/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-pib-aigeg-2026",
+      "title": "Government sets up the AI Governance and Economic Group",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2252739&lang=1&reg=1",
+      "excerpts": [
+        {
+          "text": "a high-level inter-ministerial body that will serve as India’s central institutional mechanism for AI governance policy development and coordination.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/0/text",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Posted On: 16 APR 2026 8:21PM by PIB Delhi",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/0/date"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-pib-governance-architecture-2026",
+      "title": "India AI Governance Guidelines: Enabling Safe and Trusted AI Innovation (PIB press note)",
+      "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157370&lang=1&reg=6",
+      "excerpts": [
+        {
+          "text": "NITI Aayog anchor institution for the development of India’s National AI Strategy, providing strategic vision, policy advisory support, and cross-sectoral coordination on AI adoption and innovation.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/related_bodies/10/role",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-pib-guidelines-date-2025",
+      "title": "India AI Governance Guidelines do not allow unrestricted deployment of high-risk AI systems",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2206769&lang=2&reg=48",
+      "excerpts": [
+        {
+          "text": "The India AI Governance Guidelines were released on 5 November 2025.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/0/date",
+            "/record/timeline/0/description"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-pib-safe-trusted-projects-2024",
+      "title": "India Commits to Safe and Trusted AI with New EoI initiative",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2065579",
+      "excerpts": [
+        {
+          "text": "The IndiaAI Mission has selected eight Responsible AI Projects against the Expression of Interest (EoI) floated under the Safe and Trusted AI Pillar of the IndiaAI Mission.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/related_bodies/3/role"
+          ]
+        },
+        {
+          "text": "under the Safe and Trusted AI Pillar of the IndiaAI Mission.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-pib-tpec-2026",
+      "title": "Government Constitutes Technology and Policy Expert Committee (TPEC) to Provide Expert Advisory Support to India's AI Governance Architecture",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2253322&lang=1&reg=1",
+      "excerpts": [
+        {
+          "text": "As an advisory body for the AIGEG, it will provide the Group with expert inputs necessary to make well-informed decisions on policy design, regulatory measures and India’s engagements in AI governance across international forums.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "has constituted the Technology and Policy Expert Committee (TPEC), a standing expert advisory body"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/related_bodies/9/role",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-pib-transforming-2025",
+      "title": "Transforming India with AI",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251012664501.pdf",
+      "excerpts": [
+        {
+          "text": "An expression of interest was published on 9 May 2025 for partner institutions to join the IndiaAI Safety Institute.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/2/date",
+            "/record/timeline/2/description"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-psa-vigyan-dhara-2025",
+      "title": "Vigyan Dhara, September 2025: Shaping Artificial Intelligence (AI) for India and the World",
+      "url": "https://psa.gov.in/CMS/web/sites/default/files/psa_custom_files/VIGYAN%20DHARA%20MAGAZINE%20AUGUST%20EDITION%20-%2008%20Sept.pdf",
+      "excerpts": [
+        {
+          "text": "OPSA prepared a concept note, “AI Regulation in India”, that highlights transparency, accountability, and fairness, and calls on the government to develop regulations, standards, and ethical guidelines.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/name",
+            "/record/related_bodies/11/role",
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-rs-usq-1668-2026",
+      "title": "Rajya Sabha Unstarred Question No. 1668, Progress of IndiaAI Mission, answered 13 February 2026",
+      "url": "https://sansad.in/getFile/annex/270/AU1668_ajohnN.pdf?source=pqars",
+      "excerpts": [
+        {
+          "text": "Safe & Trusted AI 20.46",
+          "accessed": "2026-10-24",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/funding/1/amount",
+            "/institute/record/funding/1/description"
+          ]
+        },
+        {
+          "text": "Total Outlay (₹ Cr)",
+          "accessed": "2026-10-24",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/funding/1/amount"
+          ]
+        },
+        {
+          "text": "5 years. The detailed allocation of budgetary outlay among its seven key pillars is as follows:",
+          "accessed": "2026-10-24",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/funding/1/years",
+            "/institute/record/funding/1/period",
+            "/institute/record/funding/1/annual_basis"
+          ]
+        },
+        {
+          "text": "In March 2024, Government of India launched IndiaAI mission with outlay of Rs 10,372 Cr",
+          "accessed": "2026-10-24",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/funding/1/decision_date",
+            "/institute/record/funding/1/period",
+            "/institute/record/funding/1/commitment",
+            "/institute/record/funding/1/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "in-storyboard-2026",
+      "title": "Ashwini Vaishnaw sets AI Mission 2.0 agenda",
+      "url": "https://www.storyboard18.com/special-coverage/ashwini-vaishnaw-sets-ai-mission-2-0-agenda-sovereign-models-safety-and-mass-diffusion-90307.htm",
+      "archive_url": "https://web.archive.org/web/20261017002440/https://www.storyboard18.com/special-coverage/ashwini-vaishnaw-sets-ai-mission-2-0-agenda-sovereign-models-safety-and-mass-diffusion-90307.htm",
+      "excerpts": []
+    },
+    {
+      "id": "in-tec-fairness-standard-2023",
+      "title": "TEC 57050:2023 Fairness Assessment and Rating of Artificial Intelligence Systems",
+      "url": "https://www.tec.gov.in/pdf/SDs/TEC%20Standard%20for%20fairness%20assessment%20and%20rating%20of%20AI%20systems%20Final%20v5%202023_07_04.pdf",
+      "excerpts": [
+        {
+          "text": "This Standard enumerates detailed procedures for accessing and rating artificial intelligence systems for fairness.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "Telecommunication Engineering Centre (TEC) is the technical arm of Department of Telecommunications (DOT), Government of India."
+            },
+            {
+              "kind": "definition",
+              "source_id": "in-guidelines-2025",
+              "text": "TEC has issued a Voluntary Standard for Fairness Assessment and Rating of AI Systems, covering bias detection and mitigation"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name",
+            "/record/related_bodies/0/role",
+            "/record/function_coverage/cells/1/bodies/0/note",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "The standard can primarily help a developer assess the developed AI system.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "Telecommunication Engineering Centre (TEC) is the technical arm of Department of Telecommunications (DOT), Government of India."
+            },
+            {
+              "kind": "definition",
+              "source_id": "in-guidelines-2025",
+              "text": "TEC has issued a Voluntary Standard for Fairness Assessment and Rating of AI Systems, covering bias detection and mitigation"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "It approaches certification via a three-step process involving bias risk assessment, threshold determination for metrics, and bias testing.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "network-2025",
+      "title": "International Network for Advanced AI Measurement, Evaluation and Science",
+      "url": "https://www.gov.uk/government/news/efforts-to-share-best-practices-on-ai-measurement-and-evaluations-driven-forward-through-the-international-network-for-advanced-ai-measurement-evalua",
+      "archive_url": "https://web.archive.org/web/20261016191445/https://www.gov.uk/government/news/efforts-to-share-best-practices-on-ai-measurement-and-evaluations-driven-forward-through-the-international-network-for-advanced-ai-measurement-evalua",
+      "excerpts": []
+    },
+    {
+      "id": "network-nist-2026",
+      "title": "International Network publishes consensus areas on automated evaluations",
+      "url": "https://www.nist.gov/news-events/news/2026/02/international-network-advanced-ai-measurement-evaluation-and-science",
+      "archive_url": "https://web.archive.org/web/20260922154030/https://www.nist.gov/news-events/news/2026/02/international-network-advanced-ai-measurement-evaluation-and-science",
+      "excerpts": []
+    },
+    {
+      "id": "sas-mena-arcadia-2026",
+      "title": "Mapping General-Purpose AI Governance in Twenty AI Middle-Power Jurisdictions",
+      "url": "https://arxiv.org/abs/2608.19278",
+      "archive_url": "https://web.archive.org/web/20261004095433/https://arxiv.org/abs/2608.19278",
+      "excerpts": []
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wb-pop",
+      "title": "Population, total (SP.POP.TOTL)",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "archive_url": "https://web.archive.org/web/20261011235042/https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

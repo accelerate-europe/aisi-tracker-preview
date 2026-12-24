@@ -1,0 +1,4361 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-23",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.7.0-round",
+      "commit": "c45b07ee1ad8467078b9e461647c29087f7ae3e3",
+      "built": "2026-12-23T15:50:09Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/10",
+  "record": {
+    "id": "IE",
+    "name": "Ireland",
+    "kind": "state",
+    "europe_scope": true,
+    "eu_member": true,
+    "population": {
+      "value": 5440278,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "institute_id": null,
+    "related_bodies": [
+      {
+        "name": "AI Office of Ireland",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-office-established-2026",
+          "eu-ai-act-authorities-2026",
+          "ie-si405-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance",
+          "single_point_of_contact"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-a093d0d1cabc56f5909efe89c0a0fdc7",
+        "role": "",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-office-established-2026"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-office-established-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-office-established-2026",
+            "ie-si405-2026"
+          ]
+        }
+      },
+      {
+        "name": "Minister for Enterprise, Tourism and Employment",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-d7bc6145865158ddb5d236ca9dc89aec",
+        "role": "",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Minister for Transport",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-2e8d666d7b52507b80c55efa7ce08470",
+        "role": "",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Health Products Regulatory Authority",
+        "website": "https://www.hpra.ie/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance",
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-8bb24817e55b56d6ab517c100d63e903",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Commission for Communications Regulation",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance",
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-01fa81e941bc5bae8ca9fa7f877e8e91",
+        "role": "",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Health and Safety Authority",
+        "website": "https://www.hsa.ie/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-75a1658fb5e6592795a2b74ee717ee85",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Competition and Consumer Protection Commission",
+        "website": "https://www.ccpc.ie/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-250e4a0cc7ea503d8b82dd2b1330124e",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Marine Survey Office",
+        "website": "https://www.gov.ie/en/department-of-transport/organisation-information/marine-survey-office-mso",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-d6b400feeca05b98b9703755489ccf98",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Commission for Railway Regulation",
+        "website": "https://www.crr.ie/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-36ef31d0268f5dea9a304af6da4d8887",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Central Bank of Ireland",
+        "website": "https://www.centralbank.ie/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-d4735b5177315fc088857ac981629879",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Data Protection Commission",
+        "website": "https://www.dataprotection.ie/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ie-ai-designation-si366-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-ad4d9a0811ae5cf9b321e51cc4b69103",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "ie-ai-designation-si366-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-ai-designation-si366-2025"
+          ]
+        }
+      },
+      {
+        "name": "Coimisiún na Meán",
+        "website": "https://www.cnam.ie/",
+        "source_ids": [
+          "ie-si405-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "designation_basis": "ministerial_act",
+        "counts_as_aisi": false,
+        "designation_state": "designated",
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "kind": "ai_act_authority",
+        "id": "related_bodies-4e4c2b39543b444bb6575a8261da9c93",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "designation_basis": [
+            "ie-si405-2026"
+          ],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "ie-si405-2026"
+          ],
+          "authority_roles": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "ie-si405-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-si405-2026"
+          ]
+        }
+      },
+      {
+        "name": "Commission for Regulation of Utilities",
+        "website": "https://www.cru.ie/",
+        "source_ids": [
+          "ie-si405-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "designation_basis": "ministerial_act",
+        "counts_as_aisi": false,
+        "designation_state": "designated",
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "kind": "ai_act_authority",
+        "id": "related_bodies-fa6521205a20404c8e13c06f4350cfa4",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "designation_basis": [
+            "ie-si405-2026"
+          ],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "ie-si405-2026"
+          ],
+          "authority_roles": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "ie-si405-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-si405-2026"
+          ]
+        }
+      },
+      {
+        "name": "Health Service Executive",
+        "website": "https://www.hse.ie/",
+        "source_ids": [
+          "ie-si405-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "designation_basis": "ministerial_act",
+        "counts_as_aisi": false,
+        "designation_state": "designated",
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "kind": "ai_act_authority",
+        "id": "related_bodies-640cc63f4fa64d438d0059b256e78555",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "designation_basis": [
+            "ie-si405-2026"
+          ],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "ie-si405-2026"
+          ],
+          "authority_roles": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "ie-si405-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-si405-2026"
+          ]
+        }
+      },
+      {
+        "name": "National Transport Authority",
+        "website": "https://www.nationaltransport.ie/",
+        "source_ids": [
+          "ie-si405-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "designation_basis": "ministerial_act",
+        "counts_as_aisi": false,
+        "designation_state": "designated",
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "kind": "ai_act_authority",
+        "id": "related_bodies-14fd7690352e43eeb6693983e4d09cc9",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "designation_basis": [
+            "ie-si405-2026"
+          ],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "ie-si405-2026"
+          ],
+          "authority_roles": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "ie-si405-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-si405-2026"
+          ]
+        }
+      },
+      {
+        "name": "Workplace Relations Commission",
+        "website": "https://www.workplacerelations.ie/",
+        "source_ids": [
+          "ie-si405-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "designation_basis": "ministerial_act",
+        "counts_as_aisi": false,
+        "designation_state": "designated",
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "kind": "ai_act_authority",
+        "id": "related_bodies-9104d0ab1fcf448b8dec94b322b5f345",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "designation_basis": [
+            "ie-si405-2026"
+          ],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "ie-si405-2026"
+          ],
+          "authority_roles": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "ie-si405-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ie-si405-2026"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2027-10-16",
+      "reason": "Routine yearly re-check of a state where an institute is plausible (in Europe, the G20 or the OECD, or a signatory of the Bletchley Declaration)."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. Recorded English and national or official-language queries and retrieved primary governance evidence support medium confidence. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English, with the enterprise department's news page (newest 9 November). Left for review: Ireland's place on the endorsement list of the French presidency's Paris Call for AI Safety and Security, published on 9 November and since updated, with no Irish government announcement of the endorsement found. The Dublin Declaration page of 9 November names no evaluator and the AI Office's role is already in the record. No new institute mandate or access agreement was found, and Irish-language news was not searched. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "Searched for national bodies under all 12 functions, without a date limit. Partial check, not a full record re-check."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": true,
+          "query": "Ireland AI safety institute government model evaluation",
+          "source_ids": [
+            "gb-approach-2024",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": true,
+          "query": "site:gov.ie AI safety institute national evaluation",
+          "source_ids": [
+            "gb-approach-2024",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "English is an official language or an official language of national administration; it is a practical national search language for this check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. Preserved result batches, using 1-based positions in check.searches: IE-search = searches 1, 2 (en, en). Each multi-query batch has only a combined returned result set; its source_ids cannot be attributed to individual queries. Historical query dates are recorded as 17 October 2026 in the phase6 search-boundary ledger. Irish was not searched in this retained query set.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "ie-ai-office-established-2026"
+      ],
+      "governance_note": "The government describes the AI Office of Ireland and a distributed system of sectoral regulators, rather than an institute to evaluate advanced models.",
+      "why_none": "We found no Irish law or government decision that gives a body the task of testing advanced AI models. What we did find: a government decision to implement the EU AI Act through sectoral regulators, and an independent AI Office of Ireland (established in August 2026 under the Regulation of Artificial Intelligence Act 2026).",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-10-17",
+          "languages": [
+            "en"
+          ],
+          "places": [
+            "gov.ie"
+          ],
+          "fields": [
+            "status"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "languages": [
+            "en"
+          ],
+          "places": [
+            "the Irish Statute Book",
+            "the government's publications site",
+            "the regulators' and agencies' sites",
+            "the Oireachtas debates",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "languages": [
+            "en"
+          ],
+          "places": [
+            "the Irish Statute Book",
+            "the departments' and regulators' sites",
+            "the advisory councils' sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-22"
+    },
+    "source_ids": [
+      "ie-ai-office-established-2026",
+      "ie-ai-designation-si366-2025",
+      "ai-act-tracker",
+      "eu-ai-act-authorities-2026",
+      "fr-elysee-paris-call-2026",
+      "ie-si405-2026",
+      "ie-act31-2026-s9",
+      "ie-act31-2026-s59",
+      "ie-digital-ireland-2030",
+      "ie-dper-ai-guidelines-2025",
+      "ie-ncsc-secure-ai-2026",
+      "ie-hiqa-ai-guidance-2026",
+      "ie-dpc-ai-llm-2024",
+      "ie-cbi-phd-call-2026",
+      "ie-nesc-home",
+      "ie-nsai-iso-42001",
+      "ie-esri-finance-ai-income-2026",
+      "ie-wrc-ai-act-role",
+      "ie-nesc-ai-report-2026",
+      "ie-dete-ai-act-organisation",
+      "ie-research-ireland-us-partnership-2026"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "154",
+      "subregion": "Northern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "status_confidence": "medium",
+    "iso3": "IRL",
+    "m49": "372",
+    "wikidata": "Q27",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "function_coverage": {
+      "date": "2026-12-22",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "note": "Where a market surveillance authority has proposed that testing is required, it organises the testing of a high-risk AI system that a fundamental rights body requested (AI Act, art. 77(3)).",
+          "searched": "The Regulation of Artificial Intelligence Act 2026 and the designation regulations S.I. 366/2025 and S.I. 405/2026; the national AI strategies; searches for national AI model testing.",
+          "source_ids": [
+            "ie-act31-2026-s59"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "ie-act31-2026-s59"
+            ],
+            "searched": [],
+            "display": [
+              "ie-act31-2026-s59"
+            ]
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [],
+          "searched": "The Regulation of Artificial Intelligence Act 2026; the national AI strategies; the standards authority's AI roadmap; searches for national AI test methods and tools.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [
+            {
+              "id": "bodies-a0c1f1badb35530080974efc77e4d35b",
+              "name": "Research Ireland",
+              "website": "https://www.researchireland.ie/",
+              "basis": "activity",
+              "note": "It is among the agencies behind a US-Ireland funding round, announced in April 2026, that supports a project on hidden security risks in machine learning.",
+              "citations": {
+                "name": [
+                  "ie-research-ireland-us-partnership-2026"
+                ],
+                "note": [
+                  "ie-research-ireland-us-partnership-2026"
+                ],
+                "display": [
+                  "ie-research-ireland-us-partnership-2026"
+                ]
+              }
+            }
+          ],
+          "sector_bodies": [
+            {
+              "id": "bodies-4c4d5b21438155899d621d2085e1b0f7",
+              "body_id": "related_bodies-d4735b5177315fc088857ac981629879",
+              "name": "Central Bank of Ireland",
+              "basis": "activity",
+              "note": "Its 2026 call for PhD projects, with the Insight research centre, sought ways to evaluate complex AI agents in financial services and identify frontier AI risks.",
+              "website": "https://www.centralbank.ie/",
+              "citations": {
+                "name": [
+                  "ie-cbi-supervisory-outlook-2026"
+                ],
+                "note": [
+                  "ie-cbi-phd-call-2026"
+                ],
+                "display": [
+                  "ie-cbi-phd-call-2026",
+                  "ie-cbi-supervisory-outlook-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "ie-cbi-phd-call-2026",
+            "ie-research-ireland-us-partnership-2026",
+            "ie-cbi-supervisory-outlook-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ie-research-ireland-us-partnership-2026"
+            ],
+            "sector_bodies": [
+              "ie-cbi-phd-call-2026",
+              "ie-cbi-supervisory-outlook-2026"
+            ],
+            "display": [
+              "ie-cbi-phd-call-2026",
+              "ie-research-ireland-us-partnership-2026",
+              "ie-cbi-supervisory-outlook-2026"
+            ]
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-ee70630acc404d8b8ed7db1f644acdd1",
+              "name": "National Cyber Security Centre",
+              "short": "NCSC",
+              "website": "https://www.ncsc.gov.ie/",
+              "basis": "activity",
+              "note": "Its advisory guidelines for public bodies, also applicable to other sectors, ask whether tests cover relevant attacks, such as attempts to bypass AI safeguards.",
+              "citations": {
+                "name": [
+                  "ie-ncsc-secure-ai-2026"
+                ],
+                "note": [
+                  "ie-ncsc-secure-ai-2026"
+                ],
+                "display": [
+                  "ie-ncsc-secure-ai-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-c5179cf4be7a44ab8b102637b960d45c",
+              "body_id": "related_bodies-ad4d9a0811ae5cf9b321e51cc4b69103",
+              "name": "Data Protection Commission",
+              "basis": "activity",
+              "note": "Its July 2024 guidance tells AI developers using personal data to assess their data protection duties and consider how to secure models against malicious use.",
+              "website": "https://www.dataprotection.ie/",
+              "citations": {
+                "name": [
+                  "ie-dpc-ai-llm-2024"
+                ],
+                "note": [
+                  "ie-dpc-ai-llm-2024"
+                ],
+                "display": [
+                  "ie-dpc-ai-llm-2024"
+                ]
+              }
+            },
+            {
+              "id": "bodies-8a00611b6261546baf7eda571d1883d9",
+              "name": "Department of Enterprise, Tourism and Employment",
+              "website": "https://enterprise.gov.ie/",
+              "basis": "activity",
+              "note": "Its online AI Act guidance tells organisations to identify where they use AI, ensure none of it is banned, and put oversight in place.",
+              "citations": {
+                "name": [
+                  "ie-dete-ai-act-organisation"
+                ],
+                "note": [
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-03db95bd415d52ef93cc1fa6c63955bf",
+              "body_id": "related_bodies-9104d0ab1fcf448b8dec94b322b5f345",
+              "name": "Workplace Relations Commission",
+              "basis": "activity",
+              "note": "Its web page on the AI Act tells employers to identify AI tools that may be high-risk or banned and build human oversight into decisions.",
+              "website": "https://www.workplacerelations.ie/",
+              "citations": {
+                "name": [
+                  "ie-wrc-ai-act-role"
+                ],
+                "note": [
+                  "ie-wrc-ai-act-role"
+                ],
+                "display": [
+                  "ie-wrc-ai-act-role"
+                ]
+              }
+            }
+          ],
+          "sector_bodies": [
+            {
+              "id": "bodies-94dd9475ec88553a8e34b507c6280a17",
+              "name": "Health Information and Quality Authority",
+              "basis": "activity",
+              "note": "Its July 2026 guidance advises health and social care services to get assurance from AI developers of rigorous testing, and to monitor AI tools continuously.",
+              "citations": {
+                "name": [
+                  "ie-hiqa-ai-guidance-2026"
+                ],
+                "note": [
+                  "ie-hiqa-ai-guidance-2026"
+                ],
+                "display": [
+                  "ie-hiqa-ai-guidance-2026"
+                ]
+              }
+            }
+          ],
+          "note": "The public service guidelines of the Department of Public Expenditure are not listed because they address the public service only.",
+          "source_ids": [
+            "ie-dper-ai-guidelines-2025",
+            "ie-ncsc-secure-ai-2026",
+            "ie-hiqa-ai-guidance-2026",
+            "ie-dpc-ai-llm-2024",
+            "ie-dete-ai-act-organisation",
+            "ie-wrc-ai-act-role"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ie-ncsc-secure-ai-2026",
+              "ie-dpc-ai-llm-2024",
+              "ie-dete-ai-act-organisation",
+              "ie-wrc-ai-act-role"
+            ],
+            "sector_bodies": [
+              "ie-hiqa-ai-guidance-2026"
+            ],
+            "note": [
+              "ie-dper-ai-guidelines-2025"
+            ],
+            "display": [
+              "ie-dper-ai-guidelines-2025",
+              "ie-ncsc-secure-ai-2026",
+              "ie-hiqa-ai-guidance-2026",
+              "ie-dpc-ai-llm-2024",
+              "ie-dete-ai-act-organisation",
+              "ie-wrc-ai-act-role"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [
+            {
+              "id": "bodies-81ebf52817314e72b9d85a6fd4ae5d7f",
+              "body_id": "related_bodies-a093d0d1cabc56f5909efe89c0a0fdc7",
+              "name": "AI Office of Ireland",
+              "basis": "mandate",
+              "note": "It is one of the authorities that enforce the AI Act, and must assign adjudicators to decide on suspected breaches referred to it.",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "ie-si405-2026",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "ie-si405-2026",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-56dd4a16eacc46bc835b3e463c3b1107",
+              "name": "Coimisiún na Meán",
+              "basis": "mandate",
+              "body_id": "related_bodies-4e4c2b39543b444bb6575a8261da9c93",
+              "note": "It oversees AI Act duties such as disclosing deepfakes, and bans on AI that manipulates or exploits people, for audiovisual, radio and online intermediary services.",
+              "website": "https://www.cnam.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-9cf18cdcb933455ba875a4a30ea402aa",
+              "body_id": "related_bodies-d4735b5177315fc088857ac981629879",
+              "name": "Central Bank of Ireland",
+              "basis": "mandate",
+              "note": "It oversees, for regulated financial service providers, the AI Act's bans on manipulative or exploitative AI and on social scoring, and may impose fines.",
+              "website": "https://www.centralbank.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-e17eed8751cc43b7b72985e55ea0903f",
+              "body_id": "related_bodies-ad4d9a0811ae5cf9b321e51cc4b69103",
+              "name": "Data Protection Commission",
+              "basis": "mandate",
+              "note": "It oversees AI Act bans, such as those on untargeted scraping of facial images for recognition databases and on predicting crime solely by profiling people.",
+              "website": "https://www.dataprotection.ie/",
+              "citations": {
+                "name": [
+                  "ie-ai-designation-si366-2025"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-0f99b123a0fc4b82a971bf3ad77989c8",
+              "body_id": "related_bodies-01fa81e941bc5bae8ca9fa7f877e8e91",
+              "name": "Commission for Communications Regulation",
+              "short": "ComReg",
+              "basis": "mandate",
+              "note": "It is to check high-risk AI used in critical digital infrastructure from December 2027, and in radio equipment from August 2028.",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-87e016d688934384b84f52a4f61542d5",
+              "body_id": "related_bodies-250e4a0cc7ea503d8b82dd2b1330124e",
+              "name": "Competition and Consumer Protection Commission",
+              "short": "CCPC",
+              "basis": "mandate",
+              "note": "Each is to check that high-risk AI in certain regulated products meets the EU AI Act's rules, which apply to it from 2 August 2028.",
+              "website": "https://www.ccpc.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-471bbc693144465fbc58aaf9d15999f5",
+              "body_id": "related_bodies-75a1658fb5e6592795a2b74ee717ee85",
+              "name": "Health and Safety Authority",
+              "basis": "mandate",
+              "note": "Each is to check that high-risk AI in certain regulated products meets the EU AI Act's rules, which apply to it from 2 August 2028.",
+              "website": "https://www.hsa.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-056ebb455a614537a804e25995eb78cf",
+              "body_id": "related_bodies-d6b400feeca05b98b9703755489ccf98",
+              "name": "Marine Survey Office",
+              "basis": "mandate",
+              "note": "Each is to check that high-risk AI in certain regulated products meets the EU AI Act's rules, which apply to it from 2 August 2028.",
+              "website": "https://www.gov.ie/en/department-of-transport/organisation-information/marine-survey-office-mso",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-4441e9d47a6548458b92b8328e15f4c3",
+              "body_id": "related_bodies-36ef31d0268f5dea9a304af6da4d8887",
+              "name": "Commission for Railway Regulation",
+              "basis": "mandate",
+              "note": "Each is to check that high-risk AI in certain regulated products meets the EU AI Act's rules, which apply to it from 2 August 2028.",
+              "website": "https://www.crr.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-66d141d1ba02477aa6e030af33257a82",
+              "body_id": "related_bodies-8bb24817e55b56d6ab517c100d63e903",
+              "name": "Health Products Regulatory Authority",
+              "short": "HPRA",
+              "basis": "mandate",
+              "note": "Each is to check that high-risk AI in certain regulated products meets the EU AI Act's rules, which apply to it from 2 August 2028.",
+              "website": "https://www.hpra.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-44d1061f80e04e54a8104434083ccb8c",
+              "name": "Workplace Relations Commission",
+              "basis": "mandate",
+              "body_id": "related_bodies-9104d0ab1fcf448b8dec94b322b5f345",
+              "note": "It oversees the ban on most AI that infers workers' emotions and, from December 2027, the rules for high-risk AI in employment.",
+              "website": "https://www.workplacerelations.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-wrc-ai-act-role"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-wrc-ai-act-role"
+                ]
+              }
+            },
+            {
+              "id": "bodies-acbf0524cf4f4044ab77af2167565858",
+              "name": "Health Service Executive",
+              "short": "HSE",
+              "basis": "mandate",
+              "body_id": "related_bodies-640cc63f4fa64d438d0059b256e78555",
+              "note": "Each is to check certain high-risk AI in its field (public healthcare, road traffic, or energy and water supply) under rules applying from December 2027.",
+              "website": "https://www.hse.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-ebc788932bcd4f16afe9aa136162f98d",
+              "name": "National Transport Authority",
+              "basis": "mandate",
+              "body_id": "related_bodies-14fd7690352e43eeb6693983e4d09cc9",
+              "note": "Each is to check certain high-risk AI in its field (public healthcare, road traffic, or energy and water supply) under rules applying from December 2027.",
+              "website": "https://www.nationaltransport.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-eb16d0bcc9d34c32b0250f36deec54b3",
+              "name": "Commission for Regulation of Utilities",
+              "basis": "mandate",
+              "body_id": "related_bodies-fa6521205a20404c8e13c06f4350cfa4",
+              "note": "Each is to check certain high-risk AI in its field (public healthcare, road traffic, or energy and water supply) under rules applying from December 2027.",
+              "website": "https://www.cru.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "ie-si405-2026",
+            "ie-ai-designation-si366-2025",
+            "r5-eu-ai-act-article74",
+            "ie-dete-ai-act-organisation",
+            "ie-wrc-ai-act-role",
+            "ie-act31-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ie-ai-designation-si366-2025",
+              "r5-eu-ai-act-article74",
+              "ie-si405-2026",
+              "ie-dete-ai-act-organisation",
+              "ie-wrc-ai-act-role",
+              "ie-act31-2026"
+            ],
+            "display": [
+              "ie-ai-designation-si366-2025",
+              "r5-eu-ai-act-article74",
+              "ie-si405-2026",
+              "ie-dete-ai-act-organisation",
+              "ie-wrc-ai-act-role",
+              "ie-act31-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-2601e464f41b48b489c8ce79ea8bef0b",
+              "body_id": "related_bodies-a093d0d1cabc56f5909efe89c0a0fdc7",
+              "name": "AI Office of Ireland",
+              "basis": "mandate",
+              "note": "It must coordinate the authorities that supervise AI, set up a forum for them to cooperate, and ease their access to technical and legal expertise.",
+              "citations": {
+                "name": [
+                  "ie-act31-2026-s9"
+                ],
+                "note": [
+                  "ie-act31-2026-s9",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "ie-act31-2026-s9",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-d5104b6ba35546eb8ff522d7aea2ac8b",
+              "name": "Irish National Accreditation Board",
+              "short": "INAB",
+              "website": "https://www.inab.ie/",
+              "basis": "mandate",
+              "note": "It must assess and monitor the bodies that check whether high-risk AI in certain products meets the AI Act, for several authorities that designate them.",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-d3056280eacd468f878bed1072b2e0da",
+              "body_id": "related_bodies-d7bc6145865158ddb5d236ca9dc89aec",
+              "name": "Minister for Enterprise, Tourism and Employment",
+              "basis": "mandate",
+              "note": "Each is responsible, for certain regulated products, for the procedures to designate the bodies that assess whether high-risk AI meets the AI Act.",
+              "citations": {
+                "name": [
+                  "ie-ai-designation-si366-2025",
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-2bf2f3410df14ab0a0fa6e7addac7466",
+              "body_id": "related_bodies-2e8d666d7b52507b80c55efa7ce08470",
+              "name": "Minister for Transport",
+              "basis": "mandate",
+              "note": "Each is responsible, for certain regulated products, for the procedures to designate the bodies that assess whether high-risk AI meets the AI Act.",
+              "citations": {
+                "name": [
+                  "ie-ai-designation-si366-2025"
+                ],
+                "note": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-8a21381bd6e94b6a8aee3d7d1ff87a11",
+              "body_id": "related_bodies-8bb24817e55b56d6ab517c100d63e903",
+              "name": "Health Products Regulatory Authority",
+              "short": "HPRA",
+              "basis": "mandate",
+              "note": "Each is responsible, for certain regulated products, for the procedures to designate the bodies that assess whether high-risk AI meets the AI Act.",
+              "website": "https://www.hpra.ie/",
+              "citations": {
+                "name": [
+                  "ie-ai-designation-si366-2025"
+                ],
+                "note": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            },
+            {
+              "id": "bodies-14dea4d2a03f45539e4aa8195206be51",
+              "body_id": "related_bodies-01fa81e941bc5bae8ca9fa7f877e8e91",
+              "name": "Commission for Communications Regulation",
+              "short": "ComReg",
+              "basis": "mandate",
+              "note": "Each is responsible, for certain regulated products, for the procedures to designate the bodies that assess whether high-risk AI meets the AI Act.",
+              "citations": {
+                "name": [
+                  "ie-ai-designation-si366-2025"
+                ],
+                "note": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ],
+                "display": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "ie-act31-2026-s9",
+            "ie-si405-2026",
+            "ie-ai-designation-si366-2025",
+            "r5-eu-ai-act-article74",
+            "ie-dete-ai-act-organisation",
+            "ie-act31-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ie-ai-designation-si366-2025",
+              "r5-eu-ai-act-article74",
+              "ie-si405-2026",
+              "ie-act31-2026-s9",
+              "ie-dete-ai-act-organisation",
+              "ie-act31-2026"
+            ],
+            "display": [
+              "ie-ai-designation-si366-2025",
+              "r5-eu-ai-act-article74",
+              "ie-si405-2026",
+              "ie-act31-2026-s9",
+              "ie-dete-ai-act-organisation",
+              "ie-act31-2026"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [],
+          "sector_bodies": [
+            {
+              "id": "bodies-c19cb8b37eb25958b62828a3de72c78a",
+              "body_id": "related_bodies-d4735b5177315fc088857ac981629879",
+              "name": "Central Bank of Ireland",
+              "basis": "mandate",
+              "note": "It monitors the market and assesses supervisory risks relating to the use of AI across the Irish financial sector and internationally.",
+              "website": "https://www.centralbank.ie/",
+              "citations": {
+                "name": [
+                  "ie-cbi-supervisory-outlook-2026"
+                ],
+                "note": [
+                  "ie-cbi-supervisory-outlook-2026"
+                ],
+                "display": [
+                  "ie-cbi-supervisory-outlook-2026"
+                ]
+              }
+            }
+          ],
+          "note": "NCSC-IE says it will continually assess the AI threat and capability landscape and review its AI security guidance.",
+          "searched": "NCSC-IE's guidance on securing AI adoption in the public sector; searches for national AI risk or capability monitoring.",
+          "source_ids": [
+            "ie-ncsc-secure-ai-2026",
+            "ie-cbi-supervisory-outlook-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "sector_bodies": [
+              "ie-cbi-supervisory-outlook-2026"
+            ],
+            "note": [
+              "ie-ncsc-secure-ai-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ie-ncsc-secure-ai-2026",
+              "ie-cbi-supervisory-outlook-2026"
+            ]
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [
+            {
+              "id": "bodies-fd087e5b41d254d38e0bad98516a3cfc",
+              "name": "Department of Finance",
+              "basis": "activity",
+              "note": "Its 2026 analysis sets out three illustrative scenarios for AI adoption, one of which puts employment in 2030 at 3.5% below the baseline.",
+              "citations": {
+                "name": [
+                  "ie-esri-finance-ai-income-2026"
+                ],
+                "note": [
+                  "ie-finance-apr-ai-2026"
+                ],
+                "display": [
+                  "ie-esri-finance-ai-income-2026",
+                  "ie-finance-apr-ai-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "ie-esri-finance-ai-income-2026",
+            "ie-finance-apr-ai-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ie-esri-finance-ai-income-2026",
+              "ie-finance-apr-ai-2026"
+            ],
+            "display": [
+              "ie-esri-finance-ai-income-2026",
+              "ie-finance-apr-ai-2026"
+            ]
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-668bd18a29a14af784ba9a755ba9f3cb",
+              "body_id": "related_bodies-a093d0d1cabc56f5909efe89c0a0fdc7",
+              "name": "AI Office of Ireland",
+              "basis": "mandate",
+              "note": "It must advise the Minister for Enterprise, Tourism and Employment, on request, on any matter related to its functions, such as coordinating AI supervision.",
+              "citations": {
+                "name": [
+                  "ie-act31-2026-s9"
+                ],
+                "note": [
+                  "ie-act31-2026-s9",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "ie-act31-2026-s9",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-b814cae3b4a5500a9425ea7eda32983a",
+              "name": "National Economic and Social Council",
+              "short": "NESC",
+              "website": "https://www.nesc.ie/",
+              "basis": "activity",
+              "note": "Its April 2026 report, meant to guide AI policy in Ireland, calls for a national AI foresight function and continuous evaluation of deployed AI systems.",
+              "citations": {
+                "name": [
+                  "ie-nesc-ai-report-2026"
+                ],
+                "note": [
+                  "ie-nesc-ai-report-2026",
+                  "ie-nesc-home"
+                ],
+                "display": [
+                  "ie-nesc-ai-report-2026",
+                  "ie-nesc-home"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "ie-act31-2026-s9",
+            "ie-nesc-ai-report-2026",
+            "ie-nesc-home",
+            "ie-act31-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ie-act31-2026-s9",
+              "ie-nesc-ai-report-2026",
+              "ie-nesc-home",
+              "ie-act31-2026"
+            ],
+            "display": [
+              "ie-act31-2026-s9",
+              "ie-nesc-ai-report-2026",
+              "ie-nesc-home",
+              "ie-act31-2026"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [
+            {
+              "id": "bodies-e57ac9114724415082c905a6e5bf3062",
+              "body_id": "related_bodies-a093d0d1cabc56f5909efe89c0a0fdc7",
+              "name": "AI Office of Ireland",
+              "basis": "mandate",
+              "note": "It must set up and maintain a register of all cases of banned AI practices and all reported serious incidents with high-risk AI in Ireland.",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "ie-si405-2026",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-48d7deba883e43f4b8a57dbc6fa4d547",
+              "body_id": "related_bodies-d4735b5177315fc088857ac981629879",
+              "name": "Central Bank of Ireland",
+              "basis": "mandate",
+              "note": "These bodies are to receive providers' reports of serious incidents with certain high-risk uses of AI, once the rules for these apply from December 2027.",
+              "website": "https://www.centralbank.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-b459da461bd542b691ce61f99aec083d",
+              "body_id": "related_bodies-ad4d9a0811ae5cf9b321e51cc4b69103",
+              "name": "Data Protection Commission",
+              "basis": "mandate",
+              "note": "These bodies are to receive providers' reports of serious incidents with certain high-risk uses of AI, once the rules for these apply from December 2027.",
+              "website": "https://www.dataprotection.ie/",
+              "citations": {
+                "name": [
+                  "ie-ai-designation-si366-2025"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "ie-ai-designation-si366-2025",
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7c209cfc6a2a4819821a3a1a3a5dffb8",
+              "name": "Workplace Relations Commission",
+              "basis": "mandate",
+              "body_id": "related_bodies-9104d0ab1fcf448b8dec94b322b5f345",
+              "note": "These bodies are to receive providers' reports of serious incidents with certain high-risk uses of AI, once the rules for these apply from December 2027.",
+              "website": "https://www.workplacerelations.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-12981a820b8a421183af3c348263ec99",
+              "name": "Health Service Executive",
+              "short": "HSE",
+              "basis": "mandate",
+              "body_id": "related_bodies-640cc63f4fa64d438d0059b256e78555",
+              "note": "These bodies are to receive providers' reports of serious incidents with certain high-risk uses of AI, once the rules for these apply from December 2027.",
+              "website": "https://www.hse.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-eee0b290319d454793197fdd6dc59bf4",
+              "name": "National Transport Authority",
+              "basis": "mandate",
+              "body_id": "related_bodies-14fd7690352e43eeb6693983e4d09cc9",
+              "note": "These bodies are to receive providers' reports of serious incidents with certain high-risk uses of AI, once the rules for these apply from December 2027.",
+              "website": "https://www.nationaltransport.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-b7bca49d45214de49640a79b09988c8e",
+              "name": "Commission for Regulation of Utilities",
+              "basis": "mandate",
+              "body_id": "related_bodies-fa6521205a20404c8e13c06f4350cfa4",
+              "note": "These bodies are to receive providers' reports of serious incidents with certain high-risk uses of AI, once the rules for these apply from December 2027.",
+              "website": "https://www.cru.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-fe3ac6a946294203ba2966752490c116",
+              "body_id": "related_bodies-01fa81e941bc5bae8ca9fa7f877e8e91",
+              "name": "Commission for Communications Regulation",
+              "short": "ComReg",
+              "basis": "mandate",
+              "note": "It is to receive providers' reports of serious incidents with high-risk AI in critical digital infrastructure from December 2027, and in radio equipment from August 2028.",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-5dbcd1282b274e9c9627d9c83754f10e",
+              "body_id": "related_bodies-250e4a0cc7ea503d8b82dd2b1330124e",
+              "name": "Competition and Consumer Protection Commission",
+              "short": "CCPC",
+              "basis": "mandate",
+              "note": "These bodies are to receive providers' reports of serious incidents with high-risk AI in certain regulated products, once the rules apply from August 2028.",
+              "website": "https://www.ccpc.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-ebebe44b02f542de83a2283461df4360",
+              "body_id": "related_bodies-75a1658fb5e6592795a2b74ee717ee85",
+              "name": "Health and Safety Authority",
+              "basis": "mandate",
+              "note": "These bodies are to receive providers' reports of serious incidents with high-risk AI in certain regulated products, once the rules apply from August 2028.",
+              "website": "https://www.hsa.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-5ec6e578beda40e7a005b09f6c43a34d",
+              "body_id": "related_bodies-d6b400feeca05b98b9703755489ccf98",
+              "name": "Marine Survey Office",
+              "basis": "mandate",
+              "note": "These bodies are to receive providers' reports of serious incidents with high-risk AI in certain regulated products, once the rules apply from August 2028.",
+              "website": "https://www.gov.ie/en/department-of-transport/organisation-information/marine-survey-office-mso",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-ab328f9424cb444b8f1504bedc8b1e1a",
+              "body_id": "related_bodies-36ef31d0268f5dea9a304af6da4d8887",
+              "name": "Commission for Railway Regulation",
+              "basis": "mandate",
+              "note": "These bodies are to receive providers' reports of serious incidents with high-risk AI in certain regulated products, once the rules apply from August 2028.",
+              "website": "https://www.crr.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-d7ae0fb0f8b744f4b99eb99709cbde8f",
+              "body_id": "related_bodies-8bb24817e55b56d6ab517c100d63e903",
+              "name": "Health Products Regulatory Authority",
+              "short": "HPRA",
+              "basis": "mandate",
+              "note": "It must be notified when high-risk AI in medical devices causes a breach of fundamental rights obligations, once the rules apply from August 2028.",
+              "website": "https://www.hpra.ie/",
+              "citations": {
+                "name": [
+                  "ie-si405-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "ie-si405-2026",
+                  "ie-dete-ai-act-organisation",
+                  "ie-act31-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "ie-si405-2026",
+            "ie-ai-designation-si366-2025",
+            "r5-eu-ai-act-article74",
+            "ie-dete-ai-act-organisation",
+            "ie-act31-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ie-ai-designation-si366-2025",
+              "r5-eu-ai-act-article74",
+              "ie-si405-2026",
+              "ie-dete-ai-act-organisation",
+              "ie-act31-2026"
+            ],
+            "display": [
+              "ie-ai-designation-si366-2025",
+              "r5-eu-ai-act-article74",
+              "ie-si405-2026",
+              "ie-dete-ai-act-organisation",
+              "ie-act31-2026"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "note": "The National Standards Authority of Ireland (NSAI) certifies organisations' AI management systems (ISO/IEC 42001).",
+          "searched": "The designation regulations S.I. 366/2025 and S.I. 405/2026; the standards authority's AI roadmap and its certification pages; searches for national AI certification.",
+          "source_ids": [
+            "ie-nsai-iso-42001"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "ie-nsai-iso-42001"
+            ],
+            "searched": [],
+            "display": [
+              "ie-nsai-iso-42001"
+            ]
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [],
+          "note": "The national digital and AI strategy says Ireland's AI Office will establish an AI regulatory sandbox.",
+          "searched": "The Regulation of Artificial Intelligence Act 2026; the national digital and AI strategy; the AI Office's page on its sandbox programme; searches for a national AI regulatory sandbox.",
+          "source_ids": [
+            "ie-digital-ireland-2030"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "ie-digital-ireland-2030"
+            ],
+            "searched": [],
+            "display": [
+              "ie-digital-ireland-2030"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/c45b07ee1a/state/ie.html",
+    "summary": "No qualifying institute identified as of October 2026. AI Office of Ireland is Ireland's AI Act single point of contact and market-surveillance authority, designated by law. It is one of 16 AI Act bodies recorded for Ireland.",
+    "notes": "Last full check: by 16 Oct 2026, searching in English.\n\nBy 22 Dec 2026 we had searched the Irish Statute Book, the departments' and regulators' sites, the advisory councils' sites, web search, the government's publications site, the regulators' and agencies' sites and the Oireachtas debates in English, for information on who covers each function; gov.ie in English, for information on status.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "europe_scope": [],
+      "eu_member": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "institute_id": [],
+      "related_bodies": [
+        "eu-ai-act-authorities-2026",
+        "ie-ai-office-established-2026",
+        "ie-ai-designation-si366-2025",
+        "ie-si405-2026"
+      ],
+      "next_check": [],
+      "check": [],
+      "region": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "function_coverage": [
+        "ie-ai-designation-si366-2025",
+        "r5-eu-ai-act-article74",
+        "ie-si405-2026",
+        "ie-act31-2026-s9",
+        "ie-act31-2026-s59",
+        "ie-digital-ireland-2030",
+        "ie-dper-ai-guidelines-2025",
+        "ie-ncsc-secure-ai-2026",
+        "ie-hiqa-ai-guidance-2026",
+        "ie-dpc-ai-llm-2024",
+        "ie-cbi-phd-call-2026",
+        "ie-research-ireland-us-partnership-2026",
+        "ie-dete-ai-act-organisation",
+        "ie-wrc-ai-act-role",
+        "ie-esri-finance-ai-income-2026",
+        "ie-nesc-ai-report-2026",
+        "ie-nesc-home",
+        "ie-nsai-iso-42001",
+        "ie-act31-2026",
+        "ie-finance-apr-ai-2026",
+        "ie-cbi-supervisory-outlook-2026"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "eu-ai-act-authorities-2026",
+        "ie-ai-office-established-2026",
+        "ie-ai-designation-si366-2025",
+        "r5-eu-ai-act-article74",
+        "ie-si405-2026",
+        "ie-act31-2026-s9",
+        "ie-act31-2026-s59",
+        "ie-digital-ireland-2030",
+        "ie-dper-ai-guidelines-2025",
+        "ie-ncsc-secure-ai-2026",
+        "ie-hiqa-ai-guidance-2026",
+        "ie-dpc-ai-llm-2024",
+        "ie-cbi-phd-call-2026",
+        "ie-research-ireland-us-partnership-2026",
+        "ie-dete-ai-act-organisation",
+        "ie-wrc-ai-act-role",
+        "ie-esri-finance-ai-income-2026",
+        "ie-nesc-ai-report-2026",
+        "ie-nesc-home",
+        "ie-nsai-iso-42001",
+        "ie-act31-2026",
+        "ie-finance-apr-ai-2026",
+        "ie-cbi-supervisory-outlook-2026"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "eu-ai-act-authorities-2026",
+        "ie-ai-office-established-2026"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": true,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "eu-ai-act-authorities-2026",
+        "ie-ai-office-established-2026",
+        "ie-ai-designation-si366-2025",
+        "r5-eu-ai-act-article74",
+        "fr-elysee-paris-call-2026",
+        "ie-si405-2026",
+        "ie-act31-2026-s9",
+        "ie-act31-2026-s59",
+        "ie-digital-ireland-2030",
+        "ie-dper-ai-guidelines-2025",
+        "ie-ncsc-secure-ai-2026",
+        "ie-hiqa-ai-guidance-2026",
+        "ie-dpc-ai-llm-2024",
+        "ie-cbi-phd-call-2026",
+        "ie-research-ireland-us-partnership-2026",
+        "ie-dete-ai-act-organisation",
+        "ie-wrc-ai-act-role",
+        "ie-esri-finance-ai-income-2026",
+        "ie-nesc-ai-report-2026",
+        "ie-nesc-home",
+        "ie-nsai-iso-42001",
+        "ie-act31-2026",
+        "ie-finance-apr-ai-2026",
+        "ie-cbi-supervisory-outlook-2026"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": [
+        {
+          "text": "Ireland Oifig IS na hÉireann",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state",
+            "/record/related_bodies/1/designation_state",
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/3/designation_state",
+            "/record/related_bodies/4/designation_state",
+            "/record/related_bodies/5/designation_state",
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/8/designation_state",
+            "/record/related_bodies/9/designation_state",
+            "/record/related_bodies/10/designation_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,IE,2025,5440278",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-elysee-paris-call-2026",
+      "title": "Paris Call for AI safety and security",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security",
+      "excerpts": []
+    },
+    {
+      "id": "gb-approach-2024",
+      "title": "AI Safety Institute approach to evaluations",
+      "url": "https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations",
+      "archive_url": "https://web.archive.org/web/20261017042410/https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations",
+      "excerpts": []
+    },
+    {
+      "id": "ie-act31-2026",
+      "title": "Regulation of Artificial Intelligence Act 2026",
+      "url": "https://www.irishstatutebook.ie/eli/2026/act/31/enacted/en/print",
+      "excerpts": [
+        {
+          "text": "An authorised officer may, with the consent of the applicable market surveillance authority, by notice in writing to the Office, refer a matter for adjudication in accordance with this section.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "The Office shall, as soon as practicable after receiving a notice under subsection (1)— (a) assign an adjudicator in accordance with Schedule 2 to whom the matter will be referred",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "In any matter referred to an adjudicator, the adjudicator shall make a finding on whether, on the balance of probabilities, a person has committed the infringement of the Artificial Intelligence Regulation",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "the administrative fine specified in the paragraph of Article 99 corresponding to the relevant infringement may be imposed by the Central Bank",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/note"
+          ]
+        },
+        {
+          "text": "The Office shall establish a co-operation forum to enable co-operation, coordination and information exchange among competent authorities responsible for the supervision and enforcement of the Artificial Intelligence Regulation in the State.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "“Minister” means the Minister for Enterprise, Tourism and Employment;",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "The Office shall, as soon as practicable after the coming into operation of this section, cause to be established and maintained, in such form as it considers appropriate, a register of the matters specified in subsection (2)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "all incidences of prohibited AI practices under Article 5 in the State;",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "all serious incidents of high-risk AI systems in the State reported under Article 73;",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Where a relevant market surveillance authority receives a notification related to a serious incident as defined in Article 3(49), the relevant market surveillance authority concerned shall, in accordance with Article 73(7), inform the relevant public bodies referred to in that Article.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/5/note",
+            "/record/function_coverage/cells/9/bodies/6/note",
+            "/record/function_coverage/cells/9/bodies/7/note",
+            "/record/function_coverage/cells/9/bodies/8/note",
+            "/record/function_coverage/cells/9/bodies/9/note",
+            "/record/function_coverage/cells/9/bodies/10/note",
+            "/record/function_coverage/cells/9/bodies/11/note"
+          ]
+        },
+        {
+          "text": "The Health Products Regulatory Authority shall be notified of serious incidents relating to high-risk AI systems which are safety components of devices or are themselves devices specified in Article 73(10).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/12/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-act31-2026-s59",
+      "title": "Regulation of Artificial Intelligence Act 2026, section 59",
+      "url": "https://www.irishstatutebook.ie/eli/2026/act/31/section/59/enacted/en/html",
+      "excerpts": [
+        {
+          "text": "Where a relevant market surveillance authority has proposed under subsection (3) that testing is required, it shall organise the testing requested in accordance with Article 77(3)",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Request by relevant fundamental rights public body to organise testing of a high-risk system",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-act31-2026-s9",
+      "title": "Regulation of Artificial Intelligence Act 2026, section 9",
+      "url": "https://www.irishstatutebook.ie/eli/2026/act/31/section/9/enacted/en/html",
+      "excerpts": [
+        {
+          "text": "coordinate the activities of relevant competent authorities to encourage consistent implementation and supervision of the Artificial Intelligence Regulation",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Functions of Office",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "provide advice to the Minister on any matter related to its functions as the Minister may request",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Functions of Office",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "facilitate access by competent authorities in the State to technical, legal and regulatory expertise in the field of AI",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-ai-designation-si366-2025",
+      "title": "S.I. No.366/2025 European Union (Artificial Intelligence) (Designation) Regulations 2025",
+      "url": "https://www.irishstatutebook.ie/eli/2025/si/366/made/en/pdf",
+      "excerpts": [
+        {
+          "text": "I, PETER BURKE, Minister for Enterprise, Tourism and Employment, in exercise of the powers conferred on me by section 3 of the European Communities Act 1972 (No. 27 of 1972)",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_basis",
+            "/record/related_bodies/2/designation_basis",
+            "/record/related_bodies/3/designation_basis",
+            "/record/related_bodies/4/designation_basis",
+            "/record/related_bodies/5/designation_basis",
+            "/record/related_bodies/6/designation_basis",
+            "/record/related_bodies/7/designation_basis",
+            "/record/related_bodies/8/designation_basis",
+            "/record/related_bodies/9/designation_basis",
+            "/record/related_bodies/10/designation_basis"
+          ]
+        },
+        {
+          "text": "The Data Protection Commission is designated as the market surveillance authority for the purposes of Article 74(8).",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/9/bodies/2/name"
+          ]
+        },
+        {
+          "text": "(a) in respect of Union harmonisation legislation listed in points 1, 2, 4, 5, 7, 9 and 10 of Section A, Annex I, the Minister;",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "For the purposes of Article 28, the following bodies are designated as notifying authorities:",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/2/name",
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        },
+        {
+          "text": "(b) in respect of Union harmonisation legislation listed in points 3 and 8 of Section A, Annex I, the Minister for Transport;",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "For the purposes of Article 28, the following bodies are designated as notifying authorities:",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/3/name",
+            "/record/function_coverage/cells/5/bodies/1/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        },
+        {
+          "text": "(c) in respect of Union harmonisation legislation listed in points 11 and 12 of Section A, Annex I, the Health Products Regulatory Authority;",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "For the purposes of Article 28, the following bodies are designated as notifying authorities:",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/4/name",
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        },
+        {
+          "text": "(d) in respect of Union harmonisation legislation listed in point 6 of Section A, Annex I, the Commission for Communications Regulation.",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "For the purposes of Article 28, the following bodies are designated as notifying authorities:",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/5/name",
+            "/record/function_coverage/cells/5/bodies/5/note",
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/4/note"
+          ]
+        },
+        {
+          "text": "For the purposes of Article 28, the following bodies are designated as notifying authorities:",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-ai-office-established-2026",
+      "title": "EU AI Act",
+      "url": "https://enterprise.gov.ie/en/what-we-do/innovation-research-development/artificial-intelligence/eu-ai-act/",
+      "excerpts": [
+        {
+          "text": "Single point of contact The AI Office of Ireland was established on 2 August 2026. It is an independent statutory body established under the Regulation of Artificial Intelligence Act 2026.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_basis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-cbi-phd-call-2026",
+      "title": "AI & Data Science PhD Funding Opportunities: Central Bank Frameworks, 2026 Call Document",
+      "url": "https://www.insight-centre.org/wp-content/uploads/2026/03/FULL-CALL-Doc-Insight-Centre-CBI-AI_PhD_19_03.2026_CLEAN.pdf",
+      "excerpts": [
+        {
+          "text": "AI & Data Science PhD Funding Opportunities – Central Bank Frameworks – 2026 Call Document",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "2026 Call Deadline: April 10th, 2026 CENTRAL BANK OF IRELAND & INSIGHT RESEARCH IRELAND CENTRE FOR DATA ANALYTICS",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "Focus area 2 aims to provide enhanced public interest understanding and development of approaches to evaluating more complex agentic AI systems - thereby strengthening the Central Bank’s ability to identify and assess current and frontier AI risks.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "developing evaluation science for complex AI systems in financial services",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/sector_bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-cbi-supervisory-outlook-2026",
+      "title": "Regulatory & Supervisory Outlook, February 2026",
+      "url": "https://www.centralbank.ie/docs/default-source/publications/regulatory-and-supervisory-outlook-reports/regulatory-supervisory-outlook-report-2026.pdf",
+      "excerpts": [
+        {
+          "text": "The Central Bank continues to undertake market monitoring and supervisory risk assessment work relating to the use of AI across the Irish financial sector and internationally.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "Central Bank of Ireland Regulatory & Supervisory Outlook February 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/sector_bodies/0/name",
+            "/record/function_coverage/cells/2/sector_bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-dete-ai-act-organisation",
+      "title": "The EU AI Act and my organisation",
+      "url": "https://enterprise.gov.ie/en/what-we-do/innovation-research-development/artificial-intelligence/eu-ai-act/eu-ai-act-and-my-organisation.html",
+      "excerpts": [
+        {
+          "text": "Create internal policies for responsible AI use. This may include assigning responsibility for AI oversight, maintaining documentation, and establishing procedures for monitoring AI systems.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/name"
+          ]
+        },
+        {
+          "text": "What do I need to do to comply with the EU AI Act in my organisation?",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Identify where AI is used in your organisation",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Ensure your organisation is not using AI systems that are banned under the Act, such as certain forms of manipulative or exploitative AI.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Put governance and oversight in place",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Certain AI uses (like manipulative or exploitative systems) are illegal.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/2/note"
+          ]
+        },
+        {
+          "text": "They inspect and monitor AI systems and enforce compliance.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/note"
+          ]
+        },
+        {
+          "text": "These bodies are responsible for checking AI systems on the Irish market to ensure that they comply with the applicable requirements.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/4/bodies/5/note",
+            "/record/function_coverage/cells/4/bodies/6/note",
+            "/record/function_coverage/cells/4/bodies/7/note",
+            "/record/function_coverage/cells/4/bodies/8/note",
+            "/record/function_coverage/cells/4/bodies/9/note",
+            "/record/function_coverage/cells/4/bodies/11/note",
+            "/record/function_coverage/cells/4/bodies/12/note",
+            "/record/function_coverage/cells/4/bodies/13/note"
+          ]
+        },
+        {
+          "text": "The rules for high-risk AI systems listed in Annex III apply from 2 December 2027, while the rules for high-risk AI systems covered by Annex I apply from 2 August 2028.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/4/bodies/5/note",
+            "/record/function_coverage/cells/4/bodies/6/note",
+            "/record/function_coverage/cells/4/bodies/7/note",
+            "/record/function_coverage/cells/4/bodies/8/note",
+            "/record/function_coverage/cells/4/bodies/9/note",
+            "/record/function_coverage/cells/4/bodies/10/note",
+            "/record/function_coverage/cells/4/bodies/11/note",
+            "/record/function_coverage/cells/4/bodies/12/note",
+            "/record/function_coverage/cells/4/bodies/13/note",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/5/note",
+            "/record/function_coverage/cells/9/bodies/6/note",
+            "/record/function_coverage/cells/9/bodies/7/note",
+            "/record/function_coverage/cells/9/bodies/8/note",
+            "/record/function_coverage/cells/9/bodies/9/note",
+            "/record/function_coverage/cells/9/bodies/10/note",
+            "/record/function_coverage/cells/9/bodies/11/note",
+            "/record/function_coverage/cells/9/bodies/12/note"
+          ]
+        },
+        {
+          "text": "Independent organisations designated by Member States to assess and certify whether high-risk AI systems comply with the AI Act before they are deployed.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note",
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-digital-ireland-2030",
+      "title": "Digital Ireland: National Digital and AI Strategy 2030",
+      "url": "https://assets.gov.ie/static/documents/5e511b3a/National_Digital_and_AI_Strategy_2030.pdf",
+      "excerpts": [
+        {
+          "text": "The AI Office will establish an AI Regulatory Sandbox, to provide a safe, supervised environment for innovators to test new digital and AI solutions in partnership with compliance experts.",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-dpc-ai-llm-2024",
+      "title": "AI, Large Language Models and Data Protection",
+      "url": "https://www.dataprotection.ie/en/dpc-guidance/blogs/AI-LLMs-and-Data-Protection",
+      "excerpts": [
+        {
+          "text": "If your organisation intends to create an AI product that uses personal data, if you intend to offer it to others or if you intend to repurpose an existing AI product for a new purpose, you need to assess your GDPR compliance obligations.",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "18th July 2024",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Consider how you secure and protect your AI product/models and any associated personal data. Do so considering how they are used, from both authorised and unauthorised use; any possible unintended consequences; any malicious use or interaction",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-dper-ai-guidelines-2025",
+      "title": "Guidelines for the Responsible Use of Artificial Intelligence in the Public Service",
+      "url": "https://assets.gov.ie/static/documents/09fe3ad4/Guidelines_for_the_Responsible_Use_of_AI_in_the_Public_Service_20250918.pdf",
+      "excerpts": [
+        {
+          "text": "Guidelines for the Responsible Use of Artificial Intelligence in the Public Service Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        },
+        {
+          "text": "in a high-risk context, a human must make the final decision",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-esri-finance-ai-income-2026",
+      "title": "Artificial intelligence and income inequality in Ireland",
+      "url": "https://www.esri.ie/publications/artificial-intelligence-and-income-inequality-in-ireland",
+      "excerpts": [
+        {
+          "text": "Using evidence from international research, we simulate a range of plausible scenarios for AI adoption and its effect on employment, wages and capital income.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Publisher ESRI and Department of Finance",
+              "kind": "definition"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-finance-apr-ai-2026",
+      "title": "Annual Progress Report 2026, Chapter 6: Alternative scenarios - Potential impact of AI",
+      "url": "https://assets.gov.ie/static/documents/8344d465/Annual_Progress_Report_2026_-_AI-related_analysis.pdf",
+      "excerpts": [
+        {
+          "text": "Annual Progress Report 2026 Chapter 6: Alternative scenarios - Potential impact of AI",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Source: Department of Finance.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "This analysis explores three different AI adoption pathways, each with varying impacts on both employment and TFP. No probability is assigned to any of the scenarios.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "These scenarios are purely illustrative and are not forecasts",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "overall employment growth slows significantly, with the level of employment down 3½ per cent relative to baseline in 2030",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-hiqa-ai-guidance-2026",
+      "title": "National Guidance for the Responsible and Safe Use of Artificial Intelligence in Health and Social Care Services",
+      "url": "https://www.hiqa.ie/sites/default/files/2026-07/National-Guidance-for-the-Responsible-and-Safe-Use-of-Artificial-Intelligence-in-Health-and-Social-Care.pdf",
+      "excerpts": [
+        {
+          "text": "National Guidance for the Responsible and Safe Use of Artificial Intelligence in Health and Social Care Services July 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "The guidance is intended for use by all services and organisations that provide health and social care in Ireland",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "National Guidance for the Responsible and Safe Use of Artificial Intelligence in Health and Social Care Services",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "The service has assurances of the following from the AI developer: rigorous testing, verification of conformity assessment if required, use of representative data, evidence-based evaluation and validation in real-world settings.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "There are systems in place for continuous monitoring of AI tools",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "The Health Information and Quality Authority (HIQA) is an independent statutory body",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/sector_bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-ncsc-secure-ai-2026",
+      "title": "Securing AI Adoption in the Public Sector: Cyber Security Guidelines for AI Deployments",
+      "url": "https://www.ncsc.gov.ie/pdfs/NCSC_Secure_AI_Adoption_2026.pdf",
+      "excerpts": [
+        {
+          "text": "These guidelines are intended for public sector organisations in Ireland that are developing, procuring, deploying, or already operating AI",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name"
+          ]
+        },
+        {
+          "text": "NCSC-IE will continually assess the AI threat and capability landscape and will review its AI security guidance as the operational environment, feedback from public sector bodies, and regulatory context evolve.",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/note"
+          ]
+        },
+        {
+          "text": "These guidelines are advisory rather than mandatory",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "These guidelines are intended for public sector organisations in Ireland that are developing, procuring, deploying, or already operating AI- enabled systems or services.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "They are also applicable to other sectors who have or plan to integrate AI in their organisations.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Does the test plan cover functional, edge case, performance and fairness tests alongside AI-specific adversarial tests such as prompt injection, jailbreak attempts and training or context extraction where relevant to the use case?",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-nesc-ai-report-2026",
+      "title": "Artificial Intelligence in Service of Society: Navigating Our Way Forward – Accessible Version",
+      "url": "https://www.nesc.ie/council-reports-accessible-versions/artificial-intelligence-in-service-of-society-navigating-our-way-forward-accessible-version-2/",
+      "excerpts": [
+        {
+          "text": "From these reflections, a set of priority actions is derived to guide policy, governance and implementation in pursuit of responsible and inclusive AI in Ireland.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "We are the national advisory body to the Taoiseach and the Irish Government, providing research, dialogue and advice",
+              "kind": "definition",
+              "source_id": "ie-nesc-home"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "COUNCIL PAPER No.173 April 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Establish a dedicated and coherent national AI foresight function with responsibility for horizon scanning, scenario development and long-range analysis of technological, societal and economic impacts.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Move beyond point-in-time approval models by requiring continuous, proportionate evaluation of AI systems once deployed.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-nesc-home",
+      "title": "National Economic and Social Council",
+      "url": "https://www.nesc.ie/",
+      "excerpts": [
+        {
+          "text": "We are the national advisory body to the Taoiseach and the Irish Government, providing research, dialogue and advice",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-nsai-iso-42001",
+      "title": "ISO/IEC 42001 Artificial Intelligence Management System",
+      "url": "https://www.nsai.ie/certification/management-systems/iso-iec42001-ai-management-system-certification-services/",
+      "excerpts": [
+        {
+          "text": "To begin the ISO/IEC 42001 certification process with NSAI, organisations typically: 1. Familiarise themselves with the ISO/IEC 42001:2023 standard. 2. Conduct a self-assessment or gap analysis against the requirements. 3. Implement or update their AI Management System to address identified gaps.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-research-ireland-us-partnership-2026",
+      "title": "Spotlight on US-Ireland R&D Partnership funding",
+      "url": "https://www.researchireland.ie/news/us-ireland-research-partnership/",
+      "excerpts": [
+        {
+          "text": "Value of Award: RoI: €326,843 NI: £267,125 US: $500,000 Partner Institutions: Queen’s University Belfast and University of California Riverside Lay abstract: This project will investigate hidden security and privacy risks in modern machine learning (ML) systems.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "The funding agencies involved in this latest round are Research Ireland and the Health Research Board (HRB) in RoI",
+              "kind": "definition"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name"
+          ]
+        },
+        {
+          "text": "News 29 April 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "The funding agencies involved in this latest round are Research Ireland and the Health Research Board (HRB) in RoI, the Department for the Economy (DfE) and the Health & Social Care R&D Division (HSC R&D) in NI, and the National Science Foundation (NSF) and the National Institutes of Health (NIH)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "This project will investigate hidden security and privacy risks in modern machine learning (ML) systems.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-si405-2026",
+      "title": "S.I. No. 405/2026 European Union (Artificial Intelligence) (Designation) (Amendment) Regulations 2026",
+      "url": "https://www.irishstatutebook.ie/eli/2026/si/405/made/en/print",
+      "excerpts": [
+        {
+          "text": "Oifig IS na hÉireann is designated as a market surveillance authority for the purposes of Article 70(1).",
+          "accessed": "2026-12-15",
+          "gloss": "The AI Office of Ireland is designated as a market surveillance authority for the purposes of Article 70(1).",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Coimisiún na Meán is designated as the market surveillance authority for the purposes of Article 50",
+          "accessed": "2026-12-15",
+          "gloss": "The Media Commission is designated as the market surveillance authority for the purposes of Article 50",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/name",
+            "/record/related_bodies/11/designation_state",
+            "/record/related_bodies/11/designation_basis"
+          ]
+        },
+        {
+          "text": "The Central Bank of Ireland is designated as the market surveillance authority for the purposes of paragraph (6) of Article 74",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/9/bodies/1/name"
+          ]
+        },
+        {
+          "text": "6. Point 6 Commission for Communications Regulation",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 1 Regulation 3 Designation of market surveillance authorities for the purposes of Section A, Annex I",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/name",
+            "/record/function_coverage/cells/9/bodies/7/name",
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/7/note"
+          ]
+        },
+        {
+          "text": "2. Point 2 Competition and Consumer Protection Commission",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 1 Regulation 3 Designation of market surveillance authorities for the purposes of Section A, Annex I",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/5/name",
+            "/record/function_coverage/cells/9/bodies/8/name",
+            "/record/function_coverage/cells/4/bodies/5/note",
+            "/record/function_coverage/cells/9/bodies/8/note"
+          ]
+        },
+        {
+          "text": "4. Point 4 Health and Safety Authority",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 1 Regulation 3 Designation of market surveillance authorities for the purposes of Section A, Annex I",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/6/name",
+            "/record/function_coverage/cells/9/bodies/9/name",
+            "/record/function_coverage/cells/4/bodies/6/note",
+            "/record/function_coverage/cells/9/bodies/9/note"
+          ]
+        },
+        {
+          "text": "3. Point 3 Marine Survey Office",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 1 Regulation 3 Designation of market surveillance authorities for the purposes of Section A, Annex I",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/7/name",
+            "/record/function_coverage/cells/9/bodies/10/name",
+            "/record/function_coverage/cells/4/bodies/7/note",
+            "/record/function_coverage/cells/9/bodies/10/note"
+          ]
+        },
+        {
+          "text": "8. Point 8 Commission for Railway Regulation",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 1 Regulation 3 Designation of market surveillance authorities for the purposes of Section A, Annex I",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/8/name",
+            "/record/function_coverage/cells/9/bodies/11/name",
+            "/record/function_coverage/cells/4/bodies/8/note",
+            "/record/function_coverage/cells/9/bodies/11/note"
+          ]
+        },
+        {
+          "text": "13. Point 11 Health Products Regulatory Authority",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 1 Regulation 3 Designation of market surveillance authorities for the purposes of Section A, Annex I",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/9/name",
+            "/record/function_coverage/cells/9/bodies/12/name",
+            "/record/function_coverage/cells/4/bodies/9/note"
+          ]
+        },
+        {
+          "text": "6. Point 4 Workplace Relations Commission",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 2 Regulation 4 Designation of market surveillance authorities for the purposes of Annex III",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/10/name",
+            "/record/function_coverage/cells/9/bodies/3/name",
+            "/record/related_bodies/15/designation_state",
+            "/record/related_bodies/15/designation_basis",
+            "/record/function_coverage/cells/4/bodies/10/note",
+            "/record/function_coverage/cells/9/bodies/3/note"
+          ]
+        },
+        {
+          "text": "used for access to essential public healthcare services and benefits) Health Service Executive",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 2 Regulation 4 Designation of market surveillance authorities for the purposes of Annex III",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/11/name",
+            "/record/function_coverage/cells/9/bodies/4/name",
+            "/record/related_bodies/13/designation_state",
+            "/record/related_bodies/13/designation_basis"
+          ]
+        },
+        {
+          "text": "entry no. 2(d) in columns (1) and (2) of the Table set out in the Schedule to the Regulations of 2024) National Transport Authority",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 2 Regulation 4 Designation of market surveillance authorities for the purposes of Annex III",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/12/name",
+            "/record/function_coverage/cells/9/bodies/5/name",
+            "/record/related_bodies/14/designation_state",
+            "/record/related_bodies/14/designation_basis"
+          ]
+        },
+        {
+          "text": "entry no. 6 and entry no. 7 in column (1) of the Table set out in the Schedule to the Regulations of 2024) Commission for Regulation of Utilities",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Schedule 2 Regulation 4 Designation of market surveillance authorities for the purposes of Annex III",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/13/name",
+            "/record/function_coverage/cells/9/bodies/6/name",
+            "/record/related_bodies/12/designation_state",
+            "/record/related_bodies/12/designation_basis"
+          ]
+        },
+        {
+          "text": "The Irish National Accreditation Board shall carry out the assessment and monitoring referred to in Article 28(1) in relation to the notifying authorities designated under subparagraphs (a), (b) and (d) of paragraph (1).",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "in paragraph (a), by the substitution of “the Minister for Enterprise, Tourism and Employment” for “the Minister”",
+          "anchors": [
+            {
+              "text": "(d) in Regulation 5",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/2/name",
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        },
+        {
+          "text": "Coimisiún na Meán is designated as the market surveillance authority for the purposes of Article 50, insofar as that Article relates to providers or deployers of AI systems, where the provider or deployer is – (a) an intermediary service, (b) an audiovisual media service",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Point (a) (insofar as it relates to the placing on the market, the putting into service or the use of an AI system by an intermediary service, an audiovisual media service, a sound broadcasting service, a relevant designated online service, or a hosting service) Coimisiún na Meán",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Point (b) (insofar as it relates to the placing on the market, the putting into service or the use of an AI system by an intermediary service, an audiovisual media service, a sound broadcasting service, a relevant designated online service, or a hosting service) Coimisiún na Meán",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Each of the bodies specified in the third column of Schedule 3 is designated as the market surveillance authority for the purpose of the point of Article 5(1) insofar as is specified in the second column of that Schedule opposite mention of the body concerned.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/4/bodies/10/note"
+          ]
+        },
+        {
+          "text": "Point (a) (insofar as it relates to the placing on the market, the putting into service or the use of an AI system by a regulated financial service provider in direct connection with the provision of financial services) Central Bank of Ireland",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Point (b) (insofar as it relates to the placing on the market, the putting into service or the use of an AI system by a regulated financial service provider in direct connection with the provision of financial services) Central Bank of Ireland",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Point (c) (insofar as it relates to the placing on the market, the putting into service or the use of an AI system by a regulated financial service provider in direct connection with the provision of financial services) Central Bank of Ireland",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/note"
+          ]
+        },
+        {
+          "text": "7. Point (d) Data Protection Commission",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/3/note"
+          ]
+        },
+        {
+          "text": "8. Point (e) Data Protection Commission",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/3/note"
+          ]
+        },
+        {
+          "text": "each of the market surveillance authorities specified in the third column of Schedule 1 is designated as the national competent authority for the purpose of the point of Section A, Annex I specified in the second column of that Schedule",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/4/bodies/5/note",
+            "/record/function_coverage/cells/4/bodies/6/note",
+            "/record/function_coverage/cells/4/bodies/7/note",
+            "/record/function_coverage/cells/4/bodies/8/note",
+            "/record/function_coverage/cells/4/bodies/9/note",
+            "/record/function_coverage/cells/9/bodies/7/note",
+            "/record/function_coverage/cells/9/bodies/8/note",
+            "/record/function_coverage/cells/9/bodies/9/note",
+            "/record/function_coverage/cells/9/bodies/10/note",
+            "/record/function_coverage/cells/9/bodies/11/note"
+          ]
+        },
+        {
+          "text": "Point 2 (insofar as it relates to high-risk AI systems intended to be used by a critical entity in respect of critical digital infrastructure, as specified at entry no. 8 in column (1) of the Table set out in the Schedule to the Regulations of 2024) Commission for Communications Regulation",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/7/note"
+          ]
+        },
+        {
+          "text": "Point (f) (other than in relation to education institutions) Workplace Relations Commission",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/10/note"
+          ]
+        },
+        {
+          "text": "Each of the bodies specified in the third column of Schedule 2 is designated as the market surveillance authority for the purpose of the point of Annex III insofar as is specified in the second column of that Schedule opposite mention of the body concerned.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/10/note",
+            "/record/function_coverage/cells/4/bodies/11/note",
+            "/record/function_coverage/cells/4/bodies/12/note",
+            "/record/function_coverage/cells/4/bodies/13/note",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/5/note",
+            "/record/function_coverage/cells/9/bodies/6/note"
+          ]
+        },
+        {
+          "text": "Point 5(a) (insofar as high-risk AI systems listed in that point are used for access to essential public healthcare services and benefits) Health Service Executive",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/11/note",
+            "/record/function_coverage/cells/4/bodies/12/note",
+            "/record/function_coverage/cells/4/bodies/13/note",
+            "/record/function_coverage/cells/9/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Point 2 (insofar as it relates to high-risk AI systems intended to be used by a critical entity in the management and operation of road traffic, as specified at entry no. 2(d) in columns (1) and (2) of the Table set out in the Schedule to the Regulations of 2024) National Transport Authority",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/11/note",
+            "/record/function_coverage/cells/4/bodies/12/note",
+            "/record/function_coverage/cells/4/bodies/13/note",
+            "/record/function_coverage/cells/9/bodies/5/note"
+          ]
+        },
+        {
+          "text": "high-risk AI systems intended to be used by a critical entity in respect of the supply of gas, heating or electricity, as specified at entry no. 1(a), (b) and (d) in column (1) of the Table set out in the Schedule to the Regulations of 2024) Commission for Regulation of Utilities",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/11/note",
+            "/record/function_coverage/cells/4/bodies/12/note",
+            "/record/function_coverage/cells/4/bodies/13/note",
+            "/record/function_coverage/cells/9/bodies/6/note"
+          ]
+        },
+        {
+          "text": "high-risk AI systems intended to be used by a critical entity in respect of the supply of water, as specified at entry no. 6 and entry no. 7 in column (1) of the Table set out in the Schedule to the Regulations of 2024) Commission for Regulation of Utilities",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/11/note",
+            "/record/function_coverage/cells/4/bodies/12/note",
+            "/record/function_coverage/cells/4/bodies/13/note",
+            "/record/function_coverage/cells/9/bodies/6/note"
+          ]
+        },
+        {
+          "text": "Point 5(b) (insofar as it relates to the placing on the market, the putting into service or the use of a high-risk AI system by a regulated financial service provider in direct connection with the provision of financial services) Central Bank of Ireland",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/1/note"
+          ]
+        },
+        {
+          "text": "11. Point 6 Data Protection Commission",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ie-wrc-ai-act-role",
+      "title": "WRC Role under EU AI Act",
+      "url": "https://www.workplacerelations.ie/en/what_you_should_know/ai-act/wrc-role-under-eu-ai-act/",
+      "excerpts": [
+        {
+          "text": "Map where AI tools are used in recruitment, HR, workforce management and employee monitoring.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "What should employers do now?",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/3/name",
+            "/record/function_coverage/cells/3/bodies/3/note"
+          ]
+        },
+        {
+          "text": "What should employers do now?",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Identify whether any systems may be high-risk or prohibited.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Ensure human oversight, transparency and accountability are built into decision-making.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/3/note"
+          ]
+        },
+        {
+          "text": "the WRC has a specific market surveillance role in relation to certain prohibited AI practices in the workplace, including AI systems that infer the emotions of workers or job applicants, except in the limited circumstances permitted under the AI Act",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/10/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred.",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Article 73 Reporting of serious incidents"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/5/note",
+            "/record/function_coverage/cells/9/bodies/6/note",
+            "/record/function_coverage/cells/9/bodies/7/note",
+            "/record/function_coverage/cells/9/bodies/8/note",
+            "/record/function_coverage/cells/9/bodies/9/note",
+            "/record/function_coverage/cells/9/bodies/10/note",
+            "/record/function_coverage/cells/9/bodies/11/note"
+          ]
+        },
+        {
+          "text": "Deployers of an AI system that generates or manipulates image, audio or video content constituting a deep fake, shall disclose that the content has been artificially generated or manipulated.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note"
+          ]
+        },
+        {
+          "text": "The following AI practices shall be prohibited:",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/4/bodies/10/note"
+          ]
+        },
+        {
+          "text": "the placing on the market, the putting into service or the use of AI systems for the evaluation or classification of natural persons or groups of persons over a certain period of time based on their social behaviour",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/note"
+          ]
+        },
+        {
+          "text": "with the social score leading to either or both of the following",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/note"
+          ]
+        },
+        {
+          "text": "the use of AI systems that create or expand facial recognition databases through the untargeted scraping of facial images from the internet or CCTV footage",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/3/note"
+          ]
+        },
+        {
+          "text": "the use of an AI system for making risk assessments of natural persons in order to assess or predict the risk of a natural person committing a criminal offence, based solely on the profiling of a natural person or on assessing their personality traits and characteristics",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/3/note"
+          ]
+        },
+        {
+          "text": "For high-risk AI systems related to products covered by the Union harmonisation legislation listed in Section A of Annex I, the market surveillance authority for the purposes of this Regulation shall be the authority responsible for market surveillance activities designated under those legal acts.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/4/bodies/5/note",
+            "/record/function_coverage/cells/4/bodies/6/note",
+            "/record/function_coverage/cells/4/bodies/7/note",
+            "/record/function_coverage/cells/4/bodies/8/note",
+            "/record/function_coverage/cells/4/bodies/9/note",
+            "/record/function_coverage/cells/5/bodies/1/note",
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/5/note",
+            "/record/function_coverage/cells/9/bodies/7/note",
+            "/record/function_coverage/cells/9/bodies/8/note",
+            "/record/function_coverage/cells/9/bodies/9/note",
+            "/record/function_coverage/cells/9/bodies/10/note",
+            "/record/function_coverage/cells/9/bodies/11/note"
+          ]
+        },
+        {
+          "text": "Employment, workers’ management and access to self-employment",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/10/note"
+          ]
+        },
+        {
+          "text": "Each Member State shall designate or establish at least one notifying authority responsible for setting up and carrying out the necessary procedures for the assessment, designation and notification of conformity assessment bodies and for their monitoring.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note",
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        },
+        {
+          "text": "the notification of serious incidents shall be limited to those referred to in Article 3, point (49)(c) of this Regulation, and shall be made to the national competent authority chosen for that purpose",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/12/note"
+          ]
+        },
+        {
+          "text": "the infringement of obligations under Union law intended to protect fundamental rights",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/12/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

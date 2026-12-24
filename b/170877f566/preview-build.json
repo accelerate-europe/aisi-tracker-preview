@@ -1,0 +1,10 @@
+{
+  "notice": "This build is unpublished. Do not cite it.",
+  "branch": "code-1.7.0-cards-out",
+  "commit": "170877f5665b4cf7b82a8486275845882ecaeaee",
+  "built": "2026-12-23T17:41:38Z",
+  "as_of": "2026-12-23",
+  "version": "1.7.0-dev",
+  "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/51396939467",
+  "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/"
+}

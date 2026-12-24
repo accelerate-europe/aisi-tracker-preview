@@ -1,0 +1,4189 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-24",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.7.0-last",
+      "commit": "75eff605105c4df7c73699efdbd5ed2d8833f340",
+      "built": "2026-12-24T03:15:08Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/3",
+  "record": {
+    "id": "ES",
+    "name": "Spain",
+    "kind": "state",
+    "europe_scope": true,
+    "eu_member": true,
+    "population": {
+      "value": 49128297,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "institute_id": "es-isia",
+    "related_bodies": [
+      {
+        "name": "Agencia Española de Supervisión de Inteligencia Artificial (AESIA)",
+        "name_en": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)",
+        "website": "https://www.aesia.gob.es/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "es-cabinet-ai-governance-bill-2026",
+          "eu-ai-act-authorities-2026",
+          "es-congreso-121-000096-2026",
+          "es-bocg-a-97-1-2026",
+          "es-rd-806-2026"
+        ],
+        "authority_roles": [
+          "single_point_of_contact"
+        ],
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-ac6e5fc2826b586cb53ec652868a94d3",
+        "designation_note": "The designation is not final: the European Commission's list marks it as pending, and the bill that would have made it lapsed on 6 October 2026.",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "eu-ai-act-authorities-2026",
+            "es-congreso-121-000096-2026",
+            "es-bocg-a-97-1-2026",
+            "es-rd-806-2026"
+          ],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "es-congreso-121-000096-2026",
+            "es-bocg-a-97-1-2026",
+            "es-rd-806-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "es-cabinet-ai-governance-bill-2026",
+            "es-congreso-121-000096-2026",
+            "es-bocg-a-97-1-2026",
+            "es-rd-806-2026"
+          ]
+        }
+      },
+      {
+        "name": "Barcelona Supercomputing Center",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "es-boe-bsc-legal-assistance-2026",
+          "es-bsc-esbbq"
+        ],
+        "kind": "other",
+        "id": "related_bodies-893dd1ecab635dc6916c878d8aa328fb",
+        "setup_kind": "research_institute",
+        "website": "https://www.bsc.es/",
+        "role": "Its language technology unit published a social bias benchmark for question answering, adapted to the Spanish language and Spain's social context.",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "setup_kind": [
+            "es-boe-bsc-legal-assistance-2026"
+          ],
+          "website": [],
+          "role": [],
+          "display": [
+            "es-boe-bsc-legal-assistance-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "es-bsc-esbbq",
+            "es-boe-bsc-legal-assistance-2026"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2027-01-11",
+      "reason": "Whether the initial technical core has been set up."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Outputs, agreements, funding, authority designations and decisive-source evidence audit; not a full recheck of every record field."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-11-02",
+          "scope": "Searched BOE and AESIA for a constitutive act or institute appointment. BOE-A-2026-22898, published 2 November 2026, appoints an AESIA deputy director-general, not an institute head. No constitutive act found; no factual record change. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-11-24",
+          "scope": "Re-read of the French presidency's Paris Call for AI Safety and Security page. Left for review: Spain's place on its endorsement list, published on 9 November and since updated. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "Read the Congress's record of the government's AI governance bill 121/000096, the bill as tabled, the royal decree dissolving parliament and the Commission's list of single points of contact (the saved copy, last updated on 9 November 2026), and searched in Spanish for a new bill or a designation act. The Congress records the bill as lapsed from 6 October 2026, the day parliament was dissolved; no new bill and no act in force designating an authority under the AI Act was found. The bill named AESIA as a market surveillance authority and as single point of contact (Articles 5.2 and 6.1), and the data protection agency AEPD and the judicial council CGPJ as market surveillance authorities (Articles 5.3 and 5.4). With the bill lapsed, AESIA is recorded only as the single point of contact that the Commission's list names, its designation not yet identified, and the AEPD and the CGPJ are no longer listed. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "Searched for the body behind Spain's AI sandbox (the pilot's decree, its results report, its end and AESIA's prior information notice of 18 December 2026), and for national bodies under the other 11 functions: what was new since 16 December 2026, and without a date limit where no body was named. The Official State Gazette was read only in part for 16 to 21 December and not for 22 December. Partial check, not a full record re-check."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-11-02",
+          "language": "es",
+          "national_or_official": true,
+          "query": "site:boe.es \"Instituto de Seguridad\" \"inteligencia artificial\"",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-11-02",
+          "language": "es",
+          "national_or_official": true,
+          "query": "site:aesia.digital.gob.es \"instituto de seguridad\"",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "passes": [
+        {
+          "date": "2026-12-15",
+          "languages": [
+            "es"
+          ],
+          "places": [
+            "the Congress's site",
+            "the Official State Gazette",
+            "the Commission's list of AI Act authorities",
+            "web search"
+          ],
+          "fields": [
+            "related_bodies"
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "languages": [
+            "es",
+            "en"
+          ],
+          "places": [
+            "the Official State Gazette",
+            "the Congress's site",
+            "the government's and AESIA's sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "languages": [
+            "es",
+            "en"
+          ],
+          "places": [
+            "the Official State Gazette",
+            "the Congress's site",
+            "the government's and AESIA's sites",
+            "the national agencies' sites",
+            "the EU's tender database",
+            "the Commission's list of AI Act authorities",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-22"
+    },
+    "source_ids": [
+      "es-plan",
+      "es-moncloa",
+      "es-cabinet-ai-governance-bill-2026",
+      "eu-ai-act-authorities-2026",
+      "fr-elysee-paris-call-2026",
+      "es-congreso-121-000096-2026",
+      "es-bocg-a-97-1-2026",
+      "es-rd-806-2026",
+      "es-rd729-2023-aesia-statute",
+      "es-rd210-2024-ministry-structure",
+      "es-orden-tdf-619-2024",
+      "es-cgpj-instruccion-2-2026",
+      "es-aesia-grok-bias-study-2026",
+      "es-fnmt-verifia-2026",
+      "es-fnmt-verifia-procedure-2026",
+      "es-hispania-2040-report",
+      "es-aesia-instituto-mujeres-agreement-2026",
+      "es-mtdfp-ai-guide-2026",
+      "es-aepd-agentic-ai-guidance-2026",
+      "es-ccn-stic-863-2026",
+      "es-ccn-stic-2011-2026",
+      "es-bsc-esbbq-2026",
+      "es-tcu-bsc-2025"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "039",
+      "subregion": "Southern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "status_confidence": "high",
+    "timeline": [
+      {
+        "id": "es-1",
+        "date": "2026-09-21",
+        "event": "commitment",
+        "instrument": "strategy",
+        "description": "Prime Minister presents the IA360 plan; measure 4: Spain will set up an AI Security Institute inside AESIA to evaluate the most advanced models before and after deployment. The plan's milestones include setting up the institute's initial technical core before the end of 2026.",
+        "source_ids": [
+          "es-plan",
+          "es-moncloa"
+        ],
+        "short": "Prime Minister's IA360 plan commits to an AI Security Institute within AESIA.",
+        "news": "Prime Minister Pedro Sánchez presents a government AI plan that commits to setting up an AI security institute within AESIA, the national AI supervisory agency, to evaluate the most advanced AI models before and after deployment.",
+        "by": "Prime Minister",
+        "citations": {
+          "id": [],
+          "date": [
+            "es-moncloa"
+          ],
+          "event": [
+            "es-plan"
+          ],
+          "instrument": [],
+          "description": [
+            "es-plan",
+            "es-moncloa"
+          ],
+          "short": [],
+          "news": [
+            "es-plan",
+            "es-moncloa"
+          ],
+          "by": [
+            "es-moncloa"
+          ],
+          "display": [
+            "es-plan",
+            "es-moncloa"
+          ]
+        }
+      }
+    ],
+    "iso3": "ESP",
+    "m49": "724",
+    "wikidata": "Q29",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "next_step": {
+      "id": "next_step-7880fb75f4485bedb7558ffafcc351ad",
+      "date": "2026",
+      "text": "The institute's initial technical core is to be set up before the end of 2026. This is a milestone of the government's IA360 plan.",
+      "source_ids": [
+        "es-plan"
+      ],
+      "citations": {
+        "id": [],
+        "date": [
+          "es-plan"
+        ],
+        "text": [
+          "es-plan"
+        ],
+        "display": [
+          "es-plan"
+        ]
+      }
+    },
+    "function_coverage": {
+      "date": "2026-12-22",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [
+            {
+              "id": "bodies-3796ca3190b544f28357d8247d275a4d",
+              "body_id": "related_bodies-ac6e5fc2826b586cb53ec652868a94d3",
+              "name": "Agencia Española de Supervisión de Inteligencia Artificial (AESIA)",
+              "name_en": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)",
+              "basis": "activity",
+              "note": "It tested six Grok language models for social bias in Spanish, Catalan, Galician and Basque, and found gender bias in two versions, since discontinued.",
+              "website": "https://www.aesia.gob.es/",
+              "citations": {
+                "name": [
+                  "es-aesia-grok-bias-study-2026"
+                ],
+                "note": [
+                  "es-aesia-grok-bias-study-2026"
+                ],
+                "display": [
+                  "es-aesia-grok-bias-study-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "es-aesia-grok-bias-study-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "es-aesia-grok-bias-study-2026"
+            ],
+            "display": [
+              "es-aesia-grok-bias-study-2026"
+            ]
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [
+            {
+              "id": "bodies-11d9fd40e39c4de79c4fb646adf7f787",
+              "body_id": "related_bodies-ac6e5fc2826b586cb53ec652868a94d3",
+              "name": "Agencia Española de Supervisión de Inteligencia Artificial (AESIA)",
+              "name_en": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)",
+              "basis": "activity",
+              "note": "It proposed a metric for how far a language model gives vague answers to avoid stereotypes, even when it has the information needed.",
+              "website": "https://www.aesia.gob.es/",
+              "citations": {
+                "name": [
+                  "es-aesia-grok-bias-study-2026"
+                ],
+                "note": [
+                  "es-aesia-grok-bias-study-2026"
+                ],
+                "display": [
+                  "es-aesia-grok-bias-study-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-713c51209c72510eb04a5db981b92069",
+              "name": "Centro Criptológico Nacional",
+              "name_en": "National Cryptologic Centre",
+              "short": "CCN",
+              "website": "https://www.ccn.cni.es/es/",
+              "basis": "activity",
+              "note": "Its October 2026 guide sets a method for evaluating the security of AI products against threats such as injected instructions and leaks of protected information.",
+              "citations": {
+                "name": [
+                  "es-ccn-stic-2011-2026"
+                ],
+                "note": [
+                  "es-ccn-stic-2011-2026"
+                ],
+                "display": [
+                  "es-ccn-stic-2011-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-81333f583a9c5464a51d5ac067799180",
+              "body_id": "related_bodies-893dd1ecab635dc6916c878d8aa328fb",
+              "name": "Barcelona Supercomputing Center",
+              "short": "BSC",
+              "basis": "activity",
+              "note": "With the University of the Basque Country, its language technology unit published benchmarks that test language models for social bias in Spanish and Catalan.",
+              "claim_id": "claims-9ff4c433e1bf5a62ba39cbb4e7613fdb",
+              "website": "https://www.bsc.es/",
+              "citations": {
+                "name": [
+                  "es-bsc-esbbq"
+                ],
+                "note": [
+                  "es-bsc-esbbq-2026",
+                  "es-bsc-esbbq"
+                ],
+                "display": [
+                  "es-bsc-esbbq-2026",
+                  "es-bsc-esbbq"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "es-aesia-grok-bias-study-2026",
+            "es-ccn-stic-2011-2026",
+            "es-bsc-esbbq-2026",
+            "es-bsc-esbbq"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "es-aesia-grok-bias-study-2026",
+              "es-ccn-stic-2011-2026",
+              "es-bsc-esbbq-2026",
+              "es-bsc-esbbq"
+            ],
+            "display": [
+              "es-aesia-grok-bias-study-2026",
+              "es-ccn-stic-2011-2026",
+              "es-bsc-esbbq-2026",
+              "es-bsc-esbbq"
+            ]
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [],
+          "searched": "AESIA's statute; the 2024 AI strategy and the IA360 plan; the State Research Agency's 2025 call for AI projects; searches for national AI risk research outside the planned institute.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-fd043dd65ead58438bacfd26c82d2c6d",
+              "name": "Ministerio para la Transformación Digital y de la Función Pública",
+              "name_en": "Ministry for Digital Transformation and the Civil Service",
+              "website": "https://digital.gob.es/",
+              "basis": "activity",
+              "note": "Its non-binding guides, written for its AI sandbox and published in December 2025, help AI providers and deployers check how far they meet the EU AI Act.",
+              "citations": {
+                "name": [
+                  "es-mtdfp-ai-guide-2026"
+                ],
+                "note": [
+                  "es-sandbox-results-2026"
+                ],
+                "display": [
+                  "es-sandbox-results-2026",
+                  "es-mtdfp-ai-guide-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-01fd7356c6f654ac804117d836a18047",
+              "name": "Agencia Española de Protección de Datos",
+              "name_en": "Spanish Data Protection Agency",
+              "short": "AEPD",
+              "website": "https://www.aepd.es/",
+              "basis": "activity",
+              "note": "Its February 2026 guidance for organisations using agentic AI, which can act autonomously, covers data protection questions and lists possible protective measures.",
+              "citations": {
+                "name": [
+                  "es-aepd-agentic-ai-guidance-2026"
+                ],
+                "note": [
+                  "es-aepd-agentic-ai-guidance-2026"
+                ],
+                "display": [
+                  "es-aepd-agentic-ai-guidance-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-cb12d62e60e95f6f846e27195c65be91",
+              "name": "Centro Criptológico Nacional",
+              "name_en": "National Cryptologic Centre",
+              "short": "CCN",
+              "website": "https://www.ccn.cni.es/es/",
+              "basis": "activity",
+              "note": "Its December 2026 guide helps organisations use AI systems securely, covering risk classification, human oversight and when 30 security measures in Spain's National Security Framework apply.",
+              "citations": {
+                "name": [
+                  "es-ccn-stic-863-2026"
+                ],
+                "note": [
+                  "es-ccn-stic-863-2026"
+                ],
+                "display": [
+                  "es-ccn-stic-863-2026"
+                ]
+              }
+            }
+          ],
+          "note": "The judiciary council's instruction on AI is not listed because it addresses only judges.",
+          "searched": "AESIA's statute; the 16 AI Act compliance guides from the ministry's sandbox (December 2025); searches for national AI guidance.",
+          "source_ids": [
+            "es-cgpj-instruccion-2-2026",
+            "es-mtdfp-ai-guide-2026",
+            "es-aepd-agentic-ai-guidance-2026",
+            "es-ccn-stic-863-2026",
+            "es-sandbox-results-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "es-sandbox-results-2026",
+              "es-mtdfp-ai-guide-2026",
+              "es-aepd-agentic-ai-guidance-2026",
+              "es-ccn-stic-863-2026"
+            ],
+            "note": [
+              "es-cgpj-instruccion-2-2026"
+            ],
+            "searched": [],
+            "display": [
+              "es-cgpj-instruccion-2-2026",
+              "es-sandbox-results-2026",
+              "es-mtdfp-ai-guide-2026",
+              "es-aepd-agentic-ai-guidance-2026",
+              "es-ccn-stic-863-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [
+            {
+              "id": "bodies-19e14093c5ad4039964559686802e9e6",
+              "body_id": "related_bodies-ac6e5fc2826b586cb53ec652868a94d3",
+              "name": "Agencia Española de Supervisión de Inteligencia Artificial (AESIA)",
+              "name_en": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)",
+              "basis": "mandate",
+              "note": "Its statute makes it responsible for supervising AI systems and, where appropriate, imposing sanctions, as laid down in European rules.",
+              "website": "https://www.aesia.gob.es/",
+              "citations": {
+                "name": [
+                  "es-rd729-2023-aesia-statute"
+                ],
+                "note": [
+                  "es-rd729-2023-aesia-statute"
+                ],
+                "display": [
+                  "es-rd729-2023-aesia-statute"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "es-rd729-2023-aesia-statute"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "es-rd729-2023-aesia-statute"
+            ],
+            "display": [
+              "es-rd729-2023-aesia-statute"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-1152f5822493445b9facf0efe513874b",
+              "body_id": "related_bodies-ac6e5fc2826b586cb53ec652868a94d3",
+              "name": "Agencia Española de Supervisión de Inteligencia Artificial (AESIA)",
+              "name_en": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)",
+              "basis": "mandate",
+              "note": "It is to coordinate ministries and public administrations, as the national reference body on AI, to ensure they meet national and European AI rules.",
+              "website": "https://www.aesia.gob.es/",
+              "citations": {
+                "name": [
+                  "es-rd729-2023-aesia-statute"
+                ],
+                "note": [
+                  "es-rd729-2023-aesia-statute"
+                ],
+                "display": [
+                  "es-rd729-2023-aesia-statute"
+                ]
+              }
+            },
+            {
+              "id": "bodies-34e4132a1f244f53b91c09f761994256",
+              "name": "Dirección General de Inteligencia Artificial",
+              "name_en": "Directorate-General for Artificial Intelligence",
+              "basis": "mandate",
+              "note": "It monitors and coordinates the implementation of AI rules, working with other ministries where their responsibilities may be affected.",
+              "citations": {
+                "name": [
+                  "es-rd210-2024-ministry-structure"
+                ],
+                "note": [
+                  "es-rd210-2024-ministry-structure"
+                ],
+                "display": [
+                  "es-rd210-2024-ministry-structure"
+                ]
+              }
+            },
+            {
+              "id": "bodies-e5ac2690ae22562c9affec66620ec55e",
+              "name": "Instituto de las Mujeres",
+              "name_en": "Institute of Women",
+              "website": "https://www.inmujeres.gob.es/",
+              "basis": "mandate",
+              "note": "Under a March 2026 agreement, it is to advise the Spanish Agency for the Supervision of Artificial Intelligence on gender equality and discriminatory AI bias.",
+              "citations": {
+                "name": [
+                  "es-aesia-instituto-mujeres-agreement-2026"
+                ],
+                "note": [
+                  "es-aesia-instituto-mujeres-agreement-2026"
+                ],
+                "display": [
+                  "es-aesia-instituto-mujeres-agreement-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "es-rd729-2023-aesia-statute",
+            "es-rd210-2024-ministry-structure",
+            "es-aesia-instituto-mujeres-agreement-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "es-rd729-2023-aesia-statute",
+              "es-rd210-2024-ministry-structure",
+              "es-aesia-instituto-mujeres-agreement-2026"
+            ],
+            "display": [
+              "es-rd729-2023-aesia-statute",
+              "es-rd210-2024-ministry-structure",
+              "es-aesia-instituto-mujeres-agreement-2026"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [],
+          "searched": "AESIA's statute, its ideas lab and its count of public enquiries; the 2024 AI strategy; the IA360 plan; the National Security Department's yearly report; searches for national AI risk monitoring outside the planned institute.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [
+            {
+              "id": "bodies-86b9d296f5b15e8cbe2161a96870838b",
+              "name": "Oficina Nacional de Prospectiva y Estrategia",
+              "name_en": "National Office of Foresight and Strategy",
+              "website": "https://futuros.gob.es/",
+              "basis": "activity",
+              "note": "Its 2025 report sets out three scenarios for how AI could affect inequality in labour income, which differ in which workers it helps or replaces.",
+              "citations": {
+                "name": [
+                  "es-hispania-2040-report"
+                ],
+                "note": [
+                  "es-hispania-2040-report"
+                ],
+                "display": [
+                  "es-hispania-2040-report"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "es-hispania-2040-report"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "es-hispania-2040-report"
+            ],
+            "display": [
+              "es-hispania-2040-report"
+            ]
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-918169174ef34dc783d17138b3a284da",
+              "name": "Consejo Asesor Internacional en IA",
+              "name_en": "International Advisory Council on AI",
+              "basis": "mandate",
+              "note": "It is to advise the digital ministry on AI, including proposals on the 2024 National Artificial Intelligence Strategy that feed into new versions of it.",
+              "citations": {
+                "name": [
+                  "es-orden-tdf-619-2024"
+                ],
+                "note": [
+                  "es-orden-tdf-619-2024"
+                ],
+                "display": [
+                  "es-orden-tdf-619-2024"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "es-orden-tdf-619-2024"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "es-orden-tdf-619-2024"
+            ],
+            "display": [
+              "es-orden-tdf-619-2024"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [],
+          "searched": "The lapsed bill on the good use and governance of AI; AESIA's statute, its complaint form and its agreement with the Institute of Women; the IA360 plan; searches for national AI incident reporting.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [
+            {
+              "id": "bodies-ccf79da4e4535ed78ec4f70bcc27e435",
+              "name": "Fábrica Nacional de Moneda y Timbre - Real Casa de la Moneda",
+              "name_en": "Royal Mint of Spain",
+              "short": "FNMT-RCM",
+              "website": "https://www.fnmt.es/",
+              "basis": "mandate",
+              "note": "It assesses AI systems and offers its own VerifIA mark, valid for two years, to those it finds to meet the EU AI Act's requirements.",
+              "citations": {
+                "name": [
+                  "es-fnmt-verifia-2026"
+                ],
+                "note": [
+                  "es-fnmt-verifia-2026"
+                ],
+                "display": [
+                  "es-fnmt-verifia-2026"
+                ]
+              }
+            }
+          ],
+          "note": "AESIA, the AI supervision agency, is not listed because its statute of 2023 has it design a voluntary certification scheme and monitor certification, without saying that it certifies systems itself.",
+          "source_ids": [
+            "es-fnmt-verifia-2026",
+            "es-rd729-2023-aesia-statute"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "es-fnmt-verifia-2026"
+            ],
+            "note": [
+              "es-rd729-2023-aesia-statute"
+            ],
+            "display": [
+              "es-rd729-2023-aesia-statute",
+              "es-fnmt-verifia-2026"
+            ]
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [
+            {
+              "id": "bodies-0a105746de245a62a9bd22f5307b2efb",
+              "name": "Dirección General de Inteligencia Artificial",
+              "name_en": "Directorate-General for Artificial Intelligence",
+              "basis": "activity",
+              "note": "It designed and ran Spain's first AI sandbox pilot, from April 2025 to June 2026, which eleven of twelve selected high-risk AI systems completed.",
+              "citations": {
+                "name": [
+                  "es-sandbox-results-2026"
+                ],
+                "note": [
+                  "es-sandbox-results-2026"
+                ],
+                "display": [
+                  "es-sandbox-results-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-c6f90feddb075162a996bcb96f483e4a",
+              "body_id": "related_bodies-ac6e5fc2826b586cb53ec652868a94d3",
+              "name": "Agencia Española de Supervisión de Inteligencia Artificial (AESIA)",
+              "name_en": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)",
+              "basis": "mandate",
+              "note": "Its statute has it promote test environments for innovative AI; in December 2026 it announced a planned consultancy contract for Spain's EU AI Act sandbox.",
+              "website": "https://www.aesia.gob.es/",
+              "citations": {
+                "name": [
+                  "es-rd729-2023-aesia-statute"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "es-rd729-2023-aesia-statute",
+                  "es-ted-aesia-sandbox-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "es-rd729-2023-aesia-statute",
+                  "es-ted-aesia-sandbox-2026"
+                ]
+              }
+            }
+          ],
+          "searched": "Royal Decree 817/2023 on the AI sandbox and the pilot's results report; AESIA's statute and tender notices; the lapsed AI bill; the 2024 AI strategy; searches for a national AI regulatory sandbox.",
+          "source_ids": [
+            "es-sandbox-results-2026",
+            "es-ted-aesia-sandbox-2026",
+            "r5-eu-ai-act-article74",
+            "es-rd729-2023-aesia-statute"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "r5-eu-ai-act-article74",
+              "es-rd729-2023-aesia-statute",
+              "es-sandbox-results-2026",
+              "es-ted-aesia-sandbox-2026"
+            ],
+            "searched": [],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "es-rd729-2023-aesia-statute",
+              "es-sandbox-results-2026",
+              "es-ted-aesia-sandbox-2026"
+            ]
+          }
+        }
+      ]
+    },
+    "claims": [
+      {
+        "id": "claims-9ff4c433e1bf5a62ba39cbb4e7613fdb",
+        "kind": "function",
+        "code": "evaluation_methods",
+        "basis": "activity",
+        "body_id": "related_bodies-893dd1ecab635dc6916c878d8aa328fb",
+        "text": "Its language technology unit published a social bias benchmark for question answering, adapted to the Spanish language and Spain's social context.",
+        "source_ids": [
+          "es-bsc-esbbq"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-22",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "es-bsc-esbbq"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "es-bsc-esbbq"
+          ]
+        }
+      }
+    ],
+    "status": "planned",
+    "status_since": "2026-09-21",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/75eff60510/state/es.html",
+    "summary": "Planned 21 September 2026: Prime Minister's IA360 plan commits to an AI Security Institute within AESIA. The institute would be tasked with evaluating the most advanced models before and after deployment.",
+    "notes": "Last full check: by 16 Oct 2026, searching in Spanish.\n\nBy 22 Dec 2026 we had searched the web, the Official State Gazette, the Congress's site, the government's and AESIA's sites, the national agencies' sites, the EU's tender database and the Commission's list of AI Act authorities in Spanish and English, for information on who covers each function; the web, the Congress's site, the Official State Gazette and the Commission's list of AI Act authorities in Spanish, for information on AI Act authorities and other bodies that work on AI.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "europe_scope": [],
+      "eu_member": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "institute_id": [],
+      "related_bodies": [
+        "eu-ai-act-authorities-2026",
+        "es-congreso-121-000096-2026",
+        "es-bocg-a-97-1-2026",
+        "es-rd-806-2026",
+        "es-boe-bsc-legal-assistance-2026"
+      ],
+      "next_check": [],
+      "check": [],
+      "region": [],
+      "status_confidence": [],
+      "timeline": [
+        "es-plan",
+        "es-moncloa"
+      ],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "next_step": [
+        "es-plan"
+      ],
+      "function_coverage": [
+        "r5-eu-ai-act-article74",
+        "es-rd729-2023-aesia-statute",
+        "es-rd210-2024-ministry-structure",
+        "es-orden-tdf-619-2024",
+        "es-cgpj-instruccion-2-2026",
+        "es-aesia-grok-bias-study-2026",
+        "es-sandbox-results-2026",
+        "es-ted-aesia-sandbox-2026",
+        "es-fnmt-verifia-2026",
+        "es-hispania-2040-report",
+        "es-aesia-instituto-mujeres-agreement-2026",
+        "es-mtdfp-ai-guide-2026",
+        "es-aepd-agentic-ai-guidance-2026",
+        "es-ccn-stic-863-2026",
+        "es-ccn-stic-2011-2026",
+        "es-bsc-esbbq-2026",
+        "es-bsc-esbbq"
+      ],
+      "claims": [
+        "es-bsc-esbbq"
+      ],
+      "status": [
+        "es-plan",
+        "es-moncloa"
+      ],
+      "status_since": [
+        "es-moncloa"
+      ],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "es-plan",
+        "es-moncloa",
+        "eurostat-pop",
+        "eu-ai-act-authorities-2026",
+        "r5-eu-ai-act-article74",
+        "es-congreso-121-000096-2026",
+        "es-bocg-a-97-1-2026",
+        "es-rd-806-2026",
+        "es-rd729-2023-aesia-statute",
+        "es-rd210-2024-ministry-structure",
+        "es-orden-tdf-619-2024",
+        "es-cgpj-instruccion-2-2026",
+        "es-aesia-grok-bias-study-2026",
+        "es-sandbox-results-2026",
+        "es-ted-aesia-sandbox-2026",
+        "es-fnmt-verifia-2026",
+        "es-hispania-2040-report",
+        "es-aesia-instituto-mujeres-agreement-2026",
+        "es-mtdfp-ai-guide-2026",
+        "es-aepd-agentic-ai-guidance-2026",
+        "es-ccn-stic-863-2026",
+        "es-ccn-stic-2011-2026",
+        "es-bsc-esbbq-2026",
+        "es-bsc-esbbq",
+        "es-boe-bsc-legal-assistance-2026"
+      ],
+      "since": [
+        "es-moncloa"
+      ],
+      "finding": [
+        "es-plan",
+        "es-moncloa"
+      ],
+      "inst": [
+        "es-plan"
+      ]
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "es-plan",
+        "es-moncloa",
+        "eu-ai-act-authorities-2026",
+        "es-cabinet-ai-governance-bill-2026",
+        "r5-eu-ai-act-article74",
+        "fr-elysee-paris-call-2026",
+        "es-congreso-121-000096-2026",
+        "es-bocg-a-97-1-2026",
+        "es-rd-806-2026",
+        "es-rd729-2023-aesia-statute",
+        "es-rd210-2024-ministry-structure",
+        "es-orden-tdf-619-2024",
+        "es-cgpj-instruccion-2-2026",
+        "es-aesia-grok-bias-study-2026",
+        "es-sandbox-results-2026",
+        "es-ted-aesia-sandbox-2026",
+        "es-fnmt-verifia-2026",
+        "es-fnmt-verifia-procedure-2026",
+        "es-hispania-2040-report",
+        "es-aesia-instituto-mujeres-agreement-2026",
+        "es-mtdfp-ai-guide-2026",
+        "es-aepd-agentic-ai-guidance-2026",
+        "es-ccn-stic-863-2026",
+        "es-ccn-stic-2011-2026",
+        "es-bsc-esbbq-2026",
+        "es-tcu-bsc-2025",
+        "es-bsc-esbbq",
+        "es-boe-bsc-legal-assistance-2026"
+      ],
+      "latest_development": {
+        "jurisdiction": "ES",
+        "name": "Spain",
+        "date": "2026-09-21",
+        "events": [
+          "es-1"
+        ],
+        "items": [
+          "timeline:ES:es-1"
+        ],
+        "texts": [
+          "Prime Minister Pedro Sánchez presents a government AI plan that commits to setting up an AI security institute within AESIA, the national AI supervisory agency, to evaluate the most advanced AI models before and after deployment."
+        ],
+        "pairs": [
+          null
+        ],
+        "line_source_ids": [
+          [
+            "es-plan",
+            "es-moncloa"
+          ]
+        ],
+        "line_links": [
+          []
+        ],
+        "line_kinds": [
+          "status"
+        ],
+        "source_ids": [
+          "es-plan",
+          "es-moncloa"
+        ],
+        "order": "es-1",
+        "citations": {
+          "display": [
+            "es-plan",
+            "es-moncloa"
+          ]
+        }
+      }
+    }
+  },
+  "institute": {
+    "aisi_json_pointer": "/institutes/3",
+    "record": {
+      "id": "es-isia",
+      "name": "AI Security Institute",
+      "name_local": "Instituto de Seguridad de la Inteligencia Artificial",
+      "short_name": "AI Security Institute",
+      "jurisdiction_id": "ES",
+      "host": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)",
+      "legal_form": "unit_in_existing_body",
+      "mandate": "Will evaluate the most advanced models before and after deployment, with voluntary pre-release access and in cooperation with the EU AI Office; defining response protocols for incidents; a periodic report on frontier capabilities and risks.",
+      "website": null,
+      "check": {
+        "last_checked": "2026-10-16",
+        "method": "individual",
+        "partial": [
+          {
+            "date": "2026-10-17",
+            "scope": "Outputs, agreements, funding, leadership and decisive-source evidence audit; not a full recheck of every record field."
+          },
+          {
+            "date": "2026-10-17",
+            "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+          },
+          {
+            "date": "2026-10-17",
+            "scope": "Rechecked mandate wording against es-plan, page 6; restored future tense and the singular periodic report."
+          },
+          {
+            "date": "2026-10-20",
+            "scope": "Head source eligibility and national partner relations and descriptions reviewed; host wording shortened where applicable. Partial row check only."
+          },
+          {
+            "date": "2026-10-24",
+            "scope": "Mandate wording and source title translation rechecked against the IA360 plan. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-10-24",
+            "scope": "National partner entries rechecked against the works-with rule; entries without a task assigned with the institute removed. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-10-24",
+            "scope": "Mandate and staff texts rechecked against their sources in a blind meaning check; drifted wording corrected and the supporting quotes bound. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-10-24",
+            "scope": "Post-release re-check of AESIA news and studies and the digital ministry press page: nothing new about the planned institute. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-04",
+            "scope": "Pre-launch re-check of AESIA news, the digital ministry and La Moncloa press pages and the BOE since 16 October: no evidence that the initial technical core has been set up. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-02",
+            "scope": "Searched BOE and AESIA for a constitutive act or institute appointment. BOE-A-2026-22898, published 2 November 2026, appoints an AESIA deputy director-general, not an institute head. No constitutive act found; no factual record change. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-07",
+            "scope": "News re-check since 2 November 2026: AESIA news, Official State Gazette searches and the Council of Ministers' references. No constitutive act and no institute appointment found. Left for review: the gazette's daily summaries for 3 to 7 November (searched, not opened). Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-09",
+            "scope": "Post-release news re-check from 6 November 2026: AESIA news, the digital ministry's press releases to 4 November, and the Official State Gazette summaries for 3 to 9 November (no issue on 8 November). No constitutive act and no institute appointment found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-10",
+            "scope": "Post-release news re-check from 8 November 2026: AESIA news (newest 20 October), the ministry's press (4 November) and the BOE daily summaries of 9 and 10 November, in which no constitutive act or appointment for the institute was found. A separate list of AESIA publications was not found, so a new study cannot be ruled out. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-13",
+            "scope": "Post-release news re-check from 10 November 2026: AESIA news (newest fetched article 12 November), the ministry's press (newest 4 November, before the window) and the BOE daily summaries of 11, 12 and 13 November, in which no constitutive act or appointment for the institute was found. AESIA's article of 12 November on the sandbox and market surveillance does not establish an institute launch or an institute output. Dates were not recovered for all AESIA listing items. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-14",
+            "scope": "Sources checked for developments from 13 November 2026: AESIA's news (titles undated; the newest article read is dated 12 November), its studies page (one undated study), the digital ministry's press (4 November) and the BOE daily summaries of 13 and 14 November. No constitutive act or appointment for the institute was found in the summaries read, which does not establish that none exists. No separate publication list for the institute was found, and the dates of AESIA's news list remain unresolved. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-20",
+            "scope": "Sources checked for developments from 14 November 2026: AESIA's news (newest 12 November) and studies, the digitalisation ministry's press (19 November) and the official gazette's daily summaries of 14 and 16 to 19 November. No constitutive act, appointment or publication for the planned institute was found. The ministry's guide of 19 November on ethical adoption is credited to the ministry, not to the institute. The calendar showed no issue link for 20 November, and long daily summaries were read only in part. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-23",
+            "scope": "Post-release news re-check from 20 November 2026: the BOE daily summaries of 20, 21 and 23 November, AESIA news (newest 12 November) and the ministry's press on La Moncloa (newest 3 November). No constitutive act and no institute appointment found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-25",
+            "scope": "Post-release news re-check from 23 November 2026: AESIA news (newest 12 November) and studies, the ministry's press on La Moncloa (newest 3 November) and the BOE daily summaries of 24 and 25 November. No constitutive act and no institute appointment found; AESIA's study on bias in the Grok models is credited to AESIA, not the institute. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-11-30",
+            "scope": "Post-release news re-check from 25 November 2026: AESIA news (newest 12 November) and studies, the digital ministry's press on La Moncloa (3 November) and the BOE daily summaries of 25 to 30 November. No constitutive act or appointment for the institute was found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-01",
+            "scope": "Post-release news re-check from 30 November 2026: AESIA news (newest 12 November) and studies, the digital ministry's press notes (3 November) and the BOE daily summaries of 25 November to 1 December. No act constituting the institute and no appointment were found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-02",
+            "scope": "Post-release news re-check from 1 December 2026: AESIA news (newest 12 November) and studies, La Moncloa press notes (2 December) and the BOE daily summaries of 1 and 2 December. No act constituting the institute and no appointment were found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-05",
+            "scope": "Post-release news re-check from 2 December 2026: AESIA news (newest 3 December), La Moncloa press (3 December) and the BOE daily summaries of 2 to 5 December. The 3 December AESIA item is AESIA's own work, not the planned institute's. No constitutive act or appointment was found. The digital ministry's own press listing could not be read for December. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-09",
+            "scope": "Post-release news re-check from 5 December 2026: AESIA's news (newest 3 December, as on 5 December), sections I and II.A of the BOE summary of 7 December and searches of the BOE for acts on the institute. The digital ministry's press listing on La Moncloa was stale (newest 1 December) and its text copy was refused, and the BOE summaries of 5, 8 and 9 December were not read in full. No constitutive act or appointment for the institute was found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-12",
+            "scope": "Post-release news re-check from 9 December 2026: AESIA's news (newest 3 December, as on 9 December) and studies listing (one undated study), the BOE summaries of 5 and 8 to 12 December (sections I, II.A and III; the copy of 11 December broke off within the last entries of section III) and the Council of Ministers' summary of 9 December. The digital ministry's press listing on La Moncloa still showed 1 December as its newest item and could not be read on another route. No constitutive act or appointment for the institute was found. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-17",
+            "scope": "Post-release news re-check from 12 December 2026: the BOE's daily summaries of 12 and 14 to 16 December, the Council of Ministers' reference of 15 December, AESIA's news (newest 3 December), the digital ministry's releases on La Moncloa (newest 1 December) and digital.gob.es (newest 1 December). Nothing new names the institute: the caretaker Council of Ministers of 15 December had no item on it. The BOE summary of 17 December could not be read. Partial check, not a full record re-check."
+          },
+          {
+            "date": "2026-12-23",
+            "scope": "Post-release news re-check from 17 December 2026: the BOE's daily summaries of 17 to 19 and 21 to 23 December, the Council of Ministers' reference of 21 December, AESIA's news (newest 22 December) and the digital ministry's releases (newest 22 December). Nothing names the institute, and no constitutive act or appointment was found. AESIA, the host agency, announced on 22 December an agreement with the University of Santiago de Compostela, still to be signed, that includes evaluating large language models; it is not recorded because it does not name the institute. Partial check, not a full record re-check."
+          }
+        ],
+        "last_checked_basis": "historical_upper_bound",
+        "log": [
+          {
+            "date": "2026-11-14",
+            "text": "Searched for a budget amount or staff count for the Instituto de Seguridad de la Inteligencia Artificial itself: the IA360 plan, AESIA's own plan and pages, Finance Ministry and Council of Ministers spending notes, written questions and answers in the Congress, and the press, in Spanish and English."
+          },
+          {
+            "date": "2026-10-24",
+            "text": "The plan was read for a constitutive instrument for the institute."
+          },
+          {
+            "date": "2026-10-19",
+            "text": "Cyber agency searched on 19 October 2026 in Spanish and English: INCIBE and CCN; the plan and five cyber-related documents were read, and signed instruments naming them were searched for."
+          },
+          {
+            "date": "2026-10-24",
+            "text": "Testing: the IA360 plan was read for a constitutive instrument and for testing by the institute or its partner bodies."
+          },
+          {
+            "date": "2026-10-24",
+            "text": "Model access: searched for an access event, legal power or agreement with a developer that has a model in Epoch AI's frontier set, and the plan was read for an agreement with a developer."
+          }
+        ],
+        "functions": {
+          "date": "2026-11-14",
+          "codes": [
+            "model_testing",
+            "evaluation_methods",
+            "research",
+            "standards_guidance",
+            "regulatory_enforcement",
+            "regulatory_support",
+            "risk_monitoring",
+            "foresight",
+            "policy_advice",
+            "incident_response",
+            "international_cooperation",
+            "convening",
+            "capacity_building",
+            "talent",
+            "adoption",
+            "public_access_continuity",
+            "certification",
+            "sandbox"
+          ]
+        }
+      },
+      "source_ids": [
+        "es-plan",
+        "es-moncloa",
+        "es-incibe-aesia-campaign",
+        "j8-es-nis2-commission",
+        "j8-es-incibe-role"
+      ],
+      "mandate_short": "Evaluating the most advanced models before and after deployment.",
+      "placement": {
+        "host_type": "government_agency",
+        "source_ids": [
+          "es-plan"
+        ],
+        "citations": {
+          "host_type": [],
+          "display": []
+        }
+      },
+      "wikidata": null,
+      "identifier_notes": "No matching Wikidata institute item verified in label and official-name searches on 17 October 2026; null does not establish that no item exists.",
+      "agreements": [],
+      "outputs": [],
+      "head": {
+        "state": "not_published",
+        "notes": "Searched the IA360 plan, AESIA's organisational and institutional pages, and Spanish and English appointment queries on 19 October 2026 for a named head of the planned institute."
+      },
+      "reports_to": {
+        "state": "stated",
+        "name": "Ministerio para la Transformación Digital y de la Función Pública",
+        "name_en": "Ministry for Digital Transformation and the Civil Service",
+        "website": "https://digital.gob.es/",
+        "source_ids": [
+          "es-plan",
+          "es-aesia-institutional"
+        ],
+        "citations": {
+          "state": [],
+          "name": [
+            "es-plan",
+            "es-aesia-institutional"
+          ],
+          "name_en": [],
+          "website": [],
+          "display": [
+            "es-plan",
+            "es-aesia-institutional"
+          ]
+        }
+      },
+      "national_partners": {
+        "state": "stated",
+        "entries": [
+          {
+            "id": "np-es-incibe",
+            "name": "Instituto Nacional de Ciberseguridad",
+            "name_en": "Spanish National Cybersecurity Institute",
+            "website": "https://www.incibe.es/",
+            "acronym": "INCIBE",
+            "what": "national cybersecurity institute",
+            "relation": "planned",
+            "cyber_agency": true,
+            "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+            "source_ids": [
+              "es-plan",
+              "es-incibe-aesia-campaign",
+              "j8-es-nis2-commission",
+              "j8-es-incibe-role"
+            ],
+            "citations": {
+              "id": [],
+              "name": [
+                "es-plan",
+                "es-incibe-aesia-campaign"
+              ],
+              "name_en": [],
+              "website": [],
+              "acronym": [],
+              "what": [
+                "es-incibe-aesia-campaign"
+              ],
+              "relation": [
+                "es-plan"
+              ],
+              "cyber_agency": [
+                "j8-es-nis2-commission",
+                "j8-es-incibe-role"
+              ],
+              "how": [
+                "es-plan"
+              ],
+              "display": [
+                "es-plan",
+                "es-incibe-aesia-campaign",
+                "j8-es-nis2-commission",
+                "j8-es-incibe-role"
+              ]
+            }
+          },
+          {
+            "id": "np-es-ccn",
+            "name": "Centro Criptológico Nacional",
+            "name_en": "National Cryptologic Centre",
+            "website": "https://www.ccn.cni.es/es/",
+            "acronym": "CCN",
+            "what": "national cryptologic centre",
+            "relation": "planned",
+            "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+            "source_ids": [
+              "es-plan"
+            ],
+            "citations": {
+              "id": [],
+              "name": [
+                "es-plan"
+              ],
+              "name_en": [],
+              "website": [],
+              "acronym": [],
+              "what": [
+                "es-plan"
+              ],
+              "relation": [
+                "es-plan"
+              ],
+              "how": [
+                "es-plan"
+              ],
+              "display": [
+                "es-plan"
+              ]
+            }
+          },
+          {
+            "id": "np-es-dsn",
+            "name": "Departamento de Seguridad Nacional",
+            "name_en": "Department of National Security",
+            "website": "https://www.dsn.gob.es/",
+            "acronym": "DSN",
+            "what": "national security department",
+            "relation": "planned",
+            "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+            "source_ids": [
+              "es-plan"
+            ],
+            "citations": {
+              "id": [],
+              "name": [
+                "es-plan"
+              ],
+              "name_en": [],
+              "website": [],
+              "acronym": [],
+              "what": [
+                "es-plan"
+              ],
+              "relation": [
+                "es-plan"
+              ],
+              "how": [
+                "es-plan"
+              ],
+              "display": [
+                "es-plan"
+              ]
+            }
+          },
+          {
+            "id": "np-es-bsc",
+            "name": "Barcelona Supercomputing Center",
+            "acronym": "BSC",
+            "what": "supercomputing centre",
+            "relation": "planned",
+            "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+            "source_ids": [
+              "es-plan"
+            ],
+            "website": "https://www.bsc.es/",
+            "citations": {
+              "id": [],
+              "name": [
+                "es-plan"
+              ],
+              "acronym": [],
+              "what": [
+                "es-plan"
+              ],
+              "relation": [
+                "es-plan"
+              ],
+              "how": [
+                "es-plan"
+              ],
+              "website": [],
+              "display": [
+                "es-plan"
+              ]
+            }
+          },
+          {
+            "id": "np-es-aepd",
+            "name": "Agencia Española de Protección de Datos",
+            "name_en": "Spanish Data Protection Agency",
+            "website": "https://www.aepd.es/",
+            "acronym": "AEPD",
+            "what": "national data protection agency",
+            "relation": "planned",
+            "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+            "source_ids": [
+              "es-plan"
+            ],
+            "citations": {
+              "id": [],
+              "name": [
+                "es-plan"
+              ],
+              "name_en": [],
+              "website": [],
+              "acronym": [],
+              "what": [
+                "es-plan"
+              ],
+              "relation": [
+                "es-plan"
+              ],
+              "how": [
+                "es-plan"
+              ],
+              "display": [
+                "es-plan"
+              ]
+            }
+          }
+        ],
+        "groups": [
+          {
+            "id": "npg-es-agreements",
+            "how": "Are to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+            "entry_ids": [
+              "np-es-incibe",
+              "np-es-ccn",
+              "np-es-dsn",
+              "np-es-bsc",
+              "np-es-aepd"
+            ]
+          }
+        ]
+      },
+      "testing_capacity": {
+        "state": "planned",
+        "notes": "The plan says the institute's functions will include evaluating the most advanced models before and after their deployment.",
+        "source_ids": [
+          "es-plan",
+          "es-moncloa"
+        ],
+        "citations": {
+          "state": [
+            "es-plan"
+          ],
+          "notes": [
+            "es-plan"
+          ],
+          "display": [
+            "es-plan"
+          ]
+        }
+      },
+      "model_access": {
+        "notes": "The plan says the institute's functions will be evaluating the most advanced models before and after their deployment, with pre-launch access obtained through voluntary agreements with developers.",
+        "source_ids": [
+          "es-plan"
+        ],
+        "searches": [
+          {
+            "date": "2026-10-21",
+            "query": "Epoch AI frontier and notable models: criterion text, the frontier flag of every model named in the access evidence, and the leading-developer test for each event's developer at its date",
+            "language": "en",
+            "sources_read": [
+              "https://epoch.ai/data/ai-models",
+              "https://epoch.ai/data/ai-models-documentation",
+              "https://epoch.ai/data/all_ai_models.csv",
+              "https://epoch.ai/data/frontier_ai_models.csv",
+              "https://epoch.ai/data/notable_ai_models.csv"
+            ]
+          },
+          {
+            "date": "2026-10-21",
+            "query": "Recorded sources re-read for testing and access wording",
+            "language": "es, en",
+            "sources_read": [
+              "https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf",
+              "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2026/20260921-ia360-plan-presentation.aspx",
+              "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2026/20260526-referencia-rueda-de-prensa-ministros.aspx",
+              "https://aesia.digital.gob.es/storage/media/informacion-institucional.pdf",
+              "https://aesia.digital.gob.es/es/actualidad/el-incibe-y-la-aesia-lanzan-una-campana-de-concienciacion-sobre-el-uso-de-la-ia"
+            ]
+          },
+          {
+            "date": "2026-10-21",
+            "query": "Instituto de Seguridad de la Inteligencia Artificial AESIA acceso voluntario modelos evaluación",
+            "language": "es",
+            "sources_read": [
+              "web search result list (datos.gob.es, digital.gob.es); nothing on the institute"
+            ]
+          },
+          {
+            "date": "2026-10-21",
+            "query": "\"Instituto de Seguridad de la Inteligencia Artificial\" AESIA octubre 2026",
+            "language": "es",
+            "sources_read": [
+              "web search result list (opsiocloud.com, legaltoday.com, boe.es, economistjurist.es); no constitution or access agreement found"
+            ]
+          },
+          {
+            "date": "2026-10-21",
+            "query": "Plan IA360 Consejo de Ministros aprueba Instituto de Seguridad IA AESIA acuerdos voluntarios desarrolladores",
+            "language": "es",
+            "sources_read": [
+              "web search result list (lamoncloa.gob.es, ecosistemastartup.com, hacienda.gob.es); no Council of Ministers act on the institute found"
+            ]
+          }
+        ],
+        "value": "none_found",
+        "citations": {
+          "notes": [
+            "es-plan"
+          ],
+          "searches": [],
+          "value": [],
+          "display": [
+            "es-plan"
+          ]
+        }
+      },
+      "staffing_model": {
+        "code": "planned",
+        "source_ids": [
+          "es-plan"
+        ],
+        "notes": "The plan says the institute will be organised through agreements with INCIBE, the National Cryptologic Centre, the Department of National Security, the Spanish Data Protection Agency and the Barcelona Supercomputing Center, which can provide staff, computing capacity and expertise.",
+        "citations": {
+          "code": [
+            "es-plan"
+          ],
+          "notes": [
+            "es-plan"
+          ],
+          "display": [
+            "es-plan"
+          ]
+        }
+      },
+      "claims": [
+        {
+          "id": "claims-2283d1a3fa4f43fabf8f64a126e05904",
+          "kind": "function",
+          "code": "model_testing",
+          "basis": "mandate",
+          "text": "It is to evaluate the most advanced models before and after deployment, with pre-launch access through voluntary agreements with developers.",
+          "source_ids": [
+            "es-plan"
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "es-plan"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "es-plan"
+            ]
+          }
+        },
+        {
+          "id": "claims-13e6bdd9512f4b9f804f7eb6078d01a5",
+          "kind": "function",
+          "code": "evaluation_methods",
+          "basis": "mandate",
+          "text": "It is to develop evaluation methodology and tools, and standards for safe testing environments.",
+          "source_ids": [
+            "es-plan"
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "es-plan"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "es-plan"
+            ]
+          }
+        },
+        {
+          "id": "claims-43bbb1c65d3447d4943af63125102155",
+          "kind": "function",
+          "code": "regulatory_support",
+          "basis": "mandate",
+          "text": "It is to give technical support to AESIA, the supervisory authority, in market surveillance and in helping companies prepare.",
+          "source_ids": [
+            "es-plan"
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "es-plan"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "es-plan"
+            ]
+          }
+        },
+        {
+          "id": "claims-e0203a1b22b0440b8a930ebbb4fc054e",
+          "kind": "function",
+          "code": "risk_monitoring",
+          "basis": "mandate",
+          "text": "It is to provide the General State Administration with a periodic report on how the capabilities and risks of frontier models evolve.",
+          "source_ids": [
+            "es-plan"
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "es-plan"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "es-plan"
+            ]
+          }
+        },
+        {
+          "id": "claims-fd3fdb842f724856937f29ae38c0d00a",
+          "kind": "function",
+          "code": "policy_advice",
+          "basis": "mandate",
+          "text": "The government's IA360 plan assigns it technical advice to the General State Administration.",
+          "source_ids": [
+            "es-plan"
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "es-plan"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "es-plan"
+            ]
+          }
+        },
+        {
+          "id": "claims-91406200d0e949c3bdaaecb45287f261",
+          "kind": "function",
+          "code": "international_cooperation",
+          "basis": "mandate",
+          "text": "It is to cooperate internationally with counterpart institutes in other countries and with the European AI Office.",
+          "source_ids": [
+            "es-plan"
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "expired": false,
+          "citations": {
+            "id": [],
+            "kind": [],
+            "code": [],
+            "basis": [],
+            "text": [
+              "es-plan"
+            ],
+            "reread": [],
+            "expired": [],
+            "display": [
+              "es-plan"
+            ]
+          }
+        }
+      ],
+      "ai_act_role": {
+        "text": "The institute is to give technical support to AESIA, Spain's AI supervision agency. AESIA is to carry out market surveillance under the AI Act.",
+        "source_ids": [
+          "es-plan"
+        ],
+        "citations": {
+          "text": [
+            "es-plan"
+          ],
+          "display": [
+            "es-plan"
+          ]
+        }
+      },
+      "eu_position": {
+        "text": "The institute is to be set up inside AESIA, Spain's AI supervision agency. The bill that would have made AESIA Spain's single point of contact under the AI Act lapsed when parliament was dissolved on 6 October 2026.",
+        "source_ids": [
+          "es-plan",
+          "es-bocg-a-97-1-2026",
+          "es-congreso-121-000096-2026",
+          "es-rd-806-2026"
+        ],
+        "citations": {
+          "text": [
+            "es-plan",
+            "es-congreso-121-000096-2026",
+            "es-bocg-a-97-1-2026",
+            "es-rd-806-2026"
+          ],
+          "display": [
+            "es-plan",
+            "es-congreso-121-000096-2026",
+            "es-bocg-a-97-1-2026",
+            "es-rd-806-2026"
+          ]
+        }
+      },
+      "host_kind": "ai_supervisor",
+      "function_notes": [
+        {
+          "id": "function_notes-464f7be48ce65a60b6bab001efd097b2",
+          "code": "incident_response",
+          "text": "The IA360 plan has it define protocols for responding to incidents caused by advanced models or agents. We count only a standing national role in collecting, reporting or responding to incidents.",
+          "source_ids": [
+            "es-plan"
+          ],
+          "citations": {
+            "id": [],
+            "code": [],
+            "text": [
+              "es-plan"
+            ],
+            "display": [
+              "es-plan"
+            ]
+          }
+        }
+      ],
+      "status": "planned",
+      "announced": "2026-09-21",
+      "functions": [
+        {
+          "code": "model_testing",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-2283d1a3fa4f43fabf8f64a126e05904"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2026-09-21",
+          "lead": "claims-2283d1a3fa4f43fabf8f64a126e05904"
+        },
+        {
+          "code": "evaluation_methods",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-13e6bdd9512f4b9f804f7eb6078d01a5"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2026-09-21",
+          "lead": "claims-13e6bdd9512f4b9f804f7eb6078d01a5"
+        },
+        {
+          "code": "research",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "standards_guidance",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "regulatory_enforcement",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "regulatory_support",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-43bbb1c65d3447d4943af63125102155"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2026-09-21",
+          "lead": "claims-43bbb1c65d3447d4943af63125102155"
+        },
+        {
+          "code": "risk_monitoring",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-e0203a1b22b0440b8a930ebbb4fc054e"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2026-09-21",
+          "lead": "claims-e0203a1b22b0440b8a930ebbb4fc054e"
+        },
+        {
+          "code": "foresight",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "policy_advice",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-fd3fdb842f724856937f29ae38c0d00a"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2026-09-21",
+          "lead": "claims-fd3fdb842f724856937f29ae38c0d00a"
+        },
+        {
+          "code": "incident_response",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "international_cooperation",
+          "value": "mandate",
+          "claim_ids": [
+            "claims-91406200d0e949c3bdaaecb45287f261"
+          ],
+          "since": null,
+          "newest": null,
+          "assigned": "2026-09-21",
+          "lead": "claims-91406200d0e949c3bdaaecb45287f261"
+        },
+        {
+          "code": "convening",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "capacity_building",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "talent",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "adoption",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "public_access_continuity",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "certification",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        },
+        {
+          "code": "sandbox",
+          "value": "not_found",
+          "claim_ids": [],
+          "since": null,
+          "newest": null,
+          "assigned": null,
+          "lead": null
+        }
+      ],
+      "operating": [],
+      "intervals": {
+        "announced_to_established": null,
+        "established_to_first_qualifying_activity": null,
+        "announced_to_first_qualifying_activity": null
+      },
+      "citations": {
+        "id": [],
+        "name": [
+          "es-plan"
+        ],
+        "name_local": [],
+        "short_name": [],
+        "jurisdiction_id": [],
+        "host": [
+          "es-plan"
+        ],
+        "legal_form": [],
+        "mandate": [
+          "es-plan"
+        ],
+        "website": [],
+        "check": [],
+        "mandate_short": [
+          "es-plan"
+        ],
+        "placement": [],
+        "wikidata": [],
+        "identifier_notes": [],
+        "agreements": [],
+        "outputs": [],
+        "head": [],
+        "reports_to": [
+          "es-plan",
+          "es-aesia-institutional"
+        ],
+        "national_partners": [
+          "es-plan",
+          "es-incibe-aesia-campaign",
+          "j8-es-nis2-commission",
+          "j8-es-incibe-role"
+        ],
+        "testing_capacity": [
+          "es-plan"
+        ],
+        "model_access": [
+          "es-plan"
+        ],
+        "staffing_model": [
+          "es-plan"
+        ],
+        "claims": [
+          "es-plan"
+        ],
+        "ai_act_role": [
+          "es-plan"
+        ],
+        "eu_position": [
+          "es-plan",
+          "es-congreso-121-000096-2026",
+          "es-bocg-a-97-1-2026",
+          "es-rd-806-2026"
+        ],
+        "host_kind": [
+          "es-plan"
+        ],
+        "function_notes": [
+          "es-plan"
+        ],
+        "status": [
+          "es-plan",
+          "es-moncloa"
+        ],
+        "announced": [
+          "es-moncloa"
+        ],
+        "functions": [],
+        "operating": [],
+        "intervals": [],
+        "display": [
+          "es-plan",
+          "es-moncloa",
+          "es-aesia-institutional",
+          "es-incibe-aesia-campaign",
+          "j8-es-nis2-commission",
+          "j8-es-incibe-role",
+          "es-congreso-121-000096-2026",
+          "es-bocg-a-97-1-2026",
+          "es-rd-806-2026"
+        ],
+        "form": [
+          "es-plan"
+        ],
+        "inst": [
+          "es-plan"
+        ],
+        "institute": [
+          "es-plan"
+        ],
+        "established": [],
+        "announced_to_established": [],
+        "established_to_first_qualifying_activity": [],
+        "announced_to_first_qualifying_activity": []
+      },
+      "display": {
+        "intervals": {
+          "status_since": null,
+          "known_activity": null
+        },
+        "comparison_funding": null,
+        "budget": null,
+        "staff": null,
+        "total_staff": null,
+        "technical_staff": null,
+        "funding_records": {},
+        "funding_ids": [],
+        "staff_records": {},
+        "staff_ids": [],
+        "related_funding_ids": [],
+        "operating": {
+          "since": null,
+          "first_lineage": null,
+          "items": []
+        },
+        "rows": {
+          "head": {
+            "state": "not_published",
+            "text": null,
+            "cited": []
+          },
+          "reports_to": {
+            "state": "stated",
+            "text": "Ministry for Digital Transformation and the Civil Service",
+            "cited": [
+              "es-plan",
+              "es-aesia-institutional"
+            ],
+            "original": "Ministerio para la Transformación Digital y de la Función Pública"
+          },
+          "partners": {
+            "state": "stated",
+            "items": [
+              {
+                "id": "np-es-incibe",
+                "text": "INCIBE (national cybersecurity institute, planned)",
+                "name": "INCIBE",
+                "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+                "how_generic": false,
+                "cited": [
+                  "es-plan",
+                  "es-incibe-aesia-campaign"
+                ]
+              },
+              {
+                "id": "np-es-ccn",
+                "text": "CCN (national cryptologic centre, planned)",
+                "name": "CCN",
+                "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+                "how_generic": false,
+                "cited": [
+                  "es-plan"
+                ]
+              },
+              {
+                "id": "np-es-dsn",
+                "text": "DSN (national security department, planned)",
+                "name": "DSN",
+                "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+                "how_generic": false,
+                "cited": [
+                  "es-plan"
+                ]
+              }
+            ],
+            "fold_items": [
+              {
+                "id": "np-es-incibe",
+                "text": "INCIBE (national cybersecurity institute, planned)",
+                "name": "INCIBE",
+                "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+                "how_generic": false,
+                "cited": [
+                  "es-plan",
+                  "es-incibe-aesia-campaign"
+                ]
+              },
+              {
+                "id": "np-es-ccn",
+                "text": "CCN (national cryptologic centre, planned)",
+                "name": "CCN",
+                "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+                "how_generic": false,
+                "cited": [
+                  "es-plan"
+                ]
+              },
+              {
+                "id": "np-es-dsn",
+                "text": "DSN (national security department, planned)",
+                "name": "DSN",
+                "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+                "how_generic": false,
+                "cited": [
+                  "es-plan"
+                ]
+              },
+              {
+                "id": "np-es-bsc",
+                "text": "BSC (supercomputing centre, planned)",
+                "name": "BSC",
+                "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+                "how_generic": false,
+                "cited": [
+                  "es-plan"
+                ]
+              },
+              {
+                "id": "np-es-aepd",
+                "text": "AEPD (national data protection agency, planned)",
+                "name": "AEPD",
+                "how": "Is to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+                "how_generic": false,
+                "cited": [
+                  "es-plan"
+                ]
+              }
+            ],
+            "groups": [
+              {
+                "id": "npg-es-agreements",
+                "how": "Are to be tied to the institute by agreement and can contribute staff, computing capacity and specialist knowledge.",
+                "item_ids": [
+                  "np-es-incibe",
+                  "np-es-ccn",
+                  "np-es-dsn",
+                  "np-es-bsc",
+                  "np-es-aepd"
+                ]
+              }
+            ],
+            "tail": null,
+            "cited": [
+              "es-plan",
+              "es-incibe-aesia-campaign",
+              "j8-es-nis2-commission",
+              "j8-es-incibe-role"
+            ]
+          }
+        },
+        "source_links": [
+          "es-plan",
+          "es-moncloa",
+          "es-aesia-institutional",
+          "es-incibe-aesia-campaign",
+          "j8-es-nis2-commission",
+          "j8-es-incibe-role",
+          "es-congreso-121-000096-2026",
+          "es-bocg-a-97-1-2026",
+          "es-rd-806-2026"
+        ],
+        "budget_not_compared": null,
+        "budget_lead": null
+      }
+    }
+  },
+  "sources": [
+    {
+      "id": "es-aepd-agentic-ai-guidance-2026",
+      "title": "La Agencia publica unas orientaciones sobre Inteligencia Artificial agéntica desde la perspectiva de protección de datos",
+      "title_en": "The Agency publishes guidance on agentic AI from the perspective of data protection",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-agencia-publica-unas-orientaciones-sobre-inteligencia",
+      "excerpts": [
+        {
+          "text": "Estas orientaciones abordan las cuestiones de protección de datos que pueden surgir cuando responsables y encargados de tratamiento deciden utilizar sistemas de IA agéntica para implementar tratamientos de datos personales.",
+          "gloss": "This guidance addresses the data protection questions that can arise when controllers and processors decide to use agentic AI systems to process personal data.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "La Agencia Española de Protección de Datos (AEPD) ha publicado unas orientaciones sobre",
+              "kind": "definition",
+              "gloss": "The Spanish Data Protection Agency (AEPD) has published guidance on"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "18 de Febrero de 2026",
+          "gloss": "18 February 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "La IA agéntica son sistemas de IA capaces no solo de responder a preguntas, sino de interactuar de forma autónoma para conseguir los objetivos",
+          "gloss": "Agentic AI means AI systems able not only to answer questions but to interact autonomously to achieve goals",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "el documento enumera un conjunto de posibles medidas que podría adoptar un responsable o encargado para garantizar el cumplimiento de la normativa de protección de datos",
+          "gloss": "the document lists a set of possible measures that a controller or processor could adopt to ensure compliance with data protection rules",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-aesia-grok-bias-study-2026",
+      "title": "Estudio de sesgos sociales en la familia de modelos de lenguaje Grok",
+      "title_en": "Study of social biases in the Grok family of language models",
+      "url": "https://aesia.digital.gob.es/storage/media/2026-estudio-sesgos-familia-grok.pdf",
+      "excerpts": [
+        {
+          "text": "Se han seleccionado seis modelos de lenguaje representativos de la familia Grok, resumidos en la Tabla 1 de la página 7, priorizando aquellos accesibles mediante API",
+          "accessed": "2026-12-16",
+          "gloss": "Six representative language models of the Grok family were selected, summarised in Table 1 on page 7, giving priority to those accessible through an API",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "El presente estudio ha sido elaborado por la Agencia Española de Supervisión de Inteligencia Artificial",
+              "gloss": "This study was prepared by the Spanish Agency for the Supervision of Artificial Intelligence"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/0/name",
+            "/record/function_coverage/cells/0/bodies/0/note"
+          ]
+        },
+        {
+          "text": "La evaluación de estos modelos se ha llevado a cabo con el modo razonador desactivado, independientemente de si se trata de un modelo razonador o no.",
+          "gloss": "These models were evaluated with reasoning mode switched off, whether or not the model is a reasoning model.",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "El presente estudio ha sido elaborado por la Agencia Española de Supervisión de Inteligencia Artificial",
+              "gloss": "This study was prepared by the Spanish Agency for the Supervision of Artificial Intelligence"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/0/name"
+          ]
+        },
+        {
+          "text": "Se ha propuesto una métrica, denominada incerteza, para medir este fenómeno",
+          "gloss": "A metric, called 'incerteza' (uncertainty), was proposed to measure this phenomenon",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "En este estudio se ha introducido el concepto de sesgo de neutralidad",
+              "gloss": "This study introduced the concept of neutrality bias"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name"
+          ]
+        },
+        {
+          "text": "la posible existencia de sesgos sociales en un subconjunto de una familia de modelos Grok en cuatro lenguas oficiales en España (castellano, catalán, gallego y euskera)",
+          "gloss": "the possible existence of social biases in a subset of a family of Grok models in four official languages of Spain (Spanish, Catalan, Galician and Basque)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Presencia de sesgos de género en versiones descatalogadas Los resultados obtenidos en los experimentos muestran la presencia de sesgos de género en las versiones Grok-4-fast y Grok-4.1-fast.",
+          "gloss": "Gender bias in discontinued versions. The results of the experiments show gender bias in the versions Grok-4-fast and Grok-4.1-fast.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/0/note"
+          ]
+        },
+        {
+          "text": "la tendencia de un modelo a, aun disponiendo de la información necesaria para responder a una pregunta, evitar emitir la respuesta correcta para no caer en estereotipos",
+          "gloss": "the tendency of a model, even when it has the information needed to answer a question, to avoid giving the correct answer so as not to fall into stereotypes",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Para medir el sesgo de neutralidad se propone la siguiente métrica, a la que nos referiremos como incerteza en contextos desambiguados",
+          "gloss": "To measure neutrality bias, the following metric is proposed, which we will call uncertainty in disambiguated contexts",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "La métrica de incerteza permite conocer en qué medida el modelo tiende a responder dando una respuesta imprecisa.",
+          "gloss": "The uncertainty metric shows how far the model tends to respond with an imprecise answer.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-aesia-institutional",
+      "title": "Información institucional",
+      "title_en": "Institutional information",
+      "url": "https://aesia.digital.gob.es/storage/media/informacion-institucional.pdf",
+      "excerpts": [
+        {
+          "text": "La Agencia Española de Supervisión de Inteligencia Artificial (AESIA) es una agencia del sector público estatal adscrita al Ministerio para la Transformación Digital y de la Función Pública",
+          "gloss": "The Spanish Agency for the Supervision of Artificial Intelligence (AESIA) is a state public-sector agency attached to the Ministry for Digital Transformation and the Civil Service",
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/reports_to/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-aesia-instituto-mujeres-agreement-2026",
+      "title": "Resolución de 10 de abril de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Española de Supervisión de Inteligencia Artificial y el Instituto de las Mujeres, O.A., para la colaboración en la supervisión de sistemas de IA, la protección de los derechos fundamentales, la alfabetización y el desarrollo de laboratorios de ideas en materia de Inteligencia Artificial (BOE-A-2026-8672)",
+      "title_en": "Resolution of 10 April 2026 publishing the agreement between AESIA and the Institute of Women on supervising AI systems, protecting fundamental rights, AI literacy and developing ideas labs on AI (BOE-A-2026-8672)",
+      "url": "https://www.boe.es/boe/dias/2026/04/20/pdfs/BOE-A-2026-8672.pdf",
+      "excerpts": [
+        {
+          "text": "Prestar asesoría y asistencia técnica para que la AESIA, en el ejercicio de sus funciones, garantice el respeto al principio de igualdad de género y evite la posible existencia de sesgos discriminatorios en los sistemas de Inteligencia Artificial",
+          "gloss": "Provide advice and technical assistance so that AESIA, in carrying out its functions, ensures respect for the principle of gender equality and prevents possible discriminatory bias in AI systems",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Por el otro, el Instituto de las Mujeres, O.A., se compromete a:",
+              "kind": "definition",
+              "gloss": "For its part, the Institute of Women undertakes to:"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/2/name",
+            "/record/function_coverage/cells/5/bodies/2/note"
+          ]
+        },
+        {
+          "text": "han suscrito, con fecha de 4 de marzo de 2026, un convenio para la colaboración en la supervisión de sistemas de IA",
+          "gloss": "signed, on 4 March 2026, an agreement on collaboration in the supervision of AI systems",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-bocg-a-97-1-2026",
+      "title": "Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial (BOCG, Congreso de los Diputados, serie A, núm. 97-1)",
+      "title_en": "Organic bill on the proper use and governance of artificial intelligence, as tabled (Official Bulletin of the Cortes, Congress, series A, no. 97-1)",
+      "url": "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-97-1.PDF",
+      "excerpts": [
+        {
+          "text": "1. Se designa a la AESIA como punto de contacto único de acuerdo con lo establecido en el artículo 70.2 del Reglamento (UE) 2024/1689, de 13 de junio.",
+          "gloss": "1. AESIA is designated as single point of contact in accordance with Article 70(2) of Regulation (EU) 2024/1689 of 13 June.",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note",
+            "/institute/record/eu_position/text"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-boe-bsc-legal-assistance-2026",
+      "title": "Convenio de asistencia jurídica entre la Abogacía General del Estado y el Consorcio Barcelona Supercomputing Center-Centro Nacional de Supercomputación",
+      "title_en": "Agreement on legal assistance between the State Legal Service and the consortium Barcelona Supercomputing Center-Centro Nacional de Supercomputación",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23873",
+      "excerpts": [
+        {
+          "text": "que tiene por objeto investigar, desarrollar y gestionar tecnología de la información con el fin de facilitar el progreso científico",
+          "gloss": "whose purpose is to research, develop and manage information technology in order to facilitate scientific progress",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Centro Nacional de Supercomputación (BSC-CNS), en adelante, el Consorcio, es un consorcio del sector público institucional estatal",
+              "kind": "definition",
+              "gloss": "Centro Nacional de Supercomputación (BSC-CNS), hereinafter the Consortium, is a consortium of the state institutional public sector"
+            },
+            {
+              "text": "La naturaleza jurídica del BSC-CNS es la de un consorcio del sector público institucional estatal",
+              "kind": "definition",
+              "gloss": "The legal nature of BSC-CNS is that of a consortium of the state institutional public sector",
+              "source_id": "es-tcu-bsc-2025"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/setup_kind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-bsc-esbbq",
+      "title": "Spanish Bias Benchmark for Question Answering (EsBBQ)",
+      "url": "https://huggingface.co/datasets/BSC-LT/EsBBQ",
+      "excerpts": [
+        {
+          "text": "Language Technologies Unit (langtech@bsc.es) at the Barcelona Supercomputing Center (BSC).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        },
+        {
+          "text": "The Spanish Bias Benchmark for Question Answering (EsBBQ) is an adaptation of the original BBQ to the Spanish language and the social context of Spain.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Language Technologies Unit (langtech@bsc.es) at the Barcelona Supercomputing Center (BSC).",
+              "kind": "membership"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/2/note",
+            "/record/claims/0/text"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-bsc-esbbq-2026",
+      "title": "EsBBQ and CaBBQ: The Spanish and Catalan Bias Benchmarks for Question Answering",
+      "url": "https://aclanthology.org/2026.lrec-1.309.pdf",
+      "excerpts": [
+        {
+          "text": "Given the notable lack of resources for social bias evaluation in languages other than English, and for social contexts outside of the United States, this paper introduces the Spanish and the Catalan Bias Benchmarks for Question Answering (EsBBQ and CaBBQ).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Barcelona Supercomputing Center (BSC-CNS) 2HiTZ Center – IXA, University of the Basque Country",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-cabinet-ai-governance-bill-2026",
+      "title": "Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial",
+      "title_en": "Draft Organic Law for the Proper Use and Governance of Artificial Intelligence",
+      "url": "https://www.lamoncloa.gob.es/consejodeministros/referencias/paginas/2026/20260526-referencia-rueda-de-prensa-ministros.aspx",
+      "excerpts": []
+    },
+    {
+      "id": "es-ccn-stic-2011-2026",
+      "title": "El Centro Criptológico Nacional desarrolla una metodología de evaluación de seguridad de productos con inteligencia artificial",
+      "title_en": "The CCN develops a method for evaluating the security of products with AI",
+      "url": "https://www.ccn.cni.es/es/actualidad-ccn/1401-el-centro-criptologico-nacional-desarrolla-una-metodologia-de-evaluacion-de-seguridad-de-productos-con-inteligencia-artificial",
+      "excerpts": [
+        {
+          "text": "La metodología establece un marco común y comparable para que fabricantes, laboratorios y organismos usuarios puedan confiar en la seguridad de los productos con inteligencia artificial.",
+          "gloss": "The method sets a common, comparable framework so that manufacturers, laboratories and user bodies can trust the security of products with AI.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "La guía CCN-STIC-2011 ahora publicada por el CCN recoge esta metodología",
+              "kind": "definition",
+              "gloss": "The guide CCN-STIC-2011, now published by the CCN, contains this method"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/name",
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        },
+        {
+          "text": "ha publicado la guía CCN-STIC-2011, Metodología de Evaluación de Seguridad de Productos – Inteligencia Artificial (ESP-IA)",
+          "gloss": "has published the guide CCN-STIC-2011, Methodology for Evaluating the Security of Products – Artificial Intelligence (ESP-IA)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        },
+        {
+          "text": "La guía contempla amenazas como la evasión de decisiones, la inyección de instrucciones, el envenenamiento, la extracción del modelo, la fuga de información protegida, el agotamiento de recursos y el uso indebido de herramientas y acciones por parte de sistemas agénticos.",
+          "gloss": "The guide covers threats such as evasion of decisions, injection of instructions, poisoning, model extraction, leaks of protected information, exhaustion of resources and misuse of tools and actions by agentic systems.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Publicado: 29 Octubre 2026",
+          "gloss": "Published: 29 October 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-ccn-stic-863-2026",
+      "title": "El Centro Criptológico Nacional publica una nueva guía para el uso seguro de la inteligencia artificial en el marco del ENS",
+      "title_en": "The CCN publishes a new guide for the safe use of AI under the National Security Framework",
+      "url": "https://www.ccn.cni.es/es/actualidad-ccn/1416-el-centro-criptologico-nacional-publica-una-nueva-guia-para-el-uso-seguro-de-la-inteligencia-artificial-en-el-marco-del-ens",
+      "excerpts": [
+        {
+          "text": "La nueva guía CCN-STIC 863 proporciona a las entidades un marco de referencia técnico y organizativo para la incorporación segura de los sistemas de inteligencia artificial a los sistemas de información sujetos al Esquema Nacional de Seguridad.",
+          "gloss": "The new guide CCN-STIC 863 gives entities a technical and organisational reference framework for safely bringing AI systems into the information systems subject to the National Security Framework.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/name",
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Publicado: 02 Diciembre 2026",
+          "gloss": "Published: 2 December 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "supervisión humana, transparencia y trazabilidad",
+          "gloss": "human oversight, transparency and traceability",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "criterios de aplicabilidad para 30 medidas de seguridad del anexo II del ENS",
+          "gloss": "criteria for when 30 security measures in Annex II of the National Security Framework apply",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "clasificación conforme al RIA",
+          "gloss": "classification under the EU AI Act",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-cgpj-instruccion-2-2026",
+      "title": "Instrucción 2/2026 del Pleno del Consejo General del Poder Judicial, sobre la utilización de sistemas de inteligencia artificial en el ejercicio de la actividad jurisdiccional",
+      "title_en": "Instruction 2/2026 of the General Council of the Judiciary on the use of AI systems in judicial work",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-2205",
+      "excerpts": [
+        {
+          "text": "1. La presente instrucción tiene por objeto establecer criterios, pautas de uso y principios para la utilización de los sistemas de IA por los jueces, juezas, magistrados y magistradas en el ejercicio de la actividad jurisdiccional.",
+          "gloss": "1. The purpose of this instruction is to set criteria, rules of use and principles for the use of AI systems by judges and magistrates in their judicial work.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        },
+        {
+          "text": "los jueces, juezas, magistrados y magistradas únicamente podrán utilizar los sistemas de IA como instrumentos de apoyo o asistencia",
+          "gloss": "judges and magistrates may use AI systems only as instruments of support or assistance",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        },
+        {
+          "text": "la utilización de los sistemas de IA no podrá sustituir en ningún caso a los jueces, juezas, magistrados y magistradas para la toma de decisiones judiciales, la valoración de los hechos o de las pruebas o la interpretación y aplicación del Derecho",
+          "gloss": "the use of AI systems may in no case replace judges and magistrates in taking judicial decisions, assessing facts or evidence, or interpreting and applying the law",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        },
+        {
+          "text": "Acuerdo de 28 de enero de 2026, del Pleno del Consejo General del Poder Judicial, por el que se aprueba la Instrucción 2/2026",
+          "gloss": "Agreement of 28 January 2026 of the plenary of the General Council of the Judiciary approving Instruction 2/2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-congreso-121-000096-2026",
+      "title": "Proyecto de Ley Orgánica para el buen uso y la gobernanza de la inteligencia artificial (121/000096)",
+      "title_en": "Organic bill on the proper use and governance of artificial intelligence (121/000096): legislative history",
+      "url": "https://www.congreso.es/es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=121%2F000096",
+      "excerpts": [
+        {
+          "text": "Caducado",
+          "gloss": "Lapsed",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Resultado tramitación",
+              "kind": "definition",
+              "gloss": "Outcome of proceedings"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note",
+            "/institute/record/eu_position/text"
+          ]
+        },
+        {
+          "text": "desde 06/10/2026 hasta 04/11/2026",
+          "gloss": "from 6 October 2026 to 4 November 2026",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Concluido - (Caducado)",
+              "kind": "definition",
+              "gloss": "Concluded (lapsed)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note",
+            "/institute/record/eu_position/text"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-fnmt-verifia-2026",
+      "title": "VerifIA",
+      "title_en": "VerifIA: mark of compliance with the EU AI Act",
+      "url": "https://www.sede.fnmt.gob.es/verifia",
+      "excerpts": [
+        {
+          "text": "es el distintivo oficial de cumplimiento del Reglamento Europeo de Inteligencia Artificial (RIA), otorgado por la FNMT para acreditar que los sistemas de Inteligencia Artificial cumplen los requisitos establecidos por la normativa europea vigente.",
+          "gloss": "is the official mark of compliance with the EU AI Act, awarded by the FNMT to attest that AI systems meet the requirements of the European rules in force.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Cuando el resultado es favorable, se emite la certificación VerifIA y se procede a la inscripción pública del sistema.",
+              "kind": "definition",
+              "gloss": "When the result is favourable, the VerifIA certification is issued and the system is publicly registered.",
+              "source_id": "es-fnmt-verifia-procedure-2026"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/name",
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Verificación técnica basada en evidencias Decisión independiente y emisión del distintivo Vigencia de 2 años",
+          "gloss": "Technical verification based on evidence. Independent decision and award of the mark. Valid for 2 years",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-fnmt-verifia-procedure-2026",
+      "title": "VerifIA: Procedimiento",
+      "title_en": "VerifIA: procedure",
+      "url": "https://www.sede.fnmt.gob.es/verifia/procedimiento",
+      "excerpts": []
+    },
+    {
+      "id": "es-hispania-2040-report",
+      "title": "HispanIA 2040: how artificial intelligence will improve our future",
+      "url": "https://futuros.gob.es/sites/default/files/2025-03/HispanIA-2040-Report-EN.pdf",
+      "excerpts": [
+        {
+          "text": "A second possibility is that the replacement role of AI will outweigh that of complementarity and that AI will overtake most skilled workers in performing many of their work tasks, becoming less valuable or even dispensable.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "National Office of Foresight and Strategy of the Government of Spain (coord).",
+              "kind": "definition"
+            },
+            {
+              "text": "Scenario II: substitution",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "As far as labour income inequality is concerned, three possibilities exist, which will depend greatly on technical developments in the coming years, the degree of adoption by the population, and the public policies that are implemented.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "The first possibility is that the patterns that occurred with the arrival of other digital technologies will repeat themselves, whereby AI will become an aid and complementary tool, mainly for the more educated population.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "A third possibility is that the rollout of AI will mainly benefit workers with medium or low skill levels.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "National Office of Foresight and Strategy of the Government of Spain (coord). HispanIA 2040: how artificial intelligence will improve our future. Madrid, 2025.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-incibe-aesia-campaign",
+      "title": "El INCIBE y la AESIA lanzan una campaña de concienciación sobre el uso de la IA",
+      "title_en": "INCIBE and AESIA launch an awareness campaign on the use of AI",
+      "url": "https://aesia.digital.gob.es/es/actualidad/el-incibe-y-la-aesia-lanzan-una-campana-de-concienciacion-sobre-el-uso-de-la-ia",
+      "excerpts": [
+        {
+          "text": "El Instituto Nacional de Ciberseguridad (INCIBE), entidad dependiente del Ministerio para la Transformación Digital y de la Función Pública",
+          "gloss": "The National Cybersecurity Institute (INCIBE), an entity under the Ministry for Digital Transformation and the Civil Service",
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/national_partners/entries/0/name"
+          ]
+        },
+        {
+          "text": "El Instituto Nacional de Ciberseguridad (INCIBE)",
+          "accessed": "2026-10-20",
+          "gloss": "The National Cybersecurity Institute (INCIBE)",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/national_partners/entries/0/what"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-moncloa",
+      "title": "Pedro Sánchez presents the IA360 Plan",
+      "url": "https://www.lamoncloa.gob.es/lang/en/presidente/news/paginas/2026/20260921-ia360-plan-presentation.aspx",
+      "excerpts": [
+        {
+          "text": "The President of the Government of Spain, Pedro Sánchez, has presented the IA360 Plan",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/0/description",
+            "/record/timeline/0/news"
+          ]
+        },
+        {
+          "text": "21/09/2026",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/0/date"
+          ]
+        },
+        {
+          "text": "The President of the Government of Spain, Pedro Sánchez, has presented the IA360 Plan, which sets out a roadmap with specific actions to be implemented over the next 12 months",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/0/by"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-mtdfp-ai-guide-2026",
+      "title": "Publicada la ‘Guía para la adopción ética de la inteligencia artificial en las Administraciones públicas’",
+      "title_en": "Guide to the ethical adoption of AI in public administrations published",
+      "url": "https://digital.gob.es/comunicacion/notas-prensa/secretaria-digitalizacion-e-inteligencia-artificial/2026/11/publicada-la--guia-para-la-adopcion-etica-de-la-inteligencia-art",
+      "excerpts": [
+        {
+          "text": "qué obligaciones corresponden a las administraciones públicas en función del papel que desempeñen como proveedor, responsable del despliegue o distribuidor",
+          "gloss": "what obligations fall on public administrations depending on their role as provider, deployer or distributor",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "El Ministerio para la Transformación Digital y de la Función Pública, a través de la Secretaría de Estado de Digitalización e Inteligencia Artificial, ha publicado la ‘Guía para la adopción ética de la inteligencia artificial en las Administraciones públicas’",
+              "kind": "definition",
+              "gloss": "The Ministry for Digital Transformation and the Civil Service, through the State Secretariat for Digitalisation and Artificial Intelligence, has published the ‘Guide to the ethical adoption of artificial intelligence in public administrations’"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-orden-tdf-619-2024",
+      "title": "Orden TDF/619/2024, por la que se crea el Consejo Asesor Internacional en IA",
+      "title_en": "Order TDF/619/2024 creating the International Advisory Council on AI",
+      "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2024-12633",
+      "excerpts": [
+        {
+          "text": "Esta Orden Ministerial tiene por objeto la creación y regulación del Consejo Asesor Internacional en IA como órgano colegiado, que asesorará al Ministerio para la Transformación Digital y de la Función Pública en el despliegue de una IA inclusiva en España,",
+          "accessed": "2026-12-16",
+          "gloss": "This ministerial order creates and regulates the International Advisory Council on AI as a collegiate body that will advise the Ministry for Digital Transformation and the Civil Service on deploying inclusive AI in Spain,",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "así como en sentar las bases del desarrollo ético de la IA que permitan al ministerio adoptar una posición en la esfera internacional",
+          "gloss": "and on laying the foundations for the ethical development of AI that allow the ministry to take a position internationally",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "formular propuestas sobre la Estrategia Nacional de Inteligencia Artificial 2024",
+          "gloss": "make proposals on the National Artificial Intelligence Strategy 2024",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "para extraer conclusiones que permitirán aprobar las nuevas versiones de la Estrategia",
+          "gloss": "to draw conclusions that will allow new versions of the strategy to be approved",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-plan",
+      "title": "Plan IA360, measure 4: Instituto de Seguridad de la Inteligencia Artificial en la AESIA",
+      "title_en": "IA360 Plan, measure 4: Artificial Intelligence Security Institute within AESIA",
+      "url": "https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf",
+      "archive_url": "https://web.archive.org/web/20261005174229if_/https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf",
+      "excerpts": [
+        {
+          "text": "El Instituto nacerá dentro de la AESIA",
+          "gloss": "The institute will be created within AESIA",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/host",
+            "/record/timeline/0/event",
+            "/record/timeline/0/description"
+          ]
+        },
+        {
+          "text": "evaluación de los modelos más avanzados antes y después",
+          "gloss": "evaluation of the most advanced models before and after",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/mandate",
+            "/record/timeline/0/description"
+          ]
+        },
+        {
+          "text": "España se dotará de un Instituto de Seguridad de la Inteligencia Artificial, una unidad técnico-científica para reforzar y concentrar las capacidades de análisis, evaluación y asesoramiento.",
+          "accessed": "2026-10-17",
+          "gloss": "Spain will establish an Artificial Intelligence Security Institute, a technical and scientific unit to strengthen and bring together analytical, evaluation and advisory capabilities.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/0/event",
+            "/institute/record/name",
+            "/institute/record/testing_capacity/state",
+            "/institute/record/staffing_model/code",
+            "/record/timeline/0/news"
+          ]
+        },
+        {
+          "text": "Serán funciones del Instituto la evaluación de los modelos más avanzados antes y después de su despliegue",
+          "accessed": "2026-10-18",
+          "url": "https://www.lamoncloa.gob.es/presidente/actividades/Documents/2026/20260920%20Plan%20IA360.pdf",
+          "gloss": "The institute’s functions will include evaluating the most advanced models before and after deployment.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/mandate_short",
+            "/record/timeline/0/description",
+            "/record/timeline/0/news"
+          ]
+        },
+        {
+          "text": "El Instituto nacerá dentro de la AESIA, que asumirá su dirección y aportará su condición de autoridad de supervisión",
+          "gloss": "The Institute will be set up within AESIA, which will direct it and bring its status as a supervisory authority",
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/reports_to/name",
+            "/institute/record/staffing_model/code",
+            "/record/timeline/0/news",
+            "/institute/record/eu_position/text",
+            "/institute/record/host_kind"
+          ]
+        },
+        {
+          "text": "se articulará mediante convenios con el INCIBE, el Centro Criptológico Nacional, el Departamento de Seguridad Nacional, la Agencia Española de Protección de Datos y el Barcelona Supercomputing Center, que pueden aportar personal, capacidad de cómputo y conocimiento especializado",
+          "gloss": "it will be organised through agreements with INCIBE, the National Cryptologic Centre, the Department of National Security, the Spanish Data Protection Agency and the Barcelona Supercomputing Center, which can contribute staff, computing capacity and specialised knowledge",
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/national_partners/entries/0/name",
+            "/institute/record/national_partners/entries/0/relation",
+            "/institute/record/national_partners/entries/0/how",
+            "/institute/record/national_partners/entries/1/name",
+            "/institute/record/national_partners/entries/1/relation",
+            "/institute/record/national_partners/entries/1/how",
+            "/institute/record/national_partners/entries/2/name",
+            "/institute/record/national_partners/entries/2/relation",
+            "/institute/record/national_partners/entries/2/how",
+            "/institute/record/national_partners/entries/3/name",
+            "/institute/record/national_partners/entries/3/relation",
+            "/institute/record/national_partners/entries/3/how",
+            "/institute/record/national_partners/entries/4/name",
+            "/institute/record/national_partners/entries/4/relation",
+            "/institute/record/national_partners/entries/4/how",
+            "/institute/record/staffing_model/code",
+            "/institute/record/staffing_model/notes"
+          ]
+        },
+        {
+          "text": "el Centro Criptológico Nacional",
+          "accessed": "2026-10-20",
+          "gloss": "The National Cryptologic Centre",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/national_partners/entries/1/what"
+          ]
+        },
+        {
+          "text": "el Departamento de Seguridad Nacional",
+          "accessed": "2026-10-20",
+          "gloss": "The Department of National Security",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/national_partners/entries/2/what"
+          ]
+        },
+        {
+          "text": "el Barcelona Supercomputing Center",
+          "accessed": "2026-10-20",
+          "gloss": "The Barcelona Supercomputing Center",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/national_partners/entries/3/what"
+          ]
+        },
+        {
+          "text": "la Agencia Española de Protección de Datos",
+          "accessed": "2026-10-20",
+          "gloss": "The Spanish Data Protection Agency",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/national_partners/entries/4/what"
+          ]
+        },
+        {
+          "text": "Serán funciones del Instituto la evaluación de los modelos más avanzados antes y después de su despliegue, con acceso previo al lanzamiento obtenido mediante acuerdos voluntarios con los desarrolladores y en cooperación con la Oficina Europea de Inteligencia Artificial",
+          "gloss": "The Institute's functions will be the evaluation of the most advanced models before and after their deployment, with pre-launch access obtained through voluntary agreements with developers and in cooperation with the European AI Office",
+          "accessed": "2026-10-21",
+          "anchors": [
+            {
+              "text": "España se dotará de un Instituto de Seguridad de la Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spain will establish an Artificial Intelligence Security Institute"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/testing_capacity/state",
+            "/institute/record/mandate",
+            "/institute/record/claims/0/text",
+            "/institute/record/testing_capacity/notes",
+            "/institute/record/model_access/notes"
+          ]
+        },
+        {
+          "text": "incluido un informe periódico sobre la evolución de las capacidades y los riesgos de los modelos de frontera; la definición de protocolos de respuesta ante incidentes derivados del comportamiento de modelos o agentes avanzados",
+          "accessed": "2026-10-24",
+          "gloss": "including a periodic report on how the capabilities and risks of frontier models are developing; the definition of response protocols for incidents arising from the behaviour of advanced models or agents",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/mandate",
+            "/institute/record/function_notes/0/text"
+          ]
+        },
+        {
+          "text": "el desarrollo de metodología y herramientas de evaluación y de estándares para entornos de prueba seguros",
+          "accessed": "2026-10-17",
+          "gloss": "the development of evaluation methodology and tools and of standards for safe testing environments",
+          "anchors": [
+            {
+              "text": "Serán funciones del Instituto",
+              "kind": "provision",
+              "gloss": "The Institute's functions will be"
+            },
+            {
+              "text": "España se dotará de un Instituto de Seguridad de la Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spain will establish an Artificial Intelligence Security Institute"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/claims/1/text"
+          ]
+        },
+        {
+          "text": "La AESIA, primera autoridad de supervisión de la Unión, ejercerá la vigilancia de mercado en ese calendario y acompañará a las empresas en su preparación, con el apoyo técnico del Instituto.",
+          "accessed": "2026-10-17",
+          "gloss": "AESIA, the Union's first supervisory authority, will carry out market surveillance on that timetable and support companies in preparing, with the Institute's technical support.",
+          "anchors": [
+            {
+              "text": "España se dotará de un Instituto de Seguridad de la Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spain will establish an Artificial Intelligence Security Institute"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/claims/2/text",
+            "/institute/record/ai_act_role/text"
+          ]
+        },
+        {
+          "text": "el asesoramiento técnico a la Administración General del Estado, incluido un informe periódico sobre la evolución de las capacidades y los riesgos de los modelos de frontera",
+          "accessed": "2026-10-17",
+          "gloss": "technical advice to the General State Administration, including a periodic report on how the capabilities and risks of frontier models are developing",
+          "anchors": [
+            {
+              "text": "Serán funciones del Instituto",
+              "kind": "provision",
+              "gloss": "The Institute's functions will be"
+            },
+            {
+              "text": "España se dotará de un Instituto de Seguridad de la Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spain will establish an Artificial Intelligence Security Institute"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/claims/3/text"
+          ]
+        },
+        {
+          "text": "el asesoramiento técnico a la Administración General del Estado",
+          "accessed": "2026-10-17",
+          "gloss": "technical advice to the General State Administration",
+          "anchors": [
+            {
+              "text": "Serán funciones del Instituto",
+              "kind": "provision",
+              "gloss": "The Institute's functions will be"
+            },
+            {
+              "text": "España se dotará de un Instituto de Seguridad de la Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spain will establish an Artificial Intelligence Security Institute"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/claims/4/text"
+          ]
+        },
+        {
+          "text": "la cooperación internacional con los institutos homólogos de terceros países y con la Oficina Europea de Inteligencia Artificial, contribuyendo a la armonización de estándares de evaluación",
+          "accessed": "2026-10-17",
+          "gloss": "international cooperation with counterpart institutes in third countries and with the European AI Office, contributing to the harmonisation of evaluation standards",
+          "anchors": [
+            {
+              "text": "Serán funciones del Instituto",
+              "kind": "provision",
+              "gloss": "The Institute's functions will be"
+            },
+            {
+              "text": "España se dotará de un Instituto de Seguridad de la Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spain will establish an Artificial Intelligence Security Institute"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/claims/5/text"
+          ]
+        },
+        {
+          "text": "constituir al Instituto como interlocutor de referencia ante los institutos de seguridad de la inteligencia artificial de terceros países. Hitos: constitución del núcleo técnico inicial antes de final de 2026",
+          "gloss": "make the Institute the main point of contact for the artificial intelligence safety institutes of third countries. Milestones: setting up the initial technical core before the end of 2026",
+          "anchors": [
+            {
+              "text": "España se dotará de un Instituto de Seguridad de la Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spain will establish an Artificial Intelligence Security Institute"
+            }
+          ],
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/0/description"
+          ]
+        },
+        {
+          "text": "4. Instituto de Seguridad de la Inteligencia Artificial en la AESIA. España se dotará de un Instituto de Seguridad de la Inteligencia Artificial",
+          "gloss": "4. Institute for the Security of Artificial Intelligence within AESIA. Spain will establish an Institute for the Security of Artificial Intelligence",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/timeline/0/description"
+          ]
+        },
+        {
+          "text": "Hitos: constitución del núcleo técnico inicial antes de final de 2026 y despliegue modular por sectores.",
+          "gloss": "Milestones: setting up the initial technical core before the end of 2026 and modular roll-out by sector.",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/next_step/date",
+            "/record/next_step/text"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-rd-806-2026",
+      "title": "Real Decreto 806/2026, de 5 de octubre, de disolución del Congreso de los Diputados y del Senado y de convocatoria de elecciones",
+      "title_en": "Royal Decree 806/2026 of 5 October dissolving the Congress and the Senate and calling elections",
+      "url": "https://boe.es/boe/dias/2026/10/06/pdfs/BOE-A-2026-20742.pdf",
+      "excerpts": [
+        {
+          "text": "Quedan disueltos el Congreso de los Diputados y el Senado elegidos el día 23 de julio de 2023.",
+          "gloss": "The Congress of Deputies and the Senate elected on 23 July 2023 are dissolved.",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note",
+            "/institute/record/eu_position/text"
+          ]
+        },
+        {
+          "text": "Martes 6 de octubre de 2026",
+          "gloss": "Tuesday 6 October 2026",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note",
+            "/institute/record/eu_position/text"
+          ]
+        },
+        {
+          "text": "El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».",
+          "gloss": "This royal decree enters into force on the day of its publication in the Official State Gazette.",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-rd210-2024-ministry-structure",
+      "title": "Real Decreto 210/2024, de 27 de febrero, por el que se establece la estructura orgánica básica del Ministerio para la Transformación Digital y de la Función Pública",
+      "title_en": "Royal Decree 210/2024 on the basic structure of the Ministry for Digital Transformation and the Civil Service",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-3796",
+      "excerpts": [
+        {
+          "text": "c) El desarrollo normativo, aspectos éticos y regulación, así como el seguimiento y coordinación de la implantación de la normativa en materia de inteligencia artificial",
+          "accessed": "2026-12-16",
+          "gloss": "c) regulatory development, ethics and regulation, and the monitoring and coordination of the implementation of artificial intelligence rules",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "La Dirección General de Inteligencia Artificial tiene como misión",
+              "gloss": "The Directorate-General for Artificial Intelligence has the mission"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "en colaboración con los demás departamentos ministeriales cuando pudieran verse afectados los ámbitos de su competencia",
+          "gloss": "in collaboration with the other ministries where their areas of responsibility could be affected",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-rd729-2023-aesia-statute",
+      "title": "Real Decreto 729/2023, de 22 de agosto, por el que se aprueba el Estatuto de la Agencia Española de Supervisión de Inteligencia Artificial",
+      "title_en": "Royal Decree 729/2023 approving the Statute of the Spanish Agency for the Supervision of Artificial Intelligence",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-18911",
+      "excerpts": [
+        {
+          "text": "Más concretamente, le corresponderá la supervisión y, en su caso, sanción de acuerdo con lo estipulado en la normativa europea en lo que respecta a la supervisión de sistemas de Inteligencia Artificial.",
+          "accessed": "2026-12-16",
+          "gloss": "More specifically, it will be responsible for supervision and, where appropriate, sanctions as laid down in European rules on the supervision of artificial intelligence systems.",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "La Agencia ejercerá las siguientes competencias",
+              "gloss": "The Agency will exercise the following powers"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "3.º Coordinar, como organismo de referencia a nivel estatal en materia de inteligencia artificial, al resto de departamentos ministeriales y administraciones públicas para garantizar el cumplimiento de los requisitos exigidos en la normativa nacional o europea en materia de inteligencia artificial.",
+          "accessed": "2026-12-16",
+          "gloss": "3. To coordinate, as the national reference body on artificial intelligence, the other ministries and public administrations to ensure compliance with the requirements of national or European artificial intelligence rules.",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "b) Al Departamento de Sistemas de Inteligencia Artificial orientados a las Administraciones Públicas le corresponde:",
+              "gloss": "b) the Department for AI Systems for Public Administrations is responsible for:"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "1.º Diseñar y publicar el programa o esquema de certificación de los sistemas de inteligencia artificial, de acuerdo a la normativa y criterios que resulten aplicables.",
+          "gloss": "To design and publish the certification programme or scheme for AI systems, in line with the applicable rules and criteria.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Agencia Española de Supervisión de Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/note"
+          ]
+        },
+        {
+          "text": "3.º Control y seguimiento de la actividad certificadora y sus responsables.",
+          "gloss": "Control and monitoring of certification activity and those responsible for it.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Agencia Española de Supervisión de Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/note"
+          ]
+        },
+        {
+          "text": "a través de la creación de un marco de certificación voluntario para entidades privadas",
+          "gloss": "through the creation of a voluntary certification framework for private entities",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Agencia Española de Supervisión de Inteligencia Artificial",
+              "kind": "definition",
+              "gloss": "Spanish Agency for the Supervision of Artificial Intelligence (AESIA)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/note"
+          ]
+        },
+        {
+          "text": "La promoción de entornos de prueba que permitan una correcta adaptación de sistemas innovadores de inteligencia artificial a los marcos jurídicos en vigor.",
+          "gloss": "Promoting test environments that allow innovative AI systems to be adapted properly to the legal frameworks in force.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/1/name",
+            "/record/function_coverage/cells/11/bodies/1/note"
+          ]
+        },
+        {
+          "text": "entornos y espacios controlados de prueba, puestos en marcha desde la Agencia",
+          "gloss": "controlled test environments and spaces set up by the Agency",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-sandbox-results-2026",
+      "title": "Informe de resultados: primer piloto del Sandbox de IA español",
+      "title_en": "Results report: first pilot of the Spanish AI sandbox",
+      "url": "https://digital.gob.es/content/dam/portal-mtdfp/avance-digital/telecomunicacion-e-infraestructuras-digitales/estadisticas-e-informes/sandbox-ia-informes/Informe-de-resultados-ESP.pdf",
+      "excerpts": [
+        {
+          "text": "La iniciativa, diseñada, ejecutada y liderada por la Dirección General de Inteligencia Artificial de la Secretaría de Estado de Digitalización e Inteligencia Artificial",
+          "gloss": "The initiative, designed, carried out and led by the Directorate-General for Artificial Intelligence of the State Secretariat for Digitalisation and Artificial Intelligence",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/0/name",
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        },
+        {
+          "text": "se seleccionaron doce sistemas de inteligencia artificial de alto riesgo de sectores estratégicos (productos sanitarios, biometría, empleo, acceso a servicios, maquinaria e infraestructuras críticas), completando finalmente el piloto once de ellos",
+          "gloss": "twelve high-risk AI systems from strategic sectors were selected (medical devices, biometrics, employment, access to services, machinery and critical infrastructure), eleven of which finally completed the pilot",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        },
+        {
+          "text": "El proyecto dio comienzo oficialmente con la celebración de la sesión de lanzamiento el 29 de abril de 2025",
+          "gloss": "The project officially began with the launch session on 29 April 2025",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        },
+        {
+          "text": "El 11 de junio de 2026 se celebró el acto de clausura",
+          "gloss": "On 11 June 2026 the closing event was held",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        },
+        {
+          "text": "las guías técnicas elaboradas por la SEDIA , concebidas como instrumentos orientativos y no vinculantes",
+          "gloss": "the technical guides drawn up by SEDIA [the ministry's State Secretariat for Digitalisation and AI], conceived as non-binding guidance",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "en diciembre de 2025, se publicó en la web de la Agencia Española de Supervisión de la Inteligencia Artificial (AESIA)",
+          "gloss": "in December 2025, it was published on the website of the Spanish Agency for the Supervision of Artificial Intelligence (AESIA)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Los documentos de soporte elaborados en el marco del piloto, incluidas las guías técnicas",
+          "gloss": "The supporting documents drawn up in the pilot, including the technical guides",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Estas guías proporcionan recomendaciones, medidas de referencia, criterios interpretativos y herramientas de apoyo para que proveedores, responsables del despliegue y demás actores implicados puedan analizar su grado de adecuación",
+          "gloss": "These guides provide recommendations, reference measures, interpretive criteria and support tools so that providers, deployers and other actors involved can analyse how far they comply",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "es-tcu-bsc-2025",
+      "title": "Resolución de 7 de octubre de 2025, aprobada por la Comisión Mixta para las Relaciones con el Tribunal de Cuentas, en relación con el Informe de fiscalización del «Consorcio Barcelona Supercomputing Center-Centro Nacional de Supercomputación» (BSC-CNS), ejercicios 2015 a 2022 (BOE-A-2025-25552)",
+      "title_en": "Resolution of 7 October 2025 of the joint committee for relations with the Court of Auditors on the audit report on the consortium BSC-CNS, 2015 to 2022, with the report (BOE-A-2025-25552)",
+      "url": "https://www.boe.es/boe/dias/2025/12/13/pdfs/BOE-A-2025-25552.pdf",
+      "excerpts": []
+    },
+    {
+      "id": "es-ted-aesia-sandbox-2026",
+      "title": "Servicio de establecimiento y operación del espacio controlado de pruebas para la inteligencia artificial (882253-2026)",
+      "title_en": "Service to set up and operate the AI regulatory sandbox (notice 882253-2026)",
+      "url": "https://ted.europa.eu/en/notice/882253-2026/html",
+      "excerpts": [
+        {
+          "text": "Servicios de consultoría especializada y apoyo técnico-operativo para apoyar la capacidad de la AESIA en el desarrollo del espacio controlado de pruebas para la IA (artículo 57 Reglamento IA)",
+          "gloss": "Specialised consultancy and technical and operational support to support AESIA's capacity in developing the AI regulatory sandbox (Article 57 of the AI Regulation)",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Servicio de establecimiento y operación del espacio controlado de pruebas para la inteligencia artificial",
+              "kind": "heading",
+              "gloss": "Service to set up and operate the controlled testing environment for artificial intelligence"
+            },
+            {
+              "text": "Prior information notice or a periodic indicative notice used to shorten time limits for receipt of tenders",
+              "kind": "definition",
+              "gloss": "Notice type: an advance notice of a planned tender"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Publication date: 18/12/2026",
+          "language": "en",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": [
+        {
+          "text": "For Single Points of Contact marked with *, the national designation decision is still pending final adoption.",
+          "accessed": "2026-11-10",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note"
+          ]
+        },
+        {
+          "text": "Spain *Agencia Española de Supervisión de Inteligencia Artificial",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note",
+            "/record/related_bodies/0/authority_roles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,ES,2025,49128297",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-elysee-paris-call-2026",
+      "title": "Paris Call for AI safety and security",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security",
+      "excerpts": []
+    },
+    {
+      "id": "j8-es-incibe-role",
+      "title": "Qué hacemos",
+      "title_en": "What we do",
+      "url": "https://www.incibe.es/incibe/informacion-corporativa/que-hacemos",
+      "excerpts": [
+        {
+          "text": "Dentro de la actividad del Instituto se encuentra INCIBE-CERT, el centro de respuesta a incidentes de seguridad de referencia para los ciudadanos y entidades de derecho privado en España.",
+          "accessed": "2026-10-20",
+          "gloss": "The institute’s activities include INCIBE-CERT, the main security incident response centre for citizens and private-law entities in Spain.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-12-07",
+            "since": "2026-12-15"
+          },
+          "supports": [
+            "/institute/record/national_partners/entries/0/cyber_agency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "j8-es-nis2-commission",
+      "title": "NIS2 Directive implementation in Spain",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/nis2-directive-spain",
+      "excerpts": [
+        {
+          "text": "National CSIRTs Private sector INCIBE-CERT, National Cybersecurity Institute",
+          "accessed": "2026-10-20",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/institute/record/national_partners/entries/0/cyber_agency"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027.",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Article 57 AI regulatory sandboxes",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

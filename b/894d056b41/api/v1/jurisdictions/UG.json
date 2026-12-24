@@ -1,0 +1,362 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-23",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.7.0-cards-out",
+      "commit": "894d056b412489a5b4400f837bc5c91e1c2c45d9",
+      "built": "2026-12-23T18:25:42Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/191",
+  "record": {
+    "id": "UG",
+    "name": "Uganda",
+    "kind": "state",
+    "summary": "No qualifying institute identified. The ICT ministry's top management had approved the National AI and Emerging Technologies Strategy by December 2026, and it was awaiting finalisation, New Vision reported.",
+    "next_check": {
+      "date": "2027-01-31",
+      "reason": "The ministry targeted finalisation in May 2026; verify publication and any institute provisions."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. Recorded English and national or official-language queries and retrieved primary governance evidence support medium confidence. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "Corrections from the country check of December 2026, which compared the texts of this record with their sources and searched for newer acts, were entered. Partial check; the last full-check date is unchanged."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": true,
+          "query": "Uganda AI safety institute government",
+          "source_ids": [
+            "negative-second-ug-2026",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": true,
+          "query": "site.go.ug artificial intelligence responsible safety",
+          "source_ids": [
+            "negative-second-ug-2026",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "English is an official language or an official language of national administration; it is a practical national search language for this check. Other national or official languages were not exhaustively searched. Some submitted strings contain site. rather than site:; these literal strings are preserved and are not treated as domain-restricted searches. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. Preserved result batches, using 1-based positions in check.searches: UG-search = searches 1, 2 (en, en). Each multi-query batch has only a combined returned result set; its source_ids cannot be attributed to individual queries. Historical query dates are recorded as 17 October 2026 in the phase6 search-boundary ledger.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "ug-strategy-consultation-2026"
+      ],
+      "governance_note": "In March 2026 the ICT ministry described nationwide consultation on the National AI and Emerging Technologies Strategy, which is to cover governance, ethical use, standards, infrastructure and investment. In December 2026 New Vision reported that the ministry's top management had approved it and that it was awaiting finalisation.",
+      "why_none": "We found no Ugandan law or government decision that gives a body the task of testing advanced AI models. What we did find: a National AI and Emerging Technologies Strategy (approved by the top management of the Ministry of ICT and National Guidance and awaiting finalisation, December 2026), which was begun on a Cabinet directive and is to cover governance, ethical use and standards.",
+      "last_searched": "2026-10-16"
+    },
+    "source_ids": [
+      "ug-strategy-consultation-2026",
+      "negative-second-ug-2026",
+      "ug-newvision-strategy-2026"
+    ],
+    "region": {
+      "id": "002",
+      "name": "Africa",
+      "subregion_id": "202",
+      "subregion": "Sub-Saharan Africa",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "europe_scope": false,
+    "population": {
+      "value": 51384894,
+      "year": 2025,
+      "source_ids": [
+        "wb-pop"
+      ],
+      "citations": {
+        "value": [],
+        "year": [],
+        "display": []
+      }
+    },
+    "status_confidence": "medium",
+    "iso3": "UGA",
+    "m49": "800",
+    "wikidata": "Q1036",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "notes": "The Ministry of ICT and National Guidance and UNESCO held a workshop on 26 May 2026 to validate a report on Uganda's readiness for AI. The report says that regulations specific to AI and stronger data governance need more attention. On 4 June 2026 the ministry described the strategy as still being developed; by December 2026 its top management was reported to have approved it.",
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/894d056b41/state/ug.html",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "summary": [
+        "ug-newvision-strategy-2026"
+      ],
+      "next_check": [],
+      "check": [
+        "ug-strategy-consultation-2026",
+        "ug-newvision-strategy-2026"
+      ],
+      "region": [],
+      "europe_scope": [],
+      "population": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "notes": [
+        "negative-second-ug-2026",
+        "ug-newvision-strategy-2026"
+      ],
+      "status": [],
+      "page": [],
+      "display": [
+        "negative-second-ug-2026",
+        "ug-newvision-strategy-2026"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "ug-newvision-strategy-2026"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "ug-strategy-consultation-2026",
+        "negative-second-ug-2026",
+        "ug-newvision-strategy-2026"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "negative-second-ug-2026",
+      "title": "Government of Uganda and UNESCO Validate Uganda’s AI Readiness Report",
+      "url": "https://ict.go.ug/media/news/government-of-uganda-and-unesco-validate-ugandas-ai-readiness-report",
+      "excerpts": [
+        {
+          "text": "On 26th May 2026, the Ministry of ICT and National Guidance, in partnership with UNESCO, convened a Validation Workshop for Uganda’s Artificial Intelligence (AI) Readiness Assessment Report",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/notes"
+          ]
+        },
+        {
+          "text": "it identifies areas that require further attention, such as AI-specific regulations, enhanced digital infrastructure, AI literacy, and stronger data governance frameworks",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/notes"
+          ]
+        },
+        {
+          "text": "including the ongoing development of the National AI and Emerging Technologies Strategy.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/notes"
+          ]
+        },
+        {
+          "text": "Jun 4, 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/notes"
+          ]
+        },
+        {
+          "text": "The assessment highlights Uganda’s growing AI ecosystem",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "ug-newvision-strategy-2026",
+      "title": "National Data Centre nears full capacity as ICT sector faces sh88b funding gap",
+      "url": "https://www.newvision.co.ug/category/science/national-data-centre-nears-full-capacity-as-i-NV_245663_122026",
+      "excerpts": [
+        {
+          "text": "the National Artificial Intelligence and Emerging Technologies Strategy, which has been approved by the ministry's top management and is awaiting finalisation",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/check/governance_note",
+            "/record/check/why_none",
+            "/record/summary",
+            "/record/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ug-strategy-consultation-2026",
+      "title": "Ministry Engages Stakeholders on Uganda’s National AI & Emerging Technologies Strategy",
+      "url": "https://ict.go.ug/media/news/ministry-engages-stakeholders-on-ugandas-national-emerging-technologies-strategy",
+      "archive_url": "https://web.archive.org/web/20260515112609/https://ict.go.ug/media/news/ministry-engages-stakeholders-on-ugandas-national-emerging-technologies-strategy",
+      "excerpts": [
+        {
+          "text": "By Fiona Luboga | Mar 13, 2026",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/check/governance_note"
+          ]
+        },
+        {
+          "text": "is taking shape through an inclusive, nationwide stakeholder engagement process led by the Ministry of ICT and National Guidance",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/check/governance_note"
+          ]
+        },
+        {
+          "text": "the framework will address key areas such as governance, ethical use, standards, infrastructure, and investment",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/check/governance_note",
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "the initiative originated from a Cabinet directive to develop an artificial intelligence policy, but evolved into a broader strategy",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wb-pop",
+      "title": "Population, total (SP.POP.TOTL)",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "archive_url": "https://web.archive.org/web/20261011235042/https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

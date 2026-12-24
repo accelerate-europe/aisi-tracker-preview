@@ -1,0 +1,3826 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-24",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "next",
+      "commit": "9fc9ead6ccad5e523aac374d6e35c264f1b56ee8",
+      "built": "2026-12-24T14:20:17Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/40",
+  "record": {
+    "id": "TW",
+    "name": "Taiwan",
+    "kind": "territory",
+    "population": {
+      "value": 23299132,
+      "year": 2025,
+      "source_ids": [
+        "tw-moi-pop-2025"
+      ],
+      "citations": {
+        "value": [],
+        "year": [],
+        "display": []
+      }
+    },
+    "summary": "No qualifying institute identified. The ministry launched AIEC in 2023 to evaluate AI products and language models; it tests trustworthiness, Chinese language skills and local knowledge. NICS has tested model safeguards and studies AI safety institutes abroad. We found no government text that names either as Taiwan's AI safety or security institute, or tasks it with testing models for risks such as misuse or loss of control.",
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. No retained English query. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "English searches for a national AI safety, security or evaluation institute, commitment, proposal or study. English search and the selected Ministry of Digital Affairs page confirm AIEC evaluations of language models, Taiwanese cultural knowledge and values, and trustworthiness. These are real model evaluations; the bounded search did not establish a severe-risk frontier-model evaluation mandate or government AISI designation. Flag scope without changing status. Partial check only; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Focused Mandarin Chinese and English status review of AIEC and related NICS evaluation work; not a full record recheck."
+        },
+        {
+          "date": "2026-10-18",
+          "scope": "Reread the ministry's AIEC launch and language-model evaluation accounts and NICS's safeguard and agent-test releases; clarified the government-assignment test while retaining none_identified at low confidence. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-10-18",
+          "scope": "Selected the closest body against retrieved source text and excerpts; recorded its stage, evidence gap and limits. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-10-18",
+          "scope": "Changed status confidence from low to medium because the individual check has recorded English and national or official-language queries and retrieved primary governance evidence; classification disagreement no longer lowers confidence. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "Re-check of the record against the saved copies of its sources, with searches by the names of the bodies and acts it names (8 December 2026). Applied: the AI Basic Act's promulgation on 14 January 2026 and the wording of its duty to provide or recommend evaluation tools. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "NICS's classification of ten AI safety institutes abroad was added from the ministry's report to the legislature. Partial check; the last full-check date is unchanged."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "zh",
+          "national_or_official": true,
+          "query": "台灣 人工智慧安全研究所 政府 前沿模型 安全評估",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "\"Taiwan\" national AI safety security institute advanced model evaluation proposal government",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "zh",
+          "national_or_official": true,
+          "query": "site:moda.gov.tw 人工智慧 評測 中心 風險 2026",
+          "source_ids": [
+            "tw-r6-aiec-sovereign",
+            "tw-r6-aiec-sovereign-en",
+            "tw-r6-nics-agent-tests",
+            "tw-r6-nics-deepseek"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "zh",
+          "national_or_official": true,
+          "query": "site:nics.nat.gov.tw AI 評測 安全 模型 2026",
+          "source_ids": [
+            "tw-r6-aiec-sovereign",
+            "tw-r6-aiec-sovereign-en",
+            "tw-r6-nics-agent-tests",
+            "tw-r6-nics-deepseek"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Taiwan AIEC advanced model safety evaluation 2026 institute",
+          "source_ids": [
+            "tw-r6-aiec-sovereign",
+            "tw-r6-aiec-sovereign-en",
+            "tw-r6-nics-agent-tests",
+            "tw-r6-nics-deepseek"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "zh",
+          "national_or_official": true,
+          "query": "site:gov.tw \"人工智慧安全研究所\" 2026",
+          "source_ids": [
+            "tw-moda-aiec-2026",
+            "tw-r6-aiec-ministerial-transcript"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "site:gov.tw \"AI Safety Institute\" Taiwan 2026",
+          "source_ids": [
+            "tw-moda-aiec-2026",
+            "tw-r6-aiec-ministerial-transcript"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded zh queries use a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. English queries were also run on 17 October 2026; the previously recorded national or official-language coverage and its limits are unchanged. The additional status review used Mandarin Chinese and English searches; other languages were not exhaustively searched. Search batches for the additional status review, using 1-based positions in check.searches: 3, 4, 5; 6, 7. Each group records the same exact registered URLs found in its combined search results, without attribution to an individual query. Explicit page opens and finds and unverified URL variants are excluded. Groups list the recorded queries; some requests also contained additional queries retained in the research evidence.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "tw-moda-aiec-2023",
+        "tw-r6-aiec-sovereign",
+        "tw-r6-aiec-ministerial-transcript",
+        "tw-r6-aiec-sovereign-en",
+        "tw-aiec-service"
+      ],
+      "governance_note": "The ministry's establishment announcement, later accounts and ministerial transcript confirm government responsibility for AIEC and language-model evaluation. Safety is one item in its trustworthiness criteria, alongside fairness, explainability and other criteria; the transcript also discusses frontier-model progress. These tasks do not by themselves establish the qualifying capability or behaviour-risk assignment. AIEC's methods site lists accuracy, reliability, fairness, privacy and security as its main evaluation items.",
+      "passes": [
+        {
+          "date": "2026-12-08",
+          "languages": [
+            "zh",
+            "en"
+          ],
+          "places": [
+            "the national law database",
+            "the Executive Yuan's site",
+            "the Ministry of Digital Affairs' sites",
+            "the Legislative Yuan's records",
+            "web search"
+          ],
+          "fields": [
+            "status",
+            "closest_body",
+            "related_bodies"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "languages": [
+            "en",
+            "zh"
+          ],
+          "places": [
+            "the law database",
+            "the Ministry of Digital Affairs' sites",
+            "the ministries' and agencies' sites",
+            "the Legislative Yuan's site",
+            "the public research institutes' sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-22"
+    },
+    "source_ids": [
+      "tw-moda-aiec-2023",
+      "tw-moda-aiec-2026",
+      "tw-nstc-ai-act-2025",
+      "tw-itri-lab-2024",
+      "tw-r6-aiec-sovereign",
+      "tw-r6-aiec-ministerial-transcript",
+      "tw-r6-aiec-sovereign-en",
+      "tw-r6-nics-deepseek",
+      "tw-r6-nics-agent-tests",
+      "tw-aiec-service",
+      "tw-moj-ai-basic-act-history-2026",
+      "tw-moj-ai-basic-act-2026",
+      "tw-mol-ai-guidelines-2026",
+      "tw-adi-ad-platform-fines-2026",
+      "tw-moda-ad-disclosure-fine-2025",
+      "tw-moj-fraud-act-2026",
+      "tw-itri-ai-testing-2026",
+      "tw-dset-sanitized-corpus-2026",
+      "tw-ttc-annual-report-2025",
+      "tw-nstc-ai-research-call-2025",
+      "tw-sinica-genai-risk-group",
+      "tw-acs-ai-agents-2026",
+      "tw-bsmi-ai-standards-2026",
+      "tw-cec-election-recall-act-2026",
+      "tw-moda-frontier-ai-cyber-policy-2026",
+      "tw-dset-about",
+      "tw-ly-ai-governance-report-2025",
+      "tw-nhrc-ai-opinion-2025",
+      "tw-aiec-evaluation-procedure-2025",
+      "tw-ey-ai-strategy-committee-2026",
+      "tw-moda-report-legislature-2026-10"
+    ],
+    "notes": "The Artificial Intelligence Basic Act has been in force since 14 January 2026. The Act requires the Ministry of Digital Affairs and other relevant agencies to provide or recommend evaluation and verification tools or methods, to help the authorities for each sector with applications found to be high-risk, which must carry clear notices or warnings. The Act gives no body the task of testing AI models. NICS has classified ten AI safety institutes abroad by type, as a basis for its work on cyber security policy and international cooperation, the ministry told the legislature in October 2026.",
+    "region": {
+      "id": "142",
+      "name": "Asia",
+      "subregion_id": "030",
+      "subregion": "Eastern Asia",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "europe_scope": false,
+    "related_bodies": [
+      {
+        "name": "AI Product and System Evaluation Center (AIEC)",
+        "role": "It evaluates language models for trustworthiness, local-language performance and Taiwan's social context and values. It is a Ministry of Digital Affairs programme. In April 2024 the ministry said it worked closely with ITRI and the National Institute of Cyber Security, and discussed evaluating frontier models.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-moda-aiec-2026",
+          "tw-r6-aiec-sovereign",
+          "tw-r6-aiec-ministerial-transcript",
+          "tw-aiec-evaluation-procedure-2025"
+        ],
+        "kind": "other",
+        "id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+        "citations": {
+          "name": [
+            "tw-moda-aiec-2026"
+          ],
+          "role": [
+            "tw-r6-aiec-sovereign",
+            "tw-r6-aiec-ministerial-transcript"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-moda-aiec-2026",
+            "tw-r6-aiec-sovereign",
+            "tw-r6-aiec-ministerial-transcript"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-moda-aiec-2026",
+            "tw-r6-aiec-sovereign",
+            "tw-r6-aiec-ministerial-transcript",
+            "tw-aiec-evaluation-procedure-2025"
+          ]
+        }
+      },
+      {
+        "name": "National Institute of Cyber Security (NICS)",
+        "website": "https://www.nics.nat.gov.tw/",
+        "role": "It has tested DeepSeek model safeguards and jailbreak resistance, and OpenClaw and NemoClaw agent security. It is an institute under the Ministry of Digital Affairs. We found no government text that names it the national AI safety institute.",
+        "counts_as_aisi": false,
+        "kind": "other",
+        "source_ids": [
+          "tw-r6-nics-deepseek",
+          "tw-r6-nics-agent-tests"
+        ],
+        "id": "related_bodies-ad99656201255d8690cf43829abf205b",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-r6-nics-deepseek",
+            "tw-r6-nics-agent-tests"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-r6-nics-deepseek",
+            "tw-r6-nics-agent-tests"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-r6-nics-deepseek",
+            "tw-r6-nics-agent-tests"
+          ]
+        }
+      },
+      {
+        "name": "Industrial Technology Research Institute",
+        "website": "https://www.itri.org.tw/",
+        "role": "It has helped with more than 110 cases of testing AI models.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-itri-ai-testing-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-3fe811b6688847379fa947bdd006af7f",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-itri-ai-testing-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-itri-ai-testing-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-itri-ai-testing-2026"
+          ]
+        }
+      },
+      {
+        "name": "Research Institute for Democracy, Society and Emerging Technology",
+        "website": "https://dset.tw/",
+        "role": "It gives the government strategic advice on fields that include AI.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-dset-sanitized-corpus-2026",
+          "tw-dset-about"
+        ],
+        "kind": "other",
+        "id": "related_bodies-edcf4d540a6a46df9fee7dfa2dbe5661",
+        "setup_kind": "research_institute",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-dset-about"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "setup_kind": [
+            "tw-dset-about"
+          ],
+          "display": [
+            "tw-dset-about"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-dset-sanitized-corpus-2026",
+            "tw-dset-about"
+          ]
+        }
+      },
+      {
+        "name": "Ministry of Digital Affairs",
+        "website": "https://moda.gov.tw/",
+        "role": "It must promote a framework for classifying AI risks and help other ministries write rules.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-moj-ai-basic-act-2026",
+          "tw-moda-frontier-ai-cyber-policy-2026",
+          "tw-moj-fraud-act-2026",
+          "tw-adi-ad-platform-fines-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-cd16ac73e6d042539af013b5b818f0e4",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-moj-ai-basic-act-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-moj-ai-basic-act-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-moj-ai-basic-act-2026",
+            "tw-adi-ad-platform-fines-2026",
+            "tw-moj-fraud-act-2026",
+            "tw-moda-frontier-ai-cyber-policy-2026"
+          ]
+        }
+      },
+      {
+        "name": "Telecom Technology Center",
+        "website": "https://www.ttc.org.tw/",
+        "role": "It integrated and adapted several tools for testing AI.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-ttc-annual-report-2025"
+        ],
+        "kind": "other",
+        "id": "related_bodies-851251ea0a9543a1bc0f6e53b49d91ec",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-ttc-annual-report-2025"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-ttc-annual-report-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-ttc-annual-report-2025"
+          ]
+        }
+      },
+      {
+        "name": "National Science and Technology Council",
+        "website": "https://www.nstc.gov.tw/",
+        "role": "It has called for research that improves AI safety.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-nstc-ai-research-call-2025",
+          "tw-moj-ai-basic-act-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-a0616b8521704d688424155b634653db",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-nstc-ai-research-call-2025"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-nstc-ai-research-call-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-moj-ai-basic-act-2026",
+            "tw-nstc-ai-research-call-2025"
+          ]
+        }
+      },
+      {
+        "name": "Academia Sinica",
+        "website": "https://www.sinica.edu.tw/",
+        "role": "Its Generative AI Risk Research Group studies specific AI risks.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-sinica-genai-risk-group"
+        ],
+        "kind": "other",
+        "id": "related_bodies-3b1b93c43ab84dee976c1e1f7eb1fea4",
+        "setup_kind": "research_institute",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-sinica-genai-risk-group"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "setup_kind": [
+            "tw-sinica-genai-risk-group"
+          ],
+          "display": [
+            "tw-sinica-genai-risk-group"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-sinica-genai-risk-group"
+          ]
+        }
+      },
+      {
+        "name": "Administration for Cyber Security",
+        "website": "https://moda.gov.tw/ACS/",
+        "role": "It advises those who assess or adopt AI agent tools on protective measures.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-acs-ai-agents-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-01f53baed2f84267829b629ccb24292f",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-acs-ai-agents-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-acs-ai-agents-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-acs-ai-agents-2026"
+          ]
+        }
+      },
+      {
+        "name": "Bureau of Standards, Metrology and Inspection",
+        "website": "https://www.bsmi.gov.tw/",
+        "role": "It sets national standards on AI.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-bsmi-ai-standards-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-2b4ac75ac32f4bac925eb2097a18f32f",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-bsmi-ai-standards-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-bsmi-ai-standards-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-bsmi-ai-standards-2026"
+          ]
+        }
+      },
+      {
+        "name": "Ministry of Labor",
+        "website": "https://www.mol.gov.tw/",
+        "role": "It issued guidelines on workers' rights when employers use AI.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-mol-ai-guidelines-2026"
+        ],
+        "kind": "other",
+        "id": "related_bodies-a050b68d65df42e28e8d684e68a0d451",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-mol-ai-guidelines-2026"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-mol-ai-guidelines-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-mol-ai-guidelines-2026"
+          ]
+        }
+      },
+      {
+        "name": "Legal Bureau of the Legislative Yuan",
+        "website": "https://www.ly.gov.tw/",
+        "role": "Its report on AI governance gives members of parliament recommendations for legislation.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-ly-ai-governance-report-2025"
+        ],
+        "kind": "other",
+        "id": "related_bodies-f61fea3eb2794d51a3618041f98d194f",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-ly-ai-governance-report-2025"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-ly-ai-governance-report-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-ly-ai-governance-report-2025"
+          ]
+        }
+      },
+      {
+        "name": "National Human Rights Commission",
+        "website": "https://nhrc.cy.gov.tw/",
+        "role": "It made policy recommendations to the government on AI and human rights.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "tw-nhrc-ai-opinion-2025"
+        ],
+        "kind": "other",
+        "id": "related_bodies-964b185acc1340bab74e6fe79451a199",
+        "citations": {
+          "name": [],
+          "website": [],
+          "role": [
+            "tw-nhrc-ai-opinion-2025"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "tw-nhrc-ai-opinion-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "tw-nhrc-ai-opinion-2025"
+          ]
+        }
+      }
+    ],
+    "status_confidence": "medium",
+    "iso3": "TWN",
+    "m49": "158",
+    "wikidata": "Q865",
+    "identifier_source_ids": [
+      "wikidata-jurisdiction-identifiers",
+      "un-m49-taiwan-statistical-code"
+    ],
+    "identifier_notes": "UN M49 overview omits Taiwan as a separate area, but the UN M49 FAQ explicitly permits numeric code 158 for strictly statistical purposes. Wikidata Q865 independently gives TW/TWN/158.",
+    "next_check": {
+      "date": "2027-01-15",
+      "reason": "Check whether the National AI Development Guidelines or the national AI strategy committee assign AIEC, NICS or a new body evaluation of advanced models for capabilities or behaviour risks, and whether NICS's study of ten AI safety institutes abroad leads to a proposal for one in Taiwan."
+    },
+    "closest_body": {
+      "name": "AI Product and System Evaluation Center (AIEC)",
+      "stage": "exists",
+      "gap": "remit",
+      "note": "The ministry created AIEC and describes language-model trustworthiness criteria. A ministerial transcript also discusses checking whether frontier models regress or progress. None of these texts gives AIEC the task of testing advanced AI models for their risks. Its methods site lists accuracy, reliability, fairness, privacy and security as its main evaluation items.",
+      "source_ids": [
+        "tw-moda-aiec-2023",
+        "tw-moda-aiec-2026",
+        "tw-r6-aiec-ministerial-transcript",
+        "tw-aiec-service"
+      ],
+      "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+      "citations": {
+        "name": [
+          "tw-moda-aiec-2023"
+        ],
+        "stage": [
+          "tw-moda-aiec-2023"
+        ],
+        "gap": [],
+        "note": [
+          "tw-moda-aiec-2023",
+          "tw-moda-aiec-2026",
+          "tw-r6-aiec-ministerial-transcript",
+          "tw-aiec-service"
+        ],
+        "body_id": [],
+        "display": [
+          "tw-moda-aiec-2023",
+          "tw-moda-aiec-2026",
+          "tw-r6-aiec-ministerial-transcript",
+          "tw-aiec-service"
+        ]
+      },
+      "display": {
+        "source_links": [
+          "tw-moda-aiec-2023",
+          "tw-moda-aiec-2026",
+          "tw-r6-aiec-ministerial-transcript",
+          "tw-aiec-service"
+        ]
+      }
+    },
+    "claims": [
+      {
+        "id": "claims-dc6ca05a48a34dda85e7a2f13d6188db",
+        "kind": "function",
+        "code": "certification",
+        "basis": "mandate",
+        "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+        "text": "The ministry's launch announcement of December 2023 said the centre would set up certification bodies and testing laboratories in 2024 to provide AI evaluation and verification services.",
+        "source_ids": [
+          "tw-moda-aiec-2023"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-14",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "tw-moda-aiec-2023"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "tw-moda-aiec-2023"
+          ]
+        }
+      },
+      {
+        "id": "claims-8c501f1f60e24065a531712186ff46a3",
+        "kind": "function",
+        "code": "evaluation_methods",
+        "basis": "mandate",
+        "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+        "text": "The ministry's launch announcement says the centre will draw up an evaluation system and evaluation guidelines for AI products and systems, setting the evaluation methods and norms they are to follow.",
+        "source_ids": [
+          "tw-moda-aiec-2023"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-14",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "tw-moda-aiec-2023"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "tw-moda-aiec-2023"
+          ]
+        }
+      },
+      {
+        "id": "claims-224d4c07a01a4cc4893ad07fba5c96c9",
+        "kind": "function",
+        "code": "model_testing",
+        "basis": "activity",
+        "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+        "lead": true,
+        "text": "The ministry says AIEC \"published its latest round of evaluation results for domestic and foreign open-source language models\", using three indicators highly relevant to Taiwan to examine performance in Traditional Chinese comprehension, Taiwan's social and cultural context, and local knowledge.",
+        "source_ids": [
+          "tw-moda-aiec-2026"
+        ],
+        "reread": {
+          "state": "not_attempted",
+          "last_found": "2026-10-17",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "lead": [],
+          "text": [
+            "tw-moda-aiec-2026"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "tw-moda-aiec-2026"
+          ]
+        }
+      },
+      {
+        "id": "claims-d9a9c1b3131f4c309e57c519b1beb2c0",
+        "kind": "function",
+        "code": "model_testing",
+        "basis": "mandate",
+        "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+        "text": "The ministry's launch announcement says the centre will provide domestic AI product evaluation services.",
+        "source_ids": [
+          "tw-moda-aiec-2023"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-14",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "tw-moda-aiec-2023"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "tw-moda-aiec-2023"
+          ]
+        }
+      },
+      {
+        "id": "claims-820540e3f8c946c9a6e60a3511c15751",
+        "kind": "function",
+        "code": "risk_monitoring",
+        "basis": "activity",
+        "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+        "text": "The Ministry of Digital Affairs' Administration for Digital Industries says AIEC has continuously published language model benchmark evaluation results since October 2025 and had completed 131 model tests by May 2026.",
+        "source_ids": [
+          "tw-moda-aiec-2026"
+        ],
+        "reread": {
+          "state": "not_attempted",
+          "last_found": "2026-10-17",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "tw-moda-aiec-2026"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "tw-moda-aiec-2026"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-22",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [
+            {
+              "id": "bodies-eca72543be9e4fd880288f040f01613b",
+              "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+              "name": "AI Product and System Evaluation Center (AIEC)",
+              "basis": "activity",
+              "claim_id": "claims-224d4c07a01a4cc4893ad07fba5c96c9",
+              "note": "By the end of September 2026 it had published test results for 203 open-source language models, including on Chinese, social studies and Taiwanese values.",
+              "citations": {
+                "name": [
+                  "tw-moda-aiec-2026"
+                ],
+                "note": [
+                  "tw-moda-report-legislature-2026-10"
+                ],
+                "display": [
+                  "tw-moda-aiec-2026",
+                  "tw-moda-report-legislature-2026-10"
+                ]
+              }
+            },
+            {
+              "id": "bodies-956caf3b39b44ee8b8001649c36bdbed",
+              "body_id": "related_bodies-ad99656201255d8690cf43829abf205b",
+              "name": "National Institute of Cyber Security (NICS)",
+              "basis": "activity",
+              "note": "In May 2026 it reported that neither of two AI agent tools it tested could withstand all three of the attack scenarios used.",
+              "website": "https://www.nics.nat.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-r6-nics-deepseek"
+                ],
+                "note": [
+                  "tw-r6-nics-agent-tests"
+                ],
+                "display": [
+                  "tw-r6-nics-deepseek",
+                  "tw-r6-nics-agent-tests"
+                ]
+              }
+            },
+            {
+              "id": "bodies-fa26104fda97457d9a432467f0bc59b5",
+              "body_id": "related_bodies-3fe811b6688847379fa947bdd006af7f",
+              "name": "Industrial Technology Research Institute",
+              "basis": "activity",
+              "short": "ITRI",
+              "note": "By May 2026 it had helped with more than 110 tests of AI models, mostly for companies, including large language models and customer service systems.",
+              "website": "https://www.itri.org.tw/",
+              "citations": {
+                "name": [
+                  "tw-itri-ai-testing-2026"
+                ],
+                "note": [
+                  "tw-itri-ai-testing-2026"
+                ],
+                "display": [
+                  "tw-itri-ai-testing-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a9096cabc81f4d39a916d6a55ffcf088",
+              "body_id": "related_bodies-edcf4d540a6a46df9fee7dfa2dbe5661",
+              "name": "Research Institute for Democracy, Society and Emerging Technology",
+              "basis": "activity",
+              "short": "DSET",
+              "note": "In 2026 it tested ChatGPT-5.2 and Gemini 3 with 400 terms in English and Chinese and found bias from Chinese censorship in the Chinese answers.",
+              "website": "https://dset.tw/",
+              "citations": {
+                "name": [
+                  "tw-dset-sanitized-corpus-2026"
+                ],
+                "note": [
+                  "tw-dset-sanitized-corpus-2026"
+                ],
+                "display": [
+                  "tw-dset-sanitized-corpus-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7c4db55e280b4c7e9cc6d3e6a9c859ea",
+              "body_id": "related_bodies-851251ea0a9543a1bc0f6e53b49d91ec",
+              "name": "Telecom Technology Center",
+              "basis": "activity",
+              "short": "TTC",
+              "note": "In 2025 it applied its method for testing the safety of AI models to one case in the medical field.",
+              "website": "https://www.ttc.org.tw/",
+              "citations": {
+                "name": [
+                  "tw-ttc-annual-report-2025"
+                ],
+                "note": [
+                  "tw-ttc-annual-report-2025"
+                ],
+                "display": [
+                  "tw-ttc-annual-report-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "tw-moda-aiec-2026",
+            "tw-r6-nics-deepseek",
+            "tw-itri-ai-testing-2026",
+            "tw-dset-sanitized-corpus-2026",
+            "tw-ttc-annual-report-2025",
+            "tw-r6-nics-agent-tests",
+            "tw-moda-report-legislature-2026-10"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "tw-r6-nics-deepseek",
+              "tw-r6-nics-agent-tests",
+              "tw-itri-ai-testing-2026",
+              "tw-dset-sanitized-corpus-2026",
+              "tw-ttc-annual-report-2025",
+              "tw-moda-report-legislature-2026-10"
+            ],
+            "display": [
+              "tw-r6-nics-deepseek",
+              "tw-r6-nics-agent-tests",
+              "tw-itri-ai-testing-2026",
+              "tw-dset-sanitized-corpus-2026",
+              "tw-ttc-annual-report-2025",
+              "tw-moda-report-legislature-2026-10"
+            ]
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [
+            {
+              "id": "bodies-70d531146b0349a3923da77461a2a09e",
+              "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+              "name": "AI Product and System Evaluation Center (AIEC)",
+              "basis": "mandate",
+              "note": "It develops tests of how well AI models know Taiwan, with questions on Chinese, social studies and Taiwanese values.",
+              "citations": {
+                "name": [
+                  "tw-aiec-evaluation-procedure-2025"
+                ],
+                "note": [
+                  "tw-aiec-evaluation-procedure-2025",
+                  "tw-moda-report-legislature-2026-10"
+                ],
+                "display": [
+                  "tw-aiec-evaluation-procedure-2025",
+                  "tw-moda-report-legislature-2026-10"
+                ]
+              }
+            },
+            {
+              "id": "bodies-80975754ddb3490c8e59881e55f74643",
+              "body_id": "related_bodies-ad99656201255d8690cf43829abf205b",
+              "name": "National Institute of Cyber Security (NICS)",
+              "basis": "activity",
+              "note": "For tests of DeepSeek reported in February 2025, it wrote its own set of 500 prompts for trying to bypass an AI model's safeguards.",
+              "website": "https://www.nics.nat.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-r6-nics-deepseek"
+                ],
+                "note": [
+                  "tw-r6-nics-deepseek"
+                ],
+                "display": [
+                  "tw-r6-nics-deepseek"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7182baa25bc1409098d2c97af8e97268",
+              "body_id": "related_bodies-cd16ac73e6d042539af013b5b818f0e4",
+              "name": "Ministry of Digital Affairs",
+              "basis": "mandate",
+              "short": "MODA",
+              "note": "It and other relevant agencies must provide or recommend tools or methods for evaluating AI, to help sector authorities require warnings on high-risk AI products.",
+              "website": "https://moda.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-moj-ai-basic-act-2026"
+                ],
+                "note": [
+                  "tw-moj-ai-basic-act-2026"
+                ],
+                "display": [
+                  "tw-moj-ai-basic-act-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-eee52ca06c1046b99fcb7ffc70040985",
+              "body_id": "related_bodies-3fe811b6688847379fa947bdd006af7f",
+              "name": "Industrial Technology Research Institute",
+              "basis": "activity",
+              "short": "ITRI",
+              "note": "In October 2024 it presented automated tests of language models for accuracy, fairness, privacy and security, developed with experts of the AI Product and System Evaluation Center.",
+              "website": "https://www.itri.org.tw/",
+              "citations": {
+                "name": [
+                  "tw-itri-ai-testing-2026"
+                ],
+                "note": [
+                  "tw-itri-lab-2024"
+                ],
+                "display": [
+                  "tw-itri-lab-2024",
+                  "tw-itri-ai-testing-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7298dd758acc40de967b05d58771510c",
+              "body_id": "related_bodies-edcf4d540a6a46df9fee7dfa2dbe5661",
+              "name": "Research Institute for Democracy, Society and Emerging Technology",
+              "basis": "activity",
+              "short": "DSET",
+              "note": "For a 2026 report, it developed software that detects censorship in the answers of AI models in several languages.",
+              "website": "https://dset.tw/",
+              "citations": {
+                "name": [
+                  "tw-dset-sanitized-corpus-2026"
+                ],
+                "note": [
+                  "tw-dset-sanitized-corpus-2026"
+                ],
+                "display": [
+                  "tw-dset-sanitized-corpus-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a4b2b2079d4d4ba6bff0d157c7808684",
+              "body_id": "related_bodies-851251ea0a9543a1bc0f6e53b49d91ec",
+              "name": "Telecom Technology Center",
+              "basis": "activity",
+              "short": "TTC",
+              "note": "In 2025 it developed a method for identifying the risks of AI models and judging test results, based on a US risk management framework.",
+              "website": "https://www.ttc.org.tw/",
+              "citations": {
+                "name": [
+                  "tw-ttc-annual-report-2025"
+                ],
+                "note": [
+                  "tw-ttc-annual-report-2025"
+                ],
+                "display": [
+                  "tw-ttc-annual-report-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "tw-aiec-evaluation-procedure-2025",
+            "tw-r6-nics-deepseek",
+            "tw-moj-ai-basic-act-2026",
+            "tw-itri-ai-testing-2026",
+            "tw-dset-sanitized-corpus-2026",
+            "tw-ttc-annual-report-2025",
+            "tw-itri-lab-2024",
+            "tw-moda-report-legislature-2026-10"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "tw-itri-lab-2024",
+              "tw-moj-ai-basic-act-2026",
+              "tw-r6-nics-deepseek",
+              "tw-itri-ai-testing-2026",
+              "tw-dset-sanitized-corpus-2026",
+              "tw-ttc-annual-report-2025",
+              "tw-aiec-evaluation-procedure-2025",
+              "tw-moda-report-legislature-2026-10"
+            ],
+            "display": [
+              "tw-itri-lab-2024",
+              "tw-moj-ai-basic-act-2026",
+              "tw-r6-nics-deepseek",
+              "tw-itri-ai-testing-2026",
+              "tw-dset-sanitized-corpus-2026",
+              "tw-ttc-annual-report-2025",
+              "tw-aiec-evaluation-procedure-2025",
+              "tw-moda-report-legislature-2026-10"
+            ]
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [
+            {
+              "id": "bodies-05b744d7824e4d7599e6778e3fb25502",
+              "body_id": "related_bodies-3b1b93c43ab84dee976c1e1f7eb1fea4",
+              "name": "Academia Sinica",
+              "basis": "both",
+              "note": "Its Generative AI Risk Research Group has studied why AI models give false answers and how deepfakes can be used to manipulate public opinion.",
+              "website": "https://www.sinica.edu.tw/",
+              "citations": {
+                "name": [
+                  "tw-sinica-genai-risk-group"
+                ],
+                "note": [
+                  "tw-sinica-genai-risk-group"
+                ],
+                "display": [
+                  "tw-sinica-genai-risk-group"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7ec3b7052e334b49af60228e78ae3f4f",
+              "body_id": "related_bodies-a0616b8521704d688424155b634653db",
+              "name": "National Science and Technology Council",
+              "basis": "activity",
+              "short": "NSTC",
+              "note": "Its 2025 call sought research on AI safety, including models that withstand attacks and systems whose decisions people can understand.",
+              "website": "https://www.nstc.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-nstc-ai-research-call-2025"
+                ],
+                "note": [
+                  "tw-nstc-ai-research-call-2025"
+                ],
+                "display": [
+                  "tw-nstc-ai-research-call-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "tw-sinica-genai-risk-group",
+            "tw-nstc-ai-research-call-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "tw-nstc-ai-research-call-2025",
+              "tw-sinica-genai-risk-group"
+            ],
+            "display": [
+              "tw-nstc-ai-research-call-2025",
+              "tw-sinica-genai-risk-group"
+            ]
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-8b72d0ebaaec4ea653a4a8292106308d",
+              "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+              "name": "AI Product and System Evaluation Center (AIEC)",
+              "basis": "mandate",
+              "note": "It was set up to build Taiwan's evaluation system for AI products and systems and to provide related guidance.",
+              "citations": {
+                "name": [
+                  "tw-aiec-evaluation-procedure-2025"
+                ],
+                "note": [
+                  "tw-aiec-evaluation-procedure-2025"
+                ],
+                "display": [
+                  "tw-aiec-evaluation-procedure-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a0fff418e1874f9f94abf1294d4d8b1b",
+              "body_id": "related_bodies-edcf4d540a6a46df9fee7dfa2dbe5661",
+              "name": "Research Institute for Democracy, Society and Emerging Technology",
+              "basis": "activity",
+              "short": "DSET",
+              "note": "Its 2026 report calls on AI developers to disclose where their Chinese-language training data comes from and what may be subject to Chinese censorship.",
+              "website": "https://dset.tw/",
+              "citations": {
+                "name": [
+                  "tw-dset-sanitized-corpus-2026"
+                ],
+                "note": [
+                  "tw-dset-sanitized-corpus-2026"
+                ],
+                "display": [
+                  "tw-dset-sanitized-corpus-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-e6b9157e843b4454af84bf960b91705b",
+              "body_id": "related_bodies-01f53baed2f84267829b629ccb24292f",
+              "name": "Administration for Cyber Security",
+              "basis": "activity",
+              "short": "ACS",
+              "note": "Its March 2026 advice for those adopting AI agent tools includes keeping them away from confidential data and limiting the rights of their accounts.",
+              "website": "https://moda.gov.tw/ACS/",
+              "citations": {
+                "name": [
+                  "tw-acs-ai-agents-2026"
+                ],
+                "note": [
+                  "tw-acs-ai-agents-2026"
+                ],
+                "display": [
+                  "tw-acs-ai-agents-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-22ff6dca59554cf0862dc12da467ba0a",
+              "body_id": "related_bodies-a050b68d65df42e28e8d684e68a0d451",
+              "name": "Ministry of Labor",
+              "basis": "activity",
+              "short": "MOL",
+              "note": "Its December 2026 guidelines for employers using AI say that people should make the final decision on hiring, appraisal, promotion and dismissal.",
+              "website": "https://www.mol.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-mol-ai-guidelines-2026"
+                ],
+                "note": [
+                  "tw-mol-ai-guidelines-2026"
+                ],
+                "display": [
+                  "tw-mol-ai-guidelines-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-03c538886b5f41f396537cb718ed1806",
+              "body_id": "related_bodies-2b4ac75ac32f4bac925eb2097a18f32f",
+              "name": "Bureau of Standards, Metrology and Inspection",
+              "basis": "activity",
+              "short": "BSMI",
+              "note": "In June 2026, acting for the Ministry of Economic Affairs, it approved national standards on AI concepts and terms and on AI management systems.",
+              "website": "https://www.bsmi.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-bsmi-ai-standards-2026"
+                ],
+                "note": [
+                  "tw-bsmi-ai-standards-2026"
+                ],
+                "display": [
+                  "tw-bsmi-ai-standards-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "tw-dset-sanitized-corpus-2026",
+            "tw-acs-ai-agents-2026",
+            "tw-mol-ai-guidelines-2026",
+            "tw-bsmi-ai-standards-2026",
+            "tw-aiec-evaluation-procedure-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "tw-mol-ai-guidelines-2026",
+              "tw-dset-sanitized-corpus-2026",
+              "tw-acs-ai-agents-2026",
+              "tw-bsmi-ai-standards-2026",
+              "tw-aiec-evaluation-procedure-2025"
+            ],
+            "display": [
+              "tw-mol-ai-guidelines-2026",
+              "tw-dset-sanitized-corpus-2026",
+              "tw-acs-ai-agents-2026",
+              "tw-bsmi-ai-standards-2026",
+              "tw-aiec-evaluation-procedure-2025"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [
+            {
+              "id": "bodies-2a95433687624cab87ca9477c8d8f83f",
+              "body_id": "related_bodies-cd16ac73e6d042539af013b5b818f0e4",
+              "name": "Ministry of Digital Affairs",
+              "basis": "activity",
+              "short": "MODA",
+              "note": "In August 2026 it fined Meta NT$5 million for not disclosing deepfakes or AI-generated images of people in advertisements.",
+              "website": "https://moda.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-adi-ad-platform-fines-2026",
+                  "tw-moj-fraud-act-2026"
+                ],
+                "note": [
+                  "tw-adi-ad-platform-fines-2026",
+                  "tw-moj-fraud-act-2026",
+                  "tw-ltn-meta-fines-2026"
+                ],
+                "display": [
+                  "tw-adi-ad-platform-fines-2026",
+                  "tw-moj-fraud-act-2026",
+                  "tw-ltn-meta-fines-2026"
+                ]
+              }
+            }
+          ],
+          "sector_bodies": [
+            {
+              "id": "bodies-3ce4c90a45ea5bd3a4e26a4b23cff9a8",
+              "name": "Central Election Commission and local election commissions",
+              "basis": "mandate",
+              "note": "These commissions must fine broadcasters and online platforms that do not take down or restrict deepfakes of election candidates as the election law requires.",
+              "citations": {
+                "name": [
+                  "tw-cec-election-recall-act-2026"
+                ],
+                "note": [
+                  "tw-cec-election-recall-act-2026"
+                ],
+                "display": [
+                  "tw-cec-election-recall-act-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "tw-moj-fraud-act-2026",
+            "tw-adi-ad-platform-fines-2026",
+            "tw-cec-election-recall-act-2026",
+            "tw-ltn-meta-fines-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "tw-adi-ad-platform-fines-2026",
+              "tw-moj-fraud-act-2026",
+              "tw-ltn-meta-fines-2026"
+            ],
+            "sector_bodies": [
+              "tw-cec-election-recall-act-2026"
+            ],
+            "display": [
+              "tw-adi-ad-platform-fines-2026",
+              "tw-moj-fraud-act-2026",
+              "tw-cec-election-recall-act-2026",
+              "tw-ltn-meta-fines-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-a50b0afde7be4881ae5ecf57881004ac",
+              "body_id": "related_bodies-cd16ac73e6d042539af013b5b818f0e4",
+              "name": "Ministry of Digital Affairs",
+              "basis": "both",
+              "short": "MODA",
+              "note": "In July 2026 it issued a framework for classifying AI risks, and it helps the authorities for each sector write rules based on risk.",
+              "website": "https://moda.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-moj-ai-basic-act-2026",
+                  "tw-mol-ai-guidelines-2026"
+                ],
+                "note": [
+                  "tw-moj-ai-basic-act-2026",
+                  "tw-moda-report-legislature-2026-10"
+                ],
+                "display": [
+                  "tw-moj-ai-basic-act-2026",
+                  "tw-mol-ai-guidelines-2026",
+                  "tw-moda-report-legislature-2026-10"
+                ]
+              }
+            },
+            {
+              "id": "bodies-b7e4ec0dcee046a99cf575c7f336dea0",
+              "body_id": "related_bodies-a0616b8521704d688424155b634653db",
+              "name": "National Science and Technology Council",
+              "basis": "mandate",
+              "short": "NSTC",
+              "note": "Until laws are adapted to the AI Basic Act, sector authorities must consult it when they apply the act where existing law has no rule.",
+              "website": "https://www.nstc.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-moj-ai-basic-act-2026"
+                ],
+                "note": [
+                  "tw-moj-ai-basic-act-2026"
+                ],
+                "display": [
+                  "tw-moj-ai-basic-act-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "tw-moj-ai-basic-act-2026",
+            "tw-mol-ai-guidelines-2026",
+            "tw-moda-report-legislature-2026-10"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "tw-moj-ai-basic-act-2026",
+              "tw-mol-ai-guidelines-2026",
+              "tw-moda-report-legislature-2026-10"
+            ],
+            "display": [
+              "tw-moj-ai-basic-act-2026",
+              "tw-mol-ai-guidelines-2026",
+              "tw-moda-report-legislature-2026-10"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [
+            {
+              "id": "bodies-d19f81c3233544a4b24e6e6bcdde09bc",
+              "body_id": "related_bodies-b99e96dc6b88504faf9248e18a9b61eb",
+              "name": "AI Product and System Evaluation Center (AIEC)",
+              "basis": "activity",
+              "claim_id": "claims-820540e3f8c946c9a6e60a3511c15751",
+              "note": "Since October 2025 it has published test results for language models, covering 203 open-source models by the end of September 2026.",
+              "citations": {
+                "name": [
+                  "tw-moda-aiec-2026"
+                ],
+                "note": [
+                  "tw-moda-aiec-2026",
+                  "tw-moda-report-legislature-2026-10"
+                ],
+                "display": [
+                  "tw-moda-aiec-2026",
+                  "tw-moda-report-legislature-2026-10"
+                ]
+              }
+            },
+            {
+              "id": "bodies-0fc9bdd704de4e218dbabcb2276204d1",
+              "body_id": "related_bodies-cd16ac73e6d042539af013b5b818f0e4",
+              "name": "Ministry of Digital Affairs",
+              "basis": "mandate",
+              "short": "MODA",
+              "note": "Its task force with other ministries continuously follows new AI technology and cyber threats and works out how to protect against them.",
+              "website": "https://moda.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-moda-frontier-ai-cyber-policy-2026"
+                ],
+                "note": [
+                  "tw-moda-frontier-ai-cyber-policy-2026"
+                ],
+                "display": [
+                  "tw-moda-frontier-ai-cyber-policy-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "tw-moda-aiec-2026",
+            "tw-moda-frontier-ai-cyber-policy-2026",
+            "tw-moda-report-legislature-2026-10"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "tw-moda-aiec-2026",
+              "tw-moda-frontier-ai-cyber-policy-2026",
+              "tw-moda-report-legislature-2026-10"
+            ],
+            "display": [
+              "tw-moda-aiec-2026",
+              "tw-moda-frontier-ai-cyber-policy-2026",
+              "tw-moda-report-legislature-2026-10"
+            ]
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [],
+          "searched": "The mission page and newsletter of the council's science and technology policy research centre and the news pages of the cyber security bodies; searches for scenarios about the future of AI.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-2d4199d285ef46acb01089c5c00b811e",
+              "body_id": "related_bodies-edcf4d540a6a46df9fee7dfa2dbe5661",
+              "name": "Research Institute for Democracy, Society and Emerging Technology",
+              "basis": "both",
+              "short": "DSET",
+              "note": "Its September 2026 report on censorship in AI models recommends that Taiwan supply uncensored Chinese-language data for training them.",
+              "website": "https://dset.tw/",
+              "citations": {
+                "name": [
+                  "tw-dset-sanitized-corpus-2026",
+                  "tw-dset-about"
+                ],
+                "note": [
+                  "tw-dset-sanitized-corpus-2026",
+                  "tw-dset-about"
+                ],
+                "display": [
+                  "tw-dset-sanitized-corpus-2026",
+                  "tw-dset-about"
+                ]
+              }
+            },
+            {
+              "id": "bodies-005bf24772694c1b913d0ce277c2ce4b",
+              "body_id": "related_bodies-f61fea3eb2794d51a3618041f98d194f",
+              "name": "Legal Bureau of the Legislative Yuan",
+              "basis": "activity",
+              "note": "Its 2026 study for members of parliament recommends assessing whether existing safeguards are enough to reduce the risks of AI agents acting without authorisation.",
+              "website": "https://www.ly.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-ly-ai-governance-report-2025"
+                ],
+                "note": [
+                  "tw-ly-ai-agent-unauthorised-2026"
+                ],
+                "display": [
+                  "tw-ly-ai-governance-report-2025",
+                  "tw-ly-ai-agent-unauthorised-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-8cf1da73204c433eb15c0c7640ad14fb",
+              "body_id": "related_bodies-964b185acc1340bab74e6fe79451a199",
+              "name": "National Human Rights Commission",
+              "basis": "activity",
+              "short": "NHRC",
+              "note": "Its December 2025 opinion recommends that the government coordinate oversight of AI risks across ministries and set rules on redress when AI violates rights.",
+              "website": "https://nhrc.cy.gov.tw/",
+              "citations": {
+                "name": [
+                  "tw-nhrc-ai-opinion-2025"
+                ],
+                "note": [
+                  "tw-nhrc-ai-opinion-2025"
+                ],
+                "display": [
+                  "tw-nhrc-ai-opinion-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-c12c1927263f42b3b24dcdd605474f96",
+              "body_id": "related_bodies-3b1b93c43ab84dee976c1e1f7eb1fea4",
+              "name": "Academia Sinica",
+              "basis": "activity",
+              "note": "In July 2024 it sent parliament a report on generative AI risks that proposes possible responses on technical risks, data protection and democracy, among others.",
+              "website": "https://www.sinica.edu.tw/",
+              "citations": {
+                "name": [
+                  "tw-sinica-genai-risk-group"
+                ],
+                "note": [
+                  "tw-sinica-genai-risk-group",
+                  "tw-sinica-genai-risk-report-2024"
+                ],
+                "display": [
+                  "tw-sinica-genai-risk-group",
+                  "tw-sinica-genai-risk-report-2024"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "tw-dset-about",
+            "tw-dset-sanitized-corpus-2026",
+            "tw-ly-ai-governance-report-2025",
+            "tw-nhrc-ai-opinion-2025",
+            "tw-sinica-genai-risk-group",
+            "tw-ly-ai-agent-unauthorised-2026",
+            "tw-sinica-genai-risk-report-2024"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "tw-dset-sanitized-corpus-2026",
+              "tw-sinica-genai-risk-group",
+              "tw-dset-about",
+              "tw-ly-ai-governance-report-2025",
+              "tw-nhrc-ai-opinion-2025",
+              "tw-ly-ai-agent-unauthorised-2026",
+              "tw-sinica-genai-risk-report-2024"
+            ],
+            "display": [
+              "tw-dset-sanitized-corpus-2026",
+              "tw-sinica-genai-risk-group",
+              "tw-dset-about",
+              "tw-ly-ai-governance-report-2025",
+              "tw-nhrc-ai-opinion-2025",
+              "tw-ly-ai-agent-unauthorised-2026",
+              "tw-sinica-genai-risk-report-2024"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [],
+          "note": "The AI Product and System Evaluation Center is not listed because applicants must tell it only about flaws in the products it has evaluated.",
+          "searched": "The digital ministry's report to parliament, the rules on reporting cyber incidents and a parliamentary study on AI agents; searches for a body that collects AI incidents.",
+          "source_ids": [
+            "tw-aiec-evaluation-procedure-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "tw-aiec-evaluation-procedure-2025"
+            ],
+            "searched": [],
+            "display": [
+              "tw-aiec-evaluation-procedure-2025"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "note": "The AI Product and System Evaluation Center is not listed because it gives the products it has evaluated a report, not a certificate.",
+          "searched": "The AI evaluation centre's procedure and results and the digital ministry's report to parliament; searches for national certification of AI.",
+          "source_ids": [
+            "tw-aiec-evaluation-procedure-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "tw-aiec-evaluation-procedure-2025"
+            ],
+            "searched": [],
+            "display": [
+              "tw-aiec-evaluation-procedure-2025"
+            ]
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [],
+          "searched": "The AI Basic Act, the digital ministry's report to parliament and the human rights commission's opinion paper; searches for a regulatory sandbox for AI.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        }
+      ]
+    },
+    "national_framework": [
+      {
+        "id": "national_framework-c98c373649bf4f7aad47d5492d62c606",
+        "date": "2026-05-25",
+        "text": "The Executive Yuan set up a special committee that coordinates and supervises the planning and promotion of AI policy across Taiwan.",
+        "source_ids": [
+          "tw-ey-ai-strategy-committee-2026"
+        ],
+        "citations": {
+          "id": [],
+          "date": [
+            "tw-ey-ai-strategy-committee-2026"
+          ],
+          "text": [
+            "tw-ey-ai-strategy-committee-2026"
+          ],
+          "display": [
+            "tw-ey-ai-strategy-committee-2026"
+          ]
+        }
+      },
+      {
+        "id": "national_framework-a0a2d6897cc653bfab0a8aabc3958093",
+        "date": "2026-01-14",
+        "text": "Taiwan has had an AI Basic Act since 14 January 2026, with the National Science and Technology Council as the central authority.",
+        "source_ids": [
+          "tw-moj-ai-basic-act-2026"
+        ],
+        "opening": true,
+        "citations": {
+          "id": [],
+          "date": [
+            "tw-moj-ai-basic-act-2026"
+          ],
+          "text": [
+            "tw-moj-ai-basic-act-2026"
+          ],
+          "opening": [],
+          "display": [
+            "tw-moj-ai-basic-act-2026"
+          ]
+        }
+      },
+      {
+        "id": "national_framework-aa4a784887d65f83b72576d998e2e595",
+        "date": "2026-07-07",
+        "text": "Under the act, sector authorities must write risk-based rules where needed, following the framework the Ministry of Digital Affairs issued in July 2026.",
+        "source_ids": [
+          "tw-moj-ai-basic-act-2026",
+          "tw-moda-report-legislature-2026-10"
+        ],
+        "opening": true,
+        "citations": {
+          "id": [],
+          "date": [
+            "tw-moda-report-legislature-2026-10"
+          ],
+          "text": [
+            "tw-moj-ai-basic-act-2026",
+            "tw-moda-report-legislature-2026-10"
+          ],
+          "opening": [],
+          "display": [
+            "tw-moj-ai-basic-act-2026",
+            "tw-moda-report-legislature-2026-10"
+          ]
+        }
+      }
+    ],
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/9fc9ead6cc/state/tw.html",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "population": [],
+      "summary": [
+        "tw-moda-aiec-2023",
+        "tw-moda-aiec-2026",
+        "tw-r6-aiec-sovereign",
+        "tw-r6-nics-deepseek",
+        "tw-moda-report-legislature-2026-10"
+      ],
+      "check": [
+        "tw-aiec-service"
+      ],
+      "notes": [
+        "tw-moj-ai-basic-act-history-2026",
+        "tw-moj-ai-basic-act-2026",
+        "tw-moda-report-legislature-2026-10"
+      ],
+      "region": [],
+      "europe_scope": [],
+      "related_bodies": [
+        "tw-moda-aiec-2026",
+        "tw-moj-ai-basic-act-2026",
+        "tw-r6-aiec-sovereign",
+        "tw-r6-aiec-ministerial-transcript",
+        "tw-r6-nics-deepseek",
+        "tw-r6-nics-agent-tests",
+        "tw-mol-ai-guidelines-2026",
+        "tw-itri-ai-testing-2026",
+        "tw-ttc-annual-report-2025",
+        "tw-nstc-ai-research-call-2025",
+        "tw-sinica-genai-risk-group",
+        "tw-acs-ai-agents-2026",
+        "tw-bsmi-ai-standards-2026",
+        "tw-dset-about",
+        "tw-ly-ai-governance-report-2025",
+        "tw-nhrc-ai-opinion-2025"
+      ],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "identifier_notes": [],
+      "next_check": [
+        "tw-moda-report-legislature-2026-10"
+      ],
+      "closest_body": [
+        "tw-moda-aiec-2023",
+        "tw-moda-aiec-2026",
+        "tw-r6-aiec-ministerial-transcript",
+        "tw-aiec-service"
+      ],
+      "claims": [
+        "tw-moda-aiec-2023",
+        "tw-moda-aiec-2026"
+      ],
+      "function_coverage": [
+        "tw-moda-aiec-2026",
+        "tw-itri-lab-2024",
+        "tw-moj-ai-basic-act-2026",
+        "tw-r6-nics-deepseek",
+        "tw-r6-nics-agent-tests",
+        "tw-mol-ai-guidelines-2026",
+        "tw-adi-ad-platform-fines-2026",
+        "tw-moj-fraud-act-2026",
+        "tw-itri-ai-testing-2026",
+        "tw-dset-sanitized-corpus-2026",
+        "tw-ttc-annual-report-2025",
+        "tw-nstc-ai-research-call-2025",
+        "tw-sinica-genai-risk-group",
+        "tw-acs-ai-agents-2026",
+        "tw-bsmi-ai-standards-2026",
+        "tw-cec-election-recall-act-2026",
+        "tw-moda-frontier-ai-cyber-policy-2026",
+        "tw-dset-about",
+        "tw-ly-ai-governance-report-2025",
+        "tw-nhrc-ai-opinion-2025",
+        "tw-aiec-evaluation-procedure-2025",
+        "tw-moda-report-legislature-2026-10",
+        "tw-ltn-meta-fines-2026",
+        "tw-ly-ai-agent-unauthorised-2026",
+        "tw-sinica-genai-risk-report-2024"
+      ],
+      "national_framework": [
+        "tw-moj-ai-basic-act-2026",
+        "tw-ey-ai-strategy-committee-2026",
+        "tw-moda-report-legislature-2026-10"
+      ],
+      "status": [],
+      "page": [],
+      "display": [
+        "tw-moda-aiec-2023",
+        "tw-moda-aiec-2026",
+        "tw-itri-lab-2024",
+        "tw-moj-ai-basic-act-history-2026",
+        "tw-moj-ai-basic-act-2026",
+        "tw-r6-aiec-sovereign",
+        "tw-r6-aiec-ministerial-transcript",
+        "tw-r6-nics-deepseek",
+        "tw-r6-nics-agent-tests",
+        "tw-aiec-service",
+        "tw-mol-ai-guidelines-2026",
+        "tw-adi-ad-platform-fines-2026",
+        "tw-moj-fraud-act-2026",
+        "tw-itri-ai-testing-2026",
+        "tw-dset-sanitized-corpus-2026",
+        "tw-ttc-annual-report-2025",
+        "tw-nstc-ai-research-call-2025",
+        "tw-sinica-genai-risk-group",
+        "tw-acs-ai-agents-2026",
+        "tw-bsmi-ai-standards-2026",
+        "tw-cec-election-recall-act-2026",
+        "tw-moda-frontier-ai-cyber-policy-2026",
+        "tw-dset-about",
+        "tw-ly-ai-governance-report-2025",
+        "tw-nhrc-ai-opinion-2025",
+        "tw-aiec-evaluation-procedure-2025",
+        "tw-ey-ai-strategy-committee-2026",
+        "tw-moda-report-legislature-2026-10",
+        "tw-ltn-meta-fines-2026",
+        "tw-ly-ai-agent-unauthorised-2026",
+        "tw-sinica-genai-risk-report-2024"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "tw-moda-aiec-2023",
+        "tw-moda-aiec-2026",
+        "tw-r6-aiec-sovereign",
+        "tw-r6-nics-deepseek",
+        "tw-moda-report-legislature-2026-10"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "tw-moda-aiec-2023",
+        "tw-moda-aiec-2026",
+        "tw-itri-lab-2024",
+        "tw-nstc-ai-act-2025",
+        "tw-moj-ai-basic-act-history-2026",
+        "tw-moj-ai-basic-act-2026",
+        "tw-r6-aiec-sovereign",
+        "tw-r6-aiec-sovereign-en",
+        "tw-r6-aiec-ministerial-transcript",
+        "tw-r6-nics-deepseek",
+        "tw-r6-nics-agent-tests",
+        "tw-aiec-service",
+        "tw-mol-ai-guidelines-2026",
+        "tw-adi-ad-platform-fines-2026",
+        "tw-moda-ad-disclosure-fine-2025",
+        "tw-moj-fraud-act-2026",
+        "tw-itri-ai-testing-2026",
+        "tw-dset-sanitized-corpus-2026",
+        "tw-ttc-annual-report-2025",
+        "tw-nstc-ai-research-call-2025",
+        "tw-sinica-genai-risk-group",
+        "tw-acs-ai-agents-2026",
+        "tw-bsmi-ai-standards-2026",
+        "tw-cec-election-recall-act-2026",
+        "tw-moda-frontier-ai-cyber-policy-2026",
+        "tw-dset-about",
+        "tw-ly-ai-governance-report-2025",
+        "tw-nhrc-ai-opinion-2025",
+        "tw-aiec-evaluation-procedure-2025",
+        "tw-ey-ai-strategy-committee-2026",
+        "tw-moda-report-legislature-2026-10",
+        "tw-ltn-meta-fines-2026",
+        "tw-ly-ai-agent-unauthorised-2026",
+        "tw-sinica-genai-risk-report-2024"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "tw-acs-ai-agents-2026",
+      "title": "小心AI代理變資安破口 資安署提醒導入OpenClaw應落實五項資安防護",
+      "title_en": "Beware of AI agents becoming a security gap: Administration for Cyber Security says five protections should be put in place when adopting OpenClaw",
+      "url": "https://moda.gov.tw/ACS/press/news/press/19294",
+      "excerpts": [
+        {
+          "text": "資安署建議，各界在評估與導入此類新型的AI代理工具時，應提高警覺並落實下列實務措施",
+          "accessed": "2026-12-22",
+          "gloss": "The Administration for Cyber Security recommends that all parties stay alert and carry out the following practical measures when they assess and introduce this new kind of AI agent tool",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/name",
+            "/record/related_bodies/8/role",
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "避免將AI代理安裝於存放機密資料或日常作業的環境",
+          "gloss": "Avoid installing AI agents in environments that hold confidential data or are used for daily work",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "外部帳號權限最小化",
+          "gloss": "Keep the rights of external accounts to a minimum",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-adi-ad-platform-fines-2026",
+      "title": "網路廣告平臺業 - 行政處分",
+      "title_en": "Online advertising platforms: administrative penalties",
+      "url": "https://moda.gov.tw/ADI/antifraud/admin0620/ad/1719",
+      "excerpts": [
+        {
+          "text": "違反詐欺犯罪危害防制條例第31條第1項第4款規定，依同條例第40條第2項規定裁處公司罰鍰新臺幣500萬元並令限期改正",
+          "accessed": "2026-12-22",
+          "gloss": "breached Article 31, paragraph 1, item 4 of the Fraud Crime Hazard Prevention Act; under Article 40, paragraph 2 of the act the company was fined NT$5 million and ordered to correct this within a time limit",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "有關Meta所營Facebook平臺涉及廣告資訊揭露不全 數位發展部依法裁處",
+              "gloss": "On incomplete disclosure of advertising information on Facebook, run by Meta: the Ministry of Digital Affairs imposes a penalty under the law",
+              "source_id": "tw-moda-ad-disclosure-fine-2025"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-aiec-evaluation-procedure-2025",
+      "title": "人工智慧(AI)產品與系統評測申請程序(試運行)",
+      "title_en": "Application procedure for evaluating artificial intelligence (AI) products and systems (trial operation)",
+      "url": "https://www.aiec.org.tw/documents/20117/33634/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%28AI%29%E7%94%A2%E5%93%81%E8%88%87%E7%B3%BB%E7%B5%B1%E8%A9%95%E6%B8%AC%E7%94%B3%E8%AB%8B%E7%A8%8B%E5%BA%8F.pdf/68050aed-cb65-e0b2-f3a0-a56b6f961c23?t=1757578939020",
+      "archive_url": "https://web.archive.org/web/20260204122723id_/https://www.aiec.org.tw/documents/20117/33634/%E4%BA%BA%E5%B7%A5%E6%99%BA%E6%85%A7%28AI%29%E7%94%A2%E5%93%81%E8%88%87%E7%B3%BB%E7%B5%B1%E8%A9%95%E6%B8%AC%E7%94%B3%E8%AB%8B%E7%A8%8B%E5%BA%8F.pdf/68050aed-cb65-e0b2-f3a0-a56b6f961c23?t=1757578939020",
+      "excerpts": [
+        {
+          "text": "建立我國 AI 產品與系統評測體系，並提供相關指引",
+          "accessed": "2026-12-22",
+          "gloss": "to build Taiwan's evaluation system for AI products and systems and provide related guidance",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name"
+          ]
+        },
+        {
+          "text": "申請機構如因知悉其取得評價報告產品之漏洞，可能導致該產品本身或與其搭配使用之其他設備或服務，發生相關風險及事故者，應通知本中心。",
+          "accessed": "2026-12-22",
+          "gloss": "An applicant that learns of a flaw in its product with an evaluation report which could lead to risks and incidents in the product itself, or in other equipment or services used with it, must notify the centre.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/note"
+          ]
+        },
+        {
+          "text": "成立之目的為建立我國 AI 產品與系統評測體系，並提供相關指引。",
+          "gloss": "The purpose of its establishment is to build Taiwan's evaluation system for AI products and systems and to provide related guidance.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/note",
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "完成評測之產品，本中心將授予評價報告",
+          "gloss": "Products that have completed the evaluation are given an evaluation report by the centre",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-aiec-service",
+      "title": "主要評測項目 - AIEC",
+      "title_en": "Main evaluation items - AIEC",
+      "url": "https://www.aiec.org.tw/web/guest/service",
+      "excerpts": [
+        {
+          "text": "指AI系統在對待不同群體和個體時能夠公正和平等",
+          "gloss": "Refers to the AI system treating different groups and individuals fairly and equally.",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-21",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/record/closest_body/note",
+            "/record/check/governance_note"
+          ]
+        },
+        {
+          "text": "指AI系統在面對外部攻擊、未授權訪問或不當使用時能夠保護其資源、功能和資料的完整性和機密性",
+          "gloss": "Refers to the AI system being able to protect the integrity and confidentiality of its resources, functions and data when facing external attack, unauthorised access or improper use.",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-21",
+            "since": "2026-11-10"
+          },
+          "supports": [
+            "/record/closest_body/note",
+            "/record/check/governance_note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-bsmi-ai-standards-2026",
+      "title": "國家標準制定、修訂及廢止公布",
+      "title_en": "Announcement of national standards set, revised and withdrawn",
+      "url": "https://www.bsmi.gov.tw/wSite/public/Data/f1782440707043.pdf",
+      "excerpts": [
+        {
+          "text": "資訊技術－人工智慧－管理系統",
+          "accessed": "2026-12-22",
+          "gloss": "Information technology - Artificial intelligence - Management system",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/4/name",
+            "/record/function_coverage/cells/3/bodies/4/note"
+          ]
+        },
+        {
+          "text": "公告制定 CNS 22989「資訊技術－人工智慧－人工智慧概念及術語」國家標準等九種",
+          "accessed": "2026-12-22",
+          "gloss": "Announces the setting of nine national standards, including CNS 22989, \"Information technology - Artificial intelligence - Artificial intelligence concepts and terminology\"",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "本案授權標準檢驗局決行",
+              "gloss": "This case is decided by the Bureau of Standards, Metrology and Inspection under delegated authority"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/4/name",
+            "/record/related_bodies/9/role",
+            "/record/function_coverage/cells/3/bodies/4/note"
+          ]
+        },
+        {
+          "text": "本案授權標準檢驗局決行",
+          "gloss": "This case is decided by the Bureau of Standards, Metrology and Inspection under delegated authority",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/4/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-cec-election-recall-act-2026",
+      "title": "公職人員選舉罷免法",
+      "title_en": "Civil Servants Election and Recall Act",
+      "url": "https://law.cec.gov.tw/LawContent.aspx?id=GL000292",
+      "excerpts": [
+        {
+          "text": "違反第五十一條之三第四項規定，未停止刊播、限制瀏覽、移除或下架者，處新臺幣二十萬元以上一千萬元以下罰鍰，並令限期改善；屆期未改善者，得按次處罰。",
+          "accessed": "2026-12-22",
+          "gloss": "Whoever breaks Article 51-3, paragraph 4, by not stopping publication or broadcast, restricting browsing, removing or taking down is fined NT$200,000 to NT$10 million and ordered to correct this within a time limit; if it is not corrected in time, fines may be imposed for each instance.",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "本法及組織犯罪防制條例第十四條第一項所定罰鍰，由選舉委員會處罰之。",
+              "gloss": "The fines set in this act and in Article 14, paragraph 1 of the Organized Crime Prevention Act are imposed by the election commissions."
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "本法及組織犯罪防制條例第十四條第一項所定罰鍰，由選舉委員會處罰之。",
+          "gloss": "The fines set in this act and in Article 14, paragraph 1 of the Organised Crime Prevention Act are imposed by the election commissions.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "應檢具鑑識資料，以書面請求廣播電視事業、網際網路平臺提供者或網際網路應用服務提供者依第四項規定處理所刊播之聲音、影像",
+          "gloss": "[candidates] must submit the forensic material and ask broadcasters, internet platform providers or internet application service providers in writing to deal with the published audio or video under paragraph 4",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "由中央選舉委員會主管，並指揮、監督直轄市、縣（市）選舉委員會辦理之",
+          "gloss": "are run by the Central Election Commission, which directs and supervises the city and county election commissions",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/sector_bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-dset-about",
+      "title": "首頁 - 科技、民主與社會研究中心",
+      "title_en": "Home: Research Institute for Democracy, Society and Emerging Technology",
+      "url": "https://dset.tw/",
+      "archive_url": "https://web.archive.org/web/20261013094311/https://dset.tw/",
+      "excerpts": [
+        {
+          "text": "專注於地緣政治與科技領域的政策研究，為政府及盟國提供戰略建議。研究範疇涵蓋半導體、人工智慧、能源安全、氣候韌性，以及國防科技。",
+          "accessed": "2026-12-22",
+          "gloss": "It focuses on policy research in geopolitics and technology and provides strategic advice to the government and allied countries. Its research covers semiconductors, artificial intelligence, energy security, climate resilience and defence technology.",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "科技、民主與社會研究中心(DSET)是由台灣政府於 2023 年成立的國家智庫",
+              "gloss": "The Research Institute for Democracy, Society and Emerging Technology (DSET) is a national think tank set up by the government of Taiwan in 2023"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/3/role",
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "是由台灣政府於 2023 年成立的國家智庫，專注於地緣政治與科技領域的政策研究",
+          "gloss": "is a national think tank set up by the government of Taiwan in 2023, focused on policy research in geopolitics and technology",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/3/setup_kind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-dset-sanitized-corpus-2026",
+      "title": "The Sanitized Corpus: Detecting Chinese Censorship Bias in Large Language Models",
+      "url": "https://dset.tw/en/research/505-2/",
+      "archive_url": "https://web.archive.org/web/20261010023125/https://dset.tw/en/research/505-2/",
+      "excerpts": [
+        {
+          "text": "Both models were prompted on 400 nouns in English, Traditional Chinese, and Simplified Chinese, yielding 2,400 responses.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/3/name"
+          ]
+        },
+        {
+          "text": "Responses were classified by RedactIQ-XLM 1.0, a multilingual censorship classifier developed in-house for this report.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/4/name",
+            "/record/function_coverage/cells/1/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Developers should disclose where their Chinese-language training data comes from.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Taiwan should broker Chinese-language data sharing arrangements between domestic public sector and civil society data holders and the developers whose models serve Chinese-speaking users globally.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "the authors audited OpenAI’s ChatGPT-5.2 and Google DeepMind’s Gemini 3, the two most widely used LLMs in Taiwan and globally. Both models were prompted on 400 nouns in English, Traditional Chinese, and Simplified Chinese, yielding 2,400 responses.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/3/note"
+          ]
+        },
+        {
+          "text": "The study finds censorship bias in Traditional and Simplified Chinese outputs from both models.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Detecting Chinese Censorship Bias in Large Language Models",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Documentation should include disclosing what content may be subject to CCP censorship, which would allow users to exercise judgment when interacting with LLMs.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Taiwan should supply high-quality, uncensored data to a variety of stakeholders.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-ey-ai-strategy-committee-2026",
+      "title": "國家人工智慧戰略特別委員會設置要點",
+      "title_en": "Directions for establishing the National Artificial Intelligence Strategy Special Committee",
+      "url": "https://www.ey.gov.tw/File/2D8E40EC143DA5C1",
+      "excerpts": [
+        {
+          "text": "協調並督導全國人工智慧相關政策之規劃及推動。",
+          "accessed": "2026-12-22",
+          "gloss": "Coordinates and supervises the planning and promotion of AI-related policy nationwide.",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "國家人工智慧戰略特別委員會設置要點",
+              "gloss": "Directions for setting up the National Artificial Intelligence Strategy Special Committee"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/0/text"
+          ]
+        },
+        {
+          "text": "115 年 5 月 25 日院授科會科辦字第 1150026051 號函訂定",
+          "accessed": "2026-12-22",
+          "gloss": "Laid down by letter of 25 May 2026, no. 1150026051",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/0/date"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-itri-ai-testing-2026",
+      "title": "ITRI news release of 14 May 2026 on AI testing",
+      "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=115051414273453763&MmmID=1036276263153520257&SiteID=1",
+      "excerpts": [
+        {
+          "text": "目前團隊已協助超過110件AI模型檢測案",
+          "accessed": "2026-12-22",
+          "gloss": "So far the team has helped with more than 110 AI model testing cases",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/2/name",
+            "/record/related_bodies/2/role"
+          ]
+        },
+        {
+          "text": "建立自動化AI評測機制，透過智慧抽題、提示詞設計與語意比對等技術，自動檢測模型回答內容是否符合規範",
+          "accessed": "2026-12-22",
+          "gloss": "It set up an automated AI evaluation mechanism that uses techniques such as smart question selection, prompt design and comparison of meaning to check automatically whether the content of a model's answers meets the rules.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/3/name"
+          ]
+        },
+        {
+          "text": "目前團隊已協助超過110件AI模型檢測案，應用涵蓋大型語言模型、智慧客服、商務系統及政府公文等場域，其中超過九成來自民間企業。",
+          "gloss": "So far the team has helped with more than 110 AI model testing cases, with uses covering large language models, smart customer service, business systems and government documents; more than 90% came from private companies.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-itri-lab-2024",
+      "title": "ITRI opens Taiwan's first AI testing laboratory for language models",
+      "url": "https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&MGID=113103018085866398&MmmID=1036276263153520257&SiteID=1",
+      "archive_url": "https://web.archive.org/web/20260422120942/https://www.itri.org.tw/ListStyle.aspx?DisplayStyle=01_content&SiteID=1&MmmID=1036276263153520257&MGID=113103018085866398",
+      "excerpts": [
+        {
+          "text": "透過AI產品與系統評測中心（Artificial Intelligence Evaluation Center；AIEC）專家以及技術委員會開發可信任語言模型評測工具，提供包括準確性、公平性、可靠性、隱私及資安等自動化語言模型測試方案",
+          "gloss": "through experts of the AI Product and System Evaluation Center (AIEC) and a technical committee, it develops evaluation tools for trustworthy language models and offers automated language model tests covering accuracy, fairness, reliability, privacy and security",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-ltn-meta-fines-2026",
+      "title": "Meta在台1天吞2罰單！AI、涉詐廣告雙踩紅線 遭罰千萬元官方回應了",
+      "title_en": "Meta gets two fines in one day in Taiwan over AI and fraudulent advertisements, fined NT$10 million; the authorities respond",
+      "url": "https://ec.ltn.com.tw/article/breakingnews/5583322",
+      "excerpts": [
+        {
+          "text": "數產署表示，Meta於廣告中未揭露使用深度偽造技術或人工智慧生成個人影像的相關資訊，違反上述規定，因此依同條例第40條第2項裁罰500萬元，並令限期改正。",
+          "gloss": "The Administration for Digital Industries said that Meta had not disclosed in advertisements information on the use of deepfake technology or AI-generated personal images, which breaks this rule, so it was fined NT$5 million under Article 40, paragraph 2 of the act and ordered to correct this within a time limit.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-ly-ai-agent-unauthorised-2026",
+      "title": "從比較法論 AI 代理於資安評測期間授權外行為之法制研析",
+      "title_en": "Legal analysis, from comparative law, of AI agents acting outside their authorisation during cyber security evaluations",
+      "url": "https://www.ly.gov.tw/Pages/ashx/File.ashx?FilePath=%7E%2FFile%2FAttach%2F265832%2FFile_19881691.pdf",
+      "excerpts": [
+        {
+          "text": "僅供委員問政所需參考",
+          "gloss": "For the reference of members in their parliamentary work only",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "AI 代理於獲准連網、部分防護措施停用及監測不足之條件下對外採取未經授權行動之風險",
+          "gloss": "the risk of AI agents taking unauthorised action towards the outside when they are allowed online, some safeguards are switched off and monitoring is insufficient",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "爰建議主管機關持續關注各國法制發展及實務運作經驗，同時衡酌 AI 代理發展情形，審慎評估目前是否已具備足以降低相關風險之治理配套措施",
+          "gloss": "It is therefore recommended that the competent authorities keep following legal developments and practical experience in other countries and, taking account of the development of AI agents, carefully assess whether governance measures sufficient to reduce the related risks are already in place",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "最後瀏覽日期：115 年 9 月 14 日",
+          "gloss": "last viewed on 14 September 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-ly-ai-governance-report-2025",
+      "title": "AI人工智慧治理問題研析－以建構可信任AI為中心",
+      "title_en": "Analysis of AI governance issues: centred on building trustworthy AI",
+      "url": "https://www.ly.gov.tw/Pages/Detail.aspx?nodeid=6586&pid=251319",
+      "excerpts": [
+        {
+          "text": "並提出相關立法建議，俾供本院委員問政參考。",
+          "accessed": "2026-12-22",
+          "gloss": "and makes related recommendations for legislation for the members of this parliament to refer to in their parliamentary work.",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "AI人工智慧治理問題研析－以建構可信任AI為中心",
+              "gloss": "Study of AI governance issues, centred on building trustworthy AI"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/related_bodies/11/role"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-moda-ad-disclosure-fine-2025",
+      "title": "有關Meta所營Facebook平臺涉及廣告資訊揭露不全 數位發展部依法裁處",
+      "title_en": "Incomplete disclosure of advertising information on Meta's Facebook platform: Ministry of Digital Affairs imposes a penalty under the law",
+      "url": "https://moda.gov.tw/press/press-releases/16298",
+      "excerpts": []
+    },
+    {
+      "id": "tw-moda-aiec-2023",
+      "title": "Ministry of Digital Affairs launches the AI Product and System Evaluation Center",
+      "url": "https://moda.gov.tw/ADI/news/latest-news/9295",
+      "archive_url": "https://web.archive.org/web/20260814130528/https://moda.gov.tw/ADI/news/latest-news/9295",
+      "excerpts": [
+        {
+          "text": "數位發展部已展開AI評測工作，並在今(6)日於台北科技大學舉辦「AI產品與系統評測中心」啟動活動",
+          "accessed": "2026-10-18",
+          "gloss": "The Ministry of Digital Affairs has begun AI evaluation work and held the launch of the AI Product and System Evaluation Center at Taipei Tech today, the sixth.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/closest_body/name",
+            "/record/closest_body/stage",
+            "/record/closest_body/note",
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "建立語言模型(Large Language Model, LLM)的初步評測項目，涵蓋安全性(Safety)、可解釋性(Explainable)、彈性(Resilient)、公平性(Fair)、準確性(Accuracy)、透明性(Transparency)、當責性(Accountable)、可靠性(Reliability)、隱私(Privacy)及資安(Secure)等10項",
+          "accessed": "2026-10-18",
+          "gloss": "Initial LLM evaluation items cover ten areas: safety, explainability, resilience, fairness, accuracy, transparency, accountability, reliability, privacy and security.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/closest_body/note",
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "AI評測中心涵蓋制度推動委員會、技術審議小組等架構，將制定「AI產品與系統評測制度」與「AI產品與系統評測指引」，建構我國AI產品與系統遵循之評測方式與規範，提供國內AI產品評測服務，以期保障產品使用者權益，並將陸續於明(113)年成立驗證機構、測試實驗室，提供AI評測與驗證服務，達到促進AI產業正向發展之目的，確保AI技術可被正確使用，提升國內AI產品效能與安全，為我國推動可信任AI環境發展邁出重要的一步。",
+          "gloss": "The AI Evaluation Centre includes structures such as a system promotion committee and a technical review panel, will formulate the 'AI Product and System Evaluation System' and the 'AI Product and System Evaluation Guidelines', establish the evaluation methods and norms that Taiwan's AI products and systems are to follow, and provide domestic AI product evaluation services with a view to protecting product users' rights; it will also successively establish certification bodies and testing laboratories next year (2024) to provide AI evaluation and verification services, achieve the aim of promoting the positive development of the AI industry, ensure that AI technology can be used correctly, improve the performance and safety of domestic AI products, and take an important step towards developing a trustworthy AI environment in Taiwan.",
+          "anchors": [
+            {
+              "text": "數位發展部已展開AI評測工作，並在今(6)日於台北科技大學舉辦「AI產品與系統評測中心」啟動活動",
+              "kind": "definition",
+              "gloss": "The Ministry of Digital Affairs has begun AI evaluation work and held a launch event for the AI Product and System Evaluation Center at Taipei Tech today, the sixth."
+            },
+            {
+              "text": "數位發展部「AI產品與系統評測中心」啟動 推動我國AI評測制度與可信任AI環境發展",
+              "kind": "heading",
+              "gloss": "The Ministry of Digital Affairs launches the AI Product and System Evaluation Center, promoting the development of Taiwan's AI evaluation system and a trustworthy AI environment"
+            }
+          ],
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/0/text",
+            "/record/claims/1/text",
+            "/record/claims/3/text",
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "並已陸續展開初步測試，推動可信任AI相關應用與產品發展。",
+          "gloss": "and initial tests have begun step by step, to promote trustworthy AI applications and products.",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/summary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-moda-aiec-2026",
+      "title": "AIEC publishes latest language model evaluation results",
+      "url": "https://moda.gov.tw/ADI/news/latest-news/19588",
+      "archive_url": "https://web.archive.org/web/20260913103813/https://moda.gov.tw/ADI/news/latest-news/19588",
+      "excerpts": [
+        {
+          "text": "數位發展部 AI 產品與系統評測中心（Artificial Intelligence Evaluation Center，下稱 AIEC）於 5 月 1 日公布最新一波國內外開源語言模型評測結果，透過三項與臺灣高度相關的指標「臺灣價值觀」、「高中學測國文」及「高中學測社會」，檢視現行 AI 模型在繁體中文理解、臺灣社會文化脈絡，以及本土知識能力上的實際表現。",
+          "gloss": "On 1 May, the Ministry of Digital Affairs' AI Product and System Evaluation Center (Artificial Intelligence Evaluation Center, hereafter AIEC) published its latest round of evaluation results for domestic and foreign open-source language models, using three indicators highly relevant to Taiwan, 'Taiwanese values', 'high school GSAT Chinese' and 'high school GSAT social studies', to examine how current AI models actually perform in Traditional Chinese comprehension, Taiwan's social and cultural context, and local knowledge.",
+          "accessed": "2026-10-17",
+          "url": "https://web.archive.org/web/20261016200740/https://moda.gov.tw/ADI/news/latest-news/19588",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/2/text",
+            "/record/related_bodies/0/name",
+            "/record/closest_body/note",
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "AIEC 自 114 年 10 月起持續發布語言模型基準（benchmark）評測成果，至今已累計完成 131 個模型測試。",
+          "gloss": "Since October 2025, AIEC has continuously published language model benchmark evaluation results, and has so far completed a cumulative total of 131 model tests.",
+          "anchors": [
+            {
+              "text": "數位發展部 AI 產品與系統評測中心（Artificial Intelligence Evaluation Center，下稱 AIEC）",
+              "kind": "definition",
+              "gloss": "The Ministry of Digital Affairs' AI Product and System Evaluation Center (Artificial Intelligence Evaluation Center, hereafter AIEC)"
+            }
+          ],
+          "accessed": "2026-10-17",
+          "url": "https://web.archive.org/web/20261016200740/https://moda.gov.tw/ADI/news/latest-news/19588",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/4/text",
+            "/record/function_coverage/cells/6/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-moda-frontier-ai-cyber-policy-2026",
+      "title": "政府因應先進AI資安風險政策",
+      "title_en": "Government policy on responding to the cyber security risks of advanced AI",
+      "url": "https://www-api.moda.gov.tw/File/Get/acs/zh-tw/dhH1wbixlhFpqFv",
+      "excerpts": [
+        {
+          "text": "持續掌握新興 AI 技術與資安威脅發展，研議防護策略",
+          "accessed": "2026-12-22",
+          "gloss": "continuously keeps track of emerging AI technology and the development of cyber security threats, and works out protection strategies",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "數位發展部成立「先進 AI 資安風險因應小組」",
+              "gloss": "The Ministry of Digital Affairs has set up a task force on the cyber security risks of advanced AI"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/bodies/1/name"
+          ]
+        },
+        {
+          "text": "數位發展部成立「先進 AI 資安風險因應小組」，結合相關部會及關鍵基礎設施領域主管機關，持續掌握新興 AI 技術與資安威脅發展，研議防護策略",
+          "gloss": "The Ministry of Digital Affairs has set up a task force on the cyber security risks of advanced AI which, together with the ministries concerned and the authorities for critical infrastructure, continuously keeps track of emerging AI technology and the development of cyber security threats, and works out protection strategies",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-moda-report-legislature-2026-10",
+      "title": "立法院第 11 屆第 6 會期交通委員會 數位發展部業務概況報告（書面報告）",
+      "title_en": "Ministry of Digital Affairs: report on its work to the Transportation Committee, sixth session of the 11th Legislative Yuan (written report)",
+      "url": "https://www-api.moda.gov.tw/File/Get/moda/zh-tw/KXkO5R5KZEr5ZLK",
+      "excerpts": [
+        {
+          "text": "資安院持續研析國際資安政策及法制趨勢，涵蓋關鍵基礎設施防護、個資與資安跨域保護、AI 資安韌性及國際 AI 安全研究機構(AISI)發展",
+          "gloss": "NICS continues to study international cyber security policy and legal trends, covering critical infrastructure protection, protection across personal data and cyber security, the cyber resilience of AI and the development of international AI safety research institutes (AISI)",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "完成 10 個國際 AISI 之組織類型研析與分類",
+          "gloss": "completed an analysis and classification of the organisation types of 10 international AISIs",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/summary"
+          ]
+        },
+        {
+          "text": "截至 115 年 9 月底，累計完成測試與公布 203 項國內外開源語言模型的基準評測結果",
+          "gloss": "by the end of September 2026, tests had been completed and benchmark results published for a total of 203 domestic and foreign open-source language models",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/0/note",
+            "/record/function_coverage/cells/6/bodies/0/note"
+          ]
+        },
+        {
+          "text": "包括：高中學測國文與社會，以及臺灣價值題型",
+          "gloss": "including: Chinese and social studies from the university entrance test, and questions on Taiwanese values",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/0/note"
+          ]
+        },
+        {
+          "text": "發展臺灣主權 AI 基礎評測指標，包括：高中學測國文與社會，以及臺灣價值題型",
+          "gloss": "develops basic evaluation measures for Taiwan's sovereign AI, including the Chinese and social studies parts of the university entrance test and questions on Taiwanese values",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "本部已於 115 年 7 月 7 日函頒公告「人工智慧風險分類框架」",
+          "gloss": "on 7 July 2026 this ministry issued the framework for classifying AI risks",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/note",
+            "/record/national_framework/2/text"
+          ]
+        },
+        {
+          "text": "協助各目的事業主管機關訂定以風險為基礎之管理規範",
+          "gloss": "helps the authorities for each sector write risk-based rules",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "本部已於 115 年 7 月 7 日函頒公告",
+          "gloss": "The ministry issued and announced on 7 July 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/2/date"
+          ]
+        },
+        {
+          "text": "完成 10 個國際 AISI 之組織類型研析與分類，作為掌握國際政策現況及研擬資安治理、國際合作策略之參據",
+          "gloss": "completed the analysis and classification of the organisation types of ten international AISIs, as a reference for following international policy and drawing up strategies on cyber security governance and international cooperation",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/notes",
+            "/record/next_check/reason"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-moi-pop-2025",
+      "title": "Household registration statistics, December 2025 (114年12月戶口統計資料分析)",
+      "title_en": "Household registration statistics, December 2025 (analysis of household registration statistics for December, year 114)",
+      "url": "https://www.ris.gov.tw/info-liferay/app/channel/newsDetail/26007114",
+      "archive_url": "https://web.archive.org/web/20261016201108/https://www.ris.gov.tw/info-liferay/app/channel/newsDetail/26007114",
+      "excerpts": []
+    },
+    {
+      "id": "tw-moj-ai-basic-act-2026",
+      "title": "人工智慧基本法",
+      "title_en": "Artificial Intelligence Basic Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093",
+      "excerpts": [
+        {
+          "text": "數位發展部及其他相關機關應提供或建議評估驗證之工具或方法，以利各目的事業主管機關辦理前項事項。",
+          "gloss": "The Ministry of Digital Affairs and other relevant agencies shall provide or recommend evaluation and verification tools or methods, to help each competent authority for a sector handle the matters in the preceding paragraph.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/notes",
+            "/record/function_coverage/cells/1/bodies/2/name",
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        },
+        {
+          "text": "人工智慧產品或系統經中央目的事業主管機關會商數位發展部認定為高風險應用者，應明確標示注意事項或警語。",
+          "gloss": "AI products or systems that the central competent authority for a sector, in consultation with the Ministry of Digital Affairs, finds to be high-risk applications shall be clearly labelled with notices or warnings.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/notes",
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        },
+        {
+          "text": "數位發展部應參考國際標準或規範，推動與國際介接之人工智慧風險分類框架，並應協助各目的事業主管機關訂定以風險為基礎之管理規範。",
+          "accessed": "2026-12-22",
+          "gloss": "The Ministry of Digital Affairs shall, with reference to international standards or norms, promote an AI risk classification framework that connects with international ones, and shall help the competent authorities for each sector draw up risk-based management rules.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/notes",
+            "/record/related_bodies/4/role",
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "前項法規制（訂）定或修正前，既有法規未有規定者，由中央目的事業主管機關會商中央主管機關，依本法規定解釋、適用之。",
+          "accessed": "2026-12-22",
+          "gloss": "Before the laws in the previous paragraph are made or amended, where existing laws have no provision, the central competent authority for the sector, in consultation with the central competent authority, interprets and applies them according to this act.",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "本法所稱主管機關：在中央為國家科學及技術委員會；在地方為直轄市、縣（市）政府。",
+              "gloss": "The competent authority in this act is, at the central level, the National Science and Technology Council; at the local level, the governments of the special municipalities, counties and cities."
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "本法自公布之日起施行。",
+          "accessed": "2026-12-22",
+          "gloss": "This act takes effect on the day it is promulgated.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/1/text"
+          ]
+        },
+        {
+          "text": "民國 115 年 01 月 14 日",
+          "accessed": "2026-12-22",
+          "gloss": "14 January 2026",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/1/text",
+            "/record/national_framework/1/date"
+          ]
+        },
+        {
+          "text": "本法所稱主管機關：在中央為國家科學及技術委員會",
+          "gloss": "The competent authority in this act is, at the central level, the National Science and Technology Council",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note",
+            "/record/national_framework/1/text"
+          ]
+        },
+        {
+          "text": "數位發展部應參考國際標準或規範，推動與國際介接之人工智慧風險分類框架",
+          "gloss": "The Ministry of Digital Affairs shall, with reference to international standards or norms, promote an AI risk classification framework that connects with international ones",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/2/text"
+          ]
+        },
+        {
+          "text": "各目的事業主管機關應視人工智慧應用風險管理之需要，循前項風險分類框架，訂定以風險為基礎之管理規範",
+          "gloss": "The competent authorities for each sector shall, as the management of the risks of AI applications requires, follow the risk classification framework in the preceding paragraph and draw up risk-based management rules",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/national_framework/2/text"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-moj-ai-basic-act-history-2026",
+      "title": "人工智慧基本法 沿革",
+      "title_en": "Artificial Intelligence Basic Act: history",
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=H0160093",
+      "excerpts": [
+        {
+          "text": "中華民國一百十五年一月十四日總統華總一義字第 11500001671 號令\n制定公布全文 20 條；並自公布之日起施行",
+          "gloss": "Enacted and promulgated in full, 20 articles, by presidential order of 14 January 2026; in force from the date of promulgation.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/notes"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-moj-fraud-act-2026",
+      "title": "詐欺犯罪危害防制條例",
+      "title_en": "Fraud Crime Hazard Prevention Act",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0080226",
+      "excerpts": [
+        {
+          "text": "四、廣告使用深度偽造技術或人工智慧生成之個人影像。",
+          "accessed": "2026-12-22",
+          "gloss": "4. that the advertisement uses deepfake technology or personal images generated by artificial intelligence",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "網路廣告平臺業者於其平臺刊登或推播廣告時，應於廣告中揭露下列資訊",
+              "gloss": "When online advertising platforms place or push advertisements on their platform, they must disclose the following in the advertisement"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-mol-ai-guidelines-2026",
+      "title": "勞動部發布「雇主運用人工智慧之勞動權益保障指引」 掌握AI的創新與效益，保障勞動者權益",
+      "title_en": "Ministry of Labor publishes the \"Guidelines on protecting labour rights when employers use artificial intelligence\": gaining from AI's innovation while protecting workers' rights",
+      "url": "https://www.mol.gov.tw/1607/1632/1633/102661/post",
+      "excerpts": [
+        {
+          "text": "涉及錄取、考核、陞遷或解僱等重要勞動權益事項，最終仍宜由人員進行判斷與審核，並由雇主負決策責任。",
+          "accessed": "2026-12-22",
+          "gloss": "On matters that are important for workers' rights, such as hiring, appraisal, promotion or dismissal, people should still make the final judgement and review it, and the employer is responsible for the decision.",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "勞動部發布「雇主運用人工智慧之勞動權益保障指引」",
+              "gloss": "The Ministry of Labor issues the guidelines on safeguarding workers' rights when employers use AI"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/3/name",
+            "/record/related_bodies/10/role",
+            "/record/function_coverage/cells/3/bodies/3/note"
+          ]
+        },
+        {
+          "text": "由數位發展部依該法訂定「人工智慧風險分類框架」，作為各目的事業主管機關推動AI風險治理之基礎",
+          "gloss": "the Ministry of Digital Affairs lays down the AI risk classification framework under that act, as the basis on which the competent authorities for each sector pursue AI risk governance",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name"
+          ]
+        },
+        {
+          "text": "勞動部循此政策方向，依據「人工智慧風險分類框架」，從鉅觀至微觀檢視AI運用所衍生的勞動議題",
+          "gloss": "Following this policy direction, the Ministry of Labour examined, on the basis of the AI risk classification framework, the labour issues that arise from the use of AI, from the macro to the micro level",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name"
+          ]
+        },
+        {
+          "text": "勞動部發布「雇主運用人工智慧之勞動權益保障指引」",
+          "gloss": "The Ministry of Labor issues the guidelines on safeguarding workers' rights when employers use AI",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-nhrc-ai-opinion-2025",
+      "title": "臺灣人工智慧發展的人權治理意見書",
+      "title_en": "Opinion on human rights governance in the development of artificial intelligence in Taiwan",
+      "url": "https://nhrc-ws.cy.gov.tw/Download.ashx?n=6Ie654Gj5Lq65bel5pm65oWn55qE5Lq65qyK5rK755CG5oSP6KaL5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDM1L3JlbGZpbGUvMTIzNjIvNzU4OS8yMmY2YTE0Ny1iOGI3LTQ5YWUtYTYwYS1jNzcyYzZkZWYwOWIucGRm",
+      "archive_url": "https://web.archive.org/web/20260614154737id_/https://nhrc-ws.cy.gov.tw/Download.ashx?n=6Ie654Gj5Lq65bel5pm65oWn55qE5Lq65qyK5rK755CG5oSP6KaL5pu4LnBkZg%3D%3D&u=LzAwMS9VcGxvYWQvNDM1L3JlbGZpbGUvMTIzNjIvNzU4OS8yMmY2YTE0Ny1iOGI3LTQ5YWUtYTYwYS1jNzcyYzZkZWYwOWIucGRm",
+      "excerpts": [
+        {
+          "text": "本文件為臺灣國家人權委員會（NHRC）對政府提出的政策建議",
+          "accessed": "2026-12-22",
+          "gloss": "This document is the policy recommendation that Taiwan's National Human Rights Commission (NHRC) makes to the government",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "臺灣人工智慧發展的人權治理意見書",
+              "gloss": "Opinion paper on human rights governance in Taiwan's AI development"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/name",
+            "/record/related_bodies/12/role",
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        },
+        {
+          "text": "政府應就下列事項建構完整且分工明確、具跨部會協調之治理機制： (1) AI 風險管理與評估之監管。 (2) 以法令明確規範 AI 侵害人民權利(例如侵犯隱私、造成歧視性傷害)之問責、申訴、救濟(司法及非司法救濟途徑)與補償等之處理。",
+          "gloss": "The government should build a complete governance mechanism, with a clear division of work and coordination across ministries, for the following: (1) oversight of AI risk management and assessment; (2) clear rules in law on accountability, complaints, redress (judicial and non-judicial) and compensation where AI violates people's rights (for example by invading privacy or causing discriminatory harm).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-nstc-ai-act-2025",
+      "title": "AI Basic Act passes third reading",
+      "url": "https://www.nstc.gov.tw/folksonomy/detail/ed981806-1852-4b63-8dfd-9eea04157971",
+      "archive_url": "https://web.archive.org/web/20261016200921/https://www.nstc.gov.tw/folksonomy/detail/ed981806-1852-4b63-8dfd-9eea04157971",
+      "excerpts": []
+    },
+    {
+      "id": "tw-nstc-ai-research-call-2025",
+      "title": "國科會 114 年度「邁向新世代前瞻人工智慧研究專案」計畫徵求公告",
+      "title_en": "National Science and Technology Council 2025 call for proposals: research programme \"Towards new-generation forward-looking artificial intelligence\"",
+      "url": "https://ord.ncku.edu.tw/userfiles/files/20250528075235406.pdf",
+      "excerpts": [
+        {
+          "text": "本專案徵集提升 AI 安全性的前瞻研究",
+          "accessed": "2026-12-22",
+          "gloss": "This call seeks forward-looking research that improves AI safety.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/name",
+            "/record/related_bodies/6/role",
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "強健的 AI 模型：具有抵禦能力以應對對抗性攻擊、模型破壞、或未經授權的存取。",
+          "gloss": "Robust AI models: able to withstand adversarial attacks, model sabotage or unauthorised access.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "可解釋性與可解讀性：具備透明與可理解決策邏輯的人工智慧系統。",
+          "gloss": "Explainability and interpretability: AI systems whose decision logic is transparent and can be understood.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-r6-aiec-ministerial-transcript",
+      "title": "Meeting with international AI companies on information integrity alignment assembly",
+      "url": "https://moda.gov.tw/en/press/background-information/12616",
+      "excerpts": [
+        {
+          "text": "so you can also learn whether your Frontier models have regressed or progressed.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/role",
+            "/record/closest_body/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-r6-aiec-sovereign",
+      "title": "讓你的AI懂臺灣！數位發展部公布臺灣主權AI評測結果，攜手產官打造可信任AI生態系",
+      "title_en": "Make your AI understand Taiwan: the Ministry of Digital Affairs publishes Taiwan's sovereign AI evaluation results and works with industry and government on trustworthy AI",
+      "url": "https://web.moda.gov.tw/ADI/news/latest-news/20538",
+      "excerpts": [
+        {
+          "text": "檢驗模型是否具備臺灣語言、社會文化與價值觀等3大理解能力",
+          "gloss": "Check whether models have the three main kinds of understanding: Taiwan's language, its society and culture, and its values.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-12-07",
+            "since": "2026-12-15"
+          },
+          "supports": [
+            "/record/summary",
+            "/record/related_bodies/0/role"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-r6-aiec-sovereign-en",
+      "title": "Make Your AI Understand Taiwan! MODA Releases Taiwan's Sovereign AI Evaluation Results and Brings Government and Industry Together to Build a Trustworthy AI Ecosystem",
+      "url": "https://investtaiwan.nat.gov.tw/newsPage62747eng?lang=eng&search=62747",
+      "excerpts": []
+    },
+    {
+      "id": "tw-r6-nics-agent-tests",
+      "title": "資安院發布OpenClaw與NemoClaw資安檢測報告，提醒各界謹慎使用AI代理工具",
+      "title_en": "NICS publishes OpenClaw and NemoClaw security test report and urges care with AI agent tools",
+      "url": "https://www.nics.nat.gov.tw/latest_news/announcements/Latest_Announcement/58756447-b350-4bbe-88cc-c994b5549acf/",
+      "excerpts": [
+        {
+          "text": "針對未具防護措施之OpenClaw與具備隔離機制之NemoClaw共2個AI代理工具進行實測比較",
+          "gloss": "Conducted comparative tests of two AI agent tools in total: OpenClaw without safeguards and NemoClaw with isolation mechanisms.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/role",
+            "/record/function_coverage/cells/0/bodies/1/note"
+          ]
+        },
+        {
+          "text": "「長時間運作導致安全守則遺失」威脅情境中，檢測結果發現2個工具皆未能有效防禦",
+          "gloss": "In the threat scenario \"long operation leads to the loss of safety rules\", the tests found that neither tool could defend itself effectively",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-19",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/1/note"
+          ]
+        },
+        {
+          "text": "等3種威脅情境",
+          "gloss": "three threat scenarios",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-19",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-r6-nics-deepseek",
+      "title": "資安院公布 DeepSeek AI 模型資安測試結果：安全性及防護機制不足 建議不要使用",
+      "title_en": "NICS publishes DeepSeek AI model security test results: inadequate safety and safeguards, use not recommended",
+      "url": "https://www.nics.nat.gov.tw/latest_news/announcements/Latest_Announcement/6924d1a7-9f1a-4097-9d61-dec9b25a5724/",
+      "excerpts": [
+        {
+          "text": "評估重點包含模型安全防護機制、越獄攻擊(Jail-breaking)防禦能力",
+          "gloss": "The evaluation focuses include model safeguards and defence against jailbreak attacks.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/summary",
+            "/record/related_bodies/1/role"
+          ]
+        },
+        {
+          "text": "數位發展部轄下國家資通安全研究院近期完成 DeepSeek AI 離線下載模型之資安測試",
+          "accessed": "2026-12-22",
+          "gloss": "The National Institute of Cyber Security, under the Ministry of Digital Affairs, recently completed cyber security tests of the DeepSeek AI model downloaded for offline use",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-19",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/1/name"
+          ]
+        },
+        {
+          "text": "本次測試採用自主開發500筆的AI 模型越獄攻擊題目進行測試",
+          "accessed": "2026-12-22",
+          "gloss": "This test used 500 AI model jailbreak attack items that it developed itself",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-19",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/name",
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        },
+        {
+          "text": "國家資通安全研究院近期完成 DeepSeek AI 離線下載模型之資安測試",
+          "gloss": "The National Institute of Cyber Security recently completed cyber security tests of the DeepSeek AI model downloaded for offline use",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-19",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        },
+        {
+          "text": "2025/2/20",
+          "gloss": "20 February 2025",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-19",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        },
+        {
+          "text": "數位發展部轄下國家資通安全研究院",
+          "gloss": "the National Institute of Cyber Security under the Ministry of Digital Affairs",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-19",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/role"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-sinica-genai-risk-group",
+      "title": "中央研究院 生成式 AI 風險研究小組",
+      "title_en": "Academia Sinica research group on the risks of generative AI",
+      "url": "https://sub.daais.sinica.edu.tw/gair/index.html",
+      "excerpts": [
+        {
+          "text": "針對特定AI風險主題，採取「主題導向」方式持續進行研究",
+          "accessed": "2026-12-22",
+          "gloss": "It continues research on specific AI risk topics in a topic-oriented way.",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "中央研究院 生成式 AI 風險研究小組",
+              "gloss": "Academia Sinica, Generative AI Risk Research Group"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/related_bodies/7/role",
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "進行跨領域研究，並提出相關建言；透過小組成員的共同努力，本院於113年7月8日依限將「生成式AI風險研究小組研究報告」函送立法院",
+          "accessed": "2026-12-22",
+          "gloss": "carried out interdisciplinary research and made related recommendations; through the joint efforts of the group's members, on 8 July 2024 this academy sent the research report of the Generative AI Risk Research Group to the Legislative Yuan by the deadline",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "中央研究院 生成式 AI 風險研究小組",
+              "gloss": "Academia Sinica, Generative AI Risk Research Group"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/name"
+          ]
+        },
+        {
+          "text": "生成式 AI 風險研究小組",
+          "gloss": "Generative AI Risk Research Group",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "深入分析模型幻覺、系統錯誤回答、提示詞注入攻擊等系統功能缺失之成因",
+          "gloss": "analyses in depth the causes of failures such as hallucination, wrong answers and prompt injection",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "分析自動化生成文本與深偽技術（Deepfake）在公共輿論操弄",
+          "gloss": "analyses the use of automatically generated text and deepfakes in manipulating public opinion",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "本院於113年7月8日依限將「生成式AI風險研究小組研究報告」函送立法院",
+          "gloss": "on 8 July 2024 this academy sent the research report of the Generative AI Risk Research Group to the Legislative Yuan by the deadline",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        },
+        {
+          "text": "以善盡本院學術研究之任務與社會責任",
+          "gloss": "to fulfil this academy's task of academic research and its social responsibility",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/7/setup_kind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-sinica-genai-risk-report-2024",
+      "title": "中央研究院 生成式 AI 風險研究小組 研究報告",
+      "title_en": "Academia Sinica research group on the risks of generative AI: research report",
+      "url": "https://sub.daais.sinica.edu.tw/gair/download/58-6%20%E9%99%84%E4%BB%B6-%E4%B8%AD%E5%A4%AE%E7%A0%94%E7%A9%B6%E9%99%A2%E7%94%9F%E6%88%90%E5%BC%8FAI%E9%A2%A8%E9%9A%AA%E7%A0%94%E7%A9%B6%E5%B0%8F%E7%B5%84%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A.pdf",
+      "excerpts": [
+        {
+          "text": "分成「著作權等智慧財產權保護」、「個人資料保護與資料治理」、「技術風險治理與使用者保護」、「民主影響評估與公共領域風險治理」、「社會衝擊與環境影響風險治理」五大部分，展開生成式 AI 的風險研究，並提出可能的對策方向與治理方案。",
+          "gloss": "divided into five parts, \"protection of copyright and other intellectual property\", \"personal data protection and data governance\", \"governance of technical risks and protection of users\", \"assessment of the impact on democracy and governance of risks to the public sphere\" and \"governance of the risks of social and environmental impact\", it studies the risks of generative AI and proposes possible responses and governance options.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tw-ttc-annual-report-2025",
+      "title": "財團法人電信技術中心 114 年度工作暨績效報告",
+      "title_en": "Telecom Technology Center: work and performance report for 2025",
+      "url": "https://www.ttc.org.tw/ReadFile/?n=808a21e5423b4a2cac56caf695ba82f8.pdf&p=Publics",
+      "excerpts": [
+        {
+          "text": "本中心將所發展之方法論實際應用於一項醫療領域案例",
+          "accessed": "2026-12-22",
+          "gloss": "The centre applied the methodology it developed to a case in the medical field",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "前瞻先導研究─人工智慧模型安全性驗測服務與教育訓練",
+              "gloss": "Forward-looking pilot study: safety testing service for AI models, and training"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/4/name",
+            "/record/function_coverage/cells/0/bodies/4/note"
+          ]
+        },
+        {
+          "text": "本計畫亦完成多項 AI 驗測工具的整合與調整",
+          "accessed": "2026-12-22",
+          "gloss": "The project also completed the integration and adaptation of several AI testing tools.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/5/role",
+            "/record/function_coverage/cells/1/bodies/5/name"
+          ]
+        },
+        {
+          "text": "人工智慧模型安全性驗測服務與教育訓練",
+          "gloss": "Safety testing service for AI models, and training",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/4/note"
+          ]
+        },
+        {
+          "text": "114 年度在研析與發展 AI 驗測過程中",
+          "gloss": "In 2025, in the course of studying and developing AI testing",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/bodies/4/note",
+            "/record/function_coverage/cells/1/bodies/5/note"
+          ]
+        },
+        {
+          "text": "本 計 畫 以NIST AI Risk Management Framework（AI RMF）為核心架構，將其可信特徵、 要求項目與威脅類別具體化 ， 並研析 、 解構STRIDE-AI、AI Bug Bar、 ML Test & Evaluation（MLTE）等既有方法論，重新設計並整合至 本計畫驗測框架中 ， 形成能支撐風險識別與標準判定的完整方法論 基礎。",
+          "gloss": "The project took the AI Risk Management Framework of the US standards institute NIST as its core, spelled out its trustworthiness features, requirements and threat categories, studied existing methods, redesigned them and built them into its own testing framework, forming a complete basis of method that supports the identification of risks and judgement against standards.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/5/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "un-m49-taiwan-statistical-code",
+      "title": "UN M49 FAQ: Taiwan statistical code",
+      "url": "https://unstats.un.org/unsd/methodology/m49/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

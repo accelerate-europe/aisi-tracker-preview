@@ -1,0 +1,1602 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-24",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.7.0-last",
+      "commit": "75eff605105c4df7c73699efdbd5ed2d8833f340",
+      "built": "2026-12-24T03:15:08Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/14",
+  "record": {
+    "id": "BE",
+    "name": "Belgium",
+    "kind": "state",
+    "europe_scope": true,
+    "eu_member": true,
+    "population": {
+      "value": 11883495,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "institute_id": null,
+    "next_check": {
+      "date": "2027-10-16",
+      "reason": "Routine yearly re-check of a state where an institute is plausible (in Europe, the G20 or the OECD, or a signatory of the Bletchley Declaration)."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. Recorded English and national or official-language queries and retrieved primary governance evidence support medium confidence. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English, French, Dutch and German, with the economy ministry's press release listing (newest 4 November). No qualifying item was found. The undated implementation timetable of the telecoms regulator BIPT was read and not taken as a new national designation. The final Belgian designation remains to be followed up. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "Searched for national bodies under all 12 functions, without a date limit. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "Corrections from the country check of December 2026, which compared the texts of this record with their sources and searched for newer acts, were entered. Partial check; the last full-check date is unchanged."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Belgium \"AI safety institute\" government",
+          "source_ids": [
+            "negative-second-be-2026",
+            "ov-wikipedia",
+            "catalogue-gb-78"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "fr",
+          "national_or_official": true,
+          "query": "Belgique institut sécurité intelligence artificielle stratégie",
+          "source_ids": [
+            "negative-second-be-2026",
+            "ov-wikipedia",
+            "catalogue-gb-78"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded fr query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. Preserved result batches, using 1-based positions in check.searches: BE-search = searches 1, 2 (en, fr). Each multi-query batch has only a combined returned result set; its source_ids cannot be attributed to individual queries. Historical query dates are recorded as 17 October 2026 in the phase6 search-boundary ledger.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "be-parliament-ai-designation-oct2026"
+      ],
+      "governance_note": "The minister's parliamentary answer describes pending formal AI Act authority designation. It is governance evidence, not an official statement that no institute exists.",
+      "why_none": "We found no Belgian law or government decision that gives a body the task of testing advanced AI models. What we did find: a federal law and a cooperation agreement with the federated entities (in preparation by the federal government, to implement the EU AI Act), and the Belgian Institute for Postal Services and Telecommunications (planned central supervisor).",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-15",
+          "languages": [
+            "fr",
+            "nl",
+            "en"
+          ],
+          "places": [
+            "the Belgian Official Gazette",
+            "the Chamber's site",
+            "the federal services' and regulators' sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "languages": [
+            "fr",
+            "nl",
+            "en"
+          ],
+          "places": [
+            "the federal and regional authorities' sites",
+            "the advisory councils' sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-22"
+    },
+    "source_ids": [
+      "be-parliament-ai-designation-oct2026",
+      "negative-second-be-2026",
+      "ai-act-tracker",
+      "be-coalition-agreement-2025",
+      "be-bipt-policy-note-2026",
+      "be-fpseco-ai-act-page",
+      "be-rd-ai-steering-committee-2024",
+      "be-apd-ai-brochure-2024",
+      "be-fpseco-ai-act-guide-2026",
+      "be-vl-media-decree-2026",
+      "be-cse-ai-labour-2026",
+      "be-cce-ai-opinion-2026",
+      "be-iefh-ai-recruitment-2026",
+      "be-hrw-ai-report-2026"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "155",
+      "subregion": "Western Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "status_confidence": "medium",
+    "iso3": "BEL",
+    "m49": "056",
+    "wikidata": "Q31",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "related_bodies": [
+      {
+        "name": "Institut belge des services postaux et des télécommunications (IBPT/BIPT)",
+        "name_en": "Belgian Institute for Postal Services and Telecommunications (IBPT/BIPT)",
+        "website": "https://www.bipt.be/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "be-parliament-ai-designation-oct2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "designation_state": "proposed",
+        "authority_roles": [
+          "market_surveillance",
+          "notifying"
+        ],
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-6713d36a74925313b05d8bebcda3ffc3",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "be-parliament-ai-designation-oct2026"
+          ],
+          "authority_roles": [],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "be-parliament-ai-designation-oct2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "be-parliament-ai-designation-oct2026"
+          ]
+        }
+      },
+      {
+        "name": "Vlaamse Regulator voor de Media",
+        "name_en": "Flemish Regulator for the Media",
+        "website": "https://www.vlaamseregulatormedia.be/",
+        "source_ids": [
+          "be-vl-media-decree-2026",
+          "eu-ai-act-authorities-2026",
+          "r5-eu-ai-act-article74"
+        ],
+        "designation_basis": "decree",
+        "counts_as_aisi": false,
+        "designation_state": "designated",
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "kind": "ai_act_authority",
+        "id": "related_bodies-fd2bb4ba682a41a59f30034e12e41590",
+        "designation_note": "disclosure of deepfakes and of some AI-generated text, only in broadcasting",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "designation_basis": [
+            "be-vl-media-decree-2026"
+          ],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "be-vl-media-decree-2026"
+          ],
+          "authority_roles": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "r5-eu-ai-act-article74",
+            "be-vl-media-decree-2026"
+          ],
+          "role": [],
+          "display": [
+            "r5-eu-ai-act-article74",
+            "be-vl-media-decree-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "r5-eu-ai-act-article74",
+            "be-vl-media-decree-2026"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-22",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "searched": "The federal and Flemish AI texts; the national AI strategy; searches for national AI model testing.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [],
+          "searched": "The national AI strategy and convergence plan; the AI4Belgium assessment tool's page and a European Commission factsheet on it; the agencies' AI pages; searches for national AI test methods and benchmarks.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [],
+          "searched": "The national AI strategy and convergence plan; the Belgian Science Policy Office's project list; the equality institute's 2026 recommendations on AI in recruitment; searches for national AI risk research.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-29876fe849804eed8313798a3b6524d7",
+              "name": "Autorité de protection des données",
+              "name_en": "Data Protection Authority",
+              "short": "APD",
+              "website": "https://www.autoriteprotectiondonnees.be/",
+              "basis": "activity",
+              "note": "Its brochure (December 2024 version) aims to help lawyers, data protection officers and those in technical roles follow the GDPR and AI Act when developing and deploying AI.",
+              "citations": {
+                "name": [
+                  "be-apd-ai-brochure-2024"
+                ],
+                "note": [
+                  "be-apd-ai-gdpr-brochure-text-2024"
+                ],
+                "display": [
+                  "be-apd-ai-brochure-2024",
+                  "be-apd-ai-gdpr-brochure-text-2024"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a2c3fb99592a4263bf4dad4166838b07",
+              "name": "SPF Economie, P.M.E., Classes moyennes et Energie",
+              "name_en": "FPS Economy, SMEs, Self-employed and Energy",
+              "short": "FPS Economy",
+              "basis": "activity",
+              "note": "Its guide for entrepreneurs explains a company's role under the AI Act, the risk level of its AI and the duties that follow.",
+              "citations": {
+                "name": [
+                  "be-fpseco-ai-act-guide-2026"
+                ],
+                "note": [
+                  "be-fpseco-ai-act-guide-2026"
+                ],
+                "display": [
+                  "be-fpseco-ai-act-guide-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7782237d568f5ebebcc5de397d0c9c47",
+              "name": "Institut pour l'égalité des femmes et des hommes",
+              "name_en": "Institute for the Equality of Women and Men",
+              "short": "IEFH",
+              "website": "https://igvm-iefh.belgium.be/",
+              "basis": "activity",
+              "note": "Its recommendations on AI in recruitment say developers should test algorithms on varied datasets, keep testing after deployment and correct any bias found.",
+              "citations": {
+                "name": [
+                  "be-iefh-ai-recruitment-2026"
+                ],
+                "note": [
+                  "be-iefh-ai-recruitment-2026"
+                ],
+                "display": [
+                  "be-iefh-ai-recruitment-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "be-apd-ai-brochure-2024",
+            "be-fpseco-ai-act-guide-2026",
+            "be-iefh-ai-recruitment-2026",
+            "be-apd-ai-gdpr-brochure-text-2024"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "be-apd-ai-brochure-2024",
+              "be-fpseco-ai-act-guide-2026",
+              "be-iefh-ai-recruitment-2026",
+              "be-apd-ai-gdpr-brochure-text-2024"
+            ],
+            "display": [
+              "be-apd-ai-brochure-2024",
+              "be-fpseco-ai-act-guide-2026",
+              "be-iefh-ai-recruitment-2026",
+              "be-apd-ai-gdpr-brochure-text-2024"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [
+            {
+              "id": "bodies-59f95c266b1a4311aafc3e85a6424b08",
+              "name": "Vlaamse Regulator voor de Media",
+              "name_en": "Flemish Regulator for the Media",
+              "short": "VRM",
+              "basis": "mandate",
+              "body_id": "related_bodies-fd2bb4ba682a41a59f30034e12e41590",
+              "note": "It is a market surveillance authority in broadcasting only, for the AI Act's duty to disclose deepfakes and certain AI-generated texts.",
+              "website": "https://www.vlaamseregulatormedia.be/",
+              "citations": {
+                "name": [
+                  "be-vl-media-decree-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "be-vl-media-decree-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "be-vl-media-decree-2026"
+                ]
+              }
+            }
+          ],
+          "note": "The federal government agreement says the supervisory and coordination powers under the AI Act will be given to the BIPT.",
+          "source_ids": [
+            "be-vl-media-decree-2026",
+            "be-coalition-agreement-2025",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "r5-eu-ai-act-article74",
+              "be-vl-media-decree-2026"
+            ],
+            "note": [
+              "be-coalition-agreement-2025"
+            ],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "be-coalition-agreement-2025",
+              "be-vl-media-decree-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-b0d5a8747a60477785580592ef3a1040",
+              "name": "SPF Economie, P.M.E., Classes moyennes et Energie",
+              "name_en": "FPS Economy, SMEs, Self-employed and Energy",
+              "short": "FPS Economy",
+              "basis": "mandate",
+              "note": "It is in charge of the general coordination of the AI Act's implementation in Belgium.",
+              "citations": {
+                "name": [
+                  "be-fpseco-ai-act-page"
+                ],
+                "note": [
+                  "be-fpseco-ai-act-page"
+                ],
+                "display": [
+                  "be-fpseco-ai-act-page"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a38a8718061c4aa38d3e504fc6f1a9de",
+              "body_id": "related_bodies-6713d36a74925313b05d8bebcda3ffc3",
+              "name": "Institut belge des services postaux et des télécommunications (IBPT/BIPT)",
+              "name_en": "Belgian Institute for Postal Services and Telecommunications (IBPT/BIPT)",
+              "basis": "mandate",
+              "note": "It assists the Federal Public Service Economy in implementing the AI Act, a ministerial policy note of January 2026 says.",
+              "website": "https://www.bipt.be/",
+              "citations": {
+                "name": [
+                  "be-bipt-policy-note-2026"
+                ],
+                "note": [
+                  "be-bipt-policy-note-2026"
+                ],
+                "display": [
+                  "be-bipt-policy-note-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "be-fpseco-ai-act-page",
+            "be-bipt-policy-note-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "be-bipt-policy-note-2026",
+              "be-fpseco-ai-act-page"
+            ],
+            "display": [
+              "be-bipt-policy-note-2026",
+              "be-fpseco-ai-act-page"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [],
+          "searched": "The national AI strategy; the agencies' AI pages and reports; the Central Economic Council's reports; searches for national AI risk or capability monitoring.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [],
+          "searched": "The national AI strategy; the High Council for Employment's 2026 report on AI; searches for national AI forecasts and scenarios.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-307aad44a2a958008d56819be86093d4",
+              "name": "Institut pour l'égalité des femmes et des hommes",
+              "name_en": "Institute for the Equality of Women and Men",
+              "short": "IEFH",
+              "website": "https://igvm-iefh.belgium.be/",
+              "basis": "activity",
+              "note": "Its recommendations to policymakers say organisations using AI for recruitment could be required to have it independently audited at regular intervals.",
+              "citations": {
+                "name": [
+                  "be-iefh-ai-recruitment-2026"
+                ],
+                "note": [
+                  "be-iefh-ai-recruitment-2026"
+                ],
+                "display": [
+                  "be-iefh-ai-recruitment-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-c22821ddac8a5fac837d14aa4d378953",
+              "name": "Conseil supérieur de l'emploi",
+              "name_en": "High Council for Employment",
+              "short": "CSE",
+              "website": "https://cse-hrw.be/",
+              "basis": "activity",
+              "note": "It advises the federal government, and in February 2026 recommended involving workers in workplace AI decisions and systematically monitoring algorithmic bias.",
+              "citations": {
+                "name": [
+                  "be-cse-ai-labour-2026"
+                ],
+                "note": [
+                  "be-hrw-ai-report-2026"
+                ],
+                "display": [
+                  "be-cse-ai-labour-2026",
+                  "be-hrw-ai-report-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a704619e9ecd536e9e8694d86d5093fb",
+              "name": "Conseil central de l'économie",
+              "name_en": "Central Economic Council",
+              "short": "CCE",
+              "website": "https://www.ccecrb.fgov.be/",
+              "basis": "activity",
+              "note": "Its July 2026 opinion recommended regular monitoring and evaluation to follow progress, learn AI's impact on society and adjust the federal AI strategy if needed.",
+              "citations": {
+                "name": [
+                  "be-cce-ai-opinion-2026"
+                ],
+                "note": [
+                  "be-cce-ai-opinion-2026"
+                ],
+                "display": [
+                  "be-cce-ai-opinion-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-da81de9b140f5596a7d1fec401ef2b86",
+              "name": "Comité d'orientation en matière d'intelligence artificielle",
+              "name_en": "Steering Committee on Artificial Intelligence",
+              "basis": "mandate",
+              "note": "It was set up in 2024 to advise the federal government on AI; no recent meetings were found, and in July 2026 the Central Economic Council asked for it to be reconvened.",
+              "citations": {
+                "name": [
+                  "be-rd-ai-steering-committee-2024"
+                ],
+                "note": [
+                  "be-rd-ai-steering-committee-2024",
+                  "be-cce-ai-opinion-2026"
+                ],
+                "display": [
+                  "be-rd-ai-steering-committee-2024",
+                  "be-cce-ai-opinion-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "be-rd-ai-steering-committee-2024",
+            "be-iefh-ai-recruitment-2026",
+            "be-cse-ai-labour-2026",
+            "be-hrw-ai-report-2026",
+            "be-cce-ai-opinion-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "be-rd-ai-steering-committee-2024",
+              "be-iefh-ai-recruitment-2026",
+              "be-cse-ai-labour-2026",
+              "be-hrw-ai-report-2026",
+              "be-cce-ai-opinion-2026"
+            ],
+            "display": [
+              "be-rd-ai-steering-committee-2024",
+              "be-iefh-ai-recruitment-2026",
+              "be-cse-ai-labour-2026",
+              "be-hrw-ai-report-2026",
+              "be-cce-ai-opinion-2026"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [],
+          "note": "On 6 October 2026, a minister told the Chamber's Economy Committee that Belgium had not yet formally designated its notifying authorities and market surveillance authorities under the AI Act.",
+          "searched": "The federal and Flemish AI texts, including the Flemish media decree of 16 October 2026; the Chamber's questions and policy notes; searches for national AI incident reporting.",
+          "source_ids": [
+            "be-parliament-ai-designation-oct2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "be-parliament-ai-designation-oct2026"
+            ],
+            "searched": [],
+            "display": [
+              "be-parliament-ai-designation-oct2026"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "searched": "The federal AI texts; searches for national AI certification and notified bodies.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [],
+          "note": "The AI Act requires member states to ensure that their competent authorities establish at least one AI regulatory sandbox at national level, operational by 2 August 2027.",
+          "searched": "The federal and Flemish AI texts; the national AI strategy; searches for a national AI regulatory sandbox.",
+          "source_ids": [
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "r5-eu-ai-act-article74"
+            ],
+            "searched": [],
+            "display": [
+              "r5-eu-ai-act-article74"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/75eff60510/state/be.html",
+    "summary": "No qualifying institute identified as of October 2026. Belgian Institute for Postal Services and Telecommunications (IBPT/BIPT) is proposed as Belgium's AI Act market-surveillance authority and notifying authority. It is one of two AI Act bodies recorded for Belgium.",
+    "notes": "Last full check: by 16 Oct 2026, searching in French and English.\n\nBy 22 Dec 2026 we had searched the web, the federal and regional authorities' sites, the advisory councils' sites, the Belgian Official Gazette, the Chamber's site and the federal services' and regulators' sites in French, Dutch and English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "europe_scope": [],
+      "eu_member": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "institute_id": [],
+      "next_check": [],
+      "check": [],
+      "region": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "related_bodies": [
+        "be-parliament-ai-designation-oct2026",
+        "r5-eu-ai-act-article74",
+        "be-vl-media-decree-2026"
+      ],
+      "function_coverage": [
+        "be-parliament-ai-designation-oct2026",
+        "r5-eu-ai-act-article74",
+        "be-coalition-agreement-2025",
+        "be-bipt-policy-note-2026",
+        "be-fpseco-ai-act-page",
+        "be-rd-ai-steering-committee-2024",
+        "be-apd-ai-brochure-2024",
+        "be-fpseco-ai-act-guide-2026",
+        "be-vl-media-decree-2026",
+        "be-iefh-ai-recruitment-2026",
+        "be-cse-ai-labour-2026",
+        "be-hrw-ai-report-2026",
+        "be-cce-ai-opinion-2026",
+        "be-apd-ai-gdpr-brochure-text-2024"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "be-parliament-ai-designation-oct2026",
+        "r5-eu-ai-act-article74",
+        "be-coalition-agreement-2025",
+        "be-bipt-policy-note-2026",
+        "be-fpseco-ai-act-page",
+        "be-rd-ai-steering-committee-2024",
+        "be-apd-ai-brochure-2024",
+        "be-fpseco-ai-act-guide-2026",
+        "be-vl-media-decree-2026",
+        "be-iefh-ai-recruitment-2026",
+        "be-cse-ai-labour-2026",
+        "be-hrw-ai-report-2026",
+        "be-cce-ai-opinion-2026",
+        "be-apd-ai-gdpr-brochure-text-2024"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "be-parliament-ai-designation-oct2026"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "eu-ai-act-authorities-2026",
+        "be-parliament-ai-designation-oct2026",
+        "negative-second-be-2026",
+        "r5-eu-ai-act-article74",
+        "be-coalition-agreement-2025",
+        "be-bipt-policy-note-2026",
+        "be-fpseco-ai-act-page",
+        "be-rd-ai-steering-committee-2024",
+        "be-apd-ai-brochure-2024",
+        "be-fpseco-ai-act-guide-2026",
+        "be-vl-media-decree-2026",
+        "be-iefh-ai-recruitment-2026",
+        "be-cse-ai-labour-2026",
+        "be-hrw-ai-report-2026",
+        "be-cce-ai-opinion-2026",
+        "be-apd-ai-gdpr-brochure-text-2024"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "be-apd-ai-brochure-2024",
+      "title": "L'APD publie une brochure informative et un dossier thématique dédiés à l'IA",
+      "title_en": "The DPA publishes an information brochure and a thematic file on AI",
+      "url": "https://www.autoriteprotectiondonnees.be/professionnel/actualites/2024/09/19/l-apd-publie-une-brochure-informative-et-un-dossier-thematique-dedies-a-l-ia",
+      "excerpts": [
+        {
+          "text": "Elle cible également les responsables du traitement et les sous-traitants impliqués dans le développement et le déploiement des systèmes d’IA.",
+          "accessed": "2026-12-15",
+          "gloss": "It is also aimed at controllers and processors involved in developing and deploying AI systems.",
+          "anchors": [
+            {
+              "text": "Le Secrétariat Général de l’Autorité de protection des données a rédigé une brochure afin d’expliquer les exigences du RGPD spécifiquement applicables aux système d’IA.",
+              "kind": "provision",
+              "gloss": "The General Secretariat of the Data Protection Authority has written a brochure explaining the GDPR requirements that apply specifically to AI systems."
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-apd-ai-gdpr-brochure-text-2024",
+      "title": "Les systèmes d'intelligence artificielle et le RGPD sous l’angle de la protection des données",
+      "title_en": "Artificial intelligence systems and the GDPR from the angle of data protection",
+      "url": "https://www.autoriteprotectiondonnees.be/publications/brochure-d-information-sur-les-systemes-d-intelligence-artificielle-et-le-rgpd.pdf",
+      "excerpts": [
+        {
+          "text": "la présente brochure d'information vise à permettre aux professionnels du droit, aux délégués à la protection des données et aux acteurs techniques, y compris les responsables du traitement et les sous-traitants, de comprendre et de respecter les exigences du RGPD et du règlement sur l'IA",
+          "gloss": "this information brochure aims to enable legal professionals, data protection officers and those in technical roles, including controllers and processors, to understand and comply with the requirements of the GDPR and the AI Act",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "de comprendre et de respecter les exigences du RGPD et du règlement sur l'IA lors du développement et du déploiement de systèmes d'IA.",
+          "gloss": "to understand and comply with the requirements of the GDPR and the AI Act when developing and deploying AI systems.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Version décembre 2024",
+          "gloss": "December 2024 version",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-bipt-policy-note-2026",
+      "title": "Note de politique générale: Institut belge des services postaux et des télécommunications (DOC 56 1282/007)",
+      "title_en": "General policy note: BIPT (DOC 56 1282/007)",
+      "url": "https://www.dekamer.be/FLWB/PDF/56/1282/56K1282007.pdf",
+      "excerpts": [
+        {
+          "text": "Parallèlement, l’IBPT continue d’offrir son assistance au SPF Économie en ce qui concerne la mise en œuvre de ce règlement.",
+          "accessed": "2026-12-15",
+          "gloss": "In parallel, the BIPT continues to assist the FPS Economy with implementing this regulation.",
+          "anchors": [
+            {
+              "text": "l’expertise technique et juridique spécifiquement requise pour le règlement sur l’intelligence artificielle sera également acquise.",
+              "kind": "provision",
+              "gloss": "the technical and legal expertise specifically needed for the AI Regulation will also be acquired."
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Dans le cadre du règlement sur l’intelligence artificielle, l’IBPT se prépare à assumer son rôle central et de coordination en tant qu’autorité de surveillance du marché et autorité notifiante.",
+          "gloss": "Under the AI Regulation, the BIPT is preparing to take on its central and coordinating role as market surveillance authority and notifying authority.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "NOTE DE POLITIQUE GÉNÉRALE",
+          "gloss": "General policy note",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Le ministre de la Mobilité, du Climat et",
+          "gloss": "[signed] The Minister for Mobility, Climate and",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-cce-ai-opinion-2026",
+      "title": "Contribution du CCE à la consultation Building block « Économie des données »",
+      "title_en": "Contribution of the Central Economic Council to the consultation on the 'data economy' building block",
+      "url": "https://www.ccecrb.fgov.be/dpics/fichiers/2026-07-27-02-12-50_doc262000fr.pdf",
+      "excerpts": [
+        {
+          "text": "les membres du CCE formulent une série de recommandations visant à encourager une adoption responsable et inclusive de l'IA.",
+          "gloss": "the members of the Central Economic Council make a series of recommendations to encourage a responsible and inclusive adoption of AI.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Les membres saluent la consultation lancée par le SPF Économie",
+              "kind": "definition",
+              "gloss": "[The opinion answers a government consultation:] The members welcome the consultation launched by the Federal Public Service Economy"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/name"
+          ]
+        },
+        {
+          "text": "il est essentiel que l'autorité compétente pour l'AI Act soit désignée rapidement, compte tenu de son rôle clé dans le développement d'initiatives innovantes telles que les « sandboxes ».",
+          "gloss": "it is essential that the authority competent for the AI Act be designated quickly, given its key role in developing innovative initiatives such as sandboxes.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Les membres saluent la consultation lancée par le SPF Économie",
+          "gloss": "The members welcome the consultation launched by the FPS Economy",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        },
+        {
+          "text": "AVIS CCE 2026-2000 27 juillet 2026",
+          "gloss": "OPINION CCE 2026-2000 27 July 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note",
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        },
+        {
+          "text": "compte tenu de l'évolution rapide du domaine de l'IA, un monitoring et une évaluation réguliers sont essentiels pour suivre les progrès, connaître l’impact sociétal et ajuster la stratégie si nécessaire",
+          "gloss": "given the rapid development of AI, regular monitoring and evaluation are essential to follow progress, know the impact on society and adjust the strategy if necessary",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        },
+        {
+          "text": "la stratégie fédérale en matière d'IA",
+          "gloss": "the federal AI strategy",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Il est en outre crucial que le comité d’orientation en matière d’intelligence artificielle, qui a été institué par AR du 25 mai 2024",
+          "gloss": "It is also crucial that the steering committee on artificial intelligence, set up by the royal decree of 25 May 2024",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        },
+        {
+          "text": "soit convoqué à nouveau dans les plus brefs délais",
+          "gloss": "be convened again as soon as possible",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-coalition-agreement-2025",
+      "title": "Accord de gouvernement 2025-2029",
+      "title_en": "Federal government agreement 2025-2029",
+      "url": "https://www.belgium.be/sites/default/files/resources/publication/files/Accord_gouvernemental-Bart_De_Wever_fr.pdf",
+      "excerpts": [
+        {
+          "text": "les compétences de contrôle et de coordination seront confiées à un régulateur spécifique, à savoir l’IBPT.",
+          "accessed": "2026-12-15",
+          "gloss": "the supervisory and coordination powers will be given to a specific regulator, namely the BIPT.",
+          "anchors": [
+            {
+              "text": "le règlement sur les données, le règlement sur l’IA, et le règlement sur les infrastructures Gigabit",
+              "kind": "provision",
+              "gloss": "the Data Act, the AI Act and the Gigabit Infrastructure Act"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-cse-ai-labour-2026",
+      "title": "Les entreprises belges parmi les leaders de l’IA, mais le manque de compétences freine une adoption plus large",
+      "title_en": "Belgian companies among the leaders in AI, but a lack of skills slows wider adoption",
+      "url": "https://cse-hrw.be/sites/default/files/content/download/files/2026_cse_ia_communique_presse.pdf",
+      "excerpts": [
+        {
+          "text": "Le Conseil formule des recommandations concrètes pour utiliser l’IA de manière ciblée afin d’améliorer l’efficacité du marché du travail, développer une stratégie de compétences en IA et ancrer un usage responsable de l’IA dans l’ensemble de l’économie.",
+          "gloss": "The Council makes concrete recommendations for using AI in a targeted way to make the labour market more efficient, developing a strategy for AI skills and anchoring responsible use of AI in the whole economy.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "verstrekt informatie en advies aan de federale regering",
+              "kind": "definition",
+              "gloss": "provides information and advice to the federal government",
+              "source_id": "be-hrw-ai-report-2026"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-fpseco-ai-act-guide-2026",
+      "title": "L’AI Act, ça me concerne ? Guide pour les entrepreneurs",
+      "title_en": "Does the AI Act concern me? A guide for entrepreneurs",
+      "url": "https://economie.fgov.be/sites/default/files/Files/Publications/files/L-AI-ACT-Aussi-pour-moi-Guide-pour-les-entrepreneurs.pdf",
+      "excerpts": [
+        {
+          "text": "Ce guide vous aide à comprendre le rôle de votre entreprise, le niveau de risque auquel sont soumises vos applications d’IA et les obligations auxquelles vous devez donc vous conformer.",
+          "accessed": "2026-12-15",
+          "gloss": "This guide helps you understand your company's role, the level of risk your AI applications are subject to and so the obligations you must comply with.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Que vous utilisiez, achetiez ou développiez des solutions basées sur l’intelligence artificielle, l’AI Act fixe les règles qui encadrent votre activité.",
+          "gloss": "Whether you use, buy or develop solutions based on artificial intelligence, the AI Act sets the rules for your activity.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Guide pour les entrepreneurs",
+          "gloss": "Guide for entrepreneurs",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-fpseco-ai-act-page",
+      "title": "Règlement sur l’intelligence artificielle",
+      "title_en": "AI Regulation",
+      "url": "https://economie.fgov.be/fr/themes/line/intelligence-artificielle/reglement-sur-lintelligence",
+      "excerpts": [
+        {
+          "text": "En Belgique, c’est le SPF Economie, P.M.E., Classes moyennes et Energie qui se charge de la coordination générale de la mise en œuvre de l’AI Act.",
+          "accessed": "2026-12-15",
+          "gloss": "In Belgium, the FPS Economy, SMEs, Self-employed and Energy is in charge of the overall coordination of implementing the AI Act.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-hrw-ai-report-2026",
+      "title": "Artificiële intelligentie op de Belgische arbeidsmarkt",
+      "title_en": "Artificial intelligence on the Belgian labour market",
+      "url": "https://hrw.belgie.be/sites/default/files/content/download/files/2026_hrw_ai_verslag.pdf",
+      "excerpts": [
+        {
+          "text": "De Hoge Raad voor de Werkgelegenheid, die werd opgericht op 22 december 1995, verstrekt informatie en advies aan de federale regering",
+          "gloss": "The High Council for Employment, established on 22 December 1995, provides information and advice to the federal government",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Dit vraagt om systematische monitoring van verschillende aspecten (kwaliteit van de werkgelegenheid, bias van de algoritmen, groepen werknemers die sterker worden getroffen",
+          "gloss": "This calls for systematic monitoring of various aspects (quality of employment, bias of the algorithms, groups of workers who are hit harder",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Net als de OESO beveelt ook de Raad aan om werknemers te betrekken bij beslissingen over de manier waarop AI op de werkplek wordt geïmplementeerd.",
+          "gloss": "Like the OECD, the Council also recommends involving workers in decisions on how AI is implemented in the workplace.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Februari 2026",
+          "gloss": "February 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-iefh-ai-recruitment-2026",
+      "title": "Recrutement et sélection à l'ère de l'IA: recommandations",
+      "title_en": "Recruitment and selection in the age of AI: recommendations",
+      "url": "https://orbi.uliege.be/bitstream/2268/340902/2/IEFH%20ULiege%20UHasselt%20-%20Recrutement%20et%20s%c3%a9lection%20%c3%a0%20l%27%c3%a8re%20de%20l%27IA%20-%20Recommandations.pdf",
+      "excerpts": [
+        {
+          "text": "En ce qui concerne les organisations qui développent des systèmes d’IA, une politique en matière d’IA devrait consister à toujours appliquer le principe « Equality by Design »",
+          "gloss": "For organisations that develop AI systems, an AI policy should consist of always applying the principle of 'Equality by Design'",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Le présent document rassemble les recommandations prioritaires pour l’Institut",
+              "kind": "definition",
+              "gloss": "This document brings together the Institute's priority recommendations"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/name"
+          ]
+        },
+        {
+          "text": "Les recommandations s’adressent à différents groupes-cibles : les décideur·se·s politiques, les partenaires sociaux",
+          "gloss": "The recommendations are addressed to different target groups: policymakers, the social partners",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Évaluer le cadre réglementaire belge",
+              "kind": "definition",
+              "gloss": "[Recommendation:] Assess the Belgian regulatory framework"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name"
+          ]
+        },
+        {
+          "text": "En ce qui concerne les organisations qui développent des systèmes d’IA, une politique en matière d’IA devrait consister à toujours appliquer le principe « Equality by Design » :",
+          "gloss": "For organisations that develop AI systems, an AI policy should consist in always applying the principle of 'Equality by Design':",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "dès la conception initiale, évaluer l’impact du système sur l’égalité et la non-discrimination, notamment en testant les algorithmes sur diverses bases de données.",
+          "gloss": "from the initial design, assess the system's impact on equality and non-discrimination, in particular by testing the algorithms on diverse datasets.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "un système d’IA devrait également être testé régulièrement après son déploiement, et tout biais détecté devrait être corrigé.",
+          "gloss": "an AI system should also be tested regularly after its deployment, and any bias detected should be corrected.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Le présent document rassemble les recommandations prioritaires pour l’Institut qui ressortent de l’étude et les complète ou les détaille, lorsque cela est pertinent.",
+          "gloss": "This document brings together the recommendations from the study that are priorities for the Institute, and adds to them or details them where relevant.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Recrutement et sélection à l’ère de l’IA | Recommandations",
+          "gloss": "Recruitment and selection in the age of AI | Recommendations",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Une obligation peut être instaurée pour les organisations qui utilisent l’IA pour le recrutement, en vue de faire réaliser périodiquement des audits indépendants de ces systèmes d’IA",
+          "gloss": "An obligation can be introduced for organisations that use AI for recruitment to have independent audits of these AI systems carried out periodically",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Les recommandations s’adressent à différents groupes-cibles : les décideur·se·s politiques, les partenaires sociaux, les organisations qui utilisent l’IA et celles qui la développent.",
+          "gloss": "The recommendations are addressed to different target groups: policymakers, the social partners, organisations that use AI and those that develop it.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-parliament-ai-designation-oct2026",
+      "title": "Commission de l’Économie, 6 octobre 2026, question 05",
+      "title_en": "Economy Committee, 6 October 2026, question 05",
+      "url": "https://www.dekamer.be/doc/CCRI/html/56/ic465x.html",
+      "excerpts": [
+        {
+          "text": "Le 2 août 2025, les États membres devaient désigner leurs autorités notifiantes et leurs autorités de surveillance de marché. La Belgique n'a pas encore procédé à cette désignation formelle.",
+          "gloss": "By 2 August 2025, member states were to designate their notifying authorities and their market surveillance authorities. Belgium has not yet made this formal designation.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state",
+            "/record/function_coverage/cells/9/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-rd-ai-steering-committee-2024",
+      "title": "Arrêté royal du 25 mai 2024 instituant un Comité d'orientation en matière d'intelligence artificielle",
+      "title_en": "Royal Decree of 25 May 2024 establishing a Steering Committee on Artificial Intelligence",
+      "url": "https://www.ejustice.just.fgov.be/eli/arrete/2024/05/25/2024005621/justel",
+      "excerpts": [
+        {
+          "text": "le Comité d'orientation a pour mission : 1° de donner des avis au gouvernement fédéral sur les questions relatives à l'intelligence artificielle;",
+          "gloss": "the Steering Committee has the task of: 1° giving opinions to the federal government on questions relating to artificial intelligence;",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/name",
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "be-vl-media-decree-2026",
+      "title": "Decreet van 16 oktober 2026 tot wijziging van het decreet van 27 maart 2009 betreffende radio-omroep en televisie",
+      "title_en": "Flemish decree of 16 October 2026 amending the radio and television decree of 27 March 2009",
+      "url": "https://etaamb.openjustice.be/nl/decreet-van-16-oktober-2026_n2026008360",
+      "excerpts": [
+        {
+          "text": "De Vlaamse Regulator voor de Media is een markttoezichtautoriteit als vermeld in artikel 70 van de verordening artificiële intelligentie, voor het toezicht op artikel 50.4 van deze verordening voor wat betreft omroepactiviteiten.",
+          "accessed": "2026-12-15",
+          "gloss": "The Flemish Regulator for the Media is a market surveillance authority as referred to in Article 70 of the AI Regulation, for supervising Article 50(4) of that Regulation as regards broadcasting activities.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/related_bodies/1/designation_state",
+            "/record/related_bodies/1/designation_basis",
+            "/record/related_bodies/1/designation_note",
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "16 OKTOBER 2026. - Decreet tot wijziging van het decreet van 27 maart 2009",
+          "gloss": "16 October 2026. - Decree amending the decree of 27 March 2009",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_basis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catalogue-gb-78",
+      "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+      "url": "https://arxiv.org/abs/2410.09024",
+      "excerpts": []
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": []
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,BE,2025,11883495",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative-second-be-2026",
+      "title": "Agir sur l’IA plutôt que la subir : la Belgique se dote d’une stratégie 2.0",
+      "title_en": "Act on AI rather than be subjected to it: Belgium puts a 2.0 strategy in place",
+      "url": "https://matz.belgium.be/fr/actualites/agir-sur-lia-plutot-que-la-subir-la-belgique-se-dote-dune-strategie-20",
+      "excerpts": []
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027.",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Article 57 AI regulatory sandboxes",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        },
+        {
+          "text": "Deployers of an AI system that generates or manipulates image, audio or video content constituting a deep fake, shall disclose that the content has been artificially generated or manipulated.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/related_bodies/1/designation_note"
+          ]
+        },
+        {
+          "text": "Deployers of an AI system that generates or manipulates text which is published with the purpose of informing the public on matters of public interest shall disclose that the text has been artificially generated or manipulated.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/related_bodies/1/designation_note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

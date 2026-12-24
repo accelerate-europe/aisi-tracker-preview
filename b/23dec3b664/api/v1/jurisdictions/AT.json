@@ -1,0 +1,3574 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-23",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.7.0-cards-out",
+      "commit": "23dec3b6640581aa7e5261090cc3aff6b116e0b3",
+      "built": "2026-12-23T16:19:14Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/11",
+  "record": {
+    "id": "AT",
+    "name": "Austria",
+    "kind": "state",
+    "europe_scope": true,
+    "eu_member": true,
+    "population": {
+      "value": 9197213,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "institute_id": null,
+    "related_bodies": [
+      {
+        "name": "RTR KI-Servicestelle",
+        "name_en": "RTR AI Service Desk",
+        "website": "https://www.rtr.at/ki-servicestelle",
+        "counts_as_aisi": false,
+        "kind": "other",
+        "id": "related_bodies-18d1df10e92a59df8106f78e76a7b25e",
+        "source_ids": [
+          "at-dsb-ai-faq"
+        ],
+        "role": "The data protection authority's FAQ says that, in preparation for implementing the AI Act, an AI service desk set up in RTR serves as a contact point and information hub on AI.",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": []
+        },
+        "display": {
+          "source_links": [
+            "at-dsb-ai-faq"
+          ]
+        }
+      },
+      {
+        "name": "Datenschutzbehörde",
+        "name_en": "Data Protection Authority",
+        "website": "https://dsb.gv.at/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "at-dsb-ai-faq",
+          "at-dsg-supervisory-authority",
+          "eu-ai-act-authorities-2026",
+          "r5-eu-ai-act-article74",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-eb4847beae095e15994e517c89757ed3",
+        "designation_note": "by its own account, high-risk AI in areas such as law enforcement; under the draft law, also education, employment and bans",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "at-dsb-ai-faq",
+            "at-ki-dg-draft-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-dsb-ai-faq",
+            "at-ki-dg-draft-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-dsb-ai-faq",
+            "at-dsg-supervisory-authority",
+            "r5-eu-ai-act-article74",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        }
+      },
+      {
+        "name": "KI-Marktüberwachungsbehörde",
+        "name_en": "AI Market Surveillance Authority",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "eu-ai-act-authorities-2026",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance",
+          "single_point_of_contact"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-9706bfd827b4509083c74003f224d561",
+        "designation_note": "most transparency duties; high-risk AI in critical infrastructure, emergency calls and radio equipment; AI no other authority covers",
+        "designation_step": {
+          "text": "draft law sent to consultation",
+          "date": "2026-12-16"
+        },
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_state": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_step": [
+            "at-bka-ai-supervision-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        }
+      },
+      {
+        "name": "Bundesamt für Sicherheit im Gesundheitswesen",
+        "name_en": "Federal Office for Safety in Health Care",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "eu-ai-act-authorities-2026",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-f93b3750bf8e590b991506398dcc831b",
+        "designation_note": "high-risk AI in medical devices and in-vitro diagnostics",
+        "designation_step": {
+          "text": "draft law sent to consultation",
+          "date": "2026-12-16"
+        },
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_step": [
+            "at-bka-ai-supervision-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        }
+      },
+      {
+        "name": "Bundesamt für Verbrauchergesundheit",
+        "name_en": "Federal Office for Consumer Health",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "eu-ai-act-authorities-2026",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-2ba5bf17dca85d3ab46663cc55799c36",
+        "designation_note": "high-risk AI in toys",
+        "designation_step": {
+          "text": "draft law sent to consultation",
+          "date": "2026-12-16"
+        },
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_step": [
+            "at-bka-ai-supervision-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        }
+      },
+      {
+        "name": "Oberste Seilbahnbehörde",
+        "name_en": "Supreme Cableway Authority",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "eu-ai-act-authorities-2026",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-2e70167d5466503c8a0f3f2b4525fffb",
+        "designation_note": "high-risk AI in cableways",
+        "designation_step": {
+          "text": "draft law sent to consultation",
+          "date": "2026-12-16"
+        },
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_step": [
+            "at-bka-ai-supervision-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        }
+      },
+      {
+        "name": "Bundesamt für Eich- und Vermessungswesen",
+        "name_en": "Federal Office of Metrology and Surveying",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "eu-ai-act-authorities-2026",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-a809ce82f56058e8b43a68ff6d970263",
+        "designation_note": "high-risk AI in products such as recreational craft and lifts",
+        "designation_step": {
+          "text": "draft law sent to consultation",
+          "date": "2026-12-16"
+        },
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_step": [
+            "at-bka-ai-supervision-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        }
+      },
+      {
+        "name": "Finanzmarktaufsichtsbehörde",
+        "name_en": "Financial Market Authority",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "eu-ai-act-authorities-2026",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-cde72319a17a5f35915be588f04eeac4",
+        "designation_note": "in regulated financial business: bans, transparency duties, credit scoring, life and health insurance pricing",
+        "designation_step": {
+          "text": "draft law sent to consultation",
+          "date": "2026-12-16"
+        },
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_step": [
+            "at-bka-ai-supervision-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        }
+      },
+      {
+        "name": "Kommunikationsbehörde Austria",
+        "name_en": "Austrian Communications Authority",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "eu-ai-act-authorities-2026",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-32524a8895d25620ac8655acdb6c4b6c",
+        "designation_note": "transparency duties and certain bans, where AI shapes media content for the public",
+        "designation_step": {
+          "text": "draft law sent to consultation",
+          "date": "2026-12-16"
+        },
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_step": [
+            "at-bka-ai-supervision-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        }
+      },
+      {
+        "name": "Telekom-Control-Kommission",
+        "name_en": "Telekom Control Commission",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "eu-ai-act-authorities-2026",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026",
+          "eu-market-surveillance-regulation-2019"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-66de58ae59be569ba454ff0387baea6b",
+        "designation_note": "restricting access to a website or app when a firm ignores a market-surveillance authority's order",
+        "designation_step": {
+          "text": "draft law sent to consultation",
+          "date": "2026-12-16"
+        },
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "at-ki-dg-draft-2026",
+            "eu-market-surveillance-regulation-2019"
+          ],
+          "designation_step": [
+            "at-bka-ai-supervision-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026",
+            "eu-market-surveillance-regulation-2019"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026",
+            "eu-market-surveillance-regulation-2019"
+          ]
+        }
+      },
+      {
+        "name": "Für Digitalisierung zuständige Bundesministerin oder zuständiger Bundesminister",
+        "name_en": "Federal minister responsible for digitalisation",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "eu-ai-act-authorities-2026",
+          "at-ki-dg-draft-2026",
+          "at-bka-ai-supervision-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-fcd8ff3cd07551fbbd7f629721d54a71",
+        "designation_step": {
+          "text": "draft law sent to consultation",
+          "date": "2026-12-16"
+        },
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "counts_as_aisi": [],
+          "authority_roles": [
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_state": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "designation_step": [
+            "at-bka-ai-supervision-2026"
+          ],
+          "role": [],
+          "display": [
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ]
+        }
+      },
+      {
+        "name": "AIT Austrian Institute of Technology",
+        "website": "https://www.ait.ac.at/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "at-ait-home",
+          "at-ait-robustifai-2025"
+        ],
+        "kind": "other",
+        "id": "related_bodies-bbc2add9067e5466a4419058dff62ae6",
+        "setup_kind": "research_institute",
+        "role": "With the university TU Wien, it is developing a methodology for trustworthy generative AI in RobustifAI, an EU-funded project.",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "setup_kind": [
+            "at-ait-home"
+          ],
+          "role": [],
+          "display": [
+            "at-ait-home"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "at-ait-robustifai-2025",
+            "at-ait-home"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2027-04-01",
+      "reason": "The draft law implementing the EU AI Act is to take effect on 1 April 2027, some provisions on 1 July."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. Recorded English and national or official-language queries and retrieved primary governance evidence support medium confidence. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Checked source quotations against retained source material and documented extraction limitations; this was a partial excerpt-evidence audit, not a new search or a full recheck of the jurisdiction."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Rechecked the national designation basis and Article 74(8), retaining DSB as a related sectoral authority with no national designation act identified. This is a partial check, not a full record recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Re-read at-dsb-ai-faq and documented why the DSB designation state remains unresolved, without inferring a formal proposal or a separate designation."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English and German, with the Federal Chancellery's government news listing for November (newest 9 November). No qualifying national institute or new national AI Act designation was found. Left for review: Austria's proposal of 28 October to host a UN AI cooperation centre in Vienna, whose possible model-evaluation expertise is conditional and international, and Austria's place on the endorsement list of the French presidency's Paris Call for AI Safety and Security, published on 9 November and since updated. The annual listing page showed navigation only and no item dates. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-22",
+          "scope": "Searched for national bodies under all 12 functions, without a date limit. Partial check, not a full record re-check."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Austria AI safety institute government model evaluation",
+          "source_ids": [
+            "gb-approach-2024",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "de",
+          "national_or_official": true,
+          "query": "Österreich KI Sicherheitsinstitut Bundesregierung Modelle Evaluierung",
+          "source_ids": [
+            "gb-approach-2024",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded de query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. Preserved result batches, using 1-based positions in check.searches: AT-search = searches 1, 2 (en, de). Each multi-query batch has only a combined returned result set; its source_ids cannot be attributed to individual queries. Historical query dates are recorded as 17 October 2026 in the phase6 search-boundary ledger.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "at-dsb-ai-faq"
+      ],
+      "governance_note": "The DSB FAQ explains its sectoral AI Act supervisory competence. Its undated statement on unresolved general designation is not treated as a dated absence finding.",
+      "why_none": "We found no Austrian law or government decision that gives a body the task of testing advanced AI models. What we did find: the Data Protection Authority, which says it supervises high-risk AI in areas such as law enforcement under current law, and an AI Service Desk at RTR, contact point and information hub to prepare for the EU AI Act.",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-15",
+          "languages": [
+            "de",
+            "en"
+          ],
+          "places": [
+            "the federal statute database",
+            "Parliament's site",
+            "the Federal Chancellery's and RTR's sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "languages": [
+            "de",
+            "en"
+          ],
+          "places": [
+            "the federal statute database",
+            "the parliament's site",
+            "the ministries' and agencies' sites",
+            "the national research institutes' sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-22"
+    },
+    "source_ids": [
+      "at-dsb-ai-faq",
+      "ai-act-tracker",
+      "fr-elysee-paris-call-2026",
+      "at-bka-ai-centre-vienna-2026",
+      "at-kog-20c",
+      "at-rtr-ki-servicestelle",
+      "at-wko-ai-guidelines-2026",
+      "at-gaw-report-2024-25",
+      "at-bmimi-alait-2026",
+      "at-ait-talpiot-2026",
+      "at-ita-genai-democracy-2025",
+      "at-ait-robustifai-2025",
+      "at-forwit-ai-advice-2024",
+      "at-rtr-ai-cyber-study-2025"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "155",
+      "subregion": "Western Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "status_confidence": "medium",
+    "iso3": "AUT",
+    "m49": "040",
+    "wikidata": "Q40",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "claims": [
+      {
+        "id": "claims-000fc7c8186f42259182d4fae500cb56",
+        "kind": "function",
+        "code": "regulatory_support",
+        "basis": "mandate",
+        "body_id": "related_bodies-18d1df10e92a59df8106f78e76a7b25e",
+        "text": "The data protection authority's FAQ says that, in preparation for implementing the AI Act, an AI service desk set up in RTR serves as a contact point and information hub on AI.",
+        "source_ids": [
+          "at-dsb-ai-faq"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-15",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "at-dsb-ai-faq"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "at-dsb-ai-faq"
+          ]
+        }
+      },
+      {
+        "id": "claims-8144321a95345faeb6206c9f07924e4c",
+        "kind": "function",
+        "code": "research",
+        "basis": "activity",
+        "body_id": "related_bodies-bbc2add9067e5466a4419058dff62ae6",
+        "text": "With the university TU Wien, it is developing a methodology for trustworthy generative AI in RobustifAI, an EU-funded project.",
+        "source_ids": [
+          "at-ait-robustifai-2025"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-22",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "at-ait-robustifai-2025"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "at-ait-robustifai-2025"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-22",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "searched": "The Telecommunications Act 2021; the federal AI strategy and its implementation plan; the pages of the AIT Austrian Institute of Technology and the regulators on AI; searches for national AI model testing.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [
+            {
+              "id": "bodies-6443184813175467b5be3fe0074ecc6f",
+              "body_id": "related_bodies-bbc2add9067e5466a4419058dff62ae6",
+              "name": "AIT Austrian Institute of Technology",
+              "short": "AIT",
+              "basis": "activity",
+              "note": "It is developing tools with the South Korean company TALPIOT until June 2029 to assess AI systems for accuracy, bias, robustness and safety.",
+              "website": "https://www.ait.ac.at/",
+              "citations": {
+                "name": [
+                  "at-ait-talpiot-2026"
+                ],
+                "note": [
+                  "at-ait-talpiot-2026"
+                ],
+                "display": [
+                  "at-ait-talpiot-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "at-ait-talpiot-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "at-ait-talpiot-2026"
+            ],
+            "display": [
+              "at-ait-talpiot-2026"
+            ]
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [
+            {
+              "id": "bodies-0e4ec7cd583e56ad91ca8b69be1b499a",
+              "body_id": "related_bodies-bbc2add9067e5466a4419058dff62ae6",
+              "name": "AIT Austrian Institute of Technology",
+              "short": "AIT",
+              "basis": "activity",
+              "note": "With the university TU Wien, it develops a methodology for trustworthy generative AI in RobustifAI, an EU-funded project of eighteen partners begun in June 2025.",
+              "claim_id": "claims-8144321a95345faeb6206c9f07924e4c",
+              "website": "https://www.ait.ac.at/",
+              "citations": {
+                "name": [
+                  "at-ait-robustifai-2025"
+                ],
+                "note": [
+                  "at-ait-robustifai-2025"
+                ],
+                "display": [
+                  "at-ait-robustifai-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7d634fdb1744551d9eb81b38cf22da22",
+              "name": "Bundesministerium für Innovation, Mobilität und Infrastruktur",
+              "name_en": "Federal Ministry for Innovation, Mobility and Infrastructure",
+              "short": "BMIMI",
+              "website": "https://www.bmimi.gv.at/",
+              "basis": "activity",
+              "note": "It commissioned the research project Austrian Lab for AI Trust, whose dossier on AI in state benefits, announced in February 2026, warns of lost human control.",
+              "citations": {
+                "name": [
+                  "at-bmimi-alait-2026"
+                ],
+                "note": [
+                  "at-bmimi-alait-2026"
+                ],
+                "display": [
+                  "at-bmimi-alait-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-c0624ec654aa5b4fa45d863074f004e6",
+              "name": "Rundfunk und Telekom Regulierungs-GmbH",
+              "name_en": "Austrian Regulatory Authority for Broadcasting and Telecommunications",
+              "short": "RTR",
+              "website": "https://www.rtr.at/",
+              "basis": "activity",
+              "note": "It commissioned a January 2025 study by SBA Research on AI in cyber security, which points to risks such as targeted attacks on AI systems.",
+              "citations": {
+                "name": [
+                  "at-rtr-ai-cyber-study-2025"
+                ],
+                "note": [
+                  "at-rtr-ai-cyber-study-2025"
+                ],
+                "display": [
+                  "at-rtr-ai-cyber-study-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "at-ait-robustifai-2025",
+            "at-bmimi-alait-2026",
+            "at-rtr-ai-cyber-study-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "at-ait-robustifai-2025",
+              "at-bmimi-alait-2026",
+              "at-rtr-ai-cyber-study-2025"
+            ],
+            "display": [
+              "at-ait-robustifai-2025",
+              "at-bmimi-alait-2026",
+              "at-rtr-ai-cyber-study-2025"
+            ]
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-42ef3c103a8140b0b83d4d2518b0fcfa",
+              "body_id": "related_bodies-18d1df10e92a59df8106f78e76a7b25e",
+              "name": "RTR KI-Servicestelle",
+              "name_en": "RTR AI Service Desk",
+              "basis": "both",
+              "note": "It must advise the public on the rules for AI in companies and public bodies; its website explains providers' duty to mark AI-generated content.",
+              "website": "https://www.rtr.at/ki-servicestelle",
+              "citations": {
+                "name": [
+                  "at-kog-20c"
+                ],
+                "note": [
+                  "at-tkg-194a",
+                  "at-rtr-ai-transparency-duties"
+                ],
+                "display": [
+                  "at-kog-20c",
+                  "at-tkg-194a",
+                  "at-rtr-ai-transparency-duties"
+                ]
+              }
+            },
+            {
+              "id": "bodies-322d5cca6cee5fc2ac6c91212a1ed6d9",
+              "name": "Wirtschaftskammer Österreich",
+              "name_en": "Austrian Federal Economic Chamber",
+              "short": "WKO",
+              "website": "https://www.wko.at/",
+              "basis": "activity",
+              "note": "Its April 2026 guide advises small and medium-sized businesses to set up processes for AI errors, and control access when developing their own AI.",
+              "citations": {
+                "name": [
+                  "at-wko-ai-guidelines-2026"
+                ],
+                "note": [
+                  "at-wko-ai-guidelines-2026"
+                ],
+                "display": [
+                  "at-wko-ai-guidelines-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "at-kog-20c",
+            "at-wko-ai-guidelines-2026",
+            "at-tkg-194a",
+            "at-rtr-ai-transparency-duties"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "at-kog-20c",
+              "at-wko-ai-guidelines-2026",
+              "at-tkg-194a",
+              "at-rtr-ai-transparency-duties"
+            ],
+            "display": [
+              "at-kog-20c",
+              "at-wko-ai-guidelines-2026",
+              "at-tkg-194a",
+              "at-rtr-ai-transparency-duties"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [],
+          "pending_law": {
+            "note": "A draft law sent to public consultation on 16 December 2026 would divide enforcement of the EU's AI Act among these and other authorities.",
+            "named_bodies": [
+              {
+                "body_id": "related_bodies-9706bfd827b4509083c74003f224d561",
+                "name": "KI-Marktüberwachungsbehörde",
+                "name_en": "AI Market Surveillance Authority"
+              },
+              {
+                "body_id": "related_bodies-eb4847beae095e15994e517c89757ed3",
+                "name": "Datenschutzbehörde",
+                "name_en": "Data Protection Authority",
+                "short": "DSB"
+              },
+              {
+                "body_id": "related_bodies-cde72319a17a5f35915be588f04eeac4",
+                "name": "Finanzmarktaufsichtsbehörde",
+                "name_en": "Financial Market Authority",
+                "short": "FMA"
+              },
+              {
+                "body_id": "related_bodies-32524a8895d25620ac8655acdb6c4b6c",
+                "name": "Kommunikationsbehörde Austria",
+                "name_en": "Austrian Communications Authority",
+                "short": "KommAustria"
+              },
+              {
+                "body_id": "related_bodies-a809ce82f56058e8b43a68ff6d970263",
+                "name": "Bundesamt für Eich- und Vermessungswesen",
+                "name_en": "Federal Office of Metrology and Surveying"
+              },
+              {
+                "body_id": "related_bodies-f93b3750bf8e590b991506398dcc831b",
+                "name": "Bundesamt für Sicherheit im Gesundheitswesen",
+                "name_en": "Federal Office for Safety in Health Care",
+                "short": "BASG"
+              },
+              {
+                "body_id": "related_bodies-2ba5bf17dca85d3ab46663cc55799c36",
+                "name": "Bundesamt für Verbrauchergesundheit",
+                "name_en": "Federal Office for Consumer Health",
+                "short": "BAVG"
+              },
+              {
+                "body_id": "related_bodies-2e70167d5466503c8a0f3f2b4525fffb",
+                "name": "Oberste Seilbahnbehörde",
+                "name_en": "Supreme Cableway Authority"
+              },
+              {
+                "body_id": "related_bodies-66de58ae59be569ba454ff0387baea6b",
+                "name": "Telekom-Control-Kommission",
+                "name_en": "Telekom Control Commission",
+                "short": "TKK"
+              }
+            ],
+            "citations": {
+              "note": [
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ],
+              "display": [
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ]
+            }
+          },
+          "note": "The Data Protection Authority says that current law makes it the market surveillance authority for some high-risk AI, but also that it is not yet settled who will do this in Austria.",
+          "searched": "The draft implementing act in consultation since 16 December 2026 and the government's page on it; the data protection authority's and the regulator RTR's pages on AI; the Commission's list of AI Act authorities; the federal statute database.",
+          "source_ids": [
+            "at-dsb-ai-faq",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "pending_law": [
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ],
+            "note": [
+              "at-dsb-ai-faq"
+            ],
+            "searched": [],
+            "display": [
+              "at-dsb-ai-faq",
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-03b5729a8c5e4bb3b821454229c07ce2",
+              "body_id": "related_bodies-18d1df10e92a59df8106f78e76a7b25e",
+              "name": "RTR KI-Servicestelle",
+              "name_en": "RTR AI Service Desk",
+              "basis": "both",
+              "note": "It supports the implementation of the EU's AI Act and offers an open-source chatbot for questions about the Act.",
+              "website": "https://www.rtr.at/ki-servicestelle",
+              "citations": {
+                "name": [
+                  "at-rtr-ki-servicestelle"
+                ],
+                "note": [
+                  "at-rtr-ki-servicestelle"
+                ],
+                "display": [
+                  "at-rtr-ki-servicestelle"
+                ]
+              }
+            },
+            {
+              "id": "bodies-cc31f34946c75e19b8faff0c8e5c3a33",
+              "name": "Gleichbehandlungsanwaltschaft",
+              "name_en": "Ombud for Equal Treatment",
+              "short": "GAW",
+              "website": "https://www.gleichbehandlungsanwaltschaft.gv.at/",
+              "basis": "mandate",
+              "note": "Under the AI Act, it is to help monitor high-risk AI as the body for equal treatment, especially for suspected discrimination; those rules start in December 2027.",
+              "citations": {
+                "name": [
+                  "at-gaw-report-2024-25"
+                ],
+                "note": [
+                  "at-gaw-report-2024-25",
+                  "at-bka-ai-supervision-2026"
+                ],
+                "display": [
+                  "at-gaw-report-2024-25",
+                  "at-bka-ai-supervision-2026"
+                ]
+              }
+            }
+          ],
+          "pending_law": {
+            "note": "A draft law sent to consultation on 16 December 2026 would make the new AI authority the AI Act's single contact point and the minister its notifying authority, which approves the bodies that assess high-risk AI.",
+            "named_bodies": [
+              {
+                "body_id": "related_bodies-9706bfd827b4509083c74003f224d561",
+                "name": "KI-Marktüberwachungsbehörde",
+                "name_en": "AI Market Surveillance Authority"
+              },
+              {
+                "body_id": "related_bodies-fcd8ff3cd07551fbbd7f629721d54a71",
+                "name": "Für Digitalisierung zuständige Bundesministerin oder zuständiger Bundesminister",
+                "name_en": "Federal minister responsible for digitalisation"
+              }
+            ],
+            "citations": {
+              "note": [
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ],
+              "display": [
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ]
+            }
+          },
+          "source_ids": [
+            "at-rtr-ki-servicestelle",
+            "at-gaw-report-2024-25",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "at-rtr-ki-servicestelle",
+              "at-gaw-report-2024-25",
+              "at-bka-ai-supervision-2026"
+            ],
+            "pending_law": [
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ],
+            "display": [
+              "at-rtr-ki-servicestelle",
+              "at-gaw-report-2024-25",
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [
+            {
+              "id": "bodies-18c1d5713cb9455a80a5ec673e28f79a",
+              "name": "Beirat für Künstliche Intelligenz",
+              "name_en": "Artificial Intelligence Advisory Board",
+              "short": "KI-Beirat",
+              "basis": "mandate",
+              "note": "Its legal tasks include observing how AI technology develops inside and outside the European Union and assessing the opportunities and challenges for Austria.",
+              "citations": {
+                "name": [
+                  "at-kog-20c"
+                ],
+                "note": [
+                  "at-kog-20c"
+                ],
+                "display": [
+                  "at-kog-20c"
+                ]
+              }
+            }
+          ],
+          "pending_law": {
+            "note": "A draft law sent to consultation on 16 December 2026 would task it with observing AI developments and assessing opportunities and risks for Austria.",
+            "named_bodies": [
+              {
+                "name": "Wissenschaftlicher Beirat für Künstliche Intelligenz",
+                "name_en": "Scientific Advisory Board for Artificial Intelligence"
+              }
+            ],
+            "citations": {
+              "note": [
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ],
+              "display": [
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ]
+            }
+          },
+          "source_ids": [
+            "at-kog-20c",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "at-kog-20c"
+            ],
+            "pending_law": [
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ],
+            "display": [
+              "at-kog-20c",
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ]
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [],
+          "searched": "The federal AI strategy and its implementation plan; the Institute of Technology Assessment's report on generative AI and democracy and the parliament's technology monitoring; searches for national AI forecasts and scenarios.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-61888eaf9ed34ecb9a35e4ca7be0ddf4",
+              "name": "Beirat für Künstliche Intelligenz",
+              "name_en": "Artificial Intelligence Advisory Board",
+              "short": "KI-Beirat",
+              "basis": "mandate",
+              "note": "Its tasks include advising the federal government, within a forum on AI policy, on developing and implementing the AI strategy, with its goals and priorities.",
+              "citations": {
+                "name": [
+                  "at-kog-20c"
+                ],
+                "note": [
+                  "at-kog-20c"
+                ],
+                "display": [
+                  "at-kog-20c"
+                ]
+              }
+            },
+            {
+              "id": "bodies-dcc17a7f192d544dba05bbe8fdbc2360",
+              "name": "Rat für Forschung, Wissenschaft, Innovation und Technologieentwicklung",
+              "name_en": "Austrian Council for Sciences, Technology, and Innovation",
+              "short": "FORWIT",
+              "website": "https://forwit.at/",
+              "basis": "activity",
+              "note": "Its October 2024 recommendations with the Artificial Intelligence Advisory Board urged seven measures on the incoming federal government, including an independent AI competence centre.",
+              "citations": {
+                "name": [
+                  "at-forwit-ai-advice-2024"
+                ],
+                "note": [
+                  "at-forwit-ai-advice-2024"
+                ],
+                "display": [
+                  "at-forwit-ai-advice-2024"
+                ]
+              }
+            },
+            {
+              "id": "bodies-dfbf69b1ff4d54e48f0414c1ae1c9cbf",
+              "name": "Institut für Technikfolgen-Abschätzung der Österreichischen Akademie der Wissenschaften",
+              "name_en": "Institute of Technology Assessment of the Austrian Academy of Sciences",
+              "short": "ITA",
+              "website": "https://www.oeaw.ac.at/ita/",
+              "basis": "activity",
+              "note": "Its January 2025 study for Austria's parliament on generative AI and democracy proposes an inquiry commission and a debate on banning political deepfakes meant to cause harm.",
+              "citations": {
+                "name": [
+                  "at-ita-genai-democracy-2025"
+                ],
+                "note": [
+                  "at-ita-genai-democracy-2025"
+                ],
+                "display": [
+                  "at-ita-genai-democracy-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-9628cf51db98593f9dd5aaf645b4ef1b",
+              "name": "Gleichbehandlungsanwaltschaft",
+              "name_en": "Ombud for Equal Treatment",
+              "short": "GAW",
+              "website": "https://www.gleichbehandlungsanwaltschaft.gv.at/",
+              "basis": "activity",
+              "note": "It makes recommendations for AI legislation, exchanges views with ministries and calls for statutory cooperation with the AI Act's market surveillance authority.",
+              "citations": {
+                "name": [
+                  "at-gaw-report-2024-25"
+                ],
+                "note": [
+                  "at-gaw-report-2024-25"
+                ],
+                "display": [
+                  "at-gaw-report-2024-25"
+                ]
+              }
+            }
+          ],
+          "pending_law": {
+            "note": "A draft law sent to consultation on 16 December 2026 would set it up, in place of the present advisory board, to advise the federal government and authorities on AI.",
+            "named_bodies": [
+              {
+                "name": "Wissenschaftlicher Beirat für Künstliche Intelligenz",
+                "name_en": "Scientific Advisory Board for Artificial Intelligence"
+              }
+            ],
+            "citations": {
+              "note": [
+                "at-kog-20c",
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ],
+              "display": [
+                "at-kog-20c",
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ]
+            }
+          },
+          "source_ids": [
+            "at-kog-20c",
+            "at-forwit-ai-advice-2024",
+            "at-ita-genai-democracy-2025",
+            "at-gaw-report-2024-25",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "at-kog-20c",
+              "at-ita-genai-democracy-2025",
+              "at-forwit-ai-advice-2024",
+              "at-gaw-report-2024-25"
+            ],
+            "pending_law": [
+              "at-kog-20c",
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ],
+            "display": [
+              "at-kog-20c",
+              "at-ita-genai-democracy-2025",
+              "at-forwit-ai-advice-2024",
+              "at-gaw-report-2024-25",
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [],
+          "pending_law": {
+            "note": "A December 2026 draft law would make these bodies market surveillance authorities, which get serious-incident reports on high-risk AI, regulated from December 2027 or August 2028.",
+            "named_bodies": [
+              {
+                "body_id": "related_bodies-9706bfd827b4509083c74003f224d561",
+                "name": "KI-Marktüberwachungsbehörde",
+                "name_en": "AI Market Surveillance Authority"
+              },
+              {
+                "body_id": "related_bodies-eb4847beae095e15994e517c89757ed3",
+                "name": "Datenschutzbehörde",
+                "name_en": "Data Protection Authority",
+                "short": "DSB"
+              },
+              {
+                "body_id": "related_bodies-cde72319a17a5f35915be588f04eeac4",
+                "name": "Finanzmarktaufsichtsbehörde",
+                "name_en": "Financial Market Authority",
+                "short": "FMA"
+              },
+              {
+                "body_id": "related_bodies-a809ce82f56058e8b43a68ff6d970263",
+                "name": "Bundesamt für Eich- und Vermessungswesen",
+                "name_en": "Federal Office of Metrology and Surveying"
+              },
+              {
+                "body_id": "related_bodies-f93b3750bf8e590b991506398dcc831b",
+                "name": "Bundesamt für Sicherheit im Gesundheitswesen",
+                "name_en": "Federal Office for Safety in Health Care",
+                "short": "BASG"
+              },
+              {
+                "body_id": "related_bodies-2ba5bf17dca85d3ab46663cc55799c36",
+                "name": "Bundesamt für Verbrauchergesundheit",
+                "name_en": "Federal Office for Consumer Health",
+                "short": "BAVG"
+              },
+              {
+                "body_id": "related_bodies-2e70167d5466503c8a0f3f2b4525fffb",
+                "name": "Oberste Seilbahnbehörde",
+                "name_en": "Supreme Cableway Authority"
+              }
+            ],
+            "citations": {
+              "note": [
+                "r5-eu-ai-act-article74",
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ],
+              "display": [
+                "r5-eu-ai-act-article74",
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ]
+            }
+          },
+          "note": "The Data Protection Authority says that current law makes it the market surveillance authority for some high-risk AI, but also that it is not yet settled who will do this in Austria.",
+          "searched": "The draft implementing act in consultation since 16 December 2026; the data protection authority's page on AI; the Commission's list of AI Act authorities; the federal statute database.",
+          "source_ids": [
+            "at-dsb-ai-faq",
+            "r5-eu-ai-act-article74",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "pending_law": [
+              "r5-eu-ai-act-article74",
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ],
+            "note": [
+              "at-dsb-ai-faq"
+            ],
+            "searched": [],
+            "display": [
+              "at-dsb-ai-faq",
+              "r5-eu-ai-act-article74",
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "pending_law": {
+            "note": "A December 2026 draft law would have it check whether certain biometric AI for police, immigration or asylum authorities meets rules binding from December 2027.",
+            "named_bodies": [
+              {
+                "body_id": "related_bodies-eb4847beae095e15994e517c89757ed3",
+                "name": "Datenschutzbehörde",
+                "name_en": "Data Protection Authority",
+                "short": "DSB"
+              }
+            ],
+            "citations": {
+              "note": [
+                "r5-eu-ai-act-article74",
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ],
+              "display": [
+                "r5-eu-ai-act-article74",
+                "at-bka-ai-supervision-2026",
+                "at-ki-dg-draft-2026"
+              ]
+            }
+          },
+          "searched": "The draft implementing act in consultation since 16 December 2026; the federal statute database; the national standards body's catalogue; searches for national AI certification and notified bodies.",
+          "source_ids": [
+            "r5-eu-ai-act-article74",
+            "at-bka-ai-supervision-2026",
+            "at-ki-dg-draft-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "pending_law": [
+              "r5-eu-ai-act-article74",
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ],
+            "searched": [],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "at-bka-ai-supervision-2026",
+              "at-ki-dg-draft-2026"
+            ]
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [],
+          "note": "The AI Act requires member states to ensure that their competent authorities establish at least one AI regulatory sandbox at national level, operational by 2 August 2027, and the Federal Chancellery, presenting the draft implementing law, says at least one is being prepared.",
+          "searched": "The federal budget and AI strategy; the Court of Audit's report on AI in the federal administration; searches for a national AI regulatory sandbox.",
+          "source_ids": [
+            "r5-eu-ai-act-article74",
+            "at-bka-ai-supervision-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "r5-eu-ai-act-article74",
+              "at-bka-ai-supervision-2026"
+            ],
+            "searched": [],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "at-bka-ai-supervision-2026"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/state/at.html",
+    "summary": "No qualifying institute identified as of October 2026. AI Market Surveillance Authority is proposed as Austria's AI Act single point of contact and market-surveillance authority (draft law sent to consultation on 16 December 2026). It is one of 10 AI Act bodies recorded for Austria.",
+    "notes": "Last full check: by 16 Oct 2026, searching in German and English.\n\nBy 22 Dec 2026 we had searched the federal statute database, the parliament's site, the ministries' and agencies' sites, the national research institutes' sites, web search, Parliament's site and the Federal Chancellery's and RTR's sites in German and English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "europe_scope": [],
+      "eu_member": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "institute_id": [],
+      "related_bodies": [
+        "at-dsb-ai-faq",
+        "at-bka-ai-supervision-2026",
+        "at-ki-dg-draft-2026",
+        "eu-market-surveillance-regulation-2019",
+        "at-ait-home"
+      ],
+      "next_check": [],
+      "check": [],
+      "region": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "claims": [
+        "at-dsb-ai-faq",
+        "at-ait-robustifai-2025"
+      ],
+      "function_coverage": [
+        "at-dsb-ai-faq",
+        "r5-eu-ai-act-article74",
+        "at-kog-20c",
+        "at-rtr-ki-servicestelle",
+        "at-ait-talpiot-2026",
+        "at-ait-robustifai-2025",
+        "at-bmimi-alait-2026",
+        "at-rtr-ai-cyber-study-2025",
+        "at-ita-genai-democracy-2025",
+        "at-wko-ai-guidelines-2026",
+        "at-forwit-ai-advice-2024",
+        "at-gaw-report-2024-25",
+        "at-bka-ai-supervision-2026",
+        "at-tkg-194a",
+        "at-rtr-ai-transparency-duties",
+        "at-ki-dg-draft-2026"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "at-dsb-ai-faq",
+        "r5-eu-ai-act-article74",
+        "at-kog-20c",
+        "at-rtr-ki-servicestelle",
+        "at-ait-talpiot-2026",
+        "at-ait-robustifai-2025",
+        "at-bmimi-alait-2026",
+        "at-rtr-ai-cyber-study-2025",
+        "at-ita-genai-democracy-2025",
+        "at-wko-ai-guidelines-2026",
+        "at-forwit-ai-advice-2024",
+        "at-gaw-report-2024-25",
+        "at-bka-ai-supervision-2026",
+        "at-tkg-194a",
+        "at-rtr-ai-transparency-duties",
+        "at-ki-dg-draft-2026",
+        "eu-market-surveillance-regulation-2019",
+        "at-ait-home"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "at-bka-ai-supervision-2026",
+        "at-ki-dg-draft-2026"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": true,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "eu-ai-act-authorities-2026",
+        "at-dsb-ai-faq",
+        "at-dsg-supervisory-authority",
+        "r5-eu-ai-act-article74",
+        "fr-elysee-paris-call-2026",
+        "at-bka-ai-centre-vienna-2026",
+        "at-kog-20c",
+        "at-rtr-ki-servicestelle",
+        "at-ait-talpiot-2026",
+        "at-ait-robustifai-2025",
+        "at-bmimi-alait-2026",
+        "at-rtr-ai-cyber-study-2025",
+        "at-ita-genai-democracy-2025",
+        "at-wko-ai-guidelines-2026",
+        "at-forwit-ai-advice-2024",
+        "at-gaw-report-2024-25",
+        "at-bka-ai-supervision-2026",
+        "at-tkg-194a",
+        "at-rtr-ai-transparency-duties",
+        "at-ki-dg-draft-2026",
+        "eu-market-surveillance-regulation-2019",
+        "at-ait-home"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "at-ait-home",
+      "title": "AIT Austrian Institute of Technology",
+      "url": "https://www.ait.ac.at/",
+      "excerpts": [
+        {
+          "text": "Wir sind Österreichs größte Research and Technology Organisation",
+          "gloss": "We are Austria's largest research and technology organisation",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "AIT AUSTRIAN INSTITUTE OF TECHNOLOGY",
+              "kind": "heading",
+              "gloss": "AIT Austrian Institute of Technology"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/11/setup_kind"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-ait-robustifai-2025",
+      "title": "Robustheit als Schlüssel für eine vertrauenswürdige Generative KI",
+      "title_en": "Robustness as the key to trustworthy generative AI",
+      "url": "https://presse.ait.ac.at/news-robustheit-als-schluessel-fuer-eine-vertrauenswuerdige-generative-ki?id=219673&l=deutsch&menueid=33890",
+      "excerpts": [
+        {
+          "text": "Das AIT Austrian Institute of Technology entwickelt gemeinsam mit der TU Wien eine neue Methodik für vertrauenswürdige Generative Künstliche Intelligenz im Rahmen des neuen europäisch geförderten Projekts RobustifAI.",
+          "gloss": "The AIT Austrian Institute of Technology is developing, together with TU Wien, a new methodology for trustworthy generative artificial intelligence in the new European-funded project RobustifAI.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "der als technischer Leiter des Projekts fungiert",
+              "kind": "definition",
+              "gloss": "[AIT is represented in the consortium by a researcher] who acts as technical lead of the project"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note",
+            "/record/claims/1/text"
+          ]
+        },
+        {
+          "text": "RobustifAI ist ein Horizon Europe Projekt, das darauf abzielt, eine umfassende Design- und Einsatzmethodik für zuverlässige, robuste und vertrauenswürdige generative künstliche Intelligenz (GenAI) zu entwickeln.",
+          "gloss": "RobustifAI is a Horizon Europe project that aims to develop a comprehensive methodology for designing and deploying reliable, robust and trustworthy generative artificial intelligence (GenAI).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Das Projekt startete offiziell am 1. Juni 2025 und hat eine Laufzeit von 36 Monaten",
+          "gloss": "The project officially started on 1 June 2025 and runs for 36 months",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Das RobustifAI-Konsortium umfasst achtzehn Partner aus zwölf Ländern",
+          "gloss": "The RobustifAI consortium comprises eighteen partners from twelve countries",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Sieben Universitäten: University of Liverpool, Chalmers University of Technology, Hebrew University of Jerusalem, Masaryk University, Oldenburg University, TU Wien",
+          "gloss": "Seven universities: University of Liverpool, Chalmers University of Technology, Hebrew University of Jerusalem, Masaryk University, Oldenburg University, TU Wien",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "der als technischer Leiter des Projekts fungiert",
+          "gloss": "who acts as technical lead of the project",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-ait-talpiot-2026",
+      "title": "AIT und TALPIOT entwickeln internationale Plattform für vertrauenswürdige KI",
+      "title_en": "AIT and TALPIOT develop an international platform for trustworthy AI",
+      "url": "https://www.ait.ac.at/news-events/single-view/detail/10095?cHash=2d9ad8333a9f9448e016fb515e7496b7",
+      "excerpts": [
+        {
+          "text": "Das AIT Center for Digital Safety & Security und das südkoreanische Unternehmen TALPIOT bündeln daher ihre Expertise, um innovative Technologien zur objektiven Bewertung und Überprüfung von KI-Modellen und KI-Agenten zu entwickeln.",
+          "gloss": "The AIT Center for Digital Safety & Security and the South Korean company TALPIOT are therefore pooling their expertise to develop innovative technologies for the objective evaluation and verification of AI models and AI agents.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name"
+          ]
+        },
+        {
+          "text": "Das AIT Austrian Institute of Technology und das südkoreanische Unternehmen TALPIOT starten ein gemeinsames Forschungsprojekt zur Entwicklung einer internationalen Plattform zur Überprüfung der Sicherheit, Zuverlässigkeit und Leistungsfähigkeit von KI-Systemen.",
+          "gloss": "The AIT Austrian Institute of Technology and the South Korean company TALPIOT are starting a joint research project to develop an international platform for checking the safety, reliability and performance of AI systems.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Im Mittelpunkt der Forschungskooperation steht die Entwicklung einer international einsetzbaren Verifizierungsplattform sowie lokal betreibbarer Lösungen, mit denen KI-Systeme hinsichtlich Genauigkeit, Verzerrungen (Bias), Robustheit und Sicherheit bewertet werden können.",
+          "gloss": "At the centre of the research cooperation is the development of an internationally usable verification platform and of locally operable solutions with which AI systems can be assessed for accuracy, bias, robustness and safety.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Das gemeinsame Forschungsprojekt wird im Rahmen des Global R&D Cooperation Program 2026 des südkoreanischen Ministeriums für kleine und mittlere Unternehmen und Start-ups gefördert und läuft von Juli 2026 bis Juni 2029.",
+          "gloss": "The joint research project is funded under the Global R&D Cooperation Program 2026 of the South Korean ministry for small and medium-sized enterprises and start-ups and runs from July 2026 to June 2029.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-bka-ai-centre-vienna-2026",
+      "title": "Nobelpreisträger Geoffrey Hinton begrüßt Österreichs Vorstoß für KI-Zentrum in Wien",
+      "title_en": "Nobel laureate Geoffrey Hinton welcomes Austria's push for an AI centre in Vienna",
+      "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/10/nobelpreistraeger-geoffrey-hinton-begruesst-oesterreichs-vorstoss-fuer-ki-zentrum-in-wien.html",
+      "excerpts": []
+    },
+    {
+      "id": "at-bka-ai-supervision-2026",
+      "title": "Neue KI-Aufsicht bei der RTR – klare Regeln für Deepfakes und Chatbots",
+      "title_en": "New AI supervision at RTR: clear rules for deepfakes and chatbots",
+      "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/12/neue-ki-aufsicht-bei-der-rtr.html",
+      "excerpts": [
+        {
+          "text": "Das KI-Durchführungsgesetz geht am 16. Dezember 2026 in Begutachtung.",
+          "gloss": "The AI implementation act goes to public consultation on 16 December 2026.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note",
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/3/designation_state",
+            "/record/related_bodies/4/designation_state",
+            "/record/related_bodies/5/designation_state",
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/8/designation_state",
+            "/record/related_bodies/9/designation_state",
+            "/record/related_bodies/10/designation_state",
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/5/pending_law/note",
+            "/record/function_coverage/cells/6/pending_law/note",
+            "/record/function_coverage/cells/8/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note",
+            "/record/function_coverage/cells/10/pending_law/note",
+            "/record/related_bodies/2/designation_step/text",
+            "/record/related_bodies/2/designation_step/date",
+            "/record/related_bodies/3/designation_step/text",
+            "/record/related_bodies/3/designation_step/date",
+            "/record/related_bodies/4/designation_step/text",
+            "/record/related_bodies/4/designation_step/date",
+            "/record/related_bodies/5/designation_step/text",
+            "/record/related_bodies/5/designation_step/date",
+            "/record/related_bodies/6/designation_step/text",
+            "/record/related_bodies/6/designation_step/date",
+            "/record/related_bodies/7/designation_step/text",
+            "/record/related_bodies/7/designation_step/date",
+            "/record/related_bodies/8/designation_step/text",
+            "/record/related_bodies/8/designation_step/date",
+            "/record/related_bodies/9/designation_step/text",
+            "/record/related_bodies/9/designation_step/date",
+            "/record/related_bodies/10/designation_step/text",
+            "/record/related_bodies/10/designation_step/date"
+          ]
+        },
+        {
+          "text": "Außerdem wird mindestens ein sogenanntes Reallabor vorbereitet, in dem Unternehmen neue KI-Anwendungen unter behördlicher Begleitung erproben können.",
+          "gloss": "In addition, at least one so-called regulatory sandbox is being prepared, in which companies can try out new AI applications under the guidance of the authorities.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Zusätzlich regelt das Gesetz, wie Unternehmen Hochrisiko-KI unter realen Bedingungen testen können.",
+              "kind": "definition",
+              "gloss": "The act also governs how companies can test high-risk AI under real conditions."
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        },
+        {
+          "text": "Die Regeln für Hochrisiko-KI werden ab 2. Dezember 2027 verbindlich, für bestimmte Produkte ab 2. August 2028.",
+          "gloss": "The rules for high-risk AI become binding from 2 December 2027, for certain products from 2 August 2028.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note",
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/3/designation_state",
+            "/record/related_bodies/4/designation_state",
+            "/record/related_bodies/5/designation_state",
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/7/designation_state",
+            "/record/function_coverage/cells/9/pending_law/note",
+            "/record/function_coverage/cells/10/pending_law/note"
+          ]
+        },
+        {
+          "text": "Medienunternehmen: KommAustria, unter anderem bei der Kennzeichnung von KI-Inhalten und beim Verbot manipulativer KI",
+          "gloss": "Media companies: KommAustria, including on labelling AI content and the ban on manipulative AI",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/8/designation_state",
+            "/record/related_bodies/8/designation_note"
+          ]
+        },
+        {
+          "text": "Nach der Begutachtung soll das Gesetz mit 1. April 2027 in Kraft treten, vereinzelte Bestimmungen jedoch erst mit 1. Juli 2027.",
+          "gloss": "After the consultation the act is to enter into force on 1 April 2027, some provisions only on 1 July 2027.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-bmimi-alait-2026",
+      "title": "Vertrauen durch Wissen: Wie KI gegen Hass im Netz & bei der Vergabe von Transferleistungen eingesetzt werden kann",
+      "title_en": "Trust through knowledge: how AI can be used against online hate and in granting social benefits",
+      "url": "https://infothek.bmimi.gv.at/alait-dossier-ki-gegen-hass-im-netz-sozialleistungen/",
+      "excerpts": [
+        {
+          "text": "im Rahmen des Forschungsprojekts zur Förderung des öffentlichen Diskurses über Vertrauen in KI entstanden. ALAIT wurde vom BMIMI in Auftrag gegeben",
+          "gloss": "[The publications were produced] as part of the research project to promote public discourse on trust in AI. ALAIT was commissioned by the BMIMI",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Das Projekt ALAIT unterstützt dabei, Risiken bewusst zu reflektieren",
+              "kind": "definition",
+              "gloss": "The ALAIT project helps people to reflect consciously on risks"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/name"
+          ]
+        },
+        {
+          "text": "Neue KI-Trust-Dossiers des Austrian Lab for AI Trust (ALAIT), einem vom Bundesministerium für Innovation, Mobilität und Infrastruktur (BMIMI) initiierten Forschungsprojekt",
+          "gloss": "New AI trust dossiers of the Austrian Lab for AI Trust (ALAIT), a research project initiated by the Federal Ministry for Innovation, Mobility and Infrastructure (BMIMI)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "ALAIT wurde vom BMIMI in Auftrag gegeben, die Förderabwicklung erfolgt über die FFG.",
+          "gloss": "ALAIT was commissioned by the BMIMI; the funding is handled by the research promotion agency FFG.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Die Vor- und Nachteile der Nutzung von Künstlicher Intelligenz (KI) im Kampf gegen Hass im Netz beziehungswiese bei der Vergabe von staatlichen Transferleistungen sind Inhalt zweier neuer Dossiers des Austrian Lab for AI Trust (ALAIT).",
+          "gloss": "The advantages and disadvantages of using artificial intelligence (AI) in combating online hate and in granting state benefits are the subject of two new dossiers of the Austrian Lab for AI Trust (ALAIT).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "18. Februar 2026",
+          "gloss": "18 February 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Zudem besteht die Gefahr, dass durch den Einsatz von KI die menschliche Kontrolle über Entscheidungen verloren geht",
+          "gloss": "There is also the danger that using AI means losing human control over decisions",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-dsb-ai-faq",
+      "title": "FAQs zum Thema KI und Datenschutz",
+      "title_en": "FAQs on AI and data protection",
+      "url": "https://dsb.gv.at/faqs/faqs-zum-thema-ki-und-datenschutz",
+      "excerpts": [
+        {
+          "text": "In Österreich kommt diese Zuständigkeit (nach aktueller Rechtslage) gemäß §§ 18, § 31 DSG der Datenschutzbehörde zu.",
+          "gloss": "In Austria, under the current legal position, this responsibility falls to the Data Protection Authority under sections 18 and 31 DSG.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note",
+            "/record/function_coverage/cells/4/note",
+            "/record/function_coverage/cells/9/note"
+          ]
+        },
+        {
+          "text": "Als Vorbereitung für die Umsetzung der KI-VO gibt es eine KI-Servicestelle, welche in der RTR GmbH eingerichtet ist und als Ansprechpartnerin und Informationshub zum Thema KI dient.",
+          "gloss": "In preparation for implementing the AI Act there is an AI service desk, set up in RTR GmbH, which serves as a contact point and information hub on AI.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/0/text"
+          ]
+        },
+        {
+          "text": "die Funktion der Marktüberwachungsbehörde für KI-Systeme mit hohem Risiko u.a. im Bereich der Strafverfolgung, der Grenzverwaltung, der Justiz und der Demokratie zukommt",
+          "gloss": "has the role of market surveillance authority for high-risk AI systems, among other things in law enforcement, border management, justice and democracy",
+          "accessed": "2026-12-21",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note",
+            "/record/function_coverage/cells/4/note",
+            "/record/function_coverage/cells/9/note"
+          ]
+        },
+        {
+          "text": "Es ist noch nicht fixiert, wer dies in Österreich sein wird.",
+          "gloss": "It is not yet settled who this will be in Austria.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/note",
+            "/record/function_coverage/cells/9/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-dsg-supervisory-authority",
+      "title": "Datenschutzgesetz, §§ 18 and 31: national supervisory authority",
+      "title_en": "Data Protection Act, sections 18 and 31: national supervisory authority",
+      "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10001597",
+      "excerpts": []
+    },
+    {
+      "id": "at-forwit-ai-advice-2024",
+      "title": "Künstliche Intelligenz: Was die nächste Bundesregierung tun muss",
+      "title_en": "Artificial intelligence: what the next federal government must do",
+      "url": "https://forwit.at/kuenstliche-intelligenz-was-die-naechste-bundesregierung-tun-muss/",
+      "excerpts": [
+        {
+          "text": "geben der Rat für Forschung, Wissenschaft, Innovation und Technologieentwicklung (FORWIT) und der Beirat für Künstliche Intelligenz gemeinsam dringende Empfehlungen an die nächste Bundesregierung ab.",
+          "gloss": "the Council for Sciences, Technology, and Innovation (FORWIT) and the AI Advisory Board jointly give urgent recommendations to the next federal government.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "8. Oktober 2024",
+          "gloss": "8 October 2024",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Aus ihrer Sicht gibt es sieben konkrete Maßnahmen, die notwendig sind, um Österreich für die Herausforderungen zu rüsten",
+          "gloss": "In their view there are seven concrete measures that are necessary to equip Austria for the challenges",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Errichtung eines unabhängigen nationalen Kompetenzzentrums für Künstliche Intelligenz",
+          "gloss": "Setting up an independent national competence centre for artificial intelligence",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-gaw-report-2024-25",
+      "title": "Gleichbehandlungsbericht für die Privatwirtschaft 2024 und 2025, Teil II",
+      "title_en": "Equal treatment report for the private sector 2024 and 2025, part II",
+      "url": "https://www.gleichbehandlungsanwaltschaft.gv.at/dam/jcr:c9dc7248-bef5-4656-8a57-cb061abcdf93/Bericht%20der%20Gleichbehandlungsanwaltschaft_24-25_A4_BF.pdf",
+      "excerpts": [
+        {
+          "text": "wurde die Gleichbehandlungsanwaltschaft als zuständige Stelle für den Bereich Gleichbehandlung benannt.",
+          "gloss": "[Under Article 77 of the AI Act,] the Ombud for Equal Treatment was named as the body responsible for equal treatment.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "KI-Systemen mitwirken, insbesondere wenn ein Verdacht auf Diskriminierung besteht",
+              "kind": "definition",
+              "gloss": "[It is to take part in supervising high-risk] AI systems, in particular where discrimination is suspected"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name"
+          ]
+        },
+        {
+          "text": "Die GAW fordert gesetzliche Regelungen zur strukturierten Zusammenarbeit zwischen der GAW und der nach der KI-Verordnung zuständigen Marktüberwachungsbehörde",
+          "gloss": "The Ombud calls for statutory rules on structured cooperation between the Ombud and the market surveillance authority responsible under the AI Act",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "legistische Empfehlungen und der Austausch mit den zuständigen Ministerien",
+              "kind": "definition",
+              "gloss": "legislative recommendations and exchange with the ministries responsible"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/name"
+          ]
+        },
+        {
+          "text": "Laut KI-Verordnung (Art. 77) wurde die Gleichbehandlungsanwaltschaft als zuständige Stelle für den Bereich Gleichbehandlung benannt. Sie soll bei der Überwachung von Hochrisiko- KI-Systemen mitwirken, insbesondere wenn ein Verdacht auf Diskriminierung besteht.",
+          "gloss": "Under the AI Act (Art. 77), the Ombud for Equal Treatment was named as the body responsible for equal treatment. It is to take part in the monitoring of high-risk AI systems, in particular where discrimination is suspected.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Die GAW fordert gesetzliche Regelungen zur strukturierten Zusammenarbeit zwischen der GAW und der nach der KI-Verordnung zuständigen Marktüberwachungsbehörde, um Diskriminierung effektiv zu bekämpfen.",
+          "gloss": "The Ombud calls for statutory rules on structured cooperation between the Ombud and the market surveillance authority responsible under the AI Act, in order to combat discrimination effectively.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Politische Lobbyarbeit, um die Ausgestaltung von KI-Regulierung aus Perspektive des Gleichbehandlungsrechts aktiv mitzugestalten.",
+          "gloss": "[Current activities in focus:] political lobbying, to actively help shape AI regulation from the perspective of equal treatment law.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Dazu gehören Stellungnahmen zur Umsetzung der KI-Verordnung und anderen einschlägigen Regelwerken sowie legistische Empfehlungen und der Austausch mit den zuständigen Ministerien.",
+          "gloss": "This includes opinions on the implementation of the AI Act and other relevant rules, recommendations for legislation and exchange with the ministries responsible.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-ita-genai-democracy-2025",
+      "title": "Generative KI und Demokratie: Endbericht",
+      "title_en": "Generative AI and democracy: final report",
+      "url": "https://www.parlament.gv.at/dokument/fachinfos/zukunftsthemen/Generative_KI_und_Demokratie_Endbericht_2025.pdf",
+      "excerpts": [
+        {
+          "text": "Dieser Bericht stellt die Ergebnisse einer Technikfolgenabschätzungsstudie im Auftrag des österreichischen Parlaments dar.",
+          "gloss": "This report presents the results of a technology assessment study commissioned by the Austrian Parliament.",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "Politisch motivierte Deepfakes mit Schadensabsicht verbieten",
+              "kind": "definition",
+              "gloss": "[Conclusion for the parliament:] ban politically motivated deepfakes intended to cause harm"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/name",
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Auf diese Weise wurden folgende wesentliche Schlussfolgerungen herausgearbeitet: ‒ Parlamentarische Enquetekommission „Demokratie und KI“ einrichten",
+          "gloss": "In this way the following main conclusions were drawn up: set up a parliamentary commission of inquiry on \"Democracy and AI\"",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        },
+        {
+          "text": "‒ Spezifische Regulierungsvorschläge diskutieren, insb.: ‒ Verantwortlichkeit der Plattformen für Inhalte festlegen ‒ Politisches Microtargeting generell verbieten ‒ Politisch motivierte Deepfakes mit Schadensabsicht verbieten",
+          "gloss": "Discuss specific proposals for regulation, in particular: lay down the responsibility of platforms for content; ban political microtargeting altogether; ban politically motivated deepfakes intended to cause harm",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Wien, Jänner/2025",
+          "gloss": "Vienna, January 2025",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        },
+        {
+          "text": "ITA-2025-01 | GENERATIVE KI UND DEMOKRATIE",
+          "gloss": "ITA-2025-01 | Generative AI and democracy",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-ki-dg-draft-2026",
+      "title": "Bundesgesetz, mit dem das Künstliche Intelligenz Durchführungsgesetz erlassen wird und das KommAustria-Gesetz, das Telekommunikationsgesetz 2021 und das Finanzmarktaufsichtsbehördengesetz geändert werden (Ministerialentwurf 174/ME)",
+      "title_en": "Federal act enacting the Artificial Intelligence Implementation Act and amending the KommAustria Act, the Telecommunications Act 2021 and the Financial Market Authority Act (ministerial draft 174/ME)",
+      "url": "https://www.parlament.gv.at/dokument/XXVIII/ME/174/fnameorig_1796391.html",
+      "excerpts": [
+        {
+          "text": "Die KI-Marktüberwachungsbehörde (§ 19) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Bereiche: 1. Kritische Infrastruktur",
+          "gloss": "The AI Market Surveillance Authority (section 19) is the market surveillance authority for high-risk AI systems in the areas: 1. critical infrastructure",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/2/designation_note"
+          ]
+        },
+        {
+          "text": "Die KI-Marktüberwachungsbehörde (§ 19) ist zuständige Marktüberwachungsbehörde für KI-Systeme, die nicht in § 6 Abs. 2 bis 8 genannt sind.",
+          "gloss": "The AI Market Surveillance Authority (section 19) is the competent market surveillance authority for AI systems not named in section 6(2) to (8).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/2/designation_note"
+          ]
+        },
+        {
+          "text": "Der KI-Marktüberwachungsbehörde (§ 19) obliegt die Aufsicht über die Einhaltung der Transparenzpflichten nach Art. 50 Abs. 1, 2 und 4 der KI-Verordnung, sofern durch dieses Bundesgesetz nichts anderes bestimmt wird.",
+          "gloss": "The AI Market Surveillance Authority (section 19) is responsible for overseeing compliance with the transparency duties under Art. 50(1), (2) and (4) of the AI Act, unless this act provides otherwise.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/2/designation_note"
+          ]
+        },
+        {
+          "text": "Zentrale Anlaufstelle der Marktüberwachungsbehörden nach Art. 70 Abs. 2 der KI-Verordnung ist die KI-Marktüberwachungsbehörde (§ 19).",
+          "gloss": "The central contact point of the market surveillance authorities under Art. 70(2) of the AI Act is the AI Market Surveillance Authority (section 19).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_state",
+            "/record/function_coverage/cells/5/pending_law/note",
+            "/record/related_bodies/2/authority_roles"
+          ]
+        },
+        {
+          "text": "Die KI-Marktüberwachungsbehörde ist bei der gemäß § 16 KOG eingerichteten RTR-GmbH angesiedelt.",
+          "gloss": "The AI Market Surveillance Authority is based at RTR-GmbH, set up under section 16 KOG.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_state"
+          ]
+        },
+        {
+          "text": "Der Datenschutzbehörde obliegt die Aufsicht über die Einhaltung der Verbote bestimmter Praktiken nach Art. 5 der KI-Verordnung.",
+          "gloss": "The Data Protection Authority is responsible for overseeing compliance with the prohibitions of certain practices under Art. 5 of the AI Act.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note"
+          ]
+        },
+        {
+          "text": "Die Datenschutzbehörde ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Bereiche: 1. Biometrische Identifikation und Kategorisierung sowie Emotionserkennung",
+          "gloss": "The Data Protection Authority is the market surveillance authority for high-risk AI systems in the areas: 1. biometric identification and categorisation and emotion recognition",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note",
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note",
+            "/record/function_coverage/cells/10/pending_law/note"
+          ]
+        },
+        {
+          "text": "Strafverfolgung nach Art. 6 Abs. 2 und Anhang III Z 6 der KI-Verordnung",
+          "gloss": "law enforcement under Art. 6(2) and Annex III point 6 of the AI Act",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/pending_law/note"
+          ]
+        },
+        {
+          "text": "Abweichend von Abs. 1 übernimmt die FMA die Aufsicht über die Einhaltung der Verbote bestimmter Praktiken nach Art. 5 der KI-Verordnung, soweit die betreffenden Praktiken",
+          "gloss": "By way of derogation from (1), the FMA takes on oversight of compliance with the prohibitions of certain practices under Art. 5 of the AI Act, in so far as the practices concerned",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/7/designation_note"
+          ]
+        },
+        {
+          "text": "Das Bundesamt für Sicherheit im Gesundheitswesen (im Folgenden: BASG) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie: 1. Medizinprodukte",
+          "gloss": "The Federal Office for Safety in Health Care (BASG) is the market surveillance authority for high-risk AI systems of the product category: 1. medical devices",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/3/designation_state",
+            "/record/related_bodies/3/designation_note"
+          ]
+        },
+        {
+          "text": "In-Vitro-Diagnostika nach Art. 6 Abs. 1",
+          "gloss": "in-vitro diagnostics under Art. 6(1)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/3/designation_state",
+            "/record/related_bodies/3/designation_note"
+          ]
+        },
+        {
+          "text": "Das Bundesamt für Verbrauchergesundheit (im Folgenden: BAVG) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie Spielzeuge",
+          "gloss": "The Federal Office for Consumer Health (BAVG) is the market surveillance authority for high-risk AI systems of the product category toys",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/4/designation_state",
+            "/record/related_bodies/4/designation_note",
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note"
+          ]
+        },
+        {
+          "text": "Die Oberste Seilbahnbehörde ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie Seilbahnen",
+          "gloss": "The Supreme Cableway Authority is the market surveillance authority for high-risk AI systems of the product category cableways",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/5/designation_state",
+            "/record/related_bodies/5/designation_note",
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note"
+          ]
+        },
+        {
+          "text": "Das Bundesamt für Eich- und Vermessungswesen ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie: 1. Sportboote und Wassermotorräder",
+          "gloss": "The Federal Office of Metrology and Surveying is the market surveillance authority for high-risk AI systems of the product category: 1. recreational craft and personal watercraft",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/6/designation_note"
+          ]
+        },
+        {
+          "text": "Aufzüge nach Art. 6 Abs. 1",
+          "gloss": "lifts under Art. 6(1)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/6/designation_note"
+          ]
+        },
+        {
+          "text": "Die Finanzmarktaufsichtsbehörde (im Folgenden: FMA) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme im Bereich Zugänglichkeit und Inanspruchnahme grundlegender privater und grundlegender öffentlicher Dienste und Leistungen",
+          "gloss": "The Financial Market Authority (FMA) is the market surveillance authority for high-risk AI systems in the area of access to and use of essential private and essential public services and benefits",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/7/designation_note"
+          ]
+        },
+        {
+          "text": "Kreditwürdigkeitsprüfung und Bonitätsbewertung natürlicher Personen",
+          "gloss": "creditworthiness checks and credit scoring of natural persons",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/7/designation_note"
+          ]
+        },
+        {
+          "text": "Risikobewertung und Preisbildung in Bezug auf natürliche Personen im Fall von Lebens- und Krankenversicherungen",
+          "gloss": "risk assessment and pricing in relation to natural persons for life and health insurance",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/7/designation_note"
+          ]
+        },
+        {
+          "text": "sofern diese Anwendungen von inländischen Unternehmen, die gemäß § 2 Finanzmarktaufsichtsbehördengesetz (FMABG), BGBl. I Nr. 97/2001, der Aufsicht durch die FMA unterliegen, in Verkehr gebracht, in Betrieb genommen oder verwendet werden",
+          "gloss": "where these applications are placed on the market, put into service or used by domestic firms that are under FMA supervision under section 2 of the Financial Market Authority Act",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/7/designation_note"
+          ]
+        },
+        {
+          "text": "Abweichend von Abs. 2 und Abs. 3 obliegt der FMA die Aufsicht über Transparenzpflichten für KI-Systeme nach Art. 50 Abs. 1 bis 4 der KI-Verordnung",
+          "gloss": "By way of derogation from (2) and (3), the FMA is responsible for overseeing transparency duties for AI systems under Art. 50(1) to (4) of the AI Act",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/7/designation_note"
+          ]
+        },
+        {
+          "text": "und mit Tätigkeiten, die der Aufsicht nach den in § 2 FMABG genannten Bundesgesetzen unterliegen, in direktem Zusammenhang stehen",
+          "gloss": "and are directly linked to activities supervised under the federal acts named in section 2 FMABG",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/7/designation_note"
+          ]
+        },
+        {
+          "text": "Die KommAustria ist für die Wahrnehmung der Aufgaben nach der KI-Verordnung hinsichtlich 1. der Verbote bestimmter Praktiken nach Art. 5 Abs. 1 lit. a und b sowie ba und bb der KI-Verordnung sowie 2. der Transparenzpflichten nach Art. 50 Abs. 1 bis 4 der KI-Verordnung zuständig",
+          "gloss": "KommAustria is responsible for the tasks under the AI Act concerning 1. the prohibitions of certain practices under Art. 5(1)(a), (b), (ba) and (bb) and 2. the transparency duties under Art. 50(1) to (4)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/8/designation_state",
+            "/record/related_bodies/8/designation_note"
+          ]
+        },
+        {
+          "text": "der Einsatz des KI-Systems unmittelbar der inhaltlichen Gestaltung, Erzeugung, Veränderung, Auswahl, Zusammenstellung, Gewichtung oder Präsentation von für die Allgemeinheit bestimmten Medieninhalten dient",
+          "gloss": "the use of the AI system directly serves the shaping, generation, alteration, selection, compilation, weighting or presentation of media content intended for the general public",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/8/designation_state",
+            "/record/related_bodies/8/designation_note"
+          ]
+        },
+        {
+          "text": "die diese Systeme im Rahmen von Tätigkeiten einsetzen, die in den Aufgabenbereich der KommAustria gemäß § 2 Abs. 1 KOG, fallen",
+          "gloss": "who use these systems in activities that fall within the remit of KommAustria under section 2(1) KOG",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/8/designation_state",
+            "/record/related_bodies/8/designation_note"
+          ]
+        },
+        {
+          "text": "Die Telekom-Control-Kommission ist für die Durchsetzung von Korrekturmaßnahmen nach Maßgabe des Art. 14 Abs. 4 lit. k sublit. ii der Marktüberwachungsverordnung zuständig. Die Marktüberwachungsbehörde hat hiefür einen Antrag an die Telekom-Control-Kommission zu stellen.",
+          "gloss": "The Telekom-Control Commission is responsible for enforcing corrective measures under Art. 14(4)(k)(ii) of the Market Surveillance Regulation. The market surveillance authority must apply to the Commission for this.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/9/designation_state",
+            "/record/related_bodies/9/designation_note"
+          ]
+        },
+        {
+          "text": "Voraussetzung für einen solchen Antrag ist, dass die Akteurin oder der Akteur einer Anordnung der Marktüberwachungsbehörde nach Art. 14 Abs. 4 lit. k sublit. i der Marktüberwachungsverordnung nicht binnen einer angemessenen Frist Folge geleistet hat.",
+          "gloss": "Such a request requires that the operator has not followed an order of the market surveillance authority within a reasonable time.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/9/designation_state",
+            "/record/related_bodies/9/designation_note"
+          ]
+        },
+        {
+          "text": "Notifizierende Behörde nach Art. 28 der KI-Verordnung ist die für Angelegenheiten der Digitalisierung zuständige Bundesministerin oder der für Angelegenheiten der Digitalisierung zuständige Bundesminister",
+          "gloss": "The notifying authority under Art. 28 of the AI Act is the federal minister responsible for digitalisation",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/10/designation_state",
+            "/record/function_coverage/cells/5/pending_law/note",
+            "/record/related_bodies/10/authority_roles"
+          ]
+        },
+        {
+          "text": "Über die Erteilung, die Ablehnung, den Widerruf, die Aussetzung, die Einschränkung und die Erweiterung der beantragten Notifizierung nach Art. 30 und 31 der KI-Verordnung entscheidet die notifizierende Behörde",
+          "gloss": "The notifying authority decides on granting, refusing, withdrawing, suspending, restricting and extending the notification applied for under Art. 30 and 31 of the AI Act",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/10/designation_state",
+            "/record/function_coverage/cells/5/pending_law/note",
+            "/record/related_bodies/10/authority_roles"
+          ]
+        },
+        {
+          "text": "Die nachstehend benannten Behörden übernehmen die in der KI-Verordnung genannten Aufgaben der Marktüberwachungsbehörden.",
+          "gloss": "The authorities named below take on the tasks of the market surveillance authorities set out in the AI Act.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note"
+          ]
+        },
+        {
+          "text": "wird die KI-Marktüberwachungsbehörde eingerichtet",
+          "gloss": "the AI Market Surveillance Authority is set up",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note"
+          ]
+        },
+        {
+          "text": "Das Bundesamt für Sicherheit im Gesundheitswesen (im Folgenden: BASG) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie",
+          "gloss": "The Federal Office for Safety in Health Care (BASG) is market surveillance authority for high-risk AI systems in the product category",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note"
+          ]
+        },
+        {
+          "text": "Das Bundesamt für Eich- und Vermessungswesen ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme der Produktkategorie",
+          "gloss": "The Federal Office of Metrology and Surveying is market surveillance authority for high-risk AI systems in the product category",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note"
+          ]
+        },
+        {
+          "text": "Die Finanzmarktaufsichtsbehörde (im Folgenden: FMA) ist Marktüberwachungsbehörde für Hochrisiko-KI-Systeme im Bereich",
+          "gloss": "The Financial Market Authority (FMA) is market surveillance authority for high-risk AI systems in the area",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note"
+          ]
+        },
+        {
+          "text": "Die KommAustria ist für die Wahrnehmung der Aufgaben nach der KI-Verordnung hinsichtlich",
+          "gloss": "The Austrian Communications Authority (KommAustria) is responsible for carrying out the tasks under the AI Act regarding",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note"
+          ]
+        },
+        {
+          "text": "Die Telekom-Control-Kommission ist für die Durchsetzung von Korrekturmaßnahmen",
+          "gloss": "The Telekom-Control-Kommission is responsible for enforcing corrective measures",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note"
+          ]
+        },
+        {
+          "text": "Ein wissenschaftlicher Beirat für Künstliche Intelligenz (im Folgenden: Beirat) wird bei der für Angelegenheiten der Digitalisierung zuständigen Bundesministerin oder bei dem für Angelegenheiten der Digitalisierung zuständigen Bundesminister eingerichtet.",
+          "gloss": "A scientific advisory board for artificial intelligence (the board) is set up at the federal minister responsible for digitalisation.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/pending_law/note",
+            "/record/function_coverage/cells/8/pending_law/note"
+          ]
+        },
+        {
+          "text": "Beobachtung der technologischen, wirtschaftlichen und regulatorischen Entwicklung in den Bereichen KI und Datenökonomie auf nationaler, europäischer und internationaler Ebene und Bewertung der Chancen, Risiken und Handlungsbedarf für Österreich.",
+          "gloss": "observing technological, economic and regulatory developments in AI and the data economy at national, European and international level and assessing opportunities, risks and the need for action for Austria.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/pending_law/note"
+          ]
+        },
+        {
+          "text": "Der Beirat berät die Bundesregierung sowie die mit dem Aufgabenbereich des Beirats befassten Behörden",
+          "gloss": "The board advises the federal government and the authorities concerned with the board's field of work",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/pending_law/note"
+          ]
+        },
+        {
+          "text": "in Fragen der Künstlichen Intelligenz und der Datenökonomie",
+          "gloss": "on questions of artificial intelligence and the data economy",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/pending_law/note"
+          ]
+        },
+        {
+          "text": "§ 20c samt Überschrift entfällt.",
+          "gloss": "Section 20c, with its heading, is deleted.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/pending_law/note"
+          ]
+        },
+        {
+          "text": "Für die Durchführung von Konformitätsbewertungsverfahren nach Art. 43 Abs. 1 UAbs. 3 der KI-Verordnung ist ein angemessener Aufwandersatz an die Datenschutzbehörde zu entrichten.",
+          "gloss": "An appropriate reimbursement of costs is to be paid to the Data Protection Authority for carrying out conformity assessment procedures under the third subparagraph of Art. 43(1) of the AI Act.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/pending_law/note"
+          ]
+        },
+        {
+          "text": "Bewertung und Klassifikation von Notrufen",
+          "gloss": "assessment and classification of emergency calls",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_note"
+          ]
+        },
+        {
+          "text": "Hochrisiko-KI-Systeme der Produktkategorie Funkanlagen",
+          "gloss": "high-risk AI systems of the product category radio equipment",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_note"
+          ]
+        },
+        {
+          "text": "allgemeine und berufliche Bildung nach Art. 6 Abs. 2",
+          "gloss": "general and vocational education under Art. 6(2)",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note"
+          ]
+        },
+        {
+          "text": "Beschäftigung, Personalmanagement und Zugang zur Selbstständigkeit",
+          "gloss": "employment, personnel management and access to self-employment",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-kog-20c",
+      "title": "KommAustria-Gesetz § 20c",
+      "title_en": "KommAustria Act, section 20c",
+      "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20001213&Paragraf=20c",
+      "excerpts": [
+        {
+          "text": "Bereitstellung von KI-Informationen für die interessierte Fachöffentlichkeit, insbesondere Web-Leitfäden für KI-Einsatz und Best Practices im Medienbereich;",
+          "accessed": "2026-12-15",
+          "gloss": "providing AI information for interested professionals, in particular web guides for using AI and best practices in the media sector;",
+          "anchors": [
+            {
+              "text": "Im Rahmen dieser Servicestelle umfasst die Aufgabe der RTR-GmbH im Fachbereich Medien die nachstehenden Tätigkeiten:",
+              "kind": "provision",
+              "gloss": "Within this service desk, the task of RTR's media division comprises the following activities:"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name"
+          ]
+        },
+        {
+          "text": "Beobachtung der technologischen Entwicklung von KI in- und außerhalb der Europäischen Union und Bewertung der damit verbundenen Chancen und Herausforderungen für Österreich;",
+          "accessed": "2026-12-15",
+          "gloss": "observing the technological development of AI inside and outside the European Union and assessing the related opportunities and challenges for Austria;",
+          "anchors": [
+            {
+              "text": "Bei der RTR-GmbH wird ein „Beirat für Künstliche Intelligenz“ (KI-Beirat) eingerichtet. Die Aufgaben des Beirates, zu denen er auch Empfehlungen beschließen kann, sind:",
+              "kind": "provision",
+              "gloss": "An 'Artificial Intelligence Advisory Board' (KI-Beirat) is set up at RTR. The board's tasks, on which it may also adopt recommendations, are:"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/bodies/0/name",
+            "/record/function_coverage/cells/6/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Strategische Planung und Beratung der Bundesregierung im Rahmen des AI Policy Forums bei der Entwicklung und Umsetzung der Strategie für Künstliche Intelligenz einschließlich der Festlegung von Zielen, Prioritäten und Maßnahmen.",
+          "accessed": "2026-12-15",
+          "gloss": "strategic planning and advice to the federal government within the AI Policy Forum on developing and implementing the AI strategy, including setting goals, priorities and measures.",
+          "anchors": [
+            {
+              "text": "Bei der RTR-GmbH wird ein „Beirat für Künstliche Intelligenz“ (KI-Beirat) eingerichtet. Die Aufgaben des Beirates, zu denen er auch Empfehlungen beschließen kann, sind:",
+              "kind": "provision",
+              "gloss": "An 'Artificial Intelligence Advisory Board' (KI-Beirat) is set up at RTR. The board's tasks, on which it may also adopt recommendations, are:"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Bei der RTR-GmbH wird ein „Beirat für Künstliche Intelligenz“ (KI-Beirat) eingerichtet. Die Aufgaben des Beirates, zu denen er auch Empfehlungen beschließen kann, sind:",
+          "gloss": "An \"Artificial Intelligence Advisory Board\" (KI-Beirat) is set up at RTR-GmbH. The tasks of the board, on which it may also adopt recommendations, are:",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/bodies/0/note",
+            "/record/function_coverage/cells/8/bodies/0/note",
+            "/record/function_coverage/cells/8/pending_law/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-rtr-ai-cyber-study-2025",
+      "title": "Cybersicherheit und Künstliche Intelligenz: Potenziale und Herausforderungen",
+      "title_en": "Cyber security and artificial intelligence: potential and challenges",
+      "url": "https://www.rtr.at/TKP/aktuelles/publikationen/publikationen/kuenstliche-intelligenz-in-der-cybersicherheit.de.html",
+      "excerpts": [
+        {
+          "text": "Im Auftrag der RTR-GmbH hat die SBA Research die Studie \"Künstliche Intelligenz in der Cybersicherheit – Chancen und Risiken\" durchgeführt.",
+          "gloss": "On behalf of RTR-GmbH, SBA Research carried out the study \"Artificial intelligence in cyber security: opportunities and risks\".",
+          "accessed": "2026-12-22",
+          "anchors": [
+            {
+              "text": "gezielte Angriffe auf die KI-Systeme selbst",
+              "kind": "definition",
+              "gloss": "[Risks the study points to:] targeted attacks on the AI systems themselves"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/2/name",
+            "/record/function_coverage/cells/2/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Gleichzeitig weist die Studie auf die Risiken hin, die mit der Nutzung von KI verbunden sind. Fehler in der Programmierung oder in den Trainingsdaten können zu Sicherheitslücken führen, ebenso wie gezielte Angriffe auf die KI-Systeme selbst.",
+          "gloss": "At the same time, the study points to the risks connected with the use of AI. Errors in programming or in the training data can lead to security gaps, as can targeted attacks on the AI systems themselves.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/2/note"
+          ]
+        },
+        {
+          "text": "23.01.2025",
+          "gloss": "23 January 2025",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-rtr-ai-transparency-duties",
+      "title": "AI Act: Transparenzpflichten",
+      "title_en": "AI Act: transparency obligations",
+      "url": "https://www.rtr.at/rtr/service/ki-servicestelle/ai-act/Transparenzpflichten.de.html",
+      "excerpts": [
+        {
+          "text": "Anbieter müssen die von ihren KI-Systemen erzeugten oder manipulierten Inhalte durch eine technische Lösung kennzeichnen und deren Erkennbarkeit sicherstellen.",
+          "gloss": "Providers must mark the content generated or manipulated by their AI systems by a technical solution and ensure that it can be detected.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Hierfür können u. a. Wasserzeichen, Metadaten, kryptografische Herkunftsnachweise, Fingerprints oder vergleichbare technische Verfahren eingesetzt werden.",
+          "gloss": "Watermarks, metadata, cryptographic proof of origin, fingerprints or comparable techniques can be used for this.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-rtr-ki-servicestelle",
+      "title": "KI-Servicestelle",
+      "title_en": "AI Service Desk",
+      "url": "https://www.rtr.at/rtr/service/ki-servicestelle/ki-servicestelle.de.html",
+      "excerpts": [
+        {
+          "text": "Sie unterstützt auch bei der Umsetzung des europäischen AI Act.",
+          "accessed": "2026-12-15",
+          "gloss": "It also supports the implementation of the European AI Act.",
+          "anchors": [
+            {
+              "text": "Die in der RTR eingerichtete Servicestelle für Künstliche Intelligenz dient als Ansprechpartner und Informationshub einer breiten Öffentlichkeit zum Thema KI.",
+              "kind": "provision",
+              "gloss": "The AI Service Desk set up at RTR is a contact point and information hub on AI for the wider public."
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Sie haben Fragen rund um den AI Act? Die KI-Servicestelle stellt mit dem AI Act Chatbot ein einfaches KI-basiertes Tool bereit. Unser Open Source-Chatbot verdeutlicht gleichzeitig, wie Chatbots funktionieren",
+          "gloss": "Do you have questions about the AI Act? With the AI Act Chatbot, the AI Service Desk provides a simple AI-based tool. Our open-source chatbot also illustrates how chatbots work",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-15",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-tkg-194a",
+      "title": "Telekommunikationsgesetz 2021 § 194a",
+      "title_en": "Telecommunications Act 2021, section 194a",
+      "url": "https://www.ris.bka.gv.at/NormDokument.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20011678&Paragraf=194a",
+      "excerpts": [
+        {
+          "text": "Im Rahmen der nach § 17 Abs. 8 KOG bei der RTR-GmbH eingerichteten „Servicestelle für Künstliche Intelligenz“ (KI) umfasst die Aufgabe des Fachbereichs Telekommunikation und Post jedenfalls folgende Unterstützungs- und Beratungsleistungen für die Öffentlichkeit, insbesondere in Bezug auf:",
+          "gloss": "Within the \"Service Desk for Artificial Intelligence\" (AI) set up at RTR-GmbH under section 17(8) KOG, the task of the telecommunications and post division comprises in any case the following support and advisory services for the public, in particular on:",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "die regulatorischen Rahmenbedingungen bei der Entwicklung und den Einsatz von KI in Unternehmen und öffentlichen Rechtsträgern;",
+          "gloss": "the regulatory framework for developing and using AI in companies and public-law bodies;",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at-wko-ai-guidelines-2026",
+      "title": "KI-Guidelines für KMU",
+      "title_en": "AI guidelines for small and medium-sized enterprises",
+      "url": "https://www.wko.at/oe/digitalisierung/ki-guidelines/ki-guidelines.pdf",
+      "excerpts": [
+        {
+          "text": "Aus diesem Grund hat die WKO diesen Leitfaden entwickelt und nun aktualisiert, der Unternehmen bei der Nutzung und Integration von KI-Anwendungen unterstützt",
+          "gloss": "For this reason the WKO has developed and now updated this guide, which supports companies in using and integrating AI applications",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name"
+          ]
+        },
+        {
+          "text": "KI-GUIDELINES FÜR KMU 3. Auflage, April 2026",
+          "gloss": "AI guidelines for small and medium-sized enterprises, 3rd edition, April 2026",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Aus diesem Grund hat die WKO diesen Leitfaden entwickelt und nun aktualisiert, der Unternehmen bei der Nutzung und Integration von KI-Anwendungen unterstützt und wichtige Aspekte des Einsatzes einfach erklären soll.",
+          "gloss": "For this reason the WKO has developed and now updated this guide, which supports companies in using and integrating AI applications and is meant to explain important aspects of their use simply.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Etablieren Sie auch Prozesse für den Umgang mit KI-Fehlern oder problematischen Outputs (Incident Management).",
+          "gloss": "Also establish processes for dealing with AI errors or problematic outputs (incident management).",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Sicherheit bei eigener Entwicklung: Achten Sie auf Datenisolation, Zugriffskontrollen, kontinuierliches Monitoring und Backup-Strategien.",
+          "gloss": "Security in your own development: pay attention to data isolation, access controls, continuous monitoring and backup strategies.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": []
+    },
+    {
+      "id": "eu-market-surveillance-regulation-2019",
+      "title": "Regulation (EU) 2019/1020 on market surveillance and compliance of products",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R1020",
+      "excerpts": [
+        {
+          "text": "where a request according to point (i) has not been complied with, to require information society service providers to restrict access to the online interface",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-22",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/9/designation_note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,AT,2025,9197213",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-14",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-elysee-paris-call-2026",
+      "title": "Paris Call for AI safety and security",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security",
+      "excerpts": []
+    },
+    {
+      "id": "gb-approach-2024",
+      "title": "AI Safety Institute approach to evaluations",
+      "url": "https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations",
+      "archive_url": "https://web.archive.org/web/20261017042410/https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations",
+      "excerpts": []
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027.",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Article 57 AI regulatory sandboxes",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        },
+        {
+          "text": "Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred.",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Article 73 Reporting of serious incidents"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/pending_law/note"
+          ]
+        },
+        {
+          "text": "where the high-risk AI system is intended to be put into service by law enforcement, immigration or asylum authorities or by Union institutions, bodies, offices or agencies, the market surveillance authority referred to in Article 74(8) or (9), as applicable, shall act as a notified body.",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/pending_law/note"
+          ]
+        },
+        {
+          "text": "For high-risk AI systems listed in point 1 of Annex III, where, in demonstrating the compliance of a high-risk AI system",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/pending_law/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

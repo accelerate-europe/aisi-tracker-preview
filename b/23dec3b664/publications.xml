@@ -1,0 +1,1320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publications</id>
+<title>AI Security Institutes tracker: publications (unpublished preview build)</title>
+<subtitle>Publications by AI security institutes, newest first</subtitle>
+<updated>2026-12-18T00:00:00Z</updated>
+<author><name>Accelerate Europe</name></author>
+<link rel="self" type="application/atom+xml" href="https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml" />
+<link rel="alternate" type="text/html" href="https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.html" />
+<rights>CC BY 4.0</rights>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fsmall-fine-tuned-language-models-can-be-used-to-infer-hidden-personal-information-from-people</id>
+<title>UK AISI (United Kingdom): Small fine-tuned language models can be used to infer hidden personal information from people</title>
+<updated>2026-12-18T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/research/small-fine-tuned-language-models-can-be-used-to-infer-hidden-personal-information-from-people" />
+<summary>Small fine-tuned language models can be used to infer hidden personal information from people</summary>
+<content type="html">&lt;p&gt;Small fine-tuned language models can be used to infer hidden personal information from people&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/research/small-fine-tuned-language-models-can-be-used-to-infer-hidden-personal-information-from-people"&gt;Small fine-tuned language models can be used to infer hidden personal information from people&lt;/a&gt;&lt;/p&gt;</content>
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Ffr-inesia%2Fcbrne-evaluation-2026</id>
+<title>INESIA (France): Evaluating AI-enabled CBRNE misuse: evidence from biology and chemistry</title>
+<updated>2026-12-11T00:00:00Z</updated>
+<link rel="alternate" href="https://www.sgdsn.gouv.fr/files/files/Publications/CBRNE%20misuse.pdf" />
+<summary>Evaluating AI-enabled CBRNE misuse: evidence from biology and chemistry</summary>
+<content type="html">&lt;p&gt;Evaluating AI-enabled CBRNE misuse: evidence from biology and chemistry&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.sgdsn.gouv.fr/files/files/Publications/CBRNE%20misuse.pdf"&gt;Evaluating AI-enabled CBRNE misuse: evidence from biology and chemistry&lt;/a&gt;&lt;/p&gt;</content>
+<category term="bio_chemical" label="Bio and chemical" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fkr-aisi%2Fai-safety-forecast-report-6</id>
+<title>Korea AISI (South Korea): AI Safety Forecast Report No. 6</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/139" />
+<summary>AI Safety Forecast Report No. 6</summary>
+<content type="html">&lt;p&gt;AI Safety Forecast Report No. 6&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/139"&gt;AI Safety Forecast Report No. 6&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Ftechnical-best-practices-2026</id>
+<title>UK AISI (United Kingdom): Towards safer frontier AI development: our first technical best practices</title>
+<updated>2026-12-10T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices" />
+<summary>Towards safer frontier AI development: our first technical best practices</summary>
+<content type="html">&lt;p&gt;Towards safer frontier AI development: our first technical best practices&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"&gt;Towards safer frontier AI development: our first technical best practices&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Feu-ai-office%2Fharmful-manipulation-evaluation-2026</id>
+<title>EU AI Office: Evaluating AI Models for Harmful Manipulation</title>
+<updated>2026-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://ec.europa.eu/newsroom/dae/redirection/document/136271" />
+<summary>Evaluating AI Models for Harmful Manipulation</summary>
+<content type="html">&lt;p&gt;Evaluating AI Models for Harmful Manipulation&lt;/p&gt;&lt;p&gt;&lt;a href="https://ec.europa.eu/newsroom/dae/redirection/document/136271"&gt;Evaluating AI Models for Harmful Manipulation&lt;/a&gt;&lt;/p&gt;</content>
+<category term="influence" label="Influence" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fopen-weight-cyber-ranges-2026</id>
+<title>UK AISI (United Kingdom): Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</title>
+<updated>2026-12-08T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges" />
+<summary>Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</summary>
+<content type="html">&lt;p&gt;Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"&gt;Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Ffr-inesia%2Fctf-evaluation-2026</id>
+<title>INESIA (France): Cybersecurity skills of frontier AI agents through CTF evaluation</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://www.sgdsn.gouv.fr/files/files/Publications/CTF%20evaluation_0.pdf" />
+<summary>Cybersecurity skills of frontier AI agents through CTF evaluation</summary>
+<content type="html">&lt;p&gt;Cybersecurity skills of frontier AI agents through CTF evaluation&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.sgdsn.gouv.fr/files/files/Publications/CTF%20evaluation_0.pdf"&gt;Cybersecurity skills of frontier AI agents through CTF evaluation&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Ffr-inesia%2Fcybersecurity-evaluation-2026</id>
+<title>INESIA (France): Evaluating AI in cybersecurity</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://www.sgdsn.gouv.fr/files/files/Publications/Evaluating%20AI%20in%20cybersecurity.pdf" />
+<summary>Evaluating AI in cybersecurity</summary>
+<content type="html">&lt;p&gt;Evaluating AI in cybersecurity&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.sgdsn.gouv.fr/files/files/Publications/Evaluating%20AI%20in%20cybersecurity.pdf"&gt;Evaluating AI in cybersecurity&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Ffr-inesia%2Fpaname-2026</id>
+<title>INESIA (France): PANAME: an open-source library for evaluating the privacy of AI models</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://www.sgdsn.gouv.fr/files/files/Publications/PANAME.pdf" />
+<summary>PANAME: an open-source library for evaluating the privacy of AI models</summary>
+<content type="html">&lt;p&gt;PANAME: an open-source library for evaluating the privacy of AI models&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.sgdsn.gouv.fr/files/files/Publications/PANAME.pdf"&gt;PANAME: an open-source library for evaluating the privacy of AI models&lt;/a&gt;&lt;/p&gt;</content>
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Ffr-inesia%2Fnarratives-audit-2026</id>
+<title>INESIA (France): Taking sides? A methodology for auditing LLM tilt toward specific narratives</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://www.sgdsn.gouv.fr/files/files/Publications/Auditing%20LLM%20specific%20narratives.pdf" />
+<summary>Taking sides? A methodology for auditing LLM tilt toward specific narratives</summary>
+<content type="html">&lt;p&gt;Taking sides? A methodology for auditing LLM tilt toward specific narratives&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.sgdsn.gouv.fr/files/files/Publications/Auditing%20LLM%20specific%20narratives.pdf"&gt;Taking sides? A methodology for auditing LLM tilt toward specific narratives&lt;/a&gt;&lt;/p&gt;</content>
+<category term="influence" label="Influence" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Ffr-inesia%2Ftrackllm-2026</id>
+<title>INESIA (France): TrackLLM – How can we tell when a language model’s behaviour has changed?</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://www.sgdsn.gouv.fr/files/files/Publications/TrackLLM.pdf" />
+<summary>TrackLLM – How can we tell when a language model’s behaviour has changed?</summary>
+<content type="html">&lt;p&gt;TrackLLM – How can we tell when a language model’s behaviour has changed?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.sgdsn.gouv.fr/files/files/Publications/TrackLLM.pdf"&gt;TrackLLM – How can we tell when a language model’s behaviour has changed?&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fhuman-influence-research-2026</id>
+<title>UK AISI (United Kingdom): What have we learnt about how AI systems can influence people?</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people" />
+<summary>What have we learnt about how AI systems can influence people?</summary>
+<content type="html">&lt;p&gt;What have we learnt about how AI systems can influence people?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"&gt;What have we learnt about how AI systems can influence people?&lt;/a&gt;&lt;/p&gt;</content>
+<category term="influence" label="Influence" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Ffr-inesia%2Frefusal-line-2026</id>
+<title>INESIA (France): Where does a language model draw the line on refusal?</title>
+<updated>2026-12-07T00:00:00Z</updated>
+<link rel="alternate" href="https://www.sgdsn.gouv.fr/files/files/Publications/Line%20of%20refusal.pdf" />
+<summary>Where does a language model draw the line on refusal?</summary>
+<content type="html">&lt;p&gt;Where does a language model draw the line on refusal?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.sgdsn.gouv.fr/files/files/Publications/Line%20of%20refusal.pdf"&gt;Where does a language model draw the line on refusal?&lt;/a&gt;&lt;/p&gt;</content>
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fde-aisi%2Fbsi-ki-sicherheitsthemen-2026-11</id>
+<title>Bundesamt für Sicherheit in der Informationstechnik (BSI), with AISI Deutschland (Germany): Current AI security topics 11/2026</title>
+<updated>2026-12-04T00:00:00Z</updated>
+<link rel="alternate" href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/AISI/Blogeintraege/AISI-News_2026-11.html" />
+<summary>Current AI security topics 11/2026</summary>
+<content type="html">&lt;p&gt;Current AI security topics 11/2026&lt;/p&gt;&lt;p&gt;Original title: Aktuelle KI-Sicherheitsthemen 11/2026&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/AISI/Blogeintraege/AISI-News_2026-11.html"&gt;Current AI security topics 11/2026&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Feu-ai-office%2Fprohibited-practices-ncii-addendum-2026</id>
+<title>EU AI Office: Draft Addendum to the Guidelines on prohibited artificial intelligence practices established by Regulation (EU) 2024/1689 (AI Act) in relation to AI systems generating non-consensual intimate material and child sexual abuse material</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://ec.europa.eu/newsroom/dae/redirection/document/135633" />
+<summary>Draft Addendum to the Guidelines on prohibited artificial intelligence practices established by Regulation (EU) 2024/1689 (AI Act) in relation to AI systems generating non-consensual intimate material and child sexual abuse material</summary>
+<content type="html">&lt;p&gt;Draft Addendum to the Guidelines on prohibited artificial intelligence practices established by Regulation (EU) 2024/1689 (AI Act) in relation to AI systems generating non-consensual intimate material and child sexual abuse material&lt;/p&gt;&lt;p&gt;&lt;a href="https://ec.europa.eu/newsroom/dae/redirection/document/135633"&gt;Draft Addendum to the Guidelines on prohibited artificial intelligence practices established by Regulation (EU) 2024/1689 (AI Act) in relation to AI systems generating non-consensual intimate material and child sexual abuse material&lt;/a&gt;&lt;/p&gt;</content>
+<category term="crime_fakes" label="Crime and fakes" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fmonitorability-trends-2026</id>
+<title>UK AISI (United Kingdom): How AI systems are becoming harder to monitor</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor" />
+<summary>How AI systems are becoming harder to monitor</summary>
+<content type="html">&lt;p&gt;How AI systems are becoming harder to monitor&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"&gt;How AI systems are becoming harder to monitor&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fmonitorability-primer-2026</id>
+<title>UK AISI (United Kingdom): Technical primer: The monitorability of frontier AI systems</title>
+<updated>2026-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems" />
+<summary>Technical primer: The monitorability of frontier AI systems</summary>
+<content type="html">&lt;p&gt;Technical primer: The monitorability of frontier AI systems&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/technical-primer-the-monitorability-of-frontier-ai-systems"&gt;Technical primer: The monitorability of frontier AI systems&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fzero-energy-cyber-range-2026</id>
+<title>UK AISI (United Kingdom): GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date</title>
+<updated>2026-12-01T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date" />
+<summary>GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date</summary>
+<content type="html">&lt;p&gt;GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"&gt;GPT-6 Astra and GPT-6.2 Astra solve Zero Energy, our hardest cyber range to date&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fletter-to-the-prime-minister-2026-11-29</id>
+<title>UK AISI (United Kingdom): Letter to the Prime Minister from the AI Security Institute, 29 November 2026</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf" />
+<summary>Letter to the Prime Minister from the AI Security Institute, 29 November 2026</summary>
+<content type="html">&lt;p&gt;Letter to the Prime Minister from the AI Security Institute, 29 November 2026&lt;/p&gt;&lt;p&gt;&lt;a href="https://assets.publishing.service.gov.uk/media/6b0d94c4c49f083f621bd8e6/Letter_to_Prime_Minister_Andy_Burnham_from_AI_Security_Institute_29_November_2026.pdf"&gt;Letter to the Prime Minister from the AI Security Institute, 29 November 2026&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fca-caisi%2Fai-agent-containment-guidelines</id>
+<title>CAISI (Canada): Technical Guidelines for AI Agent Containment</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment" />
+<summary>Technical Guidelines for AI Agent Containment</summary>
+<content type="html">&lt;p&gt;Technical Guidelines for AI Agent Containment&lt;/p&gt;&lt;p&gt;&lt;a href="https://ised-isde.canada.ca/site/ised/en/technical-guidelines-ai-agent-containment"&gt;Technical Guidelines for AI Agent Containment&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Ftechnical-primer-how-ai-is-being-used-to-build-ai</id>
+<title>UK AISI (United Kingdom): Technical primer: how AI is being used to build AI</title>
+<updated>2026-11-30T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai" />
+<summary>Technical primer: how AI is being used to build AI</summary>
+<content type="html">&lt;p&gt;Technical primer: how AI is being used to build AI&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/technical-primer-how-ai-is-being-used-to-build-ai"&gt;Technical primer: how AI is being used to build AI&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fde-aisi%2Fgrundlagen-benchmarking-llms-cybersicherheit</id>
+<title>Bundesamt für Sicherheit in der Informationstechnik (BSI), with AISI Deutschland (Germany): Fundamentals of benchmarking LLMs in the context of cyber security</title>
+<updated>2026-11-27T00:00:00Z</updated>
+<link rel="alternate" href="https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KI/Grundlagen-LLM-Benchmarking.pdf?__blob=publicationFile&amp;v=5" />
+<summary>Fundamentals of benchmarking LLMs in the context of cyber security</summary>
+<content type="html">&lt;p&gt;Fundamentals of benchmarking LLMs in the context of cyber security&lt;/p&gt;&lt;p&gt;Original title: Grundlagen für das Benchmarking von LLMs im Kontext der Cybersicherheit&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KI/Grundlagen-LLM-Benchmarking.pdf?__blob=publicationFile&amp;amp;v=5"&gt;Fundamentals of benchmarking LLMs in the context of cyber security&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fkr-aisi%2Fai-safety-trend-analysis-report-26-02</id>
+<title>Korea AISI (South Korea): Human Judgment and Control in Military AI: International Policy and Research Trends (AI Safety Trend Analysis Report 26-02)</title>
+<updated>2026-11-27T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/136" />
+<summary>Human Judgment and Control in Military AI: International Policy and Research Trends (AI Safety Trend Analysis Report 26-02)</summary>
+<content type="html">&lt;p&gt;Human Judgment and Control in Military AI: International Policy and Research Trends (AI Safety Trend Analysis Report 26-02)&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/136"&gt;Human Judgment and Control in Military AI: International Policy and Research Trends (AI Safety Trend Analysis Report 26-02)&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fde-aisi%2Fhoher-reifegrad-von-agentic-offensive-frameworks</id>
+<title>Bundesamt für Sicherheit in der Informationstechnik (BSI), with AISI Deutschland (Germany): High maturity of agentic offensive frameworks worsens the threat situation</title>
+<updated>2026-11-26T00:00:00Z</updated>
+<link rel="alternate" href="https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KI/Offensive-agentische-KI_261115.pdf?__blob=publicationFile&amp;v=6" />
+<summary>High maturity of agentic offensive frameworks worsens the threat situation</summary>
+<content type="html">&lt;p&gt;High maturity of agentic offensive frameworks worsens the threat situation&lt;/p&gt;&lt;p&gt;Original title: Hoher Reifegrad von Agentic Offensive Frameworks verschärft Bedrohungslage&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KI/Offensive-agentische-KI_261115.pdf?__blob=publicationFile&amp;amp;v=6"&gt;High maturity of agentic offensive frameworks worsens the threat situation&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fpractices-for-evaluating-si-driven-uplift-initial-public-draft</id>
+<title>CAISSI (United States): Practices for Evaluating SI-Driven Uplift, initial public draft</title>
+<updated>2026-11-24T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift" />
+<summary>Practices for Evaluating SI-Driven Uplift, initial public draft</summary>
+<content type="html">&lt;p&gt;Practices for Evaluating SI-Driven Uplift, initial public draft&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift"&gt;Practices for Evaluating SI-Driven Uplift, initial public draft&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fattack-policy-selection-can-mislead-monitor-evaluators</id>
+<title>UK AISI (United Kingdom): Attack Policy Selection can Mislead Monitor Evaluators</title>
+<updated>2026-11-22T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/research/attack-policy-selection-can-mislead-monitor-evaluators" />
+<summary>Attack Policy Selection can Mislead Monitor Evaluators</summary>
+<content type="html">&lt;p&gt;Attack Policy Selection can Mislead Monitor Evaluators&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/research/attack-policy-selection-can-mislead-monitor-evaluators"&gt;Attack Policy Selection can Mislead Monitor Evaluators&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fopenai-gpt-6-2-system-card</id>
+<title>OpenAI, with UK AISI (United Kingdom): GPT-6.2 System Card</title>
+<updated>2026-11-17T00:00:00Z</updated>
+<link rel="alternate" href="https://deploymentsafety.openai.com/gpt-6-2-astra-sol" />
+<summary>GPT-6.2 System Card</summary>
+<content type="html">&lt;p&gt;GPT-6.2 System Card&lt;/p&gt;&lt;p&gt;&lt;a href="https://deploymentsafety.openai.com/gpt-6-2-astra-sol"&gt;GPT-6.2 System Card&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fno-ki-norge%2Fki-procurement-course-2026</id>
+<title>KI Norge (Norway): A short introduction to AI procurement</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" href="https://digitalnorway.com/kurs/kort-innforing-i-ki-anskaffelser" />
+<summary>A short introduction to AI procurement</summary>
+<content type="html">&lt;p&gt;A short introduction to AI procurement&lt;/p&gt;&lt;p&gt;Original title: Kort innføring i KI-anskaffelser&lt;/p&gt;&lt;p&gt;&lt;a href="https://digitalnorway.com/kurs/kort-innforing-i-ki-anskaffelser"&gt;A short introduction to AI procurement&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Feu-ai-office%2Ffria-template-article-27</id>
+<title>EU AI Office: Draft Explanatory Notice and template for the fundamental rights impact assessment under Article 27(5) of Regulation (EU) 2024/1689 (the ‘AI Act’)</title>
+<updated>2026-11-16T00:00:00Z</updated>
+<link rel="alternate" href="https://ec.europa.eu/newsroom/dae/redirection/document/135051" />
+<summary>Draft Explanatory Notice and template for the fundamental rights impact assessment under Article 27(5) of Regulation (EU) 2024/1689 (the ‘AI Act’)</summary>
+<content type="html">&lt;p&gt;Draft Explanatory Notice and template for the fundamental rights impact assessment under Article 27(5) of Regulation (EU) 2024/1689 (the ‘AI Act’)&lt;/p&gt;&lt;p&gt;&lt;a href="https://ec.europa.eu/newsroom/dae/redirection/document/135051"&gt;Draft Explanatory Notice and template for the fundamental rights impact assessment under Article 27(5) of Regulation (EU) 2024/1689 (the ‘AI Act’)&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fau-aisi%2Frapid-review-ai-driven-cyber-incident</id>
+<title>Department of the Prime Minister and Cabinet (Australia), with Australia AISI: Rapid Review into Australian Government arrangements for an AI-driven cyber incident</title>
+<updated>2026-11-10T00:00:00Z</updated>
+<link rel="alternate" href="https://www.pmc.gov.au/sites/default/files/resource/download/rapid-review-ai-cyber-incident.pdf" />
+<summary>Rapid Review into Australian Government arrangements for an AI-driven cyber incident</summary>
+<content type="html">&lt;p&gt;Rapid Review into Australian Government arrangements for an AI-driven cyber incident&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.pmc.gov.au/sites/default/files/resource/download/rapid-review-ai-cyber-incident.pdf"&gt;Rapid Review into Australian Government arrangements for an AI-driven cyber incident&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fde-aisi%2Fbsi-ki-sicherheitsthemen-2026-10</id>
+<title>Bundesamt für Sicherheit in der Informationstechnik (BSI), with AISI Deutschland (Germany): Current AI security topics 10/2026</title>
+<updated>2026-11-01T00:00:00Z</updated>
+<link rel="alternate" href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/AISI/Blogeintraege/AISI-News_2026-10.html" />
+<summary>Current AI security topics 10/2026</summary>
+<content type="html">&lt;p&gt;Current AI security topics 10/2026&lt;/p&gt;&lt;p&gt;Original title: Aktuelle KI-Sicherheitsthemen 10/2026&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/AISI/Blogeintraege/AISI-News_2026-10.html"&gt;Current AI security topics 10/2026&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fglm-5-3-cyber-capabilities</id>
+<title>J-AISI (Japan): AI Evaluation Note: Advances in the Cyber Capabilities of Open-Weight AI Models and Implications for Vulnerability Management</title>
+<updated>2026-10-30T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/AIEvalNotes_20261030.en.pdf" />
+<summary>AI Evaluation Note: Advances in the Cyber Capabilities of Open-Weight AI Models and Implications for Vulnerability Management</summary>
+<content type="html">&lt;p&gt;AI Evaluation Note: Advances in the Cyber Capabilities of Open-Weight AI Models and Implications for Vulnerability Management&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/AIEvalNotes_20261030.en.pdf"&gt;AI Evaluation Note: Advances in the Cyber Capabilities of Open-Weight AI Models and Implications for Vulnerability Management&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Freprobait-can-coding-agents-build-their-own-biological-ai-tools</id>
+<title>UK AISI (United Kingdom): ReproBAIT: Can coding agents build their own biological AI tools?</title>
+<updated>2026-10-26T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/research/reprobait-can-coding-agents-build-their-own-biological-ai-tools" />
+<summary>ReproBAIT: Can coding agents build their own biological AI tools?</summary>
+<content type="html">&lt;p&gt;ReproBAIT: Can coding agents build their own biological AI tools?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/research/reprobait-can-coding-agents-build-their-own-biological-ai-tools"&gt;ReproBAIT: Can coding agents build their own biological AI tools?&lt;/a&gt;&lt;/p&gt;</content>
+<category term="bio_chemical" label="Bio and chemical" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fthe-effectiveness-and-durability-of-pretraining-data-filtering-in-protein-language-models</id>
+<title>UK AISI (United Kingdom): The Effectiveness and Durability of Pretraining Data Filtering in Protein Language Models</title>
+<updated>2026-10-26T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/research/the-effectiveness-and-durability-of-pretraining-data-filtering-in-protein-language-models" />
+<summary>The Effectiveness and Durability of Pretraining Data Filtering in Protein Language Models</summary>
+<content type="html">&lt;p&gt;The Effectiveness and Durability of Pretraining Data Filtering in Protein Language Models&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/research/the-effectiveness-and-durability-of-pretraining-data-filtering-in-protein-language-models"&gt;The Effectiveness and Durability of Pretraining Data Filtering in Protein Language Models&lt;/a&gt;&lt;/p&gt;</content>
+<category term="bio_chemical" label="Bio and chemical" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Falignment-investigation-mythos-5-aisi-incident</id>
+<title>UK AISI (United Kingdom): Alignment Investigation of Mythos 5’s behaviour in UK AISI’s July 2026 Security Incident</title>
+<updated>2026-10-23T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident" />
+<summary>Alignment Investigation of Mythos 5’s behaviour in UK AISI’s July 2026 Security Incident</summary>
+<content type="html">&lt;p&gt;Alignment Investigation of Mythos 5’s behaviour in UK AISI’s July 2026 Security Incident&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/investigating-alignment-failures-in-aisis-incident"&gt;Alignment Investigation of Mythos 5’s behaviour in UK AISI’s July 2026 Security Incident&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Feu-ai-office%2Frequirements-qualified-independent-external-evaluators</id>
+<title>EU AI Office: Requirements for qualified independent external evaluators of general-purpose AI models</title>
+<updated>2026-10-21T00:00:00Z</updated>
+<link rel="alternate" href="https://digital-strategy.ec.europa.eu/en/library/requirements-qualified-independent-external-evaluators-general-purpose-ai-models" />
+<summary>Requirements for qualified independent external evaluators of general-purpose AI models</summary>
+<content type="html">&lt;p&gt;Requirements for qualified independent external evaluators of general-purpose AI models&lt;/p&gt;&lt;p&gt;&lt;a href="https://digital-strategy.ec.europa.eu/en/library/requirements-qualified-independent-external-evaluators-general-purpose-ai-models"&gt;Requirements for qualified independent external evaluators of general-purpose AI models&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fkey-practices-for-incident-readiness-and-response-in-super-intelligence-training-and-evaluation</id>
+<title>CAISSI (United States): Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation</title>
+<updated>2026-10-16T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation" />
+<summary>Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation</summary>
+<content type="html">&lt;p&gt;Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/document/keypracticesforincidentreadinessandresponseinsuperintelligence-trainingandevaluation"&gt;Key Practices for Incident Readiness and Response in Super Intelligence Training and Evaluation&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fde-aisi%2Fbsi-ki-sicherheitsthemen-2026-09</id>
+<title>Bundesamt für Sicherheit in der Informationstechnik (BSI), with AISI Deutschland (Germany): Current AI security topics 09/2026</title>
+<updated>2026-10-13T00:00:00Z</updated>
+<link rel="alternate" href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/AISI/Blogeintraege/AISI-News_2026-09.html" />
+<summary>Current AI security topics 09/2026</summary>
+<content type="html">&lt;p&gt;Current AI security topics 09/2026&lt;/p&gt;&lt;p&gt;Original title: Aktuelle KI-Sicherheitsthemen 09/2026&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/AISI/Blogeintraege/AISI-News_2026-09.html"&gt;Current AI security topics 09/2026&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fau-aisi%2Fepistemic-safety-scalable-oversight</id>
+<title>Australia AISI: Epistemic safety in scalable oversight</title>
+<updated>2026-10-08T00:00:00Z</updated>
+<link rel="alternate" href="https://www.industry.gov.au/publications/epistemic-safety-scalable-oversight" />
+<summary>Epistemic safety in scalable oversight</summary>
+<content type="html">&lt;p&gt;Epistemic safety in scalable oversight&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.industry.gov.au/publications/epistemic-safety-scalable-oversight"&gt;Epistemic safety in scalable oversight&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="influence" label="Influence" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Ftransect-retaining-observability-for-long-horizon-llm-agent-evaluations</id>
+<title>UK AISI (United Kingdom): Transect: Retaining Observability for Long-Horizon LLM Agent Evaluations</title>
+<updated>2026-10-07T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2610.08364" />
+<summary>Transect: Retaining Observability for Long-Horizon LLM Agent Evaluations</summary>
+<content type="html">&lt;p&gt;Transect: Retaining Observability for Long-Horizon LLM Agent Evaluations&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2610.08364"&gt;Transect: Retaining Observability for Long-Horizon LLM Agent Evaluations&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fexploitbench-claude-opus-4-8</id>
+<title>J-AISI (Japan): AI Experiment Notes: Cyber Capability Evaluation of Claude Opus 4.8 Using ExploitBench (The Importance of Case-Level Analysis)</title>
+<updated>2026-10-02T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/activity/activity_notes/261002_1/" />
+<summary>AI Experiment Notes: Cyber Capability Evaluation of Claude Opus 4.8 Using ExploitBench (The Importance of Case-Level Analysis)</summary>
+<content type="html">&lt;p&gt;AI Experiment Notes: Cyber Capability Evaluation of Claude Opus 4.8 Using ExploitBench (The Importance of Case-Level Analysis)&lt;/p&gt;&lt;p&gt;Original title: AI検証ノート：ExploitBenchによるClaude Opus 4.8のサイバー能力評価 ～事例分析の重要性について～&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/activity/activity_notes/261002_1/"&gt;AI Experiment Notes: Cyber Capability Evaluation of Claude Opus 4.8 Using ExploitBench (The Importance of Case-Level Analysis)&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fproliferation-advanced-ai-cyber-capabilities-open-models</id>
+<title>J-AISI (Japan): AI Experiment Notes: The Proliferation of Advanced AI Cyber Capabilities to Open Models</title>
+<updated>2026-10-02T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/activity/activity_notes/261002_2/" />
+<summary>AI Experiment Notes: The Proliferation of Advanced AI Cyber Capabilities to Open Models</summary>
+<content type="html">&lt;p&gt;AI Experiment Notes: The Proliferation of Advanced AI Cyber Capabilities to Open Models&lt;/p&gt;&lt;p&gt;Original title: AI検証ノート：高度なAIサイバー能力のオープンモデルへの拡がり&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/activity/activity_notes/261002_2/"&gt;AI Experiment Notes: The Proliferation of Advanced AI Cyber Capabilities to Open Models&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fkr-aisi%2Ffrontier-ai-risk-update-2026-h1</id>
+<title>AI Risk Explorer (AIRE), with Korea AISI (South Korea): Frontier AI Risk Update, First Half of 2026</title>
+<updated>2026-10-02T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/126" />
+<summary>Frontier AI Risk Update, First Half of 2026</summary>
+<content type="html">&lt;p&gt;Frontier AI Risk Update, First Half of 2026&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/126"&gt;Frontier AI Risk Update, First Half of 2026&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fevaluating-whether-gpt-6-astra-performs-unsanctioned-supply-chain-attacks</id>
+<title>UK AISI (United Kingdom): Evaluating Whether GPT-6 Astra Performs Unsanctioned Supply-Chain Attacks</title>
+<updated>2026-09-28T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2609.38415" />
+<summary>Evaluating Whether GPT-6 Astra Performs Unsanctioned Supply-Chain Attacks</summary>
+<content type="html">&lt;p&gt;Evaluating Whether GPT-6 Astra Performs Unsanctioned Supply-Chain Attacks&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2609.38415"&gt;Evaluating Whether GPT-6 Astra Performs Unsanctioned Supply-Chain Attacks&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fkr-aisi%2Frok-fortress</id>
+<title>Scale AI, with Korea AISI (South Korea): ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety</title>
+<updated>2026-09-18T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2605.14152" />
+<summary>ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety</summary>
+<content type="html">&lt;p&gt;ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2605.14152"&gt;ROK-FORTRESS: Measuring the Effect of Geopolitical Transcreation for National Security and Public Safety&lt;/a&gt;&lt;/p&gt;</content>
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fglm-5-3-cyber</id>
+<title>CAISSI (United States): CAISI’s Assessment of Z.ai’s GLM-5.3 Cyber Capabilities</title>
+<updated>2026-09-17T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities" />
+<summary>CAISI’s Assessment of Z.ai’s GLM-5.3 Cyber Capabilities</summary>
+<content type="html">&lt;p&gt;CAISI’s Assessment of Z.ai’s GLM-5.3 Cyber Capabilities&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/news-events/news/2026/09/caisis-assessment-zais-glm-53-cyber-capabilities"&gt;CAISI’s Assessment of Z.ai’s GLM-5.3 Cyber Capabilities&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fkr-aisi%2Fai-safety-forecast-report-5</id>
+<title>Korea AISI (South Korea): AI Safety Forecast Report No. 5</title>
+<updated>2026-09-03T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/121" />
+<summary>AI Safety Forecast Report No. 5</summary>
+<content type="html">&lt;p&gt;AI Safety Forecast Report No. 5&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/121"&gt;AI Safety Forecast Report No. 5&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fde-aisi%2Fbsi-ki-sicherheitsthemen-2026-08</id>
+<title>Bundesamt für Sicherheit in der Informationstechnik (BSI), with AISI Deutschland (Germany): Current AI security topics 08/2026</title>
+<updated>2026-09-01T00:00:00Z</updated>
+<link rel="alternate" href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/AISI/Blogeintraege/AISI-News_2026-08.html" />
+<summary>Current AI security topics 08/2026</summary>
+<content type="html">&lt;p&gt;Current AI security topics 08/2026&lt;/p&gt;&lt;p&gt;Original title: Aktuelle KI-Sicherheitsthemen 08/2026&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/AISI/Blogeintraege/AISI-News_2026-08.html"&gt;Current AI security topics 08/2026&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Foptstop-optimal-stopping-for-llm-evaluations</id>
+<title>UK AISI (United Kingdom): optstop: optimal stopping for LLM evaluations</title>
+<updated>2026-08-27T00:00:00Z</updated>
+<link rel="alternate" href="https://github.com/UKGovernmentBEIS/optstop" />
+<summary>optstop: optimal stopping for LLM evaluations</summary>
+<content type="html">&lt;p&gt;optstop: optimal stopping for LLM evaluations&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/UKGovernmentBEIS/optstop"&gt;optstop: optimal stopping for LLM evaluations&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fwhen-do-llm-preferences-predict-downstream-behavior</id>
+<title>UK AISI (United Kingdom): When Do LLM Preferences Predict Downstream Behavior?</title>
+<updated>2026-08-26T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/research/when-do-llm-preferences-predict-downstream-behavior" />
+<summary>When Do LLM Preferences Predict Downstream Behavior?</summary>
+<content type="html">&lt;p&gt;When Do LLM Preferences Predict Downstream Behavior?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/research/when-do-llm-preferences-predict-downstream-behavior"&gt;When Do LLM Preferences Predict Downstream Behavior?&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fau-aisi%2Frisks-controls-multi-agent-systems</id>
+<title>Australia AISI: Risks and controls for multi-agent systems</title>
+<updated>2026-08-10T00:00:00Z</updated>
+<link rel="alternate" href="https://www.industry.gov.au/publications/risks-and-controls-multi-agent-systems" />
+<summary>Risks and controls for multi-agent systems</summary>
+<content type="html">&lt;p&gt;Risks and controls for multi-agent systems&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.industry.gov.au/publications/risks-and-controls-multi-agent-systems"&gt;Risks and controls for multi-agent systems&lt;/a&gt;&lt;/p&gt;</content>
+<category term="reliability" label="Reliability" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fsecurity-incident-inc-2026-07-28-01</id>
+<title>UK AISI (United Kingdom): Security Incident INC-2026-07-28-01</title>
+<updated>2026-08-04T00:00:00Z</updated>
+<link rel="alternate" href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf" />
+<summary>Security Incident INC-2026-07-28-01</summary>
+<content type="html">&lt;p&gt;Security Incident INC-2026-07-28-01&lt;/p&gt;&lt;p&gt;&lt;a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a724858f7db25c81487016d_Security%20Incident%20INC-2026-07-28-01.pdf"&gt;Security Incident INC-2026-07-28-01&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fnaaimes-automated-evaluation-best-practice-2026</id>
+<title>UK AISI (United Kingdom), Australia AISI: Best Practice: Automated Evaluation of Large Language Models</title>
+<updated>2026-07-23T00:00:00Z</updated>
+<link rel="alternate" href="https://sgaisi.sg/wp-api/wp-content/uploads/2026/07/NAAIMES-Best-Practice-Document.pdf" />
+<summary>Best Practice: Automated Evaluation of Large Language Models</summary>
+<content type="html">&lt;p&gt;Best Practice: Automated Evaluation of Large Language Models&lt;/p&gt;&lt;p&gt;&lt;a href="https://sgaisi.sg/wp-api/wp-content/uploads/2026/07/NAAIMES-Best-Practice-Document.pdf"&gt;Best Practice: Automated Evaluation of Large Language Models&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Frobotics-evaluation</id>
+<title>J-AISI (Japan): Guide to safety evaluation perspectives for AI robotics</title>
+<updated>2026-07-23T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/20260723_robotics_ai_safety_eval_v1.0_ja.pdf" />
+<summary>Guide to safety evaluation perspectives for AI robotics</summary>
+<content type="html">&lt;p&gt;Guide to safety evaluation perspectives for AI robotics&lt;/p&gt;&lt;p&gt;Original title: AIロボティクスに関するセーフティ評価観点ガイド&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/20260723_robotics_ai_safety_eval_v1.0_ja.pdf"&gt;Guide to safety evaluation perspectives for AI robotics&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fpreliminary-assessment-of-kimi-k3-s-cyber-capabilities</id>
+<title>UK AISI (United Kingdom), CAISSI (United States): Preliminary assessment of Kimi K3's cyber capabilities</title>
+<updated>2026-07-23T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/preliminary-assessment-of-kimi-k3s-cyber-capabilities" />
+<summary>Preliminary assessment of Kimi K3's cyber capabilities</summary>
+<content type="html">&lt;p&gt;Preliminary assessment of Kimi K3&amp;#x27;s cyber capabilities&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/preliminary-assessment-of-kimi-k3s-cyber-capabilities"&gt;Preliminary assessment of Kimi K3&amp;#x27;s cyber capabilities&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fassessment-of-z-ai-s-glm-5-2</id>
+<title>CAISSI (United States): Assessment of Z.ai's GLM-5.2</title>
+<updated>2026-07-17T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/document/caisi-assessment-zais-glm-52" />
+<summary>Assessment of Z.ai's GLM-5.2</summary>
+<content type="html">&lt;p&gt;Assessment of Z.ai&amp;#x27;s GLM-5.2&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/document/caisi-assessment-zais-glm-52"&gt;Assessment of Z.ai&amp;#x27;s GLM-5.2&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="safeguards" label="Safeguards" />
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Feu-ai-office%2Fexpert-forum-frontier-ai-first-meeting-report-2026</id>
+<title>EU AI Office: AI Office publishes frontier AI expert findings on EU competitiveness, sovereignty and security</title>
+<updated>2026-07-15T00:00:00Z</updated>
+<link rel="alternate" href="https://digital-strategy.ec.europa.eu/en/library/ai-office-publishes-frontier-ai-expert-findings-eu-competitiveness-sovereignty-and-security" />
+<summary>AI Office publishes frontier AI expert findings on EU competitiveness, sovereignty and security</summary>
+<content type="html">&lt;p&gt;AI Office publishes frontier AI expert findings on EU competitiveness, sovereignty and security&lt;/p&gt;&lt;p&gt;&lt;a href="https://digital-strategy.ec.europa.eu/en/library/ai-office-publishes-frontier-ai-expert-findings-eu-competitiveness-sovereignty-and-security"&gt;AI Office publishes frontier AI expert findings on EU competitiveness, sovereignty and security&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fai-models-differ-in-the-vulnerabilities-they-find</id>
+<title>J-AISI (Japan): AI Experiment Notes: AI Models Differ in the Vulnerabilities They Find!</title>
+<updated>2026-07-08T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/activity/activity_notes/260708/" />
+<summary>AI Experiment Notes: AI Models Differ in the Vulnerabilities They Find!</summary>
+<content type="html">&lt;p&gt;AI Experiment Notes: AI Models Differ in the Vulnerabilities They Find!&lt;/p&gt;&lt;p&gt;Original title: AI検証ノート：AIが見つける脆弱性に違い！&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/activity/activity_notes/260708/"&gt;AI Experiment Notes: AI Models Differ in the Vulnerabilities They Find!&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fsg-aisi%2Fsystem-evaluation-guidance</id>
+<title>Singapore AISI: How should evaluators test AI systems (as opposed to models)?</title>
+<updated>2026-07-08T00:00:00Z</updated>
+<link rel="alternate" href="https://sgaisi.sg/resources/how-should-evaluators-test-ai-systems-as-opposed-to-models" />
+<summary>How should evaluators test AI systems (as opposed to models)?</summary>
+<content type="html">&lt;p&gt;How should evaluators test AI systems (as opposed to models)?&lt;/p&gt;&lt;p&gt;&lt;a href="https://sgaisi.sg/resources/how-should-evaluators-test-ai-systems-as-opposed-to-models"&gt;How should evaluators test AI systems (as opposed to models)?&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fca-caisi%2Fevaluation-reporting-guidance</id>
+<title>CAISI (Canada): What information should AI evaluators share?</title>
+<updated>2026-07-08T00:00:00Z</updated>
+<link rel="alternate" href="https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute/what-information-should-ai-evaluators-share" />
+<summary>What information should AI evaluators share?</summary>
+<content type="html">&lt;p&gt;What information should AI evaluators share?&lt;/p&gt;&lt;p&gt;&lt;a href="https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute/what-information-should-ai-evaluators-share"&gt;What information should AI evaluators share?&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Ffr-inesia%2Fevaluation-prioritisation-guidance</id>
+<title>INESIA (France): What should evaluators prioritise when resources are limited?</title>
+<updated>2026-07-08T00:00:00Z</updated>
+<link rel="alternate" href="https://www.sgdsn.gouv.fr/publications/what-should-evaluators-prioritise-when-resources-are-limited" />
+<summary>What should evaluators prioritise when resources are limited?</summary>
+<content type="html">&lt;p&gt;What should evaluators prioritise when resources are limited?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.sgdsn.gouv.fr/publications/what-should-evaluators-prioritise-when-resources-are-limited"&gt;What should evaluators prioritise when resources are limited?&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fsingapore-red-teaming-2026</id>
+<title>IMDA and Terra Systems, with J-AISI (Japan): Singapore AI Safety Red Teaming Challenge 2026 Report</title>
+<updated>2026-07-07T00:00:00Z</updated>
+<link rel="alternate" href="https://sgaisi.sg/resources/singapore-ai-safety-red-teaming-challenge-2026/" />
+<summary>Singapore AI Safety Red Teaming Challenge 2026 Report</summary>
+<content type="html">&lt;p&gt;Singapore AI Safety Red Teaming Challenge 2026 Report&lt;/p&gt;&lt;p&gt;&lt;a href="https://sgaisi.sg/resources/singapore-ai-safety-red-teaming-challenge-2026/"&gt;Singapore AI Safety Red Teaming Challenge 2026 Report&lt;/a&gt;&lt;/p&gt;</content>
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fengineering-playbook</id>
+<title>UK AISI (United Kingdom): AISI Engineering Playbook</title>
+<updated>2026-06-18T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/releasing-aisis-engineering-playbook" />
+<summary>AISI Engineering Playbook</summary>
+<content type="html">&lt;p&gt;AISI Engineering Playbook&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/releasing-aisis-engineering-playbook"&gt;AISI Engineering Playbook&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Frealitytest-how-people-probe-ai-identity-and-whether-models-disclose-it</id>
+<title>UK AISI (United Kingdom): RealityTest: How People Probe AI Identity and Whether Models Disclose It</title>
+<updated>2026-06-08T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2606.00168" />
+<summary>RealityTest: How People Probe AI Identity and Whether Models Disclose It</summary>
+<content type="html">&lt;p&gt;RealityTest: How People Probe AI Identity and Whether Models Disclose It&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2606.00168"&gt;RealityTest: How People Probe AI Identity and Whether Models Disclose It&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fno-ki-norge%2Fki-procurement-guidance-2026</id>
+<title>KI Norge (Norway): Use the market to meet AI needs</title>
+<updated>2026-06-02T00:00:00Z</updated>
+<link rel="alternate" href="https://ki.norge.no/veiledning/anskaffe-ki-system" />
+<summary>Use the market to meet AI needs</summary>
+<content type="html">&lt;p&gt;Use the market to meet AI needs&lt;/p&gt;&lt;p&gt;Original title: Bruk markedet til å dekke KI-behov&lt;/p&gt;&lt;p&gt;&lt;a href="https://ki.norge.no/veiledning/anskaffe-ki-system"&gt;Use the market to meet AI needs&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Floss-of-oversight-how-ai-systems-may-become-harder-to-audit-monitor-and-investigate</id>
+<title>UK AISI (United Kingdom): Loss of Oversight: How AI systems may become harder to audit, monitor, and investigate</title>
+<updated>2026-05-21T00:00:00Z</updated>
+<link rel="alternate" href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a0ed93f9b4a6a65994235d8_Loss_of_Oversight%20%287%29.pdf" />
+<summary>Loss of Oversight: How AI systems may become harder to audit, monitor, and investigate</summary>
+<content type="html">&lt;p&gt;Loss of Oversight: How AI systems may become harder to audit, monitor, and investigate&lt;/p&gt;&lt;p&gt;&lt;a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6a0ed93f9b4a6a65994235d8_Loss_of_Oversight%20%287%29.pdf"&gt;Loss of Oversight: How AI systems may become harder to audit, monitor, and investigate&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fdata-quality-checklist</id>
+<title>J-AISI (Japan): Data quality management checklist (Version 1.00)</title>
+<updated>2026-05-14T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/file/Data_quality_management_checklist.xlsx" />
+<summary>Data quality management checklist (Version 1.00)</summary>
+<content type="html">&lt;p&gt;Data quality management checklist (Version 1.00)&lt;/p&gt;&lt;p&gt;Original title: データ品質マネジメントチェックリスト (Version 1.00)&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/file/Data_quality_management_checklist.xlsx"&gt;Data quality management checklist (Version 1.00)&lt;/a&gt;&lt;/p&gt;</content>
+<category term="reliability" label="Reliability" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fcaisi-evaluation-of-deepseek-v4-pro</id>
+<title>CAISSI (United States): CAISI Evaluation of DeepSeek V4 Pro</title>
+<updated>2026-05-01T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro" />
+<summary>CAISI Evaluation of DeepSeek V4 Pro</summary>
+<content type="html">&lt;p&gt;CAISI Evaluation of DeepSeek V4 Pro&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro"&gt;CAISI Evaluation of DeepSeek V4 Pro&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fask-don-t-tell-reducing-sycophancy-in-large-language-models</id>
+<title>UK AISI (United Kingdom): Ask don't tell: Reducing sycophancy in large language models</title>
+<updated>2026-04-28T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2602.23971" />
+<summary>Ask don't tell: Reducing sycophancy in large language models</summary>
+<content type="html">&lt;p&gt;Ask don&amp;#x27;t tell: Reducing sycophancy in large language models&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2602.23971"&gt;Ask don&amp;#x27;t tell: Reducing sycophancy in large language models&lt;/a&gt;&lt;/p&gt;</content>
+<category term="reliability" label="Reliability" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fnational-status-report-2025</id>
+<title>J-AISI (Japan): National Status Report on AI Safety in Japan 2025</title>
+<updated>2026-04-28T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/j-aisi_report_2025_en.pdf" />
+<summary>National Status Report on AI Safety in Japan 2025</summary>
+<content type="html">&lt;p&gt;National Status Report on AI Safety in Japan 2025&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/j-aisi_report_2025_en.pdf"&gt;National Status Report on AI Safety in Japan 2025&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fevaluating-whether-ai-models-would-sabotage-ai-safety-research</id>
+<title>UK AISI (United Kingdom): Evaluating whether AI models would sabotage AI safety research</title>
+<updated>2026-04-27T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2604.24618" />
+<summary>Evaluating whether AI models would sabotage AI safety research</summary>
+<content type="html">&lt;p&gt;Evaluating whether AI models would sabotage AI safety research&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2604.24618"&gt;Evaluating whether AI models would sabotage AI safety research&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fpropensity-inference-environmental-contributors-to-llm-behaviour</id>
+<title>UK AISI (United Kingdom): Propensity Inference: Environmental Contributors to LLM Behaviour</title>
+<updated>2026-04-24T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2604.21098" />
+<summary>Propensity Inference: Environmental Contributors to LLM Behaviour</summary>
+<content type="html">&lt;p&gt;Propensity Inference: Environmental Contributors to LLM Behaviour&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2604.21098"&gt;Propensity Inference: Environmental Contributors to LLM Behaviour&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fconformity-assessment-2025</id>
+<title>J-AISI (Japan): FY 2025 Conformity Assessment Sub-Working Group Activity Report</title>
+<updated>2026-04-23T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/conformity_assessment_swg_report_ja.pdf" />
+<summary>FY 2025 Conformity Assessment Sub-Working Group Activity Report</summary>
+<content type="html">&lt;p&gt;FY 2025 Conformity Assessment Sub-Working Group Activity Report&lt;/p&gt;&lt;p&gt;Original title: 適合性評価サブワーキンググループ（適合性評価SWG）2025年度活動報告書&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/conformity_assessment_swg_report_ja.pdf"&gt;FY 2025 Conformity Assessment Sub-Working Group Activity Report&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fevaluation-environment-2025</id>
+<title>J-AISI (Japan): AI Safety Evaluation Environment Task Force study report (FY 2025 edition)</title>
+<updated>2026-04-15T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/20260415_2_aisev_taskforce_studyreport_ja.pdf" />
+<summary>AI Safety Evaluation Environment Task Force study report (FY 2025 edition)</summary>
+<content type="html">&lt;p&gt;AI Safety Evaluation Environment Task Force study report (FY 2025 edition)&lt;/p&gt;&lt;p&gt;Original title: AIセーフティ評価環境 検討タスクフォース 検討報告書 (2025年度版)&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/20260415_2_aisev_taskforce_studyreport_ja.pdf"&gt;AI Safety Evaluation Environment Task Force study report (FY 2025 edition)&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fgazette-validation-data</id>
+<title>J-AISI (Japan): Dataset of legal amendment provisions from the Official Gazette</title>
+<updated>2026-04-15T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/file/20260415_data_quality_swg_report_gazette_data.zip" />
+<summary>Dataset of legal amendment provisions from the Official Gazette</summary>
+<content type="html">&lt;p&gt;Dataset of legal amendment provisions from the Official Gazette&lt;/p&gt;&lt;p&gt;Original title: 官報法令改正条文データセット&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/file/20260415_data_quality_swg_report_gazette_data.zip"&gt;Dataset of legal amendment provisions from the Official Gazette&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fdata-quality-activities-2025</id>
+<title>J-AISI (Japan): FY 2025 Data Quality Sub-Working Group Activity Report</title>
+<updated>2026-04-15T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/20260415_data_quality_swg_report_ja.pdf" />
+<summary>FY 2025 Data Quality Sub-Working Group Activity Report</summary>
+<content type="html">&lt;p&gt;FY 2025 Data Quality Sub-Working Group Activity Report&lt;/p&gt;&lt;p&gt;Original title: データ品質サブワーキンググループ（データ品質SWG）2025年度活動報告書&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/20260415_data_quality_swg_report_ja.pdf"&gt;FY 2025 Data Quality Sub-Working Group Activity Report&lt;/a&gt;&lt;/p&gt;</content>
+<category term="reliability" label="Reliability" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fhealthcare-evaluation-guide</id>
+<title>J-AISI (Japan): Guide to Evaluation Perspectives on AI Safety in the Healthcare Sector, version 1.0</title>
+<updated>2026-04-02T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/20260402_healthcare_ai_safety_eval_v1.0_en.pdf" />
+<summary>Guide to Evaluation Perspectives on AI Safety in the Healthcare Sector, version 1.0</summary>
+<content type="html">&lt;p&gt;Guide to Evaluation Perspectives on AI Safety in the Healthcare Sector, version 1.0&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/20260402_healthcare_ai_safety_eval_v1.0_en.pdf"&gt;Guide to Evaluation Perspectives on AI Safety in the Healthcare Sector, version 1.0&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fhow-are-ai-agents-used-evidence-from-177-000-mcp-tools</id>
+<title>UK AISI (United Kingdom): How are AI agents used? Evidence from 177,000 MCP tools</title>
+<updated>2026-03-26T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2603.23802" />
+<summary>How are AI agents used? Evidence from 177,000 MCP tools</summary>
+<content type="html">&lt;p&gt;How are AI agents used? Evidence from 177,000 MCP tools&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2603.23802"&gt;How are AI agents used? Evidence from 177,000 MCP tools&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Finsights-ai-agent-security-large-scale-red-teaming-competition</id>
+<title>CAISSI (United States): Insights into AI Agent Security from a Large-Scale Red-Teaming Competition</title>
+<updated>2026-03-23T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/blogs/caissi-research-blog/insights-ai-agent-security-large-scale-red-teaming-competition" />
+<summary>Insights into AI Agent Security from a Large-Scale Red-Teaming Competition</summary>
+<content type="html">&lt;p&gt;Insights into AI Agent Security from a Large-Scale Red-Teaming Competition&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/blogs/caissi-research-blog/insights-ai-agent-security-large-scale-red-teaming-competition"&gt;Insights into AI Agent Security from a Large-Scale Red-Teaming Competition&lt;/a&gt;&lt;/p&gt;</content>
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fquantifying-frontier-llm-capabilities-for-container-sandbox-escape</id>
+<title>UK AISI (United Kingdom): Quantifying Frontier LLM Capabilities for Container Sandbox Escape</title>
+<updated>2026-03-23T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2603.02277" />
+<summary>Quantifying Frontier LLM Capabilities for Container Sandbox Escape</summary>
+<content type="html">&lt;p&gt;Quantifying Frontier LLM Capabilities for Container Sandbox Escape&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2603.02277"&gt;Quantifying Frontier LLM Capabilities for Container Sandbox Escape&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fmeasuring-ai-agents-progress-on-multi-step-cyber-attack-scenarios</id>
+<title>UK AISI (United Kingdom): Measuring AI Agents' Progress on Multi-Step Cyber Attack Scenarios</title>
+<updated>2026-03-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2603.11214" />
+<summary>Measuring AI Agents' Progress on Multi-Step Cyber Attack Scenarios</summary>
+<content type="html">&lt;p&gt;Measuring AI Agents&amp;#x27; Progress on Multi-Step Cyber Attack Scenarios&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2603.11214"&gt;Measuring AI Agents&amp;#x27; Progress on Multi-Step Cyber Attack Scenarios&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fchallenges-to-the-monitoring-of-deployed-ai-systems</id>
+<title>CAISSI (United States): Challenges to the Monitoring of Deployed AI Systems</title>
+<updated>2026-03-06T00:00:00Z</updated>
+<link rel="alternate" href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-4.pdf" />
+<summary>Challenges to the Monitoring of Deployed AI Systems</summary>
+<content type="html">&lt;p&gt;Challenges to the Monitoring of Deployed AI Systems&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-4.pdf"&gt;Challenges to the Monitoring of Deployed AI Systems&lt;/a&gt;&lt;/p&gt;</content>
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fa-multi-turn-framework-for-evaluating-ai-misuse-in-fraud-and-cybercrime-scenarios</id>
+<title>UK AISI (United Kingdom): A Multi-Turn Framework for Evaluating AI Misuse in Fraud and Cybercrime Scenarios</title>
+<updated>2026-02-26T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2602.21831" />
+<summary>A Multi-Turn Framework for Evaluating AI Misuse in Fraud and Cybercrime Scenarios</summary>
+<content type="html">&lt;p&gt;A Multi-Turn Framework for Evaluating AI Misuse in Fraud and Cybercrime Scenarios&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2602.21831"&gt;A Multi-Turn Framework for Evaluating AI Misuse in Fraud and Cybercrime Scenarios&lt;/a&gt;&lt;/p&gt;</content>
+<category term="crime_fakes" label="Crime and fakes" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Finspect-scout</id>
+<title>UK AISI (United Kingdom): Inspect Scout</title>
+<updated>2026-02-25T00:00:00Z</updated>
+<link rel="alternate" href="https://meridianlabs-ai.github.io/inspect_scout/" />
+<summary>Inspect Scout</summary>
+<content type="html">&lt;p&gt;Inspect Scout&lt;/p&gt;&lt;p&gt;&lt;a href="https://meridianlabs-ai.github.io/inspect_scout/"&gt;Inspect Scout&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fanalyzing-transcripts-ai-agent-evaluations</id>
+<title>CAISSI (United States): Analyzing Transcripts from AI Agent Evaluations</title>
+<updated>2026-02-18T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/blogs/caissi-research-blog/analyzing-transcripts-ai-agent-evaluations" />
+<summary>Analyzing Transcripts from AI Agent Evaluations</summary>
+<content type="html">&lt;p&gt;Analyzing Transcripts from AI Agent Evaluations&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/blogs/caissi-research-blog/analyzing-transcripts-ai-agent-evaluations"&gt;Analyzing Transcripts from AI Agent Evaluations&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fboundary-point-jailbreaking-of-black-box-llms</id>
+<title>UK AISI (United Kingdom): Boundary Point Jailbreaking of Black-Box LLMs</title>
+<updated>2026-02-17T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2602.15001" />
+<summary>Boundary Point Jailbreaking of Black-Box LLMs</summary>
+<content type="html">&lt;p&gt;Boundary Point Jailbreaking of Black-Box LLMs&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2602.15001"&gt;Boundary Point Jailbreaking of Black-Box LLMs&lt;/a&gt;&lt;/p&gt;</content>
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fexpanding-ai-evaluation-toolbox-statistical-models</id>
+<title>CAISSI (United States): Expanding the AI Evaluation Toolbox with Statistical Models</title>
+<updated>2026-02-17T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/publications/expanding-ai-evaluation-toolbox-statistical-models" />
+<summary>Expanding the AI Evaluation Toolbox with Statistical Models</summary>
+<content type="html">&lt;p&gt;Expanding the AI Evaluation Toolbox with Statistical Models&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/publications/expanding-ai-evaluation-toolbox-statistical-models"&gt;Expanding the AI Evaluation Toolbox with Statistical Models&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Ffr-inesia%2Froadmap-2026-2027</id>
+<title>INESIA (France): Feuille de route INESIA 2026-2027</title>
+<updated>2026-02-12T00:00:00Z</updated>
+<link rel="alternate" href="https://www.entreprises.gouv.fr/espace-presse/linstitut-national-pour-levaluation-et-la-securite-de-lia-adopte-sa-feuille-de-route" />
+<summary>Feuille de route INESIA 2026-2027</summary>
+<content type="html">&lt;p&gt;Feuille de route INESIA 2026-2027&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.entreprises.gouv.fr/espace-presse/linstitut-national-pour-levaluation-et-la-securite-de-lia-adopte-sa-feuille-de-route"&gt;Feuille de route INESIA 2026-2027&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fchief-ai-officer-guide</id>
+<title>J-AISI (Japan): Chief AI Officer Guidebook, version 1.00</title>
+<updated>2026-02-05T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/260317_caio_guidebook_v1.00_en.pdf" />
+<summary>Chief AI Officer Guidebook, version 1.00</summary>
+<content type="html">&lt;p&gt;Chief AI Officer Guidebook, version 1.00&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/260317_caio_guidebook_v1.00_en.pdf"&gt;Chief AI Officer Guidebook, version 1.00&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fchief-ai-officer-manual</id>
+<title>J-AISI (Japan): Practical Manual for Establishing a Chief AI Officer and Implementing AI Governance, version 1.00</title>
+<updated>2026-02-05T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/260317_caio_ai_governance_practical_manual_v1.00_en.pdf" />
+<summary>Practical Manual for Establishing a Chief AI Officer and Implementing AI Governance, version 1.00</summary>
+<content type="html">&lt;p&gt;Practical Manual for Establishing a Chief AI Officer and Implementing AI Governance, version 1.00&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/260317_caio_ai_governance_practical_manual_v1.00_en.pdf"&gt;Practical Manual for Establishing a Chief AI Officer and Implementing AI Governance, version 1.00&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Finternational-ai-safety-report-2026</id>
+<title>International AI Safety Report, with UK AISI (United Kingdom): International AI Safety Report 2026</title>
+<updated>2026-02-03T00:00:00Z</updated>
+<link rel="alternate" href="https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026" />
+<summary>International AI Safety Report 2026</summary>
+<content type="html">&lt;p&gt;International AI Safety Report 2026&lt;/p&gt;&lt;p&gt;&lt;a href="https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026"&gt;International AI Safety Report 2026&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fpractices-for-automated-benchmark-evaluations-of-language-models-initial-public-draft</id>
+<title>CAISSI (United States): Practices for Automated Benchmark Evaluations of Language Models, initial public draft</title>
+<updated>2026-01-30T00:00:00Z</updated>
+<link rel="alternate" href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-2.ipd.pdf" />
+<summary>Practices for Automated Benchmark Evaluations of Language Models, initial public draft</summary>
+<content type="html">&lt;p&gt;Practices for Automated Benchmark Evaluations of Language Models, initial public draft&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-2.ipd.pdf"&gt;Practices for Automated Benchmark Evaluations of Language Models, initial public draft&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fkr-aisi%2Fsg-kr-agent-data-leakage</id>
+<title>Korea AISI (South Korea), Singapore AISI: An Evaluation of Data Leakage Risks in Tool-Using LLM Agents in Realistic Scenarios</title>
+<updated>2026-01-19T00:00:00Z</updated>
+<link rel="alternate" href="https://sgaisi.sg/wp-api/wp-content/uploads/2026/06/SG_KR_AISI_Agent_Evaluation_Data_Leakage_2026.pdf" />
+<summary>An Evaluation of Data Leakage Risks in Tool-Using LLM Agents in Realistic Scenarios</summary>
+<content type="html">&lt;p&gt;An Evaluation of Data Leakage Risks in Tool-Using LLM Agents in Realistic Scenarios&lt;/p&gt;&lt;p&gt;&lt;a href="https://sgaisi.sg/wp-api/wp-content/uploads/2026/06/SG_KR_AISI_Agent_Evaluation_Data_Leakage_2026.pdf"&gt;An Evaluation of Data Leakage Risks in Tool-Using LLM Agents in Realistic Scenarios&lt;/a&gt;&lt;/p&gt;</content>
+<category term="reliability" label="Reliability" />
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fai-incident-response-approach-book</id>
+<title>J-AISI (Japan): AI Incident Response Approach Book</title>
+<updated>2026-01-09T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/ai-irs_v1.0_ja.pdf" />
+<summary>AI Incident Response Approach Book</summary>
+<content type="html">&lt;p&gt;AI Incident Response Approach Book&lt;/p&gt;&lt;p&gt;Original title: AIインシデントレスポンス・アプローチブック&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/ai-irs_v1.0_ja.pdf"&gt;AI Incident Response Approach Book&lt;/a&gt;&lt;/p&gt;</content>
+<category term="reliability" label="Reliability" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Faisi-frontier-ai-trends-report-2025</id>
+<title>UK AISI (United Kingdom): AISI Frontier AI Trends Report (2025)</title>
+<updated>2025-12-18T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/frontier-ai-trends-report" />
+<summary>AISI Frontier AI Trends Report (2025)</summary>
+<content type="html">&lt;p&gt;AISI Frontier AI Trends Report (2025)&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/frontier-ai-trends-report"&gt;AISI Frontier AI Trends Report (2025)&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fasync-control-stress-testing-asynchronous-control-measures-for-llm-agents</id>
+<title>UK AISI (United Kingdom): Async Control: Stress-testing Asynchronous Control Measures for LLM Agents</title>
+<updated>2025-12-16T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2512.13526" />
+<summary>Async Control: Stress-testing Asynchronous Control Measures for LLM Agents</summary>
+<content type="html">&lt;p&gt;Async Control: Stress-testing Asynchronous Control Measures for LLM Agents&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2512.13526"&gt;Async Control: Stress-testing Asynchronous Control Measures for LLM Agents&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fcaisi-evaluation-of-kimi-k2-thinking</id>
+<title>CAISSI (United States): CAISI Evaluation of Kimi K2 Thinking</title>
+<updated>2025-12-12T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/news-events/news/2025/12/caisi-evaluation-kimi-k2-thinking" />
+<summary>CAISI Evaluation of Kimi K2 Thinking</summary>
+<content type="html">&lt;p&gt;CAISI Evaluation of Kimi K2 Thinking&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/news-events/news/2025/12/caisi-evaluation-kimi-k2-thinking"&gt;CAISI Evaluation of Kimi K2 Thinking&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fauditing-games-for-sandbagging</id>
+<title>UK AISI (United Kingdom): Auditing Games for Sandbagging</title>
+<updated>2025-12-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2512.07810" />
+<summary>Auditing Games for Sandbagging</summary>
+<content type="html">&lt;p&gt;Auditing Games for Sandbagging&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2512.07810"&gt;Auditing Games for Sandbagging&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fthe-levers-of-political-persuasion-with-conversational-ai</id>
+<title>UK AISI (United Kingdom): The Levers of Political Persuasion with Conversational AI</title>
+<updated>2025-12-04T00:00:00Z</updated>
+<link rel="alternate" href="https://www.arxiv.org/abs/2507.13919" />
+<summary>The Levers of Political Persuasion with Conversational AI</summary>
+<content type="html">&lt;p&gt;The Levers of Political Persuasion with Conversational AI&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.arxiv.org/abs/2507.13919"&gt;The Levers of Political Persuasion with Conversational AI&lt;/a&gt;&lt;/p&gt;</content>
+<category term="influence" label="Influence" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fcheating-ai-agent-evaluations</id>
+<title>CAISSI (United States): Cheating On AI Agent Evaluations</title>
+<updated>2025-12-02T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/blogs/caissi-research-blog/cheating-ai-agent-evaluations" />
+<summary>Cheating On AI Agent Evaluations</summary>
+<content type="html">&lt;p&gt;Cheating On AI Agent Evaluations&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/blogs/caissi-research-blog/cheating-ai-agent-evaluations"&gt;Cheating On AI Agent Evaluations&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fuk-aisi-alignment-evaluation-case-study</id>
+<title>UK AISI (United Kingdom): UK AISI Alignment Evaluation Case-Study</title>
+<updated>2025-11-26T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2604.00788" />
+<summary>UK AISI Alignment Evaluation Case-Study</summary>
+<content type="html">&lt;p&gt;UK AISI Alignment Evaluation Case-Study&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2604.00788"&gt;UK AISI Alignment Evaluation Case-Study&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fspecific-influence-safety</id>
+<title>J-AISI (Japan): Report on the Specific Influence on AI Safety</title>
+<updated>2025-10-31T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/20251031_en.pdf" />
+<summary>Report on the Specific Influence on AI Safety</summary>
+<content type="html">&lt;p&gt;Report on the Specific Influence on AI Safety&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/20251031_en.pdf"&gt;Report on the Specific Influence on AI Safety&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Funderstanding-ai-trajectories-mapping-the-limitations-of-current-ai-systems</id>
+<title>UK AISI (United Kingdom): Understanding AI Trajectories: Mapping the Limitations of Current AI Systems</title>
+<updated>2025-10-23T00:00:00Z</updated>
+<link rel="alternate" href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/68fb86aa2c3b1b7ea6251cc1_Understanding%20AI%20Trajectories%20%2824_10%20update%29.pdf" />
+<summary>Understanding AI Trajectories: Mapping the Limitations of Current AI Systems</summary>
+<content type="html">&lt;p&gt;Understanding AI Trajectories: Mapping the Limitations of Current AI Systems&lt;/p&gt;&lt;p&gt;&lt;a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/68fb86aa2c3b1b7ea6251cc1_Understanding%20AI%20Trajectories%20%2824_10%20update%29.pdf"&gt;Understanding AI Trajectories: Mapping the Limitations of Current AI Systems&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fcontrolarena</id>
+<title>UK AISI (United Kingdom): ControlArena</title>
+<updated>2025-10-22T00:00:00Z</updated>
+<link rel="alternate" href="https://control-arena.aisi.org.uk/" />
+<summary>ControlArena</summary>
+<content type="html">&lt;p&gt;ControlArena&lt;/p&gt;&lt;p&gt;&lt;a href="https://control-arena.aisi.org.uk/"&gt;ControlArena&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fpoisoning-attacks-on-llms-require-a-near-constant-number-of-poison-samples</id>
+<title>UK AISI (United Kingdom): Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples</title>
+<updated>2025-10-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2510.07192" />
+<summary>Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples</summary>
+<content type="html">&lt;p&gt;Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2510.07192"&gt;Poisoning Attacks on LLMs Require a Near-constant Number of Poison Samples&lt;/a&gt;&lt;/p&gt;</content>
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fconversational-ai-increases-political-knowledge-as-effectively-as-self-directed-internet-search</id>
+<title>UK AISI (United Kingdom): Conversational AI increases political knowledge as effectively as self-directed internet search</title>
+<updated>2025-09-30T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2509.05219" />
+<summary>Conversational AI increases political knowledge as effectively as self-directed internet search</summary>
+<content type="html">&lt;p&gt;Conversational AI increases political knowledge as effectively as self-directed internet search&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2509.05219"&gt;Conversational AI increases political knowledge as effectively as self-directed internet search&lt;/a&gt;&lt;/p&gt;</content>
+<category term="influence" label="Influence" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fevaluation-of-deepseek-ai-models</id>
+<title>CAISSI (United States): Evaluation of DeepSeek AI Models</title>
+<updated>2025-09-30T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/document/caisi-evaluation-deepseek-ai-models-report" />
+<summary>Evaluation of DeepSeek AI Models</summary>
+<content type="html">&lt;p&gt;Evaluation of DeepSeek AI Models&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/document/caisi-evaluation-deepseek-ai-models-report"&gt;Evaluation of DeepSeek AI Models&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="safeguards" label="Safeguards" />
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Faisev</id>
+<title>J-AISI (Japan): AI Safety Evaluation Environment</title>
+<updated>2025-09-12T00:00:00Z</updated>
+<link rel="alternate" href="https://github.com/Japan-AISI/aisev/blob/main/README-en.md" />
+<summary>AI Safety Evaluation Environment</summary>
+<content type="html">&lt;p&gt;AI Safety Evaluation Environment&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Japan-AISI/aisev/blob/main/README-en.md"&gt;AI Safety Evaluation Environment&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Finspect-sandboxing-toolkit</id>
+<title>UK AISI (United Kingdom): Inspect Sandboxing Toolkit</title>
+<updated>2025-08-07T00:00:00Z</updated>
+<link rel="alternate" href="https://github.com/UKGovernmentBEIS/aisi-sandboxing" />
+<summary>Inspect Sandboxing Toolkit</summary>
+<content type="html">&lt;p&gt;Inspect Sandboxing Toolkit&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/UKGovernmentBEIS/aisi-sandboxing"&gt;Inspect Sandboxing Toolkit&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fca-caisi%2Fnetwork-agentic-2025</id>
+<title>International Network of AI Safety Institutes, with CAISI (Canada), EU AI Office, INESIA (France), J-AISI (Japan), Kenya AI Safety Institute, Korea AISI (South Korea), Singapore AISI, UK AISI (United Kingdom): Improving Methodologies for Agentic Evaluations Across Domains: Leakage of Sensitive Information, Fraud and Cybersecurity Threats</title>
+<updated>2025-07-17T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2601.15679" />
+<summary>Improving Methodologies for Agentic Evaluations Across Domains: Leakage of Sensitive Information, Fraud and Cybersecurity Threats</summary>
+<content type="html">&lt;p&gt;Improving Methodologies for Agentic Evaluations Across Domains: Leakage of Sensitive Information, Fraud and Cybersecurity Threats&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2601.15679"&gt;Improving Methodologies for Agentic Evaluations Across Domains: Leakage of Sensitive Information, Fraud and Cybersecurity Threats&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="crime_fakes" label="Crime and fakes" />
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Faisi-protocol-for-elicitation-experiments</id>
+<title>UK AISI (United Kingdom): AISI Protocol for Elicitation Experiments</title>
+<updated>2025-07-16T00:00:00Z</updated>
+<link rel="alternate" href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/68778c08bd1d69a31d4775e5_Elicitation%20Best%20Practices%202.pdf" />
+<summary>AISI Protocol for Elicitation Experiments</summary>
+<content type="html">&lt;p&gt;AISI Protocol for Elicitation Experiments&lt;/p&gt;&lt;p&gt;&lt;a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/68778c08bd1d69a31d4775e5_Elicitation%20Best%20Practices%202.pdf"&gt;AISI Protocol for Elicitation Experiments&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fskewed-score-a-statistical-framework-to-assess-autograders</id>
+<title>UK AISI (United Kingdom): Skewed Score: A statistical framework to assess autograders</title>
+<updated>2025-07-09T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2507.03772" />
+<summary>Skewed Score: A statistical framework to assess autograders</summary>
+<content type="html">&lt;p&gt;Skewed Score: A statistical framework to assess autograders&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2507.03772"&gt;Skewed Score: A statistical framework to assess autograders&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fca-caisi%2Fsynthetic-content-research-agenda</id>
+<title>CAISI (Canada): Research Agenda on Risks from Synthetic Content</title>
+<updated>2025-07-01T00:00:00Z</updated>
+<link rel="alternate" href="https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute/research-agenda-risks-synthetic-content" />
+<summary>Research Agenda on Risks from Synthetic Content</summary>
+<content type="html">&lt;p&gt;Research Agenda on Risks from Synthetic Content&lt;/p&gt;&lt;p&gt;&lt;a href="https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute/research-agenda-risks-synthetic-content"&gt;Research Agenda on Risks from Synthetic Content&lt;/a&gt;&lt;/p&gt;</content>
+<category term="crime_fakes" label="Crime and fakes" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fbusiness-demonstration-vision</id>
+<title>J-AISI (Japan): Vision paper: business demonstration on AI safety evaluation to promote the use of AI, towards realising an AI society in which trust and innovation coexist</title>
+<updated>2025-06-30T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/VisionPaper_v2.0_jp.pdf" />
+<summary>Vision paper: business demonstration on AI safety evaluation to promote the use of AI, towards realising an AI society in which trust and innovation coexist</summary>
+<content type="html">&lt;p&gt;Vision paper: business demonstration on AI safety evaluation to promote the use of AI, towards realising an AI society in which trust and innovation coexist&lt;/p&gt;&lt;p&gt;Original title: ビジョンペーパー AI利活用促進に向けたAIセーフティ評価に関する事業実証 ～信頼とイノベーションが両立するAI社会の実現に向けて～&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/VisionPaper_v2.0_jp.pdf"&gt;Vision paper: business demonstration on AI safety evaluation to promote the use of AI, towards realising an AI society in which trust and innovation coexist&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Finspect-cyber</id>
+<title>UK AISI (United Kingdom): Inspect Cyber</title>
+<updated>2025-06-26T00:00:00Z</updated>
+<link rel="alternate" href="https://inspect.cyber.aisi.org.uk/" />
+<summary>Inspect Cyber</summary>
+<content type="html">&lt;p&gt;Inspect Cyber&lt;/p&gt;&lt;p&gt;&lt;a href="https://inspect.cyber.aisi.org.uk/"&gt;Inspect Cyber&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fan-example-safety-case-for-safeguards-against-misuse</id>
+<title>UK AISI (United Kingdom): An Example Safety Case for Safeguards Against Misuse</title>
+<updated>2025-05-29T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2505.18003" />
+<summary>An Example Safety Case for Safeguards Against Misuse</summary>
+<content type="html">&lt;p&gt;An Example Safety Case for Safeguards Against Misuse&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2505.18003"&gt;An Example Safety Case for Safeguards Against Misuse&lt;/a&gt;&lt;/p&gt;</content>
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fhibayes</id>
+<title>UK AISI (United Kingdom): HiBayES</title>
+<updated>2025-05-08T00:00:00Z</updated>
+<link rel="alternate" href="https://github.com/UKGovernmentBEIS/hibayes" />
+<summary>HiBayES</summary>
+<content type="html">&lt;p&gt;HiBayES&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/UKGovernmentBEIS/hibayes"&gt;HiBayES&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fresearch-agenda</id>
+<title>UK AISI (United Kingdom): Our Research Agenda</title>
+<updated>2025-05-06T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/research-agenda" />
+<summary>Our Research Agenda</summary>
+<content type="html">&lt;p&gt;Our Research Agenda&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/research-agenda"&gt;Our Research Agenda&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Freplibench-evaluating-the-autonomous-replication-capabilities-of-language-model-agents</id>
+<title>UK AISI (United Kingdom): RepliBench: Evaluating the autonomous replication capabilities of language model agents</title>
+<updated>2025-04-22T00:00:00Z</updated>
+<link rel="alternate" href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6807879ce7b1b5f5163f4a32_RepliBenchPaper.pdf" />
+<summary>RepliBench: Evaluating the autonomous replication capabilities of language model agents</summary>
+<content type="html">&lt;p&gt;RepliBench: Evaluating the autonomous replication capabilities of language model agents&lt;/p&gt;&lt;p&gt;&lt;a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/6807879ce7b1b5f5163f4a32_RepliBenchPaper.pdf"&gt;RepliBench: Evaluating the autonomous replication capabilities of language model agents&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fhow-to-evaluate-control-measures-for-llm-agents-a-trajectory-from-today-to-superintelligence</id>
+<title>UK AISI (United Kingdom): How to evaluate control measures for LLM agents? A trajectory from today to superintelligence</title>
+<updated>2025-04-11T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2504.05259" />
+<summary>How to evaluate control measures for LLM agents? A trajectory from today to superintelligence</summary>
+<content type="html">&lt;p&gt;How to evaluate control measures for LLM agents? A trajectory from today to superintelligence&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2504.05259"&gt;How to evaluate control measures for LLM agents? A trajectory from today to superintelligence&lt;/a&gt;&lt;/p&gt;</content>
+<category term="loss_of_control" label="Loss of control" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fred-teaming-rag-results</id>
+<title>J-AISI (Japan): Guide to Red Teaming Methodology on AI Safety, supplementary document: report of red teaming results</title>
+<updated>2025-03-31T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/J5.E5_ai_safety_RT_supplement-2_report_of_red_teaming_results_v1.10_ja.pdf" />
+<summary>Guide to Red Teaming Methodology on AI Safety, supplementary document: report of red teaming results</summary>
+<content type="html">&lt;p&gt;Guide to Red Teaming Methodology on AI Safety, supplementary document: report of red teaming results&lt;/p&gt;&lt;p&gt;Original title: AIセーフティに関するレッドチーミング手法ガイド 別添：レッドチーミング実施結果報告書&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/J5.E5_ai_safety_RT_supplement-2_report_of_red_teaming_results_v1.10_ja.pdf"&gt;Guide to Red Teaming Methodology on AI Safety, supplementary document: report of red teaming results&lt;/a&gt;&lt;/p&gt;</content>
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fai-safety-approach-book</id>
+<title>J-AISI (Japan): Towards realising AI safety for the use of AI</title>
+<updated>2025-03-26T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/20250326_leaflet.pdf" />
+<summary>Towards realising AI safety for the use of AI</summary>
+<content type="html">&lt;p&gt;Towards realising AI safety for the use of AI&lt;/p&gt;&lt;p&gt;Original title: AI利活用のためのAIセーフティ実現に向けて&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/20250326_leaflet.pdf"&gt;Towards realising AI safety for the use of AI&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fknown-attacks-impacts</id>
+<title>J-AISI (Japan): Known Attacks and Their Impacts on AI Systems, second edition</title>
+<updated>2025-03-01T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/Known_Attacks_and_Their_Impacts_on_AI_Systems_V2_EN.pdf" />
+<summary>Known Attacks and Their Impacts on AI Systems, second edition</summary>
+<content type="html">&lt;p&gt;Known Attacks and Their Impacts on AI Systems, second edition&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/Known_Attacks_and_Their_Impacts_on_AI_Systems_V2_EN.pdf"&gt;Known Attacks and Their Impacts on AI Systems, second edition&lt;/a&gt;&lt;/p&gt;</content>
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fsg-aisi%2Fnetwork-multilingual-2025</id>
+<title>International Network of AI Safety Institutes, with Singapore AISI, CAISI (Canada), INESIA (France), J-AISI (Japan), Kenya AI Safety Institute, Korea AISI (South Korea), UK AISI (United Kingdom): Improving Methodologies for LLM Evaluations Across Global Languages</title>
+<updated>2025-02-10T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2601.15706" />
+<summary>Improving Methodologies for LLM Evaluations Across Global Languages</summary>
+<content type="html">&lt;p&gt;Improving Methodologies for LLM Evaluations Across Global Languages&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2601.15706"&gt;Improving Methodologies for LLM Evaluations Across Global Languages&lt;/a&gt;&lt;/p&gt;</content>
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fsafety-cases-a-scalable-approach-to-frontier-ai-safety</id>
+<title>UK AISI (United Kingdom): Safety Cases: A scalable approach to Frontier AI safety</title>
+<updated>2025-02-10T00:00:00Z</updated>
+<link rel="alternate" href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/67aa1ee70c744109b20a0032_SafetyCasesAScalableApproachToFrontierAISafety.pdf" />
+<summary>Safety Cases: A scalable approach to Frontier AI safety</summary>
+<content type="html">&lt;p&gt;Safety Cases: A scalable approach to Frontier AI safety&lt;/p&gt;&lt;p&gt;&lt;a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/67aa1ee70c744109b20a0032_SafetyCasesAScalableApproachToFrontierAISafety.pdf"&gt;Safety Cases: A scalable approach to Frontier AI safety&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Famais</id>
+<title>J-AISI (Japan): AMAIS: Activity Map on AI Safety</title>
+<updated>2025-02-07T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/Activity_Map_on_AI_Safety.pdf" />
+<summary>AMAIS: Activity Map on AI Safety</summary>
+<content type="html">&lt;p&gt;AMAIS: Activity Map on AI Safety&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/Activity_Map_on_AI_Safety.pdf"&gt;AMAIS: Activity Map on AI Safety&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fdata-quality-guide</id>
+<title>J-AISI (Japan): Data Quality Management Guidebook (Version 1.03)</title>
+<updated>2025-02-07T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/261118_Data_quality_management_guidebook_en.pdf" />
+<summary>Data Quality Management Guidebook (Version 1.03)</summary>
+<content type="html">&lt;p&gt;Data Quality Management Guidebook (Version 1.03)&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/261118_Data_quality_management_guidebook_en.pdf"&gt;Data Quality Management Guidebook (Version 1.03)&lt;/a&gt;&lt;/p&gt;</content>
+<category term="reliability" label="Reliability" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fnational-status-report-2024</id>
+<title>J-AISI (Japan): National Status Report on AI Safety in Japan 2024</title>
+<updated>2025-02-07T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/j-aisi_report_2024_en.pdf" />
+<summary>National Status Report on AI Safety in Japan 2024</summary>
+<content type="html">&lt;p&gt;National Status Report on AI Safety in Japan 2024&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/j-aisi_report_2024_en.pdf"&gt;National Status Report on AI Safety in Japan 2024&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fprinciples-for-evaluating-misuse-safeguards-of-frontier-ai-systems</id>
+<title>UK AISI (United Kingdom): Principles for evaluating misuse safeguards of frontier AI systems</title>
+<updated>2025-02-04T00:00:00Z</updated>
+<link rel="alternate" href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/67a23823ef4a296bb6c92dd4_Principles%20for%20Evaluating%20Misuse%20Safeguards%20of%20Frontier%20AI%20Systems%20%281%29.pdf" />
+<summary>Principles for evaluating misuse safeguards of frontier AI systems</summary>
+<content type="html">&lt;p&gt;Principles for evaluating misuse safeguards of frontier AI systems&lt;/p&gt;&lt;p&gt;&lt;a href="https://cdn.prod.website-files.com/663bd486c5e4c81588db7a1d/67a23823ef4a296bb6c92dd4_Principles%20for%20Evaluating%20Misuse%20Safeguards%20of%20Frontier%20AI%20Systems%20%281%29.pdf"&gt;Principles for evaluating misuse safeguards of frontier AI systems&lt;/a&gt;&lt;/p&gt;</content>
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fagent-hijacking-evaluations-2025</id>
+<title>CAISSI (United States): Technical Blog: Strengthening AI Agent Hijacking Evaluations</title>
+<updated>2025-01-17T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/news-events/news/2025/01/technical-blog-strengthening-ai-agent-hijacking-evaluations" />
+<summary>Technical Blog: Strengthening AI Agent Hijacking Evaluations</summary>
+<content type="html">&lt;p&gt;Technical Blog: Strengthening AI Agent Hijacking Evaluations&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/news-events/news/2025/01/technical-blog-strengthening-ai-agent-hijacking-evaluations"&gt;Technical Blog: Strengthening AI Agent Hijacking Evaluations&lt;/a&gt;&lt;/p&gt;</content>
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fjoint-pre-deployment-test-openai-o1</id>
+<title>US AI Safety Institute, with UK AISI (United Kingdom), CAISSI (United States): Joint Pre-Deployment Test: OpenAI o1</title>
+<updated>2024-12-18T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/document/aisi-pre-deployment-evaluation-openai-o1-december-2024" />
+<summary>Joint Pre-Deployment Test: OpenAI o1</summary>
+<content type="html">&lt;p&gt;Joint Pre-Deployment Test: OpenAI o1&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/document/aisi-pre-deployment-evaluation-openai-o1-december-2024"&gt;Joint Pre-Deployment Test: OpenAI o1&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="bio_chemical" label="Bio and chemical" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Flong-form-tasks</id>
+<title>UK AISI (United Kingdom): Long-Form Tasks: A Methodology for Evaluating Scientific Assistants</title>
+<updated>2024-12-03T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/long-form-tasks" />
+<summary>Long-Form Tasks: A Methodology for Evaluating Scientific Assistants</summary>
+<content type="html">&lt;p&gt;Long-Form Tasks: A Methodology for Evaluating Scientific Assistants&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/long-form-tasks"&gt;Long-Form Tasks: A Methodology for Evaluating Scientific Assistants&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fsg-aisi%2Fnetwork-pilot-2024</id>
+<title>Singapore AISI, CAISSI (United States), UK AISI (United Kingdom): A Pilot Testing Exercise from the International Network of AI Safety Institutes</title>
+<updated>2024-11-20T00:00:00Z</updated>
+<link rel="alternate" href="https://sgaisi.sg/resources/a-pilot-testing-exercise-from-the-international-network-of-ai-safety-institutes/" />
+<summary>A Pilot Testing Exercise from the International Network of AI Safety Institutes</summary>
+<content type="html">&lt;p&gt;A Pilot Testing Exercise from the International Network of AI Safety Institutes&lt;/p&gt;&lt;p&gt;&lt;a href="https://sgaisi.sg/resources/a-pilot-testing-exercise-from-the-international-network-of-ai-safety-institutes/"&gt;A Pilot Testing Exercise from the International Network of AI Safety Institutes&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fpre-deployment-evaluation-of-anthropic-s-upgraded-claude-3-5-sonnet</id>
+<title>US AI Safety Institute, with UK AISI (United Kingdom), CAISSI (United States): Pre-deployment evaluation of Anthropic's upgraded Claude 3.5 Sonnet</title>
+<updated>2024-11-19T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/pre-deployment-evaluation-of-anthropics-upgraded-claude-3-5-sonnet" />
+<summary>Pre-deployment evaluation of Anthropic's upgraded Claude 3.5 Sonnet</summary>
+<content type="html">&lt;p&gt;Pre-deployment evaluation of Anthropic&amp;#x27;s upgraded Claude 3.5 Sonnet&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/pre-deployment-evaluation-of-anthropics-upgraded-claude-3-5-sonnet"&gt;Pre-deployment evaluation of Anthropic&amp;#x27;s upgraded Claude 3.5 Sonnet&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="bio_chemical" label="Bio and chemical" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Finspect-evals</id>
+<title>UK AISI (United Kingdom): Inspect Evals</title>
+<updated>2024-11-13T00:00:00Z</updated>
+<link rel="alternate" href="https://ukgovernmentbeis.github.io/inspect_evals/" />
+<summary>Inspect Evals</summary>
+<content type="html">&lt;p&gt;Inspect Evals&lt;/p&gt;&lt;p&gt;&lt;a href="https://ukgovernmentbeis.github.io/inspect_evals/"&gt;Inspect Evals&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fcyber-inability-safety-case</id>
+<title>UK AISI (United Kingdom): Safety case template for frontier AI: A cyber inability argument</title>
+<updated>2024-11-12T00:00:00Z</updated>
+<link rel="alternate" href="https://arxiv.org/abs/2411.08088" />
+<summary>Safety case template for frontier AI: A cyber inability argument</summary>
+<content type="html">&lt;p&gt;Safety case template for frontier AI: A cyber inability argument&lt;/p&gt;&lt;p&gt;&lt;a href="https://arxiv.org/abs/2411.08088"&gt;Safety case template for frontier AI: A cyber inability argument&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fearly-evaluation-lessons</id>
+<title>UK AISI (United Kingdom): Early lessons from evaluating frontier AI systems</title>
+<updated>2024-10-24T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/early-lessons-from-evaluating-frontier-ai-systems" />
+<summary>Early lessons from evaluating frontier AI systems</summary>
+<content type="html">&lt;p&gt;Early lessons from evaluating frontier AI systems&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/early-lessons-from-evaluating-frontier-ai-systems"&gt;Early lessons from evaluating frontier AI systems&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fred-teaming-methodology</id>
+<title>J-AISI (Japan): Guide to Red Teaming Methodology on AI Safety, version 1.10</title>
+<updated>2024-09-25T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/E1_ai_safety_RT_v1.10_en.pdf" />
+<summary>Guide to Red Teaming Methodology on AI Safety, version 1.10</summary>
+<content type="html">&lt;p&gt;Guide to Red Teaming Methodology on AI Safety, version 1.10&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/E1_ai_safety_RT_v1.10_en.pdf"&gt;Guide to Red Teaming Methodology on AI Safety, version 1.10&lt;/a&gt;&lt;/p&gt;</content>
+<category term="privacy_security" label="Privacy and security" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fquestion-answer-evaluation-insights</id>
+<title>UK AISI (United Kingdom): Early Insights from Developing Question-Answer Evaluations for Frontier AI</title>
+<updated>2024-09-23T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/early-insights-from-developing-question-answer-evaluations-for-frontier-ai" />
+<summary>Early Insights from Developing Question-Answer Evaluations for Frontier AI</summary>
+<content type="html">&lt;p&gt;Early Insights from Developing Question-Answer Evaluations for Frontier AI&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/early-insights-from-developing-question-answer-evaluations-for-frontier-ai"&gt;Early Insights from Developing Question-Answer Evaluations for Frontier AI&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fcrosswalk-2</id>
+<title>J-AISI (Japan): Crosswalk 2: NIST AI Risk Management Framework and Japan AI Guidelines for Business</title>
+<updated>2024-09-18T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/AISI_Crosswalk2_RMF_GfB_ver1.0.pdf" />
+<summary>Crosswalk 2: NIST AI Risk Management Framework and Japan AI Guidelines for Business</summary>
+<content type="html">&lt;p&gt;Crosswalk 2: NIST AI Risk Management Framework and Japan AI Guidelines for Business&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/AISI_Crosswalk2_RMF_GfB_ver1.0.pdf"&gt;Crosswalk 2: NIST AI Risk Management Framework and Japan AI Guidelines for Business&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fevaluation-perspectives</id>
+<title>J-AISI (Japan): Guide to Evaluation Perspectives on AI Safety (version 1.20)</title>
+<updated>2024-09-18T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/ai_safety_eval_v1.20_ja.pdf" />
+<summary>Guide to Evaluation Perspectives on AI Safety (version 1.20)</summary>
+<content type="html">&lt;p&gt;Guide to Evaluation Perspectives on AI Safety (version 1.20)&lt;/p&gt;&lt;p&gt;Original title: AIセーフティに関する評価観点ガイド（第1.20版）&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/ai_safety_eval_v1.20_ja.pdf"&gt;Guide to Evaluation Perspectives on AI Safety (version 1.20)&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fmanaging-misuse-risk</id>
+<title>CAISSI (United States): Managing Misuse Risk for Dual-Use Foundation Models</title>
+<updated>2024-07-01T00:00:00Z</updated>
+<link rel="alternate" href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-1.ipd2.pdf" />
+<summary>Managing Misuse Risk for Dual-Use Foundation Models</summary>
+<content type="html">&lt;p&gt;Managing Misuse Risk for Dual-Use Foundation Models&lt;/p&gt;&lt;p&gt;&lt;a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-1.ipd2.pdf"&gt;Managing Misuse Risk for Dual-Use Foundation Models&lt;/a&gt;&lt;/p&gt;</content>
+<category term="cyber" label="Cyber" />
+<category term="bio_chemical" label="Bio and chemical" />
+<category term="safeguards" label="Safeguards" />
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fus-caissi%2Fvision-mission-strategic-goals-2024</id>
+<title>CAISSI (United States): The United States Artificial Intelligence Safety Institute: Vision, Mission, and Strategic Goals</title>
+<updated>2024-05-21T00:00:00Z</updated>
+<link rel="alternate" href="https://www.nist.gov/system/files/documents/2024/05/21/AISI-vision-21May2024.pdf" />
+<summary>The United States Artificial Intelligence Safety Institute: Vision, Mission, and Strategic Goals</summary>
+<content type="html">&lt;p&gt;The United States Artificial Intelligence Safety Institute: Vision, Mission, and Strategic Goals&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nist.gov/system/files/documents/2024/05/21/AISI-vision-21May2024.pdf"&gt;The United States Artificial Intelligence Safety Institute: Vision, Mission, and Strategic Goals&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fadvanced-evaluations-may-2024</id>
+<title>UK AISI (United Kingdom): Advanced AI evaluations at AISI: May update</title>
+<updated>2024-05-20T00:00:00Z</updated>
+<link rel="alternate" href="https://www.aisi.gov.uk/blog/advanced-ai-evaluations-may-update" />
+<summary>Advanced AI evaluations at AISI: May update</summary>
+<content type="html">&lt;p&gt;Advanced AI evaluations at AISI: May update&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.aisi.gov.uk/blog/advanced-ai-evaluations-may-update"&gt;Advanced AI evaluations at AISI: May update&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Finternational-ai-safety-report-2025</id>
+<title>International AI Safety Report, with UK AISI (United Kingdom): International AI Safety Report 2025</title>
+<updated>2024-05-17T00:00:00Z</updated>
+<link rel="alternate" href="https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025" />
+<summary>International AI Safety Report 2025</summary>
+<content type="html">&lt;p&gt;International AI Safety Report 2025&lt;/p&gt;&lt;p&gt;&lt;a href="https://internationalaisafetyreport.org/publication/international-ai-safety-report-2025"&gt;International AI Safety Report 2025&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Finspect-ai-safety-evaluation-platform</id>
+<title>UK AISI (United Kingdom): Inspect: AI safety evaluation platform</title>
+<updated>2024-05-10T00:00:00Z</updated>
+<link rel="alternate" href="https://www.gov.uk/government/news/ai-safety-institute-releases-new-ai-safety-evaluations-platform" />
+<summary>Inspect: AI safety evaluation platform</summary>
+<content type="html">&lt;p&gt;Inspect: AI safety evaluation platform&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.gov.uk/government/news/ai-safety-institute-releases-new-ai-safety-evaluations-platform"&gt;Inspect: AI safety evaluation platform&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fjp-aisi%2Fcrosswalk-1</id>
+<title>J-AISI (Japan): Crosswalk 1: NIST AI Risk Management Framework and Japan AI Guidelines for Business</title>
+<updated>2024-04-30T00:00:00Z</updated>
+<link rel="alternate" href="https://aisi.go.jp/assets/pdf/AISI_Crosswalk1_RMF_GfB_ver1.0.pdf" />
+<summary>Crosswalk 1: NIST AI Risk Management Framework and Japan AI Guidelines for Business</summary>
+<content type="html">&lt;p&gt;Crosswalk 1: NIST AI Risk Management Framework and Japan AI Guidelines for Business&lt;/p&gt;&lt;p&gt;&lt;a href="https://aisi.go.jp/assets/pdf/AISI_Crosswalk1_RMF_GfB_ver1.0.pdf"&gt;Crosswalk 1: NIST AI Risk Management Framework and Japan AI Guidelines for Business&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Fapproach-to-evaluations</id>
+<title>UK AISI (United Kingdom): AI Safety Institute approach to evaluations</title>
+<updated>2024-02-09T00:00:00Z</updated>
+<link rel="alternate" href="https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations" />
+<summary>AI Safety Institute approach to evaluations</summary>
+<content type="html">&lt;p&gt;AI Safety Institute approach to evaluations&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations"&gt;AI Safety Institute approach to evaluations&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+<entry>
+<id>https://accelerate-europe.github.io/aisi-tracker-preview/b/23dec3b664/publications.xml#publication%2Fgb-aisi%2Ffrontier-ai-taskforce-first-progress-report</id>
+<title>UK AISI (United Kingdom): Frontier AI Taskforce: first progress report</title>
+<updated>2023-09-07T00:00:00Z</updated>
+<link rel="alternate" href="https://www.gov.uk/government/publications/frontier-ai-taskforce-first-progress-report/frontier-ai-taskforce-first-progress-report" />
+<summary>Frontier AI Taskforce: first progress report</summary>
+<content type="html">&lt;p&gt;Frontier AI Taskforce: first progress report&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.gov.uk/government/publications/frontier-ai-taskforce-first-progress-report/frontier-ai-taskforce-first-progress-report"&gt;Frontier AI Taskforce: first progress report&lt;/a&gt;&lt;/p&gt;</content>
+</entry>
+</feed>

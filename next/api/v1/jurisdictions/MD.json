@@ -1,0 +1,600 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.7.0-dev",
+    "as_of": "2026-12-24",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "next",
+      "commit": "9fc9ead6ccad5e523aac374d6e35c264f1b56ee8",
+      "built": "2026-12-24T14:20:17Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/76",
+  "record": {
+    "id": "MD",
+    "name": "Moldova",
+    "kind": "state",
+    "institute_id": null,
+    "summary": "No qualifying institute identified. A consultative sub-council on AI was launched in April 2026 and will help designate an authority and transpose the EU AI Act.",
+    "related_bodies": [
+      {
+        "name": "Sub-Council for Artificial Intelligence and Applied Research (SCIA)",
+        "role": "It is a sub-council that serves as a platform to align national efforts on AI and emerging technologies. Its members will collaborate on the main strategic documents, the transposition of the AI Act into national legislation and the designation of an authority to implement and monitor AI policy.",
+        "counts_as_aisi": false,
+        "kind": "other",
+        "id": "related_bodies-1d596937d56158c08af7c384243663b8",
+        "source_ids": [
+          "md-eu4digital"
+        ],
+        "citations": {
+          "name": [],
+          "role": [
+            "md-eu4digital"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "display": [
+            "md-eu4digital"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "md-eu4digital"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-297ec3c04934555999a25746008c9c09",
+        "name": "Agenția Națională pentru Reglementare în Comunicații (ARCOM)",
+        "name_en": "National Agency for Regulation in Communications (ARCOM)",
+        "kind": "other",
+        "role": "The draft AI law of November 2026 would make it the national AI authority and have it verify the technical conformity of high-risk AI systems. The draft says that ARCOM does not evaluate general-purpose AI models.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "md-draft-ai-law-2026",
+          "md-mded-ai-law-consultation-2026"
+        ],
+        "citations": {
+          "id": [],
+          "name": [
+            "md-draft-ai-law-2026"
+          ],
+          "name_en": [],
+          "kind": [],
+          "role": [
+            "md-mded-ai-law-consultation-2026",
+            "md-draft-ai-law-2026"
+          ],
+          "counts_as_aisi": [],
+          "display": [
+            "md-mded-ai-law-consultation-2026",
+            "md-draft-ai-law-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "md-mded-ai-law-consultation-2026",
+            "md-draft-ai-law-2026"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-b455e86a7a5359e6a101be7ebc7990fc",
+        "name": "Agenția pentru Securitate Cibernetică (ASC)",
+        "name_en": "Cybersecurity Agency (ASC)",
+        "kind": "other",
+        "role": "The draft national AI programme for 2027-2030 would have it set up a red team to test the security of government AI systems before and during use. The programme is not adopted.",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "md-draft-ai-programme-2026",
+          "md-mded-ai-law-consultation-2026"
+        ],
+        "citations": {
+          "id": [],
+          "name": [
+            "md-draft-ai-programme-2026"
+          ],
+          "name_en": [],
+          "kind": [],
+          "role": [
+            "md-mded-ai-law-consultation-2026",
+            "md-draft-ai-programme-2026"
+          ],
+          "counts_as_aisi": [],
+          "display": [
+            "md-mded-ai-law-consultation-2026",
+            "md-draft-ai-programme-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "md-mded-ai-law-consultation-2026",
+            "md-draft-ai-programme-2026"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2027-07-15",
+      "reason": "Check whether the national AI programme for 2027 to 2030 and the draft AI law are adopted, and whether the Cybersecurity Agency's red team is set up."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. Recorded English and national or official-language queries and retrieved primary governance evidence support medium confidence. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "Corrections from the country check of December 2026, which compared the texts of this record with their sources and searched for newer acts, were entered. Partial check; the last full-check date is unchanged."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Moldova AI safety institute government strategy",
+          "source_ids": [
+            "negative-second-md-2026",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "ro",
+          "national_or_official": true,
+          "query": "Moldova institut siguranță inteligență artificială strategie",
+          "source_ids": [
+            "negative-second-md-2026",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded ro query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. Preserved result batches, using 1-based positions in check.searches: MD-search = searches 1, 2 (en, ro). Each multi-query batch has only a combined returned result set; its source_ids cannot be attributed to individual queries. Historical query dates are recorded as 17 October 2026 in the phase6 search-boundary ledger.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "negative-second-md-2026",
+        "md-mded-ai-law-consultation-2026"
+      ],
+      "governance_note": "The ministry put a draft AI law and a draft national AI programme for 2027-2030 to public consultation in November 2026. Neither is adopted.",
+      "why_none": "We found no Moldovan law or government decision that gives a body the task of testing advanced AI models. What we did find: a draft artificial intelligence law (published for consultation by the Ministry of Economic Development and Digitalisation in November 2026), meant to set a national legal framework for developing, using and supervising AI systems.",
+      "last_searched": "2026-10-16"
+    },
+    "source_ids": [
+      "negative-second-md-2026",
+      "md-eu4digital",
+      "md-mded-ai-law-consultation-2026"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "151",
+      "subregion": "Eastern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "europe_scope": false,
+    "population": {
+      "value": 2360527,
+      "year": 2025,
+      "source_ids": [
+        "wb-pop"
+      ],
+      "citations": {
+        "value": [],
+        "year": [],
+        "display": []
+      }
+    },
+    "status_confidence": "medium",
+    "iso3": "MDA",
+    "m49": "498",
+    "wikidata": "Q217",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "closest_body": {
+      "name": "Cybersecurity Agency (ASC)",
+      "stage": "exists",
+      "gap": "remit",
+      "note": "The draft national AI programme for 2027 to 2030 would have it set up a red team that tests the security of government AI systems. The programme does not mention testing advanced AI models, and it is not adopted.",
+      "source_ids": [
+        "md-draft-ai-programme-2026"
+      ],
+      "body_id": "related_bodies-b455e86a7a5359e6a101be7ebc7990fc",
+      "citations": {
+        "name": [
+          "md-draft-ai-programme-2026"
+        ],
+        "stage": [
+          "md-draft-ai-programme-2026"
+        ],
+        "gap": [
+          "md-draft-ai-programme-2026"
+        ],
+        "note": [
+          "md-draft-ai-programme-2026"
+        ],
+        "body_id": [],
+        "display": [
+          "md-draft-ai-programme-2026"
+        ]
+      },
+      "display": {
+        "source_links": [
+          "md-draft-ai-programme-2026"
+        ]
+      }
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/9fc9ead6cc/state/md.html",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "institute_id": [],
+      "summary": [],
+      "related_bodies": [
+        "md-eu4digital",
+        "md-mded-ai-law-consultation-2026",
+        "md-draft-ai-law-2026",
+        "md-draft-ai-programme-2026"
+      ],
+      "next_check": [],
+      "check": [
+        "negative-second-md-2026",
+        "md-mded-ai-law-consultation-2026"
+      ],
+      "region": [],
+      "europe_scope": [],
+      "population": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "closest_body": [
+        "md-draft-ai-programme-2026"
+      ],
+      "status": [],
+      "page": [],
+      "display": [
+        "md-eu4digital",
+        "md-mded-ai-law-consultation-2026",
+        "md-draft-ai-law-2026",
+        "md-draft-ai-programme-2026"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "md-draft-ai-programme-2026"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": true,
+      "advisory": false,
+      "source_links": [
+        "md-eu4digital",
+        "negative-second-md-2026",
+        "md-mded-ai-law-consultation-2026",
+        "md-draft-ai-law-2026",
+        "md-draft-ai-programme-2026"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "md-draft-ai-law-2026",
+      "title": "Lege privind reglementarea și guvernanța în domeniul inteligenței artificiale (proiect)",
+      "title_en": "Law on regulation and governance in the field of artificial intelligence (draft)",
+      "url": "https://particip.gov.md/ro/download_attachment/45448",
+      "excerpts": [
+        {
+          "text": "Agenția Națională pentru Reglementare în Comunicații (ARCOM) este autoritatea națională de coordonare, autoritatea de supraveghere a pieței în domeniul IA",
+          "gloss": "[Article 14(2)] The National Agency for Regulation in Communications (ARCOM) is the national coordinating authority and the market-surveillance authority for AI",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/name",
+            "/record/related_bodies/1/role"
+          ]
+        },
+        {
+          "text": "ARCOM nu evaluează, nu certifică, nu avizează și nu aprobă modelele de IA de uz general",
+          "gloss": "[Article 13(5)] ARCOM does not evaluate, certify, endorse or approve general-purpose AI models",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/role"
+          ]
+        },
+        {
+          "text": "prevăzute la art. 9 se realizează centralizat de către ARCOM",
+          "gloss": "[Article 14(4): the technical check of AI systems against the requirements] set out in article 9 is carried out centrally by ARCOM",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/role"
+          ]
+        },
+        {
+          "text": "Articolul 9. Cerințe pentru sistemele de IA cu risc ridicat",
+          "gloss": "Article 9. Requirements for high-risk AI systems",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/role"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "md-draft-ai-programme-2026",
+      "title": "Hotărâre pentru aprobarea Programului Național privind Inteligența Artificială și Guvernanța Datelor pentru anii 2027-2030 (proiect)",
+      "title_en": "Decision approving the National Programme on Artificial Intelligence and Data Governance for 2027-2030 (draft)",
+      "url": "https://particip.gov.md/ro/download_attachment/45434",
+      "excerpts": [
+        {
+          "text": "ASC va institui o echipă specializată de testare (Red Team) cu rolul de a audita securitatea sistemelor IA guvernamentale înainte de punerea lor în funcțiune și pe parcursul ciclului de viață.",
+          "gloss": "ASC will set up a specialised testing team (Red Team) to audit the security of government AI systems before they are put into operation and throughout their life cycle.",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/role",
+            "/record/closest_body/gap",
+            "/record/closest_body/note"
+          ]
+        },
+        {
+          "text": "Agenția pentru Securitate Cibernetică (ASC)",
+          "gloss": "Cybersecurity Agency (ASC)",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/name",
+            "/record/closest_body/name"
+          ]
+        },
+        {
+          "text": "Programului Național privind Inteligența Artificială și Guvernanța Datelor pentru anii 2027-2030",
+          "gloss": "the National Programme on Artificial Intelligence and Data Governance for 2027-2030",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/role"
+          ]
+        },
+        {
+          "text": "în anul 2023 a fost înființată Agenția pentru Securitate Cibernetică (ASC)",
+          "gloss": "the Cybersecurity Agency (ASC) was set up in 2023",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/closest_body/stage"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "md-eu4digital",
+      "title": "Moldova launches special body to align the national AI ecosystem",
+      "url": "https://eufordigital.eu/moldova-launches-special-body-to-align-the-national-ai-ecosystem/",
+      "archive_url": "https://web.archive.org/web/20261016210019/https://eufordigital.eu/moldova-launches-special-body-to-align-the-national-ai-ecosystem/",
+      "excerpts": [
+        {
+          "text": "The SCIA represents a platform to align national efforts in the field of artificial intelligence (AI) and emerging technologies.",
+          "accessed": "2026-12-21",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/role"
+          ]
+        },
+        {
+          "text": "SCIA members will collaborate in the development and approval of the main strategic documents, the transposition of the AI Act into national legislation",
+          "accessed": "2026-12-21",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/role"
+          ]
+        },
+        {
+          "text": "and the strengthening of institutional governance by designating an authority responsible for the implementation and monitoring of AI policies within the country",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/role"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "md-mded-ai-law-consultation-2026",
+      "title": "Proiectul legii privind inteligența artificială intră în consultări publice",
+      "title_en": "The draft law on artificial intelligence goes to public consultation",
+      "url": "https://mded.gov.md/proiectul-legii-privind-inteligenta-artificiala-intra-in-consultari-publice/",
+      "excerpts": [
+        {
+          "text": "Proiectul de Lege privind reglementarea și guvernanța în domeniul inteligenței artificiale, pus luni în consultare publică de Ministerul Dezvoltării Economice și Digitalizării (MDED)",
+          "gloss": "The draft Law on regulation and governance in the field of artificial intelligence, put to public consultation on Monday by the Ministry of Economic Development and Digitalisation (MDED)",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none",
+            "/record/check/governance_note",
+            "/record/related_bodies/1/role"
+          ]
+        },
+        {
+          "text": "Proiectul de lege privind IA și Programul Național privind IA și Guvernanța Datelor 2027–2030 sunt în consultare publică pe particip.gov.md până la 8 decembrie 2026.",
+          "gloss": "The draft AI law and the National Programme on AI and Data Governance 2027-2030 are in public consultation on particip.gov.md until 8 December 2026.",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none",
+            "/record/check/governance_note",
+            "/record/related_bodies/1/role",
+            "/record/related_bodies/2/role"
+          ]
+        },
+        {
+          "text": "24/11/2026",
+          "gloss": "24/11/2026",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none",
+            "/record/check/governance_note",
+            "/record/related_bodies/1/role"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "negative-second-md-2026",
+      "title": "Anunț privind inițierea elaborării proiectului de lege privind inteligența artificială",
+      "title_en": "Notice initiating the drafting of the artificial intelligence bill",
+      "url": "https://particip.gov.md/ro/document/stages/anunt-privind-initierea-elaborarii-proiectului-de-lege-privind-inteligenta-artificiala/16726",
+      "excerpts": [
+        {
+          "text": "instituirea unui cadru normativ național pentru dezvoltarea, utilizarea și supravegherea sistemelor de inteligență artificială",
+          "gloss": "setting up a national legal framework for developing, using and supervising artificial intelligence systems",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wb-pop",
+      "title": "Population, total (SP.POP.TOTL)",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "archive_url": "https://web.archive.org/web/20261011235042/https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}
