@@ -1,0 +1,2015 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.8.0-dev",
+    "as_of": "2027-01-02",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.8.0-round3",
+      "commit": "efc3e2f88d94e7a75512db6206782b2e220490d9",
+      "built": "2027-01-02T08:06:33Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/26",
+  "record": {
+    "id": "RO",
+    "name": "Romania",
+    "institute_id": null,
+    "related_bodies": [
+      {
+        "name": "ANCOM",
+        "website": "https://www.ancom.ro/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ro-ancom-ai-implementation-2026",
+          "ro-digi24-ai-act",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance",
+          "single_point_of_contact"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-fd0ceba52edc5398bd88a11e86d08191",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "ro-digi24-ai-act",
+            "eu-ai-act-authorities-2026",
+            "ro-ancom-ai-implementation-2026"
+          ]
+        }
+      },
+      {
+        "name": "Autoritatea pentru Digitalizarea României (ADR)",
+        "name_en": "Authority for the Digitalisation of Romania",
+        "website": "https://www.adr.gov.ro/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ro-ancom-ai-governance-memorandum",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-03de3ed9fce1599086859988ee0f1375",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "ro-ancom-ai-governance-memorandum"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "ro-ancom-ai-governance-memorandum"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ro-ancom-ai-governance-memorandum"
+          ]
+        }
+      },
+      {
+        "name": "Autoritatea de Supraveghere Financiară",
+        "name_en": "Financial Supervisory Authority",
+        "website": "https://www.asfromania.ro/en/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ro-ancom-ai-implementation-2026",
+          "ro-ancom-ai-governance-memorandum",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-e807d1407eee5c629ed36715ef6c83fb",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "ro-ancom-ai-implementation-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "ro-ancom-ai-implementation-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ro-ancom-ai-implementation-2026",
+            "ro-ancom-ai-governance-memorandum"
+          ]
+        }
+      },
+      {
+        "name": "Banca Națională a României",
+        "name_en": "National Bank of Romania",
+        "website": "https://www.bnr.ro/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ro-ancom-ai-implementation-2026",
+          "ro-ancom-ai-governance-memorandum",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-b464dd1e1850581787b25c4dcc15162c",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "ro-ancom-ai-implementation-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "ro-ancom-ai-implementation-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ro-ancom-ai-implementation-2026",
+            "ro-ancom-ai-governance-memorandum"
+          ]
+        }
+      },
+      {
+        "name": "Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal",
+        "name_en": "National Supervisory Authority for Personal Data Processing",
+        "website": "https://www.dataprotection.ro/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "ro-ancom-ai-implementation-2026",
+          "ro-ancom-ai-governance-memorandum",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-e4aedc56b2195fbaac83fa27f0837454",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "ro-ancom-ai-implementation-2026"
+          ],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "ro-ancom-ai-implementation-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ro-ancom-ai-implementation-2026",
+            "ro-ancom-ai-governance-memorandum"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-61f98c8ed1f241128f0a60f511c22e35",
+        "name": "Inspecția Muncii",
+        "name_en": "Labour Inspectorate",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "designation_note": "AI in products under EU product safety rules",
+        "source_ids": [
+          "ro-memorandum-ai-act-authorities-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "designation_basis": [],
+          "designation_note": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "role": [],
+          "display": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-86af908beeaf462ca5ce1935f2821cff",
+        "name": "Autoritatea Națională pentru Protecția Consumatorilor",
+        "name_en": "National Authority for Consumer Protection",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "designation_note": "AI in products under EU product safety rules",
+        "source_ids": [
+          "ro-memorandum-ai-act-authorities-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "designation_basis": [],
+          "designation_note": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "role": [],
+          "display": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-16e6d46a4adc42968892353b66f523cc",
+        "name": "Autoritatea Navală Română",
+        "name_en": "Romanian Naval Authority",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "designation_note": "AI in products under EU product safety rules",
+        "source_ids": [
+          "ro-memorandum-ai-act-authorities-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "designation_basis": [],
+          "designation_note": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "role": [],
+          "display": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-00ff7286de3f43f1ae4b22dea565cfa0",
+        "name": "Inspecția de Stat pentru Controlul Cazanelor, Recipientelor sub Presiune și Instalațiilor de Ridicat",
+        "name_en": "State Inspectorate for the Control of Boilers, Pressure Vessels and Lifting Installations",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "designation_note": "AI in products under EU product safety rules",
+        "source_ids": [
+          "ro-memorandum-ai-act-authorities-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "designation_basis": [],
+          "designation_note": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "role": [],
+          "display": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-d8ed79a1b7514dad9ac7822ea29c5a8b",
+        "name": "Agenția Națională a Medicamentului și a Dispozitivelor Medicale din România",
+        "name_en": "National Agency for Medicines and Medical Devices of Romania",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "proposed",
+        "designation_basis": "none_yet",
+        "designation_note": "AI in products under EU product safety rules",
+        "source_ids": [
+          "ro-memorandum-ai-act-authorities-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "designation_basis": [],
+          "designation_note": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "role": [],
+          "display": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "ro-memorandum-ai-act-authorities-2026"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2026-12-31",
+      "reason": "Official designation of AI Act authorities."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. No retained English query. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "English searches for a national AI safety, security or evaluation institute, commitment, proposal or study. The English query did not identify a qualifying institute, commitment, proposal or institute-specific study. Results included the national strategy's certification-evaluator register and AI Act implementation. The selected ANCOM page opened initially, but a later content lookup timed out; earlier saved evidence remains relevant. The certification-register result was read only as a search excerpt. Partial check only; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English and Romanian, with the economy ministry's homepage news (newest 4 November). Left for review: private members' bill B597/2026, registered in the Senate on 28 October, which would create an AI Safety Authority within the telecoms regulator ANCOM to carry out independent frontier-model evaluations, with competitive recruitment and funding from the ANCOM budget and fees. It comes from an unaffiliated deputy, no government support or adoption was shown, and the national AI Act implementing act was not newly verified. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "Corrections from the country check of December 2026, which compared the texts of this record with their sources and searched for newer acts, were entered. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "The state of bill B597/2026 in Parliament. Partial check; the last full-check date is unchanged."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "ro",
+          "national_or_official": true,
+          "query": "România institut siguranță inteligență artificială evaluare modele guvern",
+          "source_ids": [
+            "ro-ancom-ai-implementation-2026",
+            "ro-ancom-ai-governance-memorandum"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Romania national AI safety security institute advanced model evaluation proposal government",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded ro query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. English queries were also run on 17 October 2026; the previously recorded national or official-language coverage and its limits are unchanged.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "ro-ancom-ai-implementation-2026",
+        "ro-senat-b597-2026",
+        "ro-b597-text-2026"
+      ],
+      "governance_note": "ANCOM's July update describes proposed market-surveillance responsibility and the need for implementing legislation; final enactment was not verified.",
+      "why_none": "We found no Romanian law or government decision that gives a body the task of testing advanced AI models. What we did find: ANCOM (proposed by the government as national market surveillance authority and single point of contact for the EU AI Act), a national law to apply the AI Act (being drafted by the authorities the government named), and a deputy's bill, B597/2026 (not adopted; before committees of the Chamber of Deputies since 28 December 2026 as Pl-x 830), to set up an AI safety authority within ANCOM that would evaluate frontier systems.",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-30",
+          "languages": [
+            "ro",
+            "en"
+          ],
+          "places": [
+            "the Monitorul Oficial and Legislatie.just.ro",
+            "the Senate and Chamber of Deputies",
+            "the government's and authorities' own sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-30"
+    },
+    "source_ids": [
+      "ro-ancom-ai-implementation-2026",
+      "ro-ancom-ai-governance-memorandum",
+      "ro-capital-ai-act",
+      "ro-digi24-ai-act",
+      "ai-act-tracker",
+      "eu-ai-act-authorities-2026",
+      "ro-senat-b597-2026",
+      "ro-b597-text-2026",
+      "ro-ici-ai-factory-2026",
+      "ro-uefiscdi-biodeep-call",
+      "ro-biodeep-project",
+      "ro-racai-national-projects",
+      "ro-memorandum-ai-act-authorities-2026",
+      "ro-order-20484-2023-ai-committee",
+      "r5-eu-ai-act-article74",
+      "ro-cdep-plx-list-2026"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "151",
+      "subregion": "Eastern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "population": {
+      "value": 19043151,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "europe_scope": true,
+    "eu_member": true,
+    "kind": "state",
+    "status_confidence": "medium",
+    "iso3": "ROU",
+    "m49": "642",
+    "wikidata": "Q218",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "claims": [],
+    "function_coverage": {
+      "date": "2026-12-30",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "searched": "The government memorandum of 12 March 2026; the national AI strategy 2024 to 2027; searches for national AI model testing.",
+          "source_ids": [
+            "ro-b597-text-2026",
+            "ro-senat-b597-2026"
+          ],
+          "pending_law": {
+            "note": "A deputy's bill, before parliament since 2026, would have it, or a body it names, evaluate the capabilities and safety of frontier AI systems and bar the riskiest from use until the critical capability found was removed.",
+            "named_bodies": [
+              {
+                "name": "Autoritatea pentru Siguranța Inteligenței Artificiale",
+                "name_en": "Authority for Artificial Intelligence Safety"
+              }
+            ],
+            "citations": {
+              "note": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ],
+              "display": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ]
+            }
+          },
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "pending_law": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ],
+            "display": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ]
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [],
+          "pending_law": {
+            "note": "A deputy's bill, before parliament since 2026, would have it develop the standards and methods for evaluating frontier AI systems.",
+            "named_bodies": [
+              {
+                "name": "Autoritatea pentru Siguranța Inteligenței Artificiale",
+                "name_en": "Authority for Artificial Intelligence Safety"
+              }
+            ],
+            "citations": {
+              "note": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ],
+              "display": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ]
+            }
+          },
+          "searched": "The national AI strategy 2024 to 2027; searches for national AI test methods.",
+          "source_ids": [
+            "ro-b597-text-2026",
+            "ro-senat-b597-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "pending_law": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ]
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [
+            {
+              "id": "bodies-e8177d5f65154deb93f6b69f2d7dffd2",
+              "name": "Unitatea Executivă pentru Finanțarea Învățământului Superior, a Cercetării, Dezvoltării și Inovării (UEFISCDI)",
+              "name_en": "Executive Agency for Higher Education, Research, Development and Innovation Funding (UEFISCDI)",
+              "website": "https://uefiscdi.gov.ro/",
+              "basis": "activity",
+              "note": "It has funded a university project, chosen after a 2024 call, to develop ways to detect deepfakes in images, video and audio.",
+              "citations": {
+                "name": [
+                  "ro-uefiscdi-biodeep-call",
+                  "ro-biodeep-project"
+                ],
+                "note": [
+                  "ro-uefiscdi-biodeep-call",
+                  "ro-biodeep-project"
+                ],
+                "display": [
+                  "ro-uefiscdi-biodeep-call",
+                  "ro-biodeep-project"
+                ]
+              }
+            },
+            {
+              "id": "bodies-70e9dec7bfc64c1a903c0a6b1b12d71c",
+              "name": "Institutul de Cercetări pentru Inteligență Artificială „Mihai Drăgănescu”",
+              "name_en": "Research Institute for Artificial Intelligence “Mihai Drăgănescu”",
+              "website": "https://www.racai.ro/",
+              "basis": "activity",
+              "note": "This institute of the Romanian Academy lists a project on protection against deepfake news with large language and image models.",
+              "citations": {
+                "name": [
+                  "ro-racai-national-projects"
+                ],
+                "note": [
+                  "ro-racai-national-projects"
+                ],
+                "display": [
+                  "ro-racai-national-projects"
+                ]
+              }
+            }
+          ],
+          "pending_law": {
+            "note": "A deputy's bill, before parliament since 2026, would have it fund and carry out research on evaluating, interpreting and aligning AI systems.",
+            "named_bodies": [
+              {
+                "name": "Autoritatea pentru Siguranța Inteligenței Artificiale",
+                "name_en": "Authority for Artificial Intelligence Safety"
+              }
+            ],
+            "citations": {
+              "note": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ],
+              "display": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ]
+            }
+          },
+          "searched": "The national AI strategy 2024 to 2027; Order 20,484/2023; searches for national research on AI safety or AI risks.",
+          "source_ids": [
+            "ro-uefiscdi-biodeep-call",
+            "ro-biodeep-project",
+            "ro-racai-national-projects",
+            "ro-b597-text-2026",
+            "ro-senat-b597-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ro-uefiscdi-biodeep-call",
+              "ro-biodeep-project",
+              "ro-racai-national-projects"
+            ],
+            "pending_law": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026",
+              "ro-uefiscdi-biodeep-call",
+              "ro-biodeep-project",
+              "ro-racai-national-projects"
+            ]
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-0c2eef8616cf43b6b2a7194b614bcf9c",
+              "body_id": "related_bodies-fd0ceba52edc5398bd88a11e86d08191",
+              "name": "ANCOM",
+              "basis": "activity",
+              "note": "Its web page of July 2026 explains the EU AI Act's transparency duties and advises those who develop, sell or use AI to check what applies to them.",
+              "website": "https://www.ancom.ro/",
+              "citations": {
+                "name": [
+                  "ro-ancom-ai-implementation-2026"
+                ],
+                "note": [
+                  "ro-ancom-ai-implementation-2026"
+                ],
+                "display": [
+                  "ro-ancom-ai-implementation-2026"
+                ]
+              }
+            }
+          ],
+          "pending_law": {
+            "note": "A deputy's bill, before parliament since 2026, would have it set standards for evaluating frontier AI, securing its model weights and shutting it down.",
+            "named_bodies": [
+              {
+                "name": "Autoritatea pentru Siguranța Inteligenței Artificiale",
+                "name_en": "Authority for Artificial Intelligence Safety"
+              }
+            ],
+            "citations": {
+              "note": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ],
+              "display": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ]
+            }
+          },
+          "searched": "The private standards association ASRO's page on its AI committee; the national AI strategy 2024 to 2027; searches for national AI guidance.",
+          "source_ids": [
+            "ro-ancom-ai-implementation-2026",
+            "ro-b597-text-2026",
+            "ro-senat-b597-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ro-ancom-ai-implementation-2026"
+            ],
+            "pending_law": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ro-ancom-ai-implementation-2026",
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [],
+          "pending_law": {
+            "note": "A deputy's bill, before parliament since 2026, would let it order frontier AI systems to be shut down or withdrawn and impose penalties.",
+            "named_bodies": [
+              {
+                "name": "Autoritatea pentru Siguranța Inteligenței Artificiale",
+                "name_en": "Authority for Artificial Intelligence Safety"
+              }
+            ],
+            "citations": {
+              "note": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ],
+              "display": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ]
+            }
+          },
+          "note": "The communications regulator ANCOM says the authorities can punish breaches of the EU AI Act only once the national law, still being drafted, is in force.",
+          "searched": "The government memorandum of 12 March 2026; ANCOM's pages on it; searches for a law implementing the AI Act.",
+          "source_ids": [
+            "ro-b597-text-2026",
+            "ro-senat-b597-2026",
+            "ro-ancom-ai-implementation-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "pending_law": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ],
+            "note": [
+              "ro-ancom-ai-implementation-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ro-ancom-ai-implementation-2026",
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [],
+          "note": "The government memorandum of March 2026 proposes the Authority for the Digitalisation of Romania as notifying authority under the EU AI Act and leaves its designation to a law still being drafted.",
+          "searched": "ANCOM's release of 24 July 2026 on implementing the AI Act; bill B597/2026; searches for support to AI regulators.",
+          "source_ids": [
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "ro-memorandum-ai-act-authorities-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ro-memorandum-ai-act-authorities-2026"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [],
+          "pending_law": {
+            "note": "A deputy's bill, before parliament since 2026, would have it report to parliament every year on AI risks, observed capabilities and incidents.",
+            "named_bodies": [
+              {
+                "name": "Autoritatea pentru Siguranța Inteligenței Artificiale",
+                "name_en": "Authority for Artificial Intelligence Safety"
+              }
+            ],
+            "citations": {
+              "note": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ],
+              "display": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ]
+            }
+          },
+          "searched": "The national AI strategy 2024 to 2027; Order 20,484/2023; searches for national monitoring of AI capabilities or risks.",
+          "source_ids": [
+            "ro-b597-text-2026",
+            "ro-senat-b597-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "pending_law": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ]
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [],
+          "searched": "The national AI strategy 2024 to 2027; the Government Programme 2026 to 2028; bill B597/2026; searches for national AI forecasts or scenarios.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-672f4efc7a134b1fae27415869511fa9",
+              "name": "Comitetul Român pentru Inteligență Artificială",
+              "name_en": "Romanian Committee for Artificial Intelligence",
+              "website": "https://economie.gov.ro/",
+              "basis": "mandate",
+              "note": "Under a 2023 ministerial order it is to propose AI rules to the ministry, and its ethics council is to advise the government; no recent meetings were found.",
+              "citations": {
+                "name": [
+                  "ro-order-20484-2023-ai-committee"
+                ],
+                "note": [
+                  "ro-order-20484-2023-ai-committee"
+                ],
+                "display": [
+                  "ro-order-20484-2023-ai-committee"
+                ]
+              }
+            }
+          ],
+          "pending_law": {
+            "note": "A deputy's bill, before parliament since 2026, would have it give parliament recommendations for legislation in a yearly report on AI risks.",
+            "named_bodies": [
+              {
+                "name": "Autoritatea pentru Siguranța Inteligenței Artificiale",
+                "name_en": "Authority for Artificial Intelligence Safety"
+              }
+            ],
+            "citations": {
+              "note": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ],
+              "display": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ]
+            }
+          },
+          "searched": "Order 20,484/2023; the national AI strategy 2024 to 2027; searches for national advice on AI policy.",
+          "source_ids": [
+            "ro-order-20484-2023-ai-committee",
+            "ro-b597-text-2026",
+            "ro-senat-b597-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "ro-order-20484-2023-ai-committee"
+            ],
+            "pending_law": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026",
+              "ro-order-20484-2023-ai-committee"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [],
+          "pending_law": {
+            "note": "A deputy's bill, before parliament since 2026, would have developers and operators of frontier AI report serious incidents to it within 24 hours.",
+            "named_bodies": [
+              {
+                "name": "Autoritatea pentru Siguranța Inteligenței Artificiale",
+                "name_en": "Authority for Artificial Intelligence Safety"
+              }
+            ],
+            "citations": {
+              "note": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ],
+              "display": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ]
+            }
+          },
+          "note": "The government memorandum of March 2026 proposes the communications regulator ANCOM and other authorities for market surveillance under the EU AI Act and leaves their designation to a law still being drafted.",
+          "searched": "ANCOM's pages on the memorandum; the national AI strategy 2024 to 2027; searches for national AI incident reporting.",
+          "source_ids": [
+            "ro-b597-text-2026",
+            "ro-senat-b597-2026",
+            "ro-memorandum-ai-act-authorities-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "pending_law": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ],
+            "note": [
+              "ro-memorandum-ai-act-authorities-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026",
+              "ro-memorandum-ai-act-authorities-2026"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "pending_law": {
+            "note": "A deputy's bill, before parliament since 2026, would have it carry out independent evaluations of frontier AI systems and issue, suspend and withdraw authorisations for them.",
+            "named_bodies": [
+              {
+                "name": "Autoritatea pentru Siguranța Inteligenței Artificiale",
+                "name_en": "Authority for Artificial Intelligence Safety"
+              }
+            ],
+            "citations": {
+              "note": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ],
+              "display": [
+                "ro-senat-b597-2026",
+                "ro-b597-text-2026"
+              ]
+            }
+          },
+          "searched": "The government memorandum of 12 March 2026; the national AI strategy 2024 to 2027; searches for national AI certification.",
+          "source_ids": [
+            "ro-b597-text-2026",
+            "ro-senat-b597-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "pending_law": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ],
+            "searched": [],
+            "display": [
+              "ro-senat-b597-2026",
+              "ro-b597-text-2026"
+            ]
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [],
+          "note": "The AI Act requires member states to ensure that their competent authorities establish at least one AI regulatory sandbox at national level, operational by 2 August 2027.",
+          "searched": "The Government Programme 2026 to 2028; the national AI strategy 2024 to 2027; the government memorandum of 12 March 2026; searches for a national AI regulatory sandbox.",
+          "source_ids": [
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "r5-eu-ai-act-article74"
+            ],
+            "searched": [],
+            "display": [
+              "r5-eu-ai-act-article74"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/efc3e2f88d/state/ro.html",
+    "summary": "No qualifying institute identified as of October 2026. ANCOM is proposed as Romania's AI Act single point of contact and market-surveillance authority. It is one of 10 AI Act bodies recorded for Romania.",
+    "notes": "Last full check: by 16 Oct 2026, searching in Romanian and English.\n\nOn 30 Dec 2026 we searched the web, the Monitorul Oficial and Legislatie.just.ro, the Senate and Chamber of Deputies and the government's and authorities' own sites in Romanian and English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "institute_id": [],
+      "related_bodies": [
+        "eu-ai-act-authorities-2026",
+        "ro-ancom-ai-implementation-2026",
+        "ro-ancom-ai-governance-memorandum",
+        "ro-memorandum-ai-act-authorities-2026"
+      ],
+      "next_check": [],
+      "check": [
+        "ro-ancom-ai-implementation-2026",
+        "ro-senat-b597-2026",
+        "ro-b597-text-2026",
+        "ro-cdep-plx-list-2026"
+      ],
+      "region": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "europe_scope": [],
+      "eu_member": [],
+      "kind": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "claims": [],
+      "function_coverage": [
+        "ro-ancom-ai-implementation-2026",
+        "r5-eu-ai-act-article74",
+        "ro-senat-b597-2026",
+        "ro-b597-text-2026",
+        "ro-uefiscdi-biodeep-call",
+        "ro-biodeep-project",
+        "ro-racai-national-projects",
+        "ro-memorandum-ai-act-authorities-2026",
+        "ro-order-20484-2023-ai-committee"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "eu-ai-act-authorities-2026",
+        "ro-ancom-ai-implementation-2026",
+        "ro-ancom-ai-governance-memorandum",
+        "r5-eu-ai-act-article74",
+        "ro-senat-b597-2026",
+        "ro-b597-text-2026",
+        "ro-uefiscdi-biodeep-call",
+        "ro-biodeep-project",
+        "ro-racai-national-projects",
+        "ro-memorandum-ai-act-authorities-2026",
+        "ro-order-20484-2023-ai-committee"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "eu-ai-act-authorities-2026"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "ro-capital-ai-act",
+        "ro-digi24-ai-act",
+        "eu-ai-act-authorities-2026",
+        "ro-ancom-ai-implementation-2026",
+        "ro-ancom-ai-governance-memorandum",
+        "r5-eu-ai-act-article74",
+        "ro-senat-b597-2026",
+        "ro-b597-text-2026",
+        "ro-ici-ai-factory-2026",
+        "ro-uefiscdi-biodeep-call",
+        "ro-biodeep-project",
+        "ro-racai-national-projects",
+        "ro-memorandum-ai-act-authorities-2026",
+        "ro-order-20484-2023-ai-committee",
+        "ro-cdep-plx-list-2026"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": [
+        {
+          "text": "For Single Points of Contact marked with *, the national designation decision is still pending final adoption.",
+          "accessed": "2026-11-10",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state"
+          ]
+        },
+        {
+          "text": "Romania *ANCOM",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,RO,2025,19043151",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027.",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Article 57 AI regulatory sandboxes",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-ancom-ai-governance-memorandum",
+      "title": "Guvernanță: Regulamentul privind inteligența artificială",
+      "title_en": "Governance: Artificial Intelligence Regulation",
+      "url": "https://www.ancom.ro/ai/guvernanta/",
+      "excerpts": [
+        {
+          "text": "Autoritatea pentru Digitalizarea României a fost desemnată prin Memorandum autoritate de notificare",
+          "gloss": "The Authority for the Digitalisation of Romania was designated by memorandum as notifying authority.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-ancom-ai-implementation-2026",
+      "title": "Regulamentul privind inteligența artificială în România – stadiul actual al cadrului de implementare",
+      "title_en": "Artificial Intelligence Regulation in Romania: current status of the implementation framework",
+      "url": "https://www.ancom.ro/despre-noi/media/comunicate-de-presa/regulamentul-privind-inteligenta-artificiala-in-romania-stadiul-actual-al-cadrului-de-implementare/",
+      "excerpts": [
+        {
+          "text": "În prezent, autoritățile competente desemnate prin Memorandum lucrează, împreună cu alte autorități sectoriale, la elaborarea cadrului legislativ național necesar punerii în aplicare a Regulamentului",
+          "gloss": "At present, the competent authorities designated by Memorandum are working, together with other sectoral authorities, on drafting the national legal framework needed to implement the Regulation",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/3/designation_state",
+            "/record/related_bodies/4/designation_state",
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "act normativ care va stabili, printre altele: autoritățile de supraveghere a pieței și atribuțiile acestora",
+          "gloss": "a legal act that will establish, among other things, the market-surveillance authorities and their tasks",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/3/designation_state",
+            "/record/related_bodies/4/designation_state"
+          ]
+        },
+        {
+          "text": "prin Memorandum al Guvernului României, ANCOM a fost propusă să exercite rolul de autoritate națională de supraveghere a pieței și punct național unic de contact",
+          "gloss": "by a Memorandum of the Government of Romania, ANCOM was proposed to act as national market-surveillance authority and single national point of contact",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "Autoritatea recomandă tuturor entităților care dezvoltă, introduc pe piață sau utilizează sisteme de inteligență artificială să analizeze cerințele care le revin potrivit Regulamentului privind inteligența artificială",
+          "accessed": "2026-12-30",
+          "gloss": "The Authority recommends that all entities that develop, place on the market or use artificial intelligence systems analyse the requirements that apply to them under the AI Act",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Aceste prevederi stabilesc obligații pentru furnizorii și implementatorii anumitor sisteme de inteligență artificială",
+          "accessed": "2026-12-30",
+          "gloss": "These provisions lay down duties for the providers and deployers of certain artificial intelligence systems",
+          "anchors": [
+            {
+              "text": "Obligații de transparență - Articolul 50",
+              "kind": "heading",
+              "gloss": "Transparency duties, Article 50"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "24 iulie 2026",
+          "accessed": "2026-12-30",
+          "gloss": "24 July 2026",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "ANCOM sau celelalte autorități competente vor putea verifica și sancționa nerespectarea obligațiilor din Regulament doar ulterior intrării în vigoare a actului normativ național aflat în proces de elaborare.",
+          "accessed": "2026-12-16",
+          "gloss": "ANCOM or the other competent authorities will be able to verify and sanction breaches of the Regulation's obligations only after the national legal act now being drafted enters into force.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-b597-text-2026",
+      "title": "B597/2026, forma inițiatorului",
+      "title_en": "B597/2026, initiator's text",
+      "url": "https://www.senat.ro/legis/PDF/2026/26b597FG.PDF?nocache=true",
+      "excerpts": [
+        {
+          "text": "Autoritatea pentni Siguranta Inteligenfei Artificiale, structufa de specialitate fara personalitate juridica, organizata in cadrul AutoritaSii Nationale pentm Administrare Si Reglementare in Comunica!ii, denumita in continuare ANCOM",
+          "gloss": "the Authority for Artificial Intelligence Safety, a specialist structure without legal personality, organised within the National Authority for Management and Regulation in Communications, hereinafter ANCOM",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none",
+            "/record/function_coverage/cells/1/pending_law/note",
+            "/record/function_coverage/cells/2/pending_law/note",
+            "/record/function_coverage/cells/3/pending_law/note",
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/6/pending_law/note",
+            "/record/function_coverage/cells/8/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note",
+            "/record/function_coverage/cells/10/pending_law/note",
+            "/record/function_coverage/cells/0/pending_law/note"
+          ]
+        },
+        {
+          "text": "evaluare independenta - evaluarea capabilitatilor Si a sigurantei unui sistem de varf, realizata de Autoritate sau de un organism de evaluare desemnat de aceasta",
+          "gloss": "independent evaluation: the evaluation of the capabilities and safety of a frontier system, carried out by the Authority or by an evaluation body designated by it",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none",
+            "/record/function_coverage/cells/0/pending_law/note"
+          ]
+        },
+        {
+          "text": "Autoritatea are urmatoarele atribufii principale:",
+          "accessed": "2026-12-30",
+          "gloss": "The Authority has the following main tasks:",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/pending_law/note",
+            "/record/function_coverage/cells/2/pending_law/note",
+            "/record/function_coverage/cells/3/pending_law/note",
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/6/pending_law/note",
+            "/record/function_coverage/cells/8/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note",
+            "/record/function_coverage/cells/10/pending_law/note"
+          ]
+        },
+        {
+          "text": "elaboreaza §i actualizeaza standardele de evaluare, de securitate a ponderilor §i de capacitate de oprire, precum Si metodele de evaluare",
+          "accessed": "2026-12-30",
+          "gloss": "draws up and updates the standards for evaluation, weight security and shutdown capability, and the evaluation methods",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/pending_law/note",
+            "/record/function_coverage/cells/3/pending_law/note"
+          ]
+        },
+        {
+          "text": "finanfeaza §i desfasoar5 cercetare in domeniul evalu5rii, interpretabilitatii Si alinierii sistemelor de inteligenta artificiala",
+          "accessed": "2026-12-30",
+          "gloss": "funds and carries out research on the evaluation, interpretability and alignment of artificial intelligence systems",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/pending_law/note"
+          ]
+        },
+        {
+          "text": "dispune oprirea, suspendarea sau retragerea oric5rui sistem de vdrf",
+          "accessed": "2026-12-30",
+          "gloss": "orders the shutdown, suspension or withdrawal of any frontier system",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note"
+          ]
+        },
+        {
+          "text": "constata contraventiile Si aplica sancfiunile prev5zute de prezenta lege",
+          "accessed": "2026-12-30",
+          "gloss": "establishes infringements and applies the penalties laid down in this law",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/pending_law/note"
+          ]
+        },
+        {
+          "text": "prezint5 Parlamentului, pina la data de 3 1 martie a fiec5nri an",
+          "accessed": "2026-12-30",
+          "gloss": "presents to Parliament, by 31 March each year",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/pending_law/note",
+            "/record/function_coverage/cells/8/pending_law/note"
+          ]
+        },
+        {
+          "text": "un raport public privind starea riscului, capabilita[ile observate, incidentele raportate",
+          "accessed": "2026-12-30",
+          "gloss": "a public report on the state of risk, the capabilities observed and the incidents reported",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/pending_law/note",
+            "/record/function_coverage/cells/8/pending_law/note"
+          ]
+        },
+        {
+          "text": "recomand5rile legislative",
+          "accessed": "2026-12-30",
+          "gloss": "the legislative recommendations",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/pending_law/note"
+          ]
+        },
+        {
+          "text": "Orice incident grav se raporteaza Autoritatii in termen de 24 de ore de la data la care dezvoltatorul sau",
+          "accessed": "2026-12-30",
+          "gloss": "Every serious incident is reported to the Authority within 24 hours of the date on which the developer or [operator learned of it]",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/pending_law/note"
+          ]
+        },
+        {
+          "text": "primeste notificirile, efectueaza evalu5rile independente Si emite, conditioneaza, suspenda Si revoc5 autorizatiile",
+          "accessed": "2026-12-30",
+          "gloss": "receives notifications, carries out the independent evaluations and issues, conditions, suspends and revokes authorisations",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/pending_law/note"
+          ]
+        },
+        {
+          "text": "Sistemele de categoria a III-a nu pot fi puse ^m exploatare Si nu pot fi dezvoltate in continuare pina la eliminarea capabilitatii critice, constatata prim evaluare independenta",
+          "gloss": "Category III systems may not be put into operation and may not be developed further until the removal of the critical capability, established by independent evaluation",
+          "accessed": "2026-12-31",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-11-10",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/pending_law/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-biodeep-project",
+      "title": "BioDeep: Deepfake Media Content Detection",
+      "url": "https://sites.google.com/view/biodeep/home",
+      "excerpts": [
+        {
+          "text": "Project funded by a grant of the Ministry of Research, Innovation and Digitization, CCCDI - UEFISCDI, number PN-IV-P6-6.3-SOL-2024-2-0227, within PNCDI IV. Host institution: University of Bucharest",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-capital-ai-act",
+      "title": "Regulamentul european privind AI intră în aplicare din 2 august. ANCOM va coordona supravegherea în România",
+      "title_en": "European AI regulation applies from 2 August. ANCOM will coordinate supervision in Romania",
+      "url": "https://www.capital.ro/regulamentul-european-privind-ai-intra-in-aplicare-din-2-august-ancom-va-coordona-supravegherea-in-romania.html",
+      "archive_url": "https://web.archive.org/web/20261017015609/https://www.capital.ro/regulamentul-european-privind-ai-intra-in-aplicare-din-2-august-ancom-va-coordona-supravegherea-in-romania.html",
+      "excerpts": []
+    },
+    {
+      "id": "ro-cdep-plx-list-2026",
+      "title": "Proiecte de lege înregistrate la Camera Deputaților în anul 2026",
+      "title_en": "Bills registered in the Chamber of Deputies in 2026",
+      "url": "https://www.cdep.ro/ords/pls/proiecte/upl_pck2015.lista?anp=2026",
+      "excerpts": [
+        {
+          "text": "Pl-x 830/28.12.2026 Propunere legislativă privind dezvoltarea sigură a sistemelor de inteligenţă artificială de vârf şi prevenirea riscurilor catastrofale pentru cetăţeanul român la comisii 28.12.2026",
+          "gloss": "Pl-x 830/28.12.2026: legislative proposal on the safe development of frontier artificial intelligence systems and the prevention of catastrophic risks for Romanian citizens; with committees, 28.12.2026",
+          "accessed": "2026-12-31",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-31",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-digi24-ai-act",
+      "title": "Din august 2026, AI Act devine pe deplin aplicabil în UE. Ce trebuie să știe firmele din România și ce amenzi riscă",
+      "title_en": "From August 2026, the AI Act becomes fully applicable in the EU. What Romanian companies need to know and what fines they face",
+      "url": "https://www.digi24.ro/stiri/economie/din-august-2026-ai-act-devine-pe-deplin-aplicabil-in-ue-ce-trebuie-sa-stie-firmele-din-romania-si-ce-amenzi-risca-3714541",
+      "archive_url": "https://web.archive.org/web/20261017015701/https://www.digi24.ro/stiri/economie/din-august-2026-ai-act-devine-pe-deplin-aplicabil-in-ue-ce-trebuie-sa-stie-firmele-din-romania-si-ce-amenzi-risca-3714541",
+      "excerpts": []
+    },
+    {
+      "id": "ro-ici-ai-factory-2026",
+      "title": "România face un nou pas în dezvoltarea inteligenței artificiale: începe proiectul RO AI Factory, găzduit la ICI București",
+      "title_en": "Romania takes a new step in the development of artificial intelligence: the RO AI Factory project begins, hosted at ICI Bucharest",
+      "url": "https://ici.ro/ro/anunturi/rom%C3%A2nia-face-un-nou-pas-%C3%AEn-dezvoltarea-inteligen%C8%9Bei-artificiale-%C3%AEncepe-proiectul-ro-ai-factory-g%C4%83zduit-la-ici-bucure%C8%99ti/",
+      "excerpts": []
+    },
+    {
+      "id": "ro-memorandum-ai-act-authorities-2026",
+      "title": "Memorandum cu tema: Desemnarea autorităților naționale competente și stabilirea punctului național unic de contact în ceea ce privește aplicarea dispozițiilor Regulamentului (UE) 2024/1689",
+      "title_en": "Memorandum: designation of the national competent authorities and of the national single point of contact for applying Regulation (EU) 2024/1689",
+      "url": "https://www.ancom.ro/wp-content/uploads/2026/07/MEMO-Ai-Act_2026.03.12.pdf",
+      "excerpts": [
+        {
+          "text": "Proiectul de act normativ va avea în vedere inclusiv desemnarea autorităților și instituțiilor la care am făcut referire în paragrafele anterioare în calitate de autorități de supraveghere a pieței, respectiv autoritate de notificare.",
+          "gloss": "The draft act will also cover the designation of the authorities and institutions referred to in the previous paragraphs as market surveillance authorities and as notifying authority respectively.",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/note",
+            "/record/function_coverage/cells/9/note",
+            "/record/related_bodies/5/designation_state",
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/8/designation_state",
+            "/record/related_bodies/9/designation_state"
+          ]
+        },
+        {
+          "text": "desemnarea Autorității pentru Digitalizarea României ca autoritate de notificare responsabilă la nivel național",
+          "gloss": "the designation of the Authority for the Digitalisation of Romania as national notifying authority",
+          "accessed": "2026-12-17",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "Având în vedere cele prezentate, propunem:",
+              "gloss": "In view of the above, we propose:"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/note"
+          ]
+        },
+        {
+          "text": "desemnarea Autorității Naționale pentru Administrare și Reglementare în Comunicații ca autoritate de supraveghere a pieței și punct unic de contact pentru Regulamentul privind AI.",
+          "gloss": "the designation of the National Authority for Management and Regulation in Communications as market surveillance authority and single point of contact for the AI Regulation",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/note"
+          ]
+        },
+        {
+          "text": "desemnarea autorităților din Anexa la prezentul Memorandum ca autorități de supraveghere a pieței pentru sistemele de AI cu grad ridicat de risc aflate în legătură cu produsele care fac obiectul de reglementare al actelor normative unionale",
+          "gloss": "to designate the authorities in the annex to this memorandum as market surveillance authorities for high-risk AI systems linked to products covered by the EU acts",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/5/designation_state",
+            "/record/related_bodies/5/designation_note",
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/6/designation_note",
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/7/designation_note",
+            "/record/related_bodies/8/designation_state",
+            "/record/related_bodies/8/designation_note",
+            "/record/related_bodies/9/designation_state",
+            "/record/related_bodies/9/designation_note"
+          ]
+        },
+        {
+          "text": "- Inspecția Muncii - Autoritatea Națională pentru Protecția Consumatorilor - Autoritatea Navală Română - Inspecția de Stat pentru Controlul Cazanelor, Recipientelor sub Presiune și Instalațiilor de Ridicat",
+          "gloss": "Labour Inspectorate; National Authority for Consumer Protection; Romanian Naval Authority; State Inspectorate for the Control of Boilers, Pressure Vessels and Lifting Installations",
+          "accessed": "2026-12-30",
+          "anchors": [
+            {
+              "text": "Autorități de supraveghere a pieței potrivit secțiunii A din Anexa I la Regulamentul privind AI:",
+              "kind": "heading",
+              "gloss": "Market surveillance authorities under Section A of Annex I to the AI Regulation:"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/5/designation_state",
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/8/designation_state"
+          ]
+        },
+        {
+          "text": "- Agenția Națională a Medicamentului și a Dispozitivelor Medicale din România",
+          "gloss": "National Agency for Medicines and Medical Devices of Romania",
+          "accessed": "2026-12-30",
+          "anchors": [
+            {
+              "text": "Autorități de supraveghere a pieței potrivit secțiunii A din Anexa I la Regulamentul privind AI:",
+              "kind": "heading",
+              "gloss": "Market surveillance authorities under Section A of Annex I to the AI Regulation:"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/9/designation_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-order-20484-2023-ai-committee",
+      "title": "Ordin nr. 20.484 din 13 aprilie 2023 privind înființarea, organizarea și funcționarea Comitetului Român pentru Inteligență Artificială",
+      "title_en": "Order no. 20,484 of 13 April 2023 on setting up, organising and running the Romanian Committee for Artificial Intelligence",
+      "url": "https://legislatie.just.ro/Public/DetaliiDocument/267590",
+      "excerpts": [
+        {
+          "text": "Comitetul are misiunea de a sprijini MCID în exercitarea atribuțiilor sale de autoritate de stat în domeniul cercetării-dezvoltării, inovării și digitalizării, prin propuneri privind reglementarea, coordonarea, monitorizarea și evaluarea activităților privind inteligența artificială (IA)",
+          "accessed": "2026-12-16",
+          "gloss": "The Committee's mission is to support the Ministry of Research, Innovation and Digitalisation in exercising its state authority in research and development, innovation and digitalisation, through proposals on the regulation, coordination, monitoring and evaluation of artificial intelligence (AI) activities",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Rolul Consiliului științific și de etică în IA este de a oferi Guvernului României consiliere științifică și în materie de utilizare responsabilă și etică a inteligenței artificiale.",
+          "accessed": "2026-12-16",
+          "gloss": "The role of the Scientific and Ethics Council on AI is to give the Romanian Government scientific advice and advice on the responsible and ethical use of artificial intelligence.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-racai-national-projects",
+      "title": "Proiecte Naționale",
+      "title_en": "National projects",
+      "url": "https://www.racai.ro/research-activities/national-projects/",
+      "excerpts": [
+        {
+          "text": "Protecție împotriva știrilor deep-fake cu modele mari de limbă și imagine",
+          "accessed": "2026-12-30",
+          "gloss": "Protection against deepfake news with large language and image models",
+          "anchors": [
+            {
+              "text": "Academia Română",
+              "kind": "heading",
+              "gloss": "Romanian Academy"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/name",
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-senat-b597-2026",
+      "title": "B597/2026 Propunere legislativă privind dezvoltarea sigură a sistemelor de inteligență artificială de vârf și prevenirea riscurilor catastrofale pentru cetățeanul român",
+      "title_en": "B597/2026 Legislative proposal on the safe development of frontier artificial intelligence systems and the prevention of catastrophic risks for Romanian citizens",
+      "url": "https://www.senat.ro/legis/lista.aspx?an_cls=2026&nr_cls=b597",
+      "excerpts": [
+        {
+          "text": "Inițiatori: Coarnă Dumitru - deputat Neafiliat",
+          "gloss": "Initiators: Coarnă Dumitru, non-attached deputy",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "plenul Senatului a aprobat trimiterea inițiativei legislative la Camera Deputaţilor, ca primă Cameră sesizată",
+          "gloss": "the Senate's plenary approved sending the legislative initiative to the Chamber of Deputies, as the first chamber to consider it",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "28-10-2026 Înregistrat la Senat pentru dezbatere cu nr.b597",
+          "accessed": "2026-12-30",
+          "gloss": "28 October 2026: registered in the Senate for debate as no. b597",
+          "anchors": [
+            {
+              "text": "Inițiatori: Coarnă Dumitru - deputat Neafiliat",
+              "kind": "provision",
+              "gloss": "Initiators: Dumitru Coarnă, deputy, no party group"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/pending_law/note",
+            "/record/function_coverage/cells/2/pending_law/note",
+            "/record/function_coverage/cells/3/pending_law/note",
+            "/record/function_coverage/cells/4/pending_law/note",
+            "/record/function_coverage/cells/6/pending_law/note",
+            "/record/function_coverage/cells/8/pending_law/note",
+            "/record/function_coverage/cells/9/pending_law/note",
+            "/record/function_coverage/cells/10/pending_law/note",
+            "/record/function_coverage/cells/0/pending_law/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-uefiscdi-biodeep-call",
+      "title": "SOL-2024 - 11 - Detecţia conţinutului media contrafăcut",
+      "title_en": "Detecting counterfeit media content",
+      "url": "https://uefiscdi.gov.ro/sol-2023-detectia-continutului-media-contrafacut-biodeep",
+      "excerpts": [
+        {
+          "text": "Realizarea unor servicii de detecţie a conţinutului contrafăcut pentru imagini, fişiere şi fluxuri video, fişiere şi fluxuri audio",
+          "accessed": "2026-12-30",
+          "gloss": "Providing services that detect counterfeit content in images, video files and streams, and audio files and streams",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

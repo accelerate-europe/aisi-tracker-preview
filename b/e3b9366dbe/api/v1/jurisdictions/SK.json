@@ -1,0 +1,2558 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.8.0-dev",
+    "as_of": "2026-12-31",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.8.0-pages",
+      "commit": "e3b9366dbe041ae37ca65c3bbdae34041fe96f97",
+      "built": "2026-12-31T16:59:41Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/24",
+  "record": {
+    "id": "SK",
+    "name": "Slovakia",
+    "institute_id": null,
+    "related_bodies": [
+      {
+        "name": "AI CyberLab",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "sk-oecd-cyberlab-primary-proposal",
+          "sk-oecd-cyberlab",
+          "sk-ai-cyberlab-zamer",
+          "sk-r6-cyberlab-call"
+        ],
+        "kind": "other",
+        "id": "related_bodies-79e93e398efc50d3aa6d1d88ae3e6308",
+        "role": "The ministry's project plan says research organisations develop new knowledge, models and methods, while \"AI CyberLab will ensure their verification, testing and implementation support\" when they are introduced into public administration information systems, from a cybersecurity perspective. The minutes of the Programme Slovakia monitoring committee's commission (April 2026) record a ministry representative saying AI CyberLab will enable verification of solutions, for example in AI, from a cybersecurity perspective and of their compliance with national and international standards.",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": []
+        },
+        "display": {
+          "source_links": [
+            "sk-ai-cyberlab-zamer",
+            "sk-oecd-cyberlab",
+            "sk-oecd-cyberlab-primary-proposal",
+            "sk-r6-cyberlab-call"
+          ]
+        }
+      },
+      {
+        "name": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky (MIRRI SR)",
+        "name_en": "Ministry of Investment, Regional Development and Informatics of the Slovak Republic",
+        "website": "https://mirri.gov.sk/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "sk-ai-act-343-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "designation_state": "designated",
+        "authority_roles": [
+          "market_surveillance",
+          "single_point_of_contact"
+        ],
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-a6e07da58c8353baadda29f2efea1372",
+        "designation_note": "all AI that the act does not leave to a sectoral authority; from 1 January 2027",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "sk-ai-act-343-2026"
+          ],
+          "authority_roles": [],
+          "designation_basis": [
+            "sk-ai-act-343-2026"
+          ],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "sk-ai-act-343-2026"
+          ],
+          "role": [],
+          "display": [
+            "sk-ai-act-343-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "sk-ai-act-343-2026"
+          ]
+        }
+      },
+      {
+        "name": "Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky",
+        "name_en": "Office for Standardisation, Metrology and Testing of the Slovak Republic",
+        "website": "https://www.normoff.gov.sk/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "sk-ai-act-343-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "designation_state": "designated",
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-df4ae7e268805b7390d577eef564c628",
+        "designation_note": "from 1 January 2027",
+        "role": "",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "sk-ai-act-343-2026"
+          ],
+          "authority_roles": [],
+          "designation_basis": [
+            "sk-ai-act-343-2026"
+          ],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "sk-ai-act-343-2026"
+          ],
+          "role": [],
+          "display": [
+            "sk-ai-act-343-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "sk-ai-act-343-2026"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-a2fe3a87f5f05a6599eff2794f21ad55",
+        "name": "Ministerstvo spravodlivosti Slovenskej republiky",
+        "name_en": "Ministry of Justice of the Slovak Republic",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "designation_note": "some high-risk AI listed in the AI Act that courts use in their judicial work; from 1 January 2027",
+        "source_ids": [
+          "sk-ai-act-343-2026",
+          "eu-ai-act-authorities-2026",
+          "r5-eu-ai-act-article74"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "sk-ai-act-343-2026"
+          ],
+          "designation_basis": [
+            "sk-ai-act-343-2026"
+          ],
+          "designation_note": [
+            "sk-ai-act-343-2026"
+          ],
+          "role": [],
+          "display": [
+            "sk-ai-act-343-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "r5-eu-ai-act-article74",
+            "sk-ai-act-343-2026"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-d745c00b4a1c5880ad5435a809136080",
+        "name": "Úrad inšpekčnej služby",
+        "name_en": "Inspection Service Office",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "designation_note": "some high-risk AI listed in the AI Act, except AI that courts use; from 1 January 2027",
+        "source_ids": [
+          "sk-ai-act-343-2026",
+          "eu-ai-act-authorities-2026",
+          "r5-eu-ai-act-article74"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "sk-ai-act-343-2026"
+          ],
+          "designation_basis": [
+            "sk-ai-act-343-2026"
+          ],
+          "designation_note": [
+            "sk-ai-act-343-2026"
+          ],
+          "role": [],
+          "display": [
+            "sk-ai-act-343-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "r5-eu-ai-act-article74",
+            "sk-ai-act-343-2026"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-48b49e1a2aa8577b8cba0327dcfba255",
+        "name": "Úrad na ochranu osobných údajov Slovenskej republiky",
+        "name_en": "Office for Personal Data Protection of the Slovak Republic",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "designation_note": "some high-risk AI listed in the AI Act, except AI left to the courts' supervisor or the Inspection Service Office; from 1 January 2027",
+        "source_ids": [
+          "sk-ai-act-343-2026",
+          "eu-ai-act-authorities-2026",
+          "r5-eu-ai-act-article74"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "sk-ai-act-343-2026"
+          ],
+          "designation_basis": [
+            "sk-ai-act-343-2026"
+          ],
+          "designation_note": [
+            "sk-ai-act-343-2026"
+          ],
+          "role": [],
+          "display": [
+            "sk-ai-act-343-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "r5-eu-ai-act-article74",
+            "sk-ai-act-343-2026"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-e37616d921fa5005a6882695075251d2",
+        "name": "Národný bezpečnostný úrad",
+        "name_en": "National Security Authority",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "designation_note": "high-risk AI that the other sectoral authorities do not cover; from 1 January 2027",
+        "source_ids": [
+          "sk-ai-act-343-2026",
+          "eu-ai-act-authorities-2026",
+          "r5-eu-ai-act-article74",
+          "sk-nbu-forecast-2026"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "sk-ai-act-343-2026"
+          ],
+          "designation_basis": [
+            "sk-ai-act-343-2026"
+          ],
+          "designation_note": [
+            "sk-ai-act-343-2026"
+          ],
+          "role": [],
+          "display": [
+            "sk-ai-act-343-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "r5-eu-ai-act-article74",
+            "sk-ai-act-343-2026",
+            "sk-nbu-forecast-2026"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2027-01-08",
+      "reason": "Check the AI CyberLab award and final technical mandate, including whether generative-model testing covers capabilities or behaviour risks of advanced models."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. No retained English query. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "English searches for a national AI safety, security or evaluation institute, commitment, proposal or study. English search and official project text confirm proposed AI CyberLab. Its work includes threats from generative models, adversarial testing and AI-enabled cyber incidents, but the stated deployment and infrastructure focus is public administration. Retain a mandate-scope review flag without changing status. Partial check only; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Slovak and English search and primary-source review of AI CyberLab mandate, funding call and related SIMULAB call; not a full record recheck."
+        },
+        {
+          "date": "2026-10-18",
+          "scope": "Selected the closest body against retrieved source text and excerpts; recorded its stage, evidence gap and limits. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-10-18",
+          "scope": "Changed status confidence from low to medium because the individual check has recorded English and national or official-language queries and retrieved primary governance evidence; classification disagreement no longer lowers confidence. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-10-18",
+          "scope": "Aligned current rationale wording with the consolidated capability-or-behaviour-risk test, removing the old severity requirement. This editorial consistency pass adds no research claim and does not change status or the last full-check date."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English and Slovak, with the regional development and informatisation ministry's news page (newest 10 November). No qualifying item was found. The parliamentary vote on paper 1447 was a first reading on 17 September, before the window, and the parliamentary policy overview could not be read. No final implementation law or CyberLab grant award was found. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-01",
+          "scope": "Bill 1447 only: read the parliament's legislative history, vote record, committees' joint report and list of laws returned by the President, and the 2026 register of the Collection of Laws. The bill was in second reading after the committees' joint report of 18 November 2026; no adoption, return or promulgation was recorded, so MIRRI stays proposed. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "Corrections from the country check of December 2026, which compared the texts of this record with their sources and searched for newer acts, were entered. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "Reread section 7 of Act No. 343/2026 and its footnote 50 in the saved copy: the justice ministry's role covers only the high-risk AI the footnote names. Status unchanged. Partial check, not a full record re-check."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "sk",
+          "national_or_official": true,
+          "query": "Slovensko inštitút bezpečnosti umelej inteligencie hodnotenie modelov vláda",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Slovakia national AI safety security institute advanced model evaluation proposal government",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "site:mirri.gov.sk \"AI CyberLab\" 2026",
+          "source_ids": [
+            "ov-wikipedia",
+            "sk-oecd-cyberlab",
+            "sk-oecd-cyberlab-primary-proposal",
+            "sk-r6-cyberlab-call",
+            "sk-r6-simulab-call"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Slovakia AI CyberLab national AI safety institute 2026",
+          "source_ids": [
+            "ov-wikipedia",
+            "sk-oecd-cyberlab",
+            "sk-oecd-cyberlab-primary-proposal",
+            "sk-r6-cyberlab-call",
+            "sk-r6-simulab-call"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "sk",
+          "national_or_official": true,
+          "query": "site:gov.sk \"laboratórium\" \"kybernetickú bezpečnosť\" \"AI\" 2026",
+          "source_ids": [
+            "sk-ai-cyberlab-zamer",
+            "sk-oecd-cyberlab-primary-proposal",
+            "sk-r6-cyberlab-call",
+            "sk-r6-cyberlab-project-approval"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "sk",
+          "national_or_official": true,
+          "query": "site:mirri.gov.sk \"AI CyberLab\" výsledky schválenie 2026",
+          "source_ids": [
+            "sk-ai-cyberlab-zamer",
+            "sk-oecd-cyberlab-primary-proposal",
+            "sk-r6-cyberlab-call",
+            "sk-r6-cyberlab-project-approval"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "This check used Slovak and English searches. Earlier queries and their language labels remain in the search history. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved results; an empty list means no registered source URL was matched, not that the response was empty. Governance_source_ids identifies the selected primary governance evidence; independent_source_ids belongs to the earlier audit. Search batches for the additional status review, using 1-based positions in check.searches: 3, 4; 5, 6. Each group records the same exact registered URLs found in its combined search results, without attribution to an individual query. Explicit page opens and finds and unverified URL variants are excluded. Groups list the recorded queries; some requests also contained additional queries retained in the research evidence.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "sk-ai-cyberlab-zamer",
+        "sk-oecd-cyberlab-primary-proposal",
+        "sk-r6-cyberlab-call",
+        "sk-r6-cyberlab-project-approval"
+      ],
+      "governance_note": "The ministry proposal, official call and project approval establish a national public-administration cybersecurity project. Its platform and model testing serves cyber protection and safe deployment; no separate qualifying capability or behaviour-risk assignment was identified. Delivery remains unverified.",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-30",
+          "languages": [
+            "sk",
+            "en"
+          ],
+          "places": [
+            "the collection of laws",
+            "the National Council's documents",
+            "the government's and ministries' sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-30"
+    },
+    "source_ids": [
+      "sk-ai-cyberlab-zamer",
+      "sk-oecd-cyberlab-primary-proposal",
+      "sk-nrsr-ai-overview-2026",
+      "sk-ai-governance-government-bill-2026",
+      "sk-oecd-cyberlab",
+      "sk-infosk-ai-bill-2026",
+      "sk-r6-cyberlab-call",
+      "sk-r6-simulab-call",
+      "sk-r6-cyberlab-project-approval",
+      "sk-ai-act-343-2026",
+      "sk-apvv-contract-25-0162",
+      "sk-uniba-apvv-25-0162",
+      "sk-normoff-iso42001-2026",
+      "r5-eu-ai-act-article74",
+      "sk-ai-commissioner-statute-2025",
+      "sk-nbu-forecast-2026",
+      "sk-digital-ai-council-statute-2026",
+      "sk-cerai-statute",
+      "sk-cerai-members-notice-2026"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "151",
+      "subregion": "Eastern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "population": {
+      "value": 5419451,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "europe_scope": true,
+    "eu_member": true,
+    "kind": "state",
+    "status_confidence": "medium",
+    "iso3": "SVK",
+    "m49": "703",
+    "wikidata": "Q214",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "closest_body": {
+      "name": "AI CyberLab",
+      "stage": "planned",
+      "gap": "remit",
+      "source_ids": [
+        "sk-r6-cyberlab-project-approval",
+        "sk-ai-cyberlab-zamer"
+      ],
+      "body_id": "related_bodies-79e93e398efc50d3aa6d1d88ae3e6308",
+      "note": "The minutes of the Programme Slovakia monitoring committee's commission (April 2026) record a ministry representative saying AI CyberLab will enable verification of solutions, for example in AI, from a cybersecurity perspective and of their compliance with national and international standards.",
+      "citations": {
+        "name": [
+          "sk-ai-cyberlab-zamer"
+        ],
+        "stage": [
+          "sk-r6-cyberlab-project-approval"
+        ],
+        "gap": [
+          "sk-r6-cyberlab-project-approval"
+        ],
+        "body_id": [],
+        "note": [],
+        "display": [
+          "sk-ai-cyberlab-zamer",
+          "sk-r6-cyberlab-project-approval"
+        ]
+      },
+      "display": {
+        "source_links": [
+          "sk-ai-cyberlab-zamer",
+          "sk-r6-cyberlab-project-approval"
+        ]
+      }
+    },
+    "claims": [
+      {
+        "id": "claims-09e925bbd91c4afcbbf7758414009ffb",
+        "kind": "function",
+        "code": "model_testing",
+        "basis": "mandate",
+        "body_id": "related_bodies-79e93e398efc50d3aa6d1d88ae3e6308",
+        "lead": true,
+        "text": "The ministry's project plan says research organisations develop new knowledge, models and methods, while \"AI CyberLab will ensure their verification, testing and implementation support\" when they are introduced into public administration information systems, from a cybersecurity perspective.",
+        "source_ids": [
+          "sk-ai-cyberlab-zamer"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "lead": [],
+          "text": [
+            "sk-ai-cyberlab-zamer"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "sk-ai-cyberlab-zamer"
+          ]
+        }
+      },
+      {
+        "id": "claims-96ae73ca15c24c89a412a0b4026ed80e",
+        "kind": "function",
+        "code": "certification",
+        "basis": "mandate",
+        "body_id": "related_bodies-79e93e398efc50d3aa6d1d88ae3e6308",
+        "text": "The minutes of the Programme Slovakia monitoring committee's commission (April 2026) record a ministry representative saying AI CyberLab will enable verification of solutions, for example in AI, from a cybersecurity perspective and of their compliance with national and international standards.",
+        "source_ids": [
+          "sk-r6-cyberlab-project-approval"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "sk-r6-cyberlab-project-approval"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "sk-r6-cyberlab-project-approval"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-30",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "note": "From 2027 the investment ministry is to test or technically assess AI systems when the Public Defender of Rights asks; a planned laboratory would let public bodies test how secure and robust AI is.",
+          "searched": "Act 343/2026 on state administration in AI, including its rule on tests for the Public Defender of Rights; the plan for the AI CyberLab project; searches for national AI model testing.",
+          "source_ids": [
+            "sk-ai-act-343-2026",
+            "sk-ai-cyberlab-zamer"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "sk-ai-cyberlab-zamer",
+              "sk-ai-act-343-2026"
+            ],
+            "searched": [],
+            "display": [
+              "sk-ai-cyberlab-zamer",
+              "sk-ai-act-343-2026"
+            ]
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [],
+          "searched": "The plan for the AI CyberLab project; searches for national AI test methods or benchmarks.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [
+            {
+              "id": "bodies-766721bf3e5349758002da9ff2493ca2",
+              "name": "Agentúra na podporu výskumu a vývoja",
+              "name_en": "Slovak Research and Development Agency",
+              "website": "https://www.apvv.sk/",
+              "basis": "activity",
+              "note": "It funds a project at Comenius University, begun in 2026, that identifies and classifies incidents and failures of AI systems.",
+              "citations": {
+                "name": [
+                  "sk-apvv-contract-25-0162",
+                  "sk-uniba-apvv-25-0162"
+                ],
+                "note": [
+                  "sk-apvv-contract-25-0162",
+                  "sk-uniba-apvv-25-0162"
+                ],
+                "display": [
+                  "sk-apvv-contract-25-0162",
+                  "sk-uniba-apvv-25-0162"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "sk-apvv-contract-25-0162",
+            "sk-uniba-apvv-25-0162"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "sk-apvv-contract-25-0162",
+              "sk-uniba-apvv-25-0162"
+            ],
+            "display": [
+              "sk-apvv-contract-25-0162",
+              "sk-uniba-apvv-25-0162"
+            ]
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-bdb2b517cff741308185cefa2ea50b63",
+              "body_id": "related_bodies-a6e07da58c8353baadda29f2efea1372",
+              "name": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky (MIRRI SR)",
+              "name_en": "Ministry of Investment, Regional Development and Informatics of the Slovak Republic",
+              "basis": "mandate",
+              "note": "From 1 January 2027 it is to publish guidance on its website and advise businesses on applying the new act on AI and the EU AI Act.",
+              "website": "https://mirri.gov.sk/",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            }
+          ],
+          "note": "The standards office publishes a Slovak edition of the international standard on AI management systems but is not listed, because adopting such a standard alone is not a task to work on AI standards.",
+          "searched": "The Vision AI for Slovakia proposal; the standards office's Slovak edition of the international standard on AI management systems; searches for national AI guidance.",
+          "source_ids": [
+            "sk-ai-act-343-2026",
+            "sk-normoff-iso42001-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "sk-ai-act-343-2026"
+            ],
+            "note": [
+              "sk-normoff-iso42001-2026"
+            ],
+            "searched": [],
+            "display": [
+              "sk-ai-act-343-2026",
+              "sk-normoff-iso42001-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [
+            {
+              "id": "bodies-d0d78f425b6d48f4a22cdb4860690cc3",
+              "body_id": "related_bodies-a6e07da58c8353baadda29f2efea1372",
+              "name": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky (MIRRI SR)",
+              "name_en": "Ministry of Investment, Regional Development and Informatics of the Slovak Republic",
+              "basis": "mandate",
+              "note": "From 1 January 2027 it is to enforce the EU AI Act wherever the law names no other authority, and can fine companies that break its rules.",
+              "website": "https://mirri.gov.sk/",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-b3f4dfe2e6fd4cb5b3b9d7344926749b",
+              "body_id": "related_bodies-a2fe3a87f5f05a6599eff2794f21ad55",
+              "name": "Ministerstvo spravodlivosti Slovenskej republiky",
+              "name_en": "Ministry of Justice of the Slovak Republic",
+              "basis": "mandate",
+              "note": "It is to check high-risk AI that courts use in their judicial work, under EU rules that apply from December 2027.",
+              "citations": {
+                "name": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-50c7d38384fb4b0ab87c613780806e46",
+              "body_id": "related_bodies-d745c00b4a1c5880ad5435a809136080",
+              "name": "Úrad inšpekčnej služby",
+              "name_en": "Inspection Service Office",
+              "basis": "mandate",
+              "note": "It is to check high-risk AI in biometrics, critical infrastructure and migration, except AI that courts use in their judicial work, under EU rules that apply from December 2027.",
+              "citations": {
+                "name": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-6e2a923340804adfb9342f66368ef9a7",
+              "body_id": "related_bodies-48b49e1a2aa8577b8cba0327dcfba255",
+              "name": "Úrad na ochranu osobných údajov Slovenskej republiky",
+              "name_en": "Office for Personal Data Protection of the Slovak Republic",
+              "basis": "mandate",
+              "note": "It is to check high-risk AI in law enforcement, justice and democratic processes, except AI that courts use in their judicial work, under EU rules that apply from December 2027.",
+              "citations": {
+                "name": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-ffaafb916d4a47ec9f013ef964f406c0",
+              "body_id": "related_bodies-e37616d921fa5005a6882695075251d2",
+              "name": "Národný bezpečnostný úrad",
+              "name_en": "National Security Authority",
+              "basis": "mandate",
+              "note": "It is to check all high-risk AI that the other sectoral authorities do not cover, under EU rules that apply from December 2027 or August 2028.",
+              "citations": {
+                "name": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-96dba8f71ef94fb5b04c400d3302d9b9",
+              "body_id": "related_bodies-df4ae7e268805b7390d577eef564c628",
+              "name": "Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky",
+              "name_en": "Office for Standardisation, Metrology and Testing of the Slovak Republic",
+              "basis": "mandate",
+              "note": "From 1 January 2027 it is to fine those who give wrong or misleading information to the bodies that check whether AI meets the EU AI Act.",
+              "website": "https://www.normoff.gov.sk/",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "sk-ai-act-343-2026",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "r5-eu-ai-act-article74",
+              "sk-ai-act-343-2026"
+            ],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "sk-ai-act-343-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-99b1e8629cca4683b403aa3cb144e0f7",
+              "body_id": "related_bodies-a6e07da58c8353baadda29f2efea1372",
+              "name": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky (MIRRI SR)",
+              "name_en": "Ministry of Investment, Regional Development and Informatics of the Slovak Republic",
+              "basis": "mandate",
+              "note": "From 1 January 2027 it is to coordinate the authorities responsible for AI and be the single point of contact for the EU AI Act.",
+              "website": "https://mirri.gov.sk/",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-e0b077340543480dab7f15c399b26c84",
+              "body_id": "related_bodies-df4ae7e268805b7390d577eef564c628",
+              "name": "Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky",
+              "name_en": "Office for Standardisation, Metrology and Testing of the Slovak Republic",
+              "basis": "mandate",
+              "note": "From 1 January 2027 it is to assess, designate and monitor the bodies that check whether AI systems meet the EU AI Act.",
+              "website": "https://www.normoff.gov.sk/",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-0b8069f37784480b9a743e7704c5274d",
+              "name": "Splnomocnenec vlády Slovenskej republiky pre umelú inteligenciu",
+              "name_en": "Government Commissioner for Artificial Intelligence",
+              "website": "https://mirri.gov.sk/",
+              "basis": "mandate",
+              "note": "The Commissioner supports the setting up and development of the national bodies that support and supervise AI.",
+              "citations": {
+                "name": [
+                  "sk-ai-commissioner-statute-2025"
+                ],
+                "note": [
+                  "sk-ai-commissioner-statute-2025"
+                ],
+                "display": [
+                  "sk-ai-commissioner-statute-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "sk-ai-act-343-2026",
+            "r5-eu-ai-act-article74",
+            "sk-ai-commissioner-statute-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "r5-eu-ai-act-article74",
+              "sk-ai-act-343-2026",
+              "sk-ai-commissioner-statute-2025"
+            ],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "sk-ai-act-343-2026",
+              "sk-ai-commissioner-statute-2025"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [],
+          "searched": "Act 343/2026 on state administration in AI, section 3 on the ministry's reports on the use of AI; the Government Commissioner's statute; the parliament's overview of AI policies of August 2026; searches for national monitoring of AI capabilities or risks.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [
+            {
+              "id": "bodies-661773b416df4a3c93d665af50f5c48b",
+              "body_id": "related_bodies-e37616d921fa5005a6882695075251d2",
+              "name": "Národný bezpečnostný úrad",
+              "name_en": "National Security Authority",
+              "basis": "activity",
+              "note": "Its cyber threat forecast for 2026 predicted that AI would strongly affect the whole life cycle of security vulnerabilities.",
+              "citations": {
+                "name": [
+                  "sk-nbu-forecast-2026"
+                ],
+                "note": [
+                  "sk-nbu-forecast-2026"
+                ],
+                "display": [
+                  "sk-nbu-forecast-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "sk-nbu-forecast-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "sk-nbu-forecast-2026"
+            ],
+            "display": [
+              "sk-nbu-forecast-2026"
+            ]
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-629ee672996b48ada21c864a4e45894f",
+              "name": "Kancelária Národnej rady Slovenskej republiky",
+              "name_en": "Chancellery of the National Council of the Slovak Republic",
+              "website": "https://www.nrsr.sk/",
+              "basis": "activity",
+              "note": "Its Parliamentary Institute writes a regular overview of AI policy to support parliament's work on laws and oversight.",
+              "citations": {
+                "name": [
+                  "sk-nrsr-ai-overview-2026"
+                ],
+                "note": [
+                  "sk-nrsr-ai-overview-2026"
+                ],
+                "display": [
+                  "sk-nrsr-ai-overview-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-291cffabdd15420f901683f2e0d709ec",
+              "name": "Splnomocnenec vlády Slovenskej republiky pre umelú inteligenciu",
+              "name_en": "Government Commissioner for Artificial Intelligence",
+              "website": "https://mirri.gov.sk/",
+              "basis": "mandate",
+              "note": "The Commissioner is an advisory body of the government that helps draw up, update and evaluate national AI policies and strategic plans.",
+              "citations": {
+                "name": [
+                  "sk-ai-commissioner-statute-2025"
+                ],
+                "note": [
+                  "sk-ai-commissioner-statute-2025"
+                ],
+                "display": [
+                  "sk-ai-commissioner-statute-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-13b0ca4ee9264f83b76bdaf5ec13edac",
+              "name": "Rada vlády Slovenskej republiky pre digitálnu transformáciu a umelú inteligenciu",
+              "name_en": "Government Council for Digital Transformation and Artificial Intelligence",
+              "website": "https://mirri.gov.sk/sekcie/informatizacia/digitalna-transformacia/rada-vlady-sr-pre-digitalnu-transformaciu-a-umelu-inteligenciu/",
+              "basis": "mandate",
+              "note": "It advises the government on digital policy and AI, under a statute the government approved in April 2026.",
+              "citations": {
+                "name": [
+                  "sk-digital-ai-council-statute-2026"
+                ],
+                "note": [
+                  "sk-digital-ai-council-statute-2026"
+                ],
+                "display": [
+                  "sk-digital-ai-council-statute-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7935e96d987847bb94da734206d2b5b0",
+              "name": "Stála komisia pre etiku a reguláciu umelej inteligencie",
+              "name_en": "Standing Commission for Ethics and Regulation of Artificial Intelligence",
+              "short": "CERAI",
+              "website": "https://mirri.gov.sk/sekcie/investicie/digitalne-inovacie/stala-komisia-pre-etiku-a-regulaciu-umelej-inteligencie/informacie-o-komisii/",
+              "basis": "mandate",
+              "note": "It advises the investment ministry: its statute has it prepare analyses and recommendations on AI legislation; a notice of 2026 covers the selection of applicants for membership.",
+              "citations": {
+                "name": [
+                  "sk-cerai-statute"
+                ],
+                "note": [
+                  "sk-cerai-statute",
+                  "sk-cerai-members-notice-2026"
+                ],
+                "display": [
+                  "sk-cerai-statute",
+                  "sk-cerai-members-notice-2026"
+                ]
+              }
+            }
+          ],
+          "searched": "CERAI's page and published opinions; the national AI strategy in preparation; searches for other national advice on AI policy.",
+          "source_ids": [
+            "sk-nrsr-ai-overview-2026",
+            "sk-ai-commissioner-statute-2025",
+            "sk-digital-ai-council-statute-2026",
+            "sk-cerai-statute",
+            "sk-cerai-members-notice-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "sk-nrsr-ai-overview-2026",
+              "sk-ai-commissioner-statute-2025",
+              "sk-digital-ai-council-statute-2026",
+              "sk-cerai-statute",
+              "sk-cerai-members-notice-2026"
+            ],
+            "searched": [],
+            "display": [
+              "sk-nrsr-ai-overview-2026",
+              "sk-ai-commissioner-statute-2025",
+              "sk-digital-ai-council-statute-2026",
+              "sk-cerai-statute",
+              "sk-cerai-members-notice-2026"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [
+            {
+              "id": "bodies-59fa0b2fb24a446abbecb27cd0cd6766",
+              "body_id": "related_bodies-a2fe3a87f5f05a6599eff2794f21ad55",
+              "name": "Ministerstvo spravodlivosti Slovenskej republiky",
+              "name_en": "Ministry of Justice of the Slovak Republic",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with high-risk AI that courts use in their judicial work, once EU rules for it apply from December 2027.",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-b7f9034ee5ec4ad2a4d72a5d54a9fd53",
+              "body_id": "related_bodies-d745c00b4a1c5880ad5435a809136080",
+              "name": "Úrad inšpekčnej služby",
+              "name_en": "Inspection Service Office",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with high-risk AI in biometrics, critical infrastructure and migration, except AI that courts use in their judicial work, from December 2027.",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-1ea3451fa412439489a263cfedc8aed6",
+              "body_id": "related_bodies-48b49e1a2aa8577b8cba0327dcfba255",
+              "name": "Úrad na ochranu osobných údajov Slovenskej republiky",
+              "name_en": "Office for Personal Data Protection of the Slovak Republic",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with high-risk AI in law enforcement, justice and democratic processes, except AI that courts use in their judicial work, from December 2027.",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-2078f5ecc3a3446a9c37c22f9c4cd9ab",
+              "body_id": "related_bodies-e37616d921fa5005a6882695075251d2",
+              "name": "Národný bezpečnostný úrad",
+              "name_en": "National Security Authority",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with all other high-risk AI, once EU rules for it apply from December 2027 or August 2028.",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "sk-ai-act-343-2026",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "r5-eu-ai-act-article74",
+              "sk-ai-act-343-2026"
+            ],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "sk-ai-act-343-2026"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "note": "The planned AI CyberLab would let institutions check their AI solutions for cyber security and for compliance with national and international standards, say 2026 programme minutes.",
+          "searched": "Act 343/2026 on state administration in AI; the plan and minutes on the AI CyberLab project; searches for a notified body or national AI certification.",
+          "source_ids": [
+            "sk-r6-cyberlab-project-approval"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "sk-r6-cyberlab-project-approval"
+            ],
+            "searched": [],
+            "display": [
+              "sk-r6-cyberlab-project-approval"
+            ]
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [
+            {
+              "id": "bodies-e4a62dbc709644ee933a0514885e4be0",
+              "body_id": "related_bodies-a6e07da58c8353baadda29f2efea1372",
+              "name": "Ministerstvo investícií, regionálneho rozvoja a informatizácie Slovenskej republiky (MIRRI SR)",
+              "name_en": "Ministry of Investment, Regional Development and Informatics of the Slovak Republic",
+              "basis": "mandate",
+              "note": "From 1 January 2027 it has the task of setting up and running an AI regulatory sandbox, which EU law requires by 2 August 2027.",
+              "website": "https://mirri.gov.sk/",
+              "citations": {
+                "name": [
+                  "sk-ai-act-343-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "sk-ai-act-343-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "sk-ai-act-343-2026",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "r5-eu-ai-act-article74",
+              "sk-ai-act-343-2026"
+            ],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "sk-ai-act-343-2026"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/e3b9366dbe/state/sk.html",
+    "summary": "No qualifying institute identified as of October 2026. The closest body is the planned AI CyberLab. We found no sign that it has been set up. The ministry's project plan says research organisations develop new knowledge, models and methods, while \"AI CyberLab will ensure their verification, testing and implementation support\" when they are introduced into public administration information systems, from a cybersecurity perspective.",
+    "notes": "Last full check: by 16 Oct 2026, searching in Slovak and English.\n\nOn 30 Dec 2026 we searched the web, the collection of laws, the National Council's documents and the government's and ministries' sites in Slovak and English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "institute_id": [],
+      "related_bodies": [
+        "sk-ai-act-343-2026"
+      ],
+      "next_check": [],
+      "check": [],
+      "region": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "europe_scope": [],
+      "eu_member": [],
+      "kind": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "closest_body": [
+        "sk-ai-cyberlab-zamer",
+        "sk-r6-cyberlab-project-approval"
+      ],
+      "claims": [
+        "sk-ai-cyberlab-zamer",
+        "sk-r6-cyberlab-project-approval"
+      ],
+      "function_coverage": [
+        "sk-ai-cyberlab-zamer",
+        "sk-nrsr-ai-overview-2026",
+        "r5-eu-ai-act-article74",
+        "sk-r6-cyberlab-project-approval",
+        "sk-ai-act-343-2026",
+        "sk-apvv-contract-25-0162",
+        "sk-uniba-apvv-25-0162",
+        "sk-normoff-iso42001-2026",
+        "sk-ai-commissioner-statute-2025",
+        "sk-nbu-forecast-2026",
+        "sk-digital-ai-council-statute-2026",
+        "sk-cerai-statute",
+        "sk-cerai-members-notice-2026"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "sk-ai-cyberlab-zamer",
+        "sk-nrsr-ai-overview-2026",
+        "r5-eu-ai-act-article74",
+        "sk-r6-cyberlab-project-approval",
+        "sk-ai-act-343-2026",
+        "sk-apvv-contract-25-0162",
+        "sk-uniba-apvv-25-0162",
+        "sk-normoff-iso42001-2026",
+        "sk-ai-commissioner-statute-2025",
+        "sk-nbu-forecast-2026",
+        "sk-digital-ai-council-statute-2026",
+        "sk-cerai-statute",
+        "sk-cerai-members-notice-2026"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "sk-ai-cyberlab-zamer",
+        "sk-r6-cyberlab-project-approval"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": true,
+      "advisory": false,
+      "source_links": [
+        "sk-ai-cyberlab-zamer",
+        "sk-oecd-cyberlab",
+        "sk-infosk-ai-bill-2026",
+        "sk-nrsr-ai-overview-2026",
+        "sk-oecd-cyberlab-primary-proposal",
+        "eu-ai-act-authorities-2026",
+        "sk-ai-governance-government-bill-2026",
+        "r5-eu-ai-act-article74",
+        "sk-r6-cyberlab-call",
+        "sk-r6-simulab-call",
+        "sk-r6-cyberlab-project-approval",
+        "sk-ai-act-343-2026",
+        "sk-apvv-contract-25-0162",
+        "sk-uniba-apvv-25-0162",
+        "sk-normoff-iso42001-2026",
+        "sk-ai-commissioner-statute-2025",
+        "sk-nbu-forecast-2026",
+        "sk-digital-ai-council-statute-2026",
+        "sk-cerai-statute",
+        "sk-cerai-members-notice-2026"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": []
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,SK,2025,5419451",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027.",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Article 57 AI regulatory sandboxes",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        },
+        {
+          "text": "6. Law enforcement, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/2/note"
+          ]
+        },
+        {
+          "text": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/name",
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/4/bodies/4/name",
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/note"
+          ]
+        },
+        {
+          "text": "2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/name",
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/3/note"
+          ]
+        },
+        {
+          "text": "1. Biometrics, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/1/note"
+          ]
+        },
+        {
+          "text": "‘notifying authority’ means the national authority responsible for setting up and carrying out the necessary procedures for the assessment, designation and notification of conformity assessment bodies and for their monitoring",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "7. Migration, asylum and border control management, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/1/note"
+          ]
+        },
+        {
+          "text": "2. Critical infrastructure: AI systems intended to be used as safety components",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/1/note"
+          ]
+        },
+        {
+          "text": "8. Administration of justice and democratic processes:",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-ai-act-343-2026",
+      "title": "Zákon z 8. decembra 2026 o štátnej správe v oblasti umelej inteligencie a európskej dátovej regulácie a o zmene a doplnení niektorých zákonov",
+      "title_en": "Act of 8 December 2026 on state administration in the field of artificial intelligence and European data regulation (No. 343/2026)",
+      "url": "https://static.slov-lex.sk/pdf/SK/ZZ/2026/343/ZZ_2026_343_20270101.pdf",
+      "excerpts": [
+        {
+          "text": "Ministerstvo investícií je všeobecným orgánom dohľadu nad trhom v rozsahu, v ktorom nie je výkon pôsobnosti dohľadu zverený sektorovému orgánu dohľadu nad trhom.",
+          "gloss": "The Ministry of Investments is the general market-surveillance authority to the extent that supervision is not entrusted to a sectoral market-surveillance authority.",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_basis",
+            "/record/related_bodies/1/designation_note",
+            "/record/related_bodies/1/designation_state",
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note",
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Všeobecný orgán dohľadu nad trhom je jednotným kontaktným miestom.",
+          "gloss": "The general market-surveillance authority is the single point of contact.",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_basis",
+            "/record/related_bodies/1/designation_state",
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "notifikujúci orgán,20) ktorým je Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky podľa osobitného predpisu",
+          "gloss": "the notifying authority, which is the Office for Standardisation, Metrology and Testing of the Slovak Republic under a special regulation",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_basis",
+            "/record/related_bodies/2/designation_state",
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "a) Ministerstvo spravodlivosti Slovenskej republiky pre systém AI podľa osobitného predpisu,50) ktorý súd používa pri výkone súdnej právomoci",
+          "gloss": "(a) the Ministry of Justice of the Slovak Republic for an AI system under a special regulation that a court uses in exercising judicial power",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/3/designation_basis",
+            "/record/related_bodies/3/designation_note",
+            "/record/related_bodies/3/designation_state",
+            "/record/function_coverage/cells/4/bodies/1/name",
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Úrad inšpekčnej služby51) pre systém AI podľa osobitného predpisu44) okrem systému AI uvedeného v písmene a)",
+          "gloss": "the Inspection Service Office for an AI system under a special regulation, except an AI system referred to in point (a)",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/4/designation_basis",
+            "/record/related_bodies/4/designation_note",
+            "/record/related_bodies/4/designation_state",
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/1/name",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Úrad na ochranu osobných údajov Slovenskej republiky pre systém AI podľa osobitného predpisu,50) okrem systému AI uvedeného v písmene a) alebo písmene b)",
+          "gloss": "the Office for Personal Data Protection of the Slovak Republic for an AI system under a special regulation, except an AI system referred to in point (a) or point (b)",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/5/designation_basis",
+            "/record/related_bodies/5/designation_note",
+            "/record/related_bodies/5/designation_state",
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/2/name",
+            "/record/function_coverage/cells/9/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Národný bezpečnostný úrad pre systém AI podľa osobitného predpisu52) okrem systému AI uvedeného v písmenách a) až c)",
+          "gloss": "the National Security Authority for an AI system under a special regulation, except an AI system referred to in points (a) to (c)",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/6/designation_basis",
+            "/record/related_bodies/6/designation_note",
+            "/record/related_bodies/6/designation_state",
+            "/record/function_coverage/cells/4/bodies/4/name",
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/3/name",
+            "/record/function_coverage/cells/9/bodies/3/note"
+          ]
+        },
+        {
+          "text": "okrem čl. I až VII, ktoré nadobúdajú účinnosť 1. januára 2027.",
+          "gloss": "[This act takes effect on 31 December 2026] except articles I to VII, which take effect on 1 January 2027.",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_note",
+            "/record/related_bodies/2/designation_note",
+            "/record/related_bodies/3/designation_note",
+            "/record/related_bodies/4/designation_note",
+            "/record/related_bodies/5/designation_note",
+            "/record/related_bodies/6/designation_note",
+            "/record/function_coverage/cells/0/note",
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note",
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/4/bodies/1/name",
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/4/bodies/4/name",
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/4/bodies/5/name",
+            "/record/function_coverage/cells/4/bodies/5/note",
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note",
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note",
+            "/record/function_coverage/cells/11/bodies/0/name",
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Čl. 74 ods. 8 a body 1 a 6 až 8 Prílohy III nariadenia (EÚ) 2024/1689 v platnom znení.",
+          "gloss": "Article 74(8) and points 1 and 6 to 8 of Annex III of Regulation (EU) 2024/1689 as amended.",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/3/designation_note",
+            "/record/function_coverage/cells/4/bodies/1/name",
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/2/note"
+          ]
+        },
+        {
+          "text": "a vykonáva testovanie alebo technické posúdenie systému AI",
+          "accessed": "2026-12-30",
+          "gloss": "and carries out testing or a technical assessment of the AI system",
+          "anchors": [
+            {
+              "text": "Ministerstvo investícií poskytuje verejnému ochrancovi práv na jeho žiadosť súčinnosť",
+              "kind": "provision",
+              "gloss": "The investment ministry cooperates with the Public Defender of Rights at the Defender's request"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/note"
+          ]
+        },
+        {
+          "text": "d) vydáva a zverejňuje metodické postupy na svojom webovom sídle",
+          "accessed": "2026-12-30",
+          "gloss": "(d) issues and publishes methodological procedures on its website",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "e) poskytuje podnikateľským subjektom odbornú pomoc a poradenstvo pri uplatňovaní tohto zákona a osobitných predpisov",
+          "accessed": "2026-12-30",
+          "gloss": "(e) provides businesses with expert help and advice in applying this act and special regulations",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Orgán dohľadu nad trhom vykonáva dohľad nad dodržiavaním povinností podľa tohto zákona a osobitného predpisu.",
+          "accessed": "2026-12-30",
+          "gloss": "The market surveillance authority supervises compliance with the duties under this act and a special regulation.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/4/bodies/1/name",
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/4/bodies/4/name",
+            "/record/function_coverage/cells/4/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Orgán dohľadu nad trhom podľa § 6 ods. 1 a § 7 ods. 1 písm. b) až d) uloží prevádzkovateľovi pokutu",
+          "accessed": "2026-12-30",
+          "gloss": "The market surveillance authority under section 6(1) and section 7(1)(b) to (d) imposes a fine on the operator",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/4/bodies/4/name",
+            "/record/function_coverage/cells/4/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Nariadenie (EÚ) 2024/1689 v platnom znení.",
+          "accessed": "2026-12-30",
+          "gloss": "Regulation (EU) 2024/1689 as amended.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Čl. 6 ods. 2 a body 1, 2 a 7 Prílohy III k nariadeniu (EÚ) 2024/1689 v platnom znení.",
+          "accessed": "2026-12-30",
+          "gloss": "Article 6(2) and points 1, 2 and 7 of Annex III to Regulation (EU) 2024/1689 as amended.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/2/name",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/name",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Čl. 6 nariadenia (EÚ) 2024/1689 v platnom znení.",
+          "accessed": "2026-12-30",
+          "gloss": "Article 6 of Regulation (EU) 2024/1689 as amended.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/name",
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Úrad uloží pokutu vo výške podľa čl. 99 ods. 5 nariadenia (EÚ) 2024/1689 v platnom znení tomu, kto poskytne nesprávne, neúplné alebo zavádzajúce informácie v odpovedi na žiadosť notifikovanej osoby.",
+          "accessed": "2026-12-30",
+          "gloss": "The Office imposes a fine at the level set in Article 99(5) of Regulation (EU) 2024/1689 on anyone who gives incorrect, incomplete or misleading information in reply to a notified body's request.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/5/name",
+            "/record/function_coverage/cells/4/bodies/5/note"
+          ]
+        },
+        {
+          "text": "a) riadi a koordinuje výkon štátnej správy v oblasti umelej inteligencie",
+          "accessed": "2026-12-30",
+          "gloss": "(a) directs and coordinates state administration in the field of artificial intelligence",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Sektorový orgán dohľadu nad trhom prijíma správu o závažnom incidente podľa osobitného predpisu53) v rozsahu svojej pôsobnosti podľa odseku 1.",
+          "accessed": "2026-12-30",
+          "gloss": "A sectoral market surveillance authority receives reports of serious incidents under a special regulation, within its remit under paragraph 1.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/1/name",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/name",
+            "/record/function_coverage/cells/9/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/name",
+            "/record/function_coverage/cells/9/bodies/3/note"
+          ]
+        },
+        {
+          "text": "b) zriaďuje a prevádzkuje regulačné experimentálne prostredie pre AI",
+          "accessed": "2026-12-30",
+          "gloss": "(b) sets up and operates a regulatory sandbox for AI",
+          "anchors": [
+            {
+              "text": "Ministerstvo investícií v oblasti umelej inteligencie podľa osobitného predpisu",
+              "kind": "provision",
+              "gloss": "In the field of artificial intelligence, the investment ministry, under a special regulation"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-23",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/0/name",
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-ai-commissioner-statute-2025",
+      "title": "Štatút splnomocnenca vlády Slovenskej republiky pre umelú inteligenciu",
+      "title_en": "Statute of the Government Commissioner of the Slovak Republic for Artificial Intelligence",
+      "url": "https://mirri.gov.sk/wp-content/uploads/2025/07/Statut-splnomocnenca-vlady-SR-pre-umelu-inteligenciu.pdf",
+      "excerpts": [
+        {
+          "text": "e) poskytuje podporu a súčinnosť pri zriaďovaní a rozvoji prierezových, národných podporných a dozorných orgánov pre oblasť umelej inteligencie,",
+          "accessed": "2026-12-17",
+          "gloss": "(e) provides support and cooperation in setting up and developing cross-cutting national support and supervisory bodies for artificial intelligence,",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "V rozsahu svojej pôsobnosti splnomocnenec plní najmä tieto úlohy:",
+              "gloss": "Within its remit, the Commissioner carries out in particular these tasks:"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/2/name",
+            "/record/function_coverage/cells/5/bodies/2/note"
+          ]
+        },
+        {
+          "text": "a) spolupracuje pri tvorbe, aktualizácii, implementácii a vyhodnocovaní národných politík, koncepčných a strategických plánov v oblasti umelej inteligencie, ak si to charakter takýchto materiálov vyžaduje, najmä pri prierezových dopadoch na kompetencie viacerých ministerstiev,",
+          "accessed": "2026-12-17",
+          "gloss": "(a) cooperates in drawing up, updating, implementing and evaluating national policies and conceptual and strategic plans in the field of artificial intelligence, where the nature of such material requires it, in particular where it cuts across the remits of several ministries,",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "V rozsahu svojej pôsobnosti splnomocnenec plní najmä tieto úlohy:",
+              "gloss": "Within its remit, the Commissioner carries out in particular these tasks:"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Splnomocnenec má postavenie poradného orgánu vlády Slovenskej republiky",
+          "accessed": "2026-12-17",
+          "gloss": "The Commissioner has the status of an advisory body of the Government of the Slovak Republic",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-ai-cyberlab-zamer",
+      "title": "Zámer národného projektu: Národné laboratórium umelej inteligencie pre kybernetickú bezpečnosť (AI CyberLab)",
+      "title_en": "National project proposal: National Artificial Intelligence Laboratory for Cybersecurity (AI CyberLab)",
+      "url": "https://eurofondy.gov.sk/wp-content/uploads/2026/04/Zamer_NP_AI_CyberLab.pdf",
+      "archive_url": "https://web.archive.org/web/20261017011409if_/https://eurofondy.gov.sk/wp-content/uploads/2026/04/Zamer_NP_AI_CyberLab.pdf",
+      "excerpts": [
+        {
+          "text": "AI CyberLab",
+          "accessed": "2026-10-18",
+          "language": "en",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/closest_body/name"
+          ]
+        },
+        {
+          "text": "Výskumné organizácie vyvíjajú nové poznatky, modely a metodiky, pričom AI CyberLab zabezpečí ich overenie, testovanie a implementačnú podporu pri zavádzaní do informačných systémov verejnej správy z pohľadu kybernetickej bezpečnosti.",
+          "gloss": "Research organisations develop new knowledge, models and methods, while AI CyberLab will ensure their verification, testing and implementation support when they are introduced into public administration information systems, from a cybersecurity perspective.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/0/text",
+            "/record/function_coverage/cells/0/note"
+          ]
+        },
+        {
+          "text": "Laboratórium zároveň umožní orgánom verejnej moci testovať bezpečnosť a robustnosť AI riešení pred ich nasadením",
+          "accessed": "2026-12-30",
+          "gloss": "The laboratory will also let public authorities test the security and robustness of AI solutions before they are deployed",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-ai-governance-government-bill-2026",
+      "title": "Vládny návrh zákona, parlamentná tlač 1447",
+      "title_en": "Government bill, parliamentary paper 1447",
+      "url": "https://www.nrsr.sk/web/Dynamic/DocumentPreview.aspx?DocID=596316",
+      "excerpts": []
+    },
+    {
+      "id": "sk-apvv-contract-25-0162",
+      "title": "Zmluva o poskytnutí prostriedkov č. APVV-25-0162",
+      "title_en": "Contract on providing funds no. APVV-25-0162",
+      "url": "https://www.crz.gov.sk/zmluva/13063218/",
+      "excerpts": [
+        {
+          "text": "ZMLUVA O POSKYTNUTÍ PROSTRIEDKOV č. APVV-25-0162",
+          "accessed": "2026-12-30",
+          "gloss": "CONTRACT ON PROVIDING FUNDS no. APVV-25-0162",
+          "anchors": [
+            {
+              "text": "Agentúra na podporu výskumu a vývoja",
+              "kind": "definition",
+              "gloss": "Slovak Research and Development Agency"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-cerai-members-notice-2026",
+      "title": "Výber členov a činnosti Stálej komisie pre etiku a reguláciu umelej inteligencie",
+      "title_en": "Selection of members and activities of the Standing Commission for Ethics and Regulation of Artificial Intelligence",
+      "url": "https://mirri.gov.sk/wp-content/uploads/2026/09/Vyber-clenov-a-cinnosti-Stalej-komisie-pre-etiku-a-regulaciu-umelej-inteligencie.pdf",
+      "excerpts": [
+        {
+          "text": "a) posúdenie, vyhodnotenie a výber záujemcov o členstvo v komisii podľa ich kvalifikácie a skúseností",
+          "accessed": "2026-12-30",
+          "gloss": "(a) assessing, evaluating and selecting applicants for membership of the commission by their qualifications and experience",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-cerai-statute",
+      "title": "Štatút Stálej komisie pre etiku a reguláciu umelej inteligencie v znení dodatku",
+      "title_en": "Statute of the Standing Commission for Ethics and Regulation of Artificial Intelligence, as amended",
+      "url": "https://mirri.gov.sk/wp-content/uploads/2021/06/%C5%A0tat%C3%BAt-St%C3%A1lej-komisie-pre-etiku-a-regul%C3%A1ciu-umelej-inteligencie-v-zneni-dodatku.pdf",
+      "excerpts": [
+        {
+          "text": "b) pripravuje podklady, analýzy a odporúčania k právnym predpisom, najmä vo vzťahu k etickým aspektom vznikajúcim pri výskume, vývoji, nasadzovaní a využívaní technológií využívajúcich prvky a systémy umelej inteligencie",
+          "accessed": "2026-12-17",
+          "gloss": "(b) prepares background material, analyses and recommendations on legislation, in particular on the ethical aspects arising in the research, development, deployment and use of technologies using elements and systems of artificial intelligence",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/name",
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Stála komisia je nezávislý odborný a poradný orgán Ministerstva investícií, regionálneho rozvoja a informatizácie Slovenskej republiky",
+          "accessed": "2026-12-30",
+          "gloss": "The Standing Commission is an independent expert and advisory body of the Ministry of Investment, Regional Development and Informatics of the Slovak Republic",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-digital-ai-council-statute-2026",
+      "title": "Štatút Rady vlády Slovenskej republiky pre digitálnu transformáciu a umelú inteligenciu",
+      "title_en": "Statute of the Government Council of the Slovak Republic for Digital Transformation and Artificial Intelligence",
+      "url": "https://mirri.gov.sk/wp-content/uploads/2026/04/Statut_Rada-vlady-SR-pre-digitalnu-transformaciu-a-umelu-inteligenciu.pdf",
+      "excerpts": [
+        {
+          "text": "Rada je poradným, koordinačným a iniciatívnym orgánom vlády Slovenskej republiky (ďalej len „vláda“) pre otázky týkajúce sa informatizácie, digitálnych politík a umelej inteligencie.",
+          "accessed": "2026-12-17",
+          "gloss": "The Council is an advisory, coordinating and initiating body of the Government of the Slovak Republic (the government) on questions of informatisation, digital policies and artificial intelligence.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/2/name",
+            "/record/function_coverage/cells/8/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-infosk-ai-bill-2026",
+      "title": "Vláda schválila dohľad nad umelou inteligenciou: MIRRI povedie kontrolu AI a zriadi sandbox",
+      "title_en": "Government approved artificial intelligence oversight: MIRRI will lead AI supervision and establish a sandbox",
+      "url": "https://www.info.sk/sprava/281740/vlada-schvalila-dohlad-nad-umelou-inteligenciou-mirri-povedie-kontrolu-ai-a-zriadi-sandbox/",
+      "archive_url": "https://web.archive.org/web/20261017014820/https://www.info.sk/sprava/281740/vlada-schvalila-dohlad-nad-umelou-inteligenciou-mirri-povedie-kontrolu-ai-a-zriadi-sandbox/",
+      "excerpts": []
+    },
+    {
+      "id": "sk-nbu-forecast-2026",
+      "title": "Hrozby v kybernetickom priestore 2026",
+      "title_en": "Threats in cyberspace 2026",
+      "url": "https://www.nbu.gov.sk/hrozby-v-kybernetickom-priestore-2026/",
+      "excerpts": [
+        {
+          "text": "Národný bezpečnostný úrad prináša svoje predpovede hrozieb v kybernetickom priestore pre rok 2026.",
+          "accessed": "2026-12-30",
+          "gloss": "The National Security Authority presents its predictions of threats in cyberspace for 2026.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Umelá inteligencia bude výrazne vplývať na celý životný cyklus bezpečnostných zraniteľností.",
+          "accessed": "2026-12-30",
+          "gloss": "Artificial intelligence will strongly affect the whole life cycle of security vulnerabilities.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-normoff-iso42001-2026",
+      "title": "STN EN ISO/IEC 42001 (náhľad)",
+      "title_en": "Slovak edition of ISO/IEC 42001 (preview)",
+      "url": "https://normy.normoff.gov.sk/norma/142632/nahlad/",
+      "excerpts": [
+        {
+          "text": "Preklad zabezpečil Úrad pre normalizáciu, metrológiu a skúšobníctvo Slovenskej republiky.",
+          "accessed": "2026-12-30",
+          "gloss": "The translation was provided by the Slovak Office of Standards, Metrology and Testing.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-nrsr-ai-overview-2026",
+      "title": "Prehľad politík v oblasti umelej inteligencie pre Národnú radu Slovenskej republiky č. 8/2026",
+      "title_en": "Overview of artificial intelligence policies for the National Council of the Slovak Republic, No. 8/2026",
+      "url": "https://www.nrsr.sk/web/Dynamic/Download.aspx?DocID=596793",
+      "archive_url": "https://web.archive.org/web/20261017014909if_/https://www.nrsr.sk/web/Dynamic/Download.aspx?DocID=596793",
+      "excerpts": [
+        {
+          "text": "Cieľom je napomôcť odbornej, legislatívnej a kontrolnej činnosti Národnej rady SR.",
+          "accessed": "2026-12-30",
+          "gloss": "The aim is to help the expert, legislative and oversight work of the National Council of the Slovak Republic.",
+          "anchors": [
+            {
+              "text": "PREHĽAD POLITÍK V OBLASTI UMELEJ INTELIGENCIE PRE NÁRODNÚ",
+              "kind": "heading",
+              "gloss": "OVERVIEW OF ARTIFICIAL INTELLIGENCE POLICIES FOR THE NATIONAL [COUNCIL]"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Tento pravidelný prehľad prináša poslancom Národnej rady SR a zamestnancom Kancelárie NR SR stručnú syntézu dôležitých informácií v oblasti umelej inteligencie",
+          "accessed": "2026-12-30",
+          "gloss": "This regular overview gives members of the National Council and staff of its Chancellery a short synthesis of important information on artificial intelligence",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "riaditeľka Parlamentného inštitútu",
+          "accessed": "2026-12-30",
+          "gloss": "director of the Parliamentary Institute [one of the authors]",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-oecd-cyberlab",
+      "title": "Slovakia Plans National AI Cybersecurity Laboratory",
+      "url": "https://oecd.ai/en/incidents/2026-02-20-4c28",
+      "archive_url": "https://web.archive.org/web/20261017011528/https://oecd.ai/en/incidents/2026-02-20-4c28",
+      "excerpts": []
+    },
+    {
+      "id": "sk-oecd-cyberlab-primary-proposal",
+      "title": "Public consultation on the planned national AI CyberLab project",
+      "url": "https://mirri.gov.sk/aktuality/csirt/oznamenie-o-verejnom-pripomienkovani-projektovej-dokumentacie-k-pripravovanemu-narodnemu-projektu-narodne-laboratorium-umelej-inteligencie-pre-kyberneticku-bezpecnost-ai-cyberlab/",
+      "archive_url": "https://web.archive.org/web/20260610054538/https://mirri.gov.sk/aktuality/csirt/oznamenie-o-verejnom-pripomienkovani-projektovej-dokumentacie-k-pripravovanemu-narodnemu-projektu-narodne-laboratorium-umelej-inteligencie-pre-kyberneticku-bezpecnost-ai-cyberlab/",
+      "excerpts": []
+    },
+    {
+      "id": "sk-r6-cyberlab-call",
+      "title": "Národné laboratórium umelej inteligencie pre kybernetickú bezpečnosť (AI CyberLab)",
+      "title_en": "National Artificial Intelligence Laboratory for Cybersecurity (AI CyberLab)",
+      "url": "https://mapapartnerstva.gov.sk/?vyzvy=narodne-laboratorium-umelej-inteligencie-pre-kyberneticku-bezpecnost-ai-cyberlab",
+      "excerpts": []
+    },
+    {
+      "id": "sk-r6-cyberlab-project-approval",
+      "title": "Zápisnica z 18. zasadnutia Komisie pri Monitorovacom výbore pre Program Slovensko pre cieľ 1",
+      "title_en": "Minutes of the eighteenth meeting of the Programme Slovakia monitoring committee commission for objective 1",
+      "url": "https://eurofondy.gov.sk/wp-content/uploads/2026/05/Zapisnica_Komisia-CP1_01_04_2026_final.pdf",
+      "excerpts": [
+        {
+          "text": "Komisia schválila uznesenie č. 8/2026, ktorým schvaľuje zámer národného projektu",
+          "gloss": "The commission approved resolution 8/2026 approving the national project intent.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/closest_body/stage"
+          ]
+        },
+        {
+          "text": "Komisia schválila uznesenie č. 8/2026, ktorým schvaľuje zámer národného projektu v rámci Programu Slovensko s názvom \"Národné laboratórium umelej inteligencie pre kybernetickú bezpečnosť (AI CyberLab)\"",
+          "gloss": "The commission approved resolution 8/2026, which approves the national project intent under Programme Slovakia named \"National Artificial Intelligence Laboratory for Cybersecurity (AI CyberLab)\"",
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/closest_body/gap"
+          ]
+        },
+        {
+          "text": "Tieto inštitúcie budú môcť do laboratória predkladať svoje riešenia, napríklad v oblasti umelej \ninteligencie, ktoré budú následne testované a vyhodnocované. Laboratórium umožní overovanie riešení \nz pohľadu kybernetickej bezpečnosti a ich súladu s národnými aj medzinárodnými štandardmi.",
+          "gloss": "These institutions will be able to submit their solutions to the laboratory, for example in the field of artificial intelligence, which will then be tested and evaluated. The laboratory will enable verification of solutions from a cybersecurity perspective and of their compliance with national and international standards.",
+          "anchors": [
+            {
+              "text": "9. Návrh zámeru národného projektu v rámci Programu Slovensko s názvom „Národné \nlaboratórium umelej inteligencie pre kybernetickú bezpečnosť (AI CyberLab)“",
+              "kind": "heading",
+              "gloss": "9. Proposal for a national project intent under Programme Slovakia entitled 'National Artificial Intelligence Laboratory for Cybersecurity (AI CyberLab)'"
+            },
+            {
+              "text": "Názov národného projektu  (ďalej aj „ NP“): Národné laboratórium umelej inteligencie pre \nkybernetickú bezpečnosť (AI CyberLab)",
+              "kind": "definition",
+              "gloss": "Name of the national project (hereinafter also 'NP'): National Artificial Intelligence Laboratory for Cybersecurity (AI CyberLab)",
+              "source_id": "sk-ai-cyberlab-zamer"
+            }
+          ],
+          "accessed": "2026-10-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/1/text",
+            "/record/function_coverage/cells/10/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sk-r6-simulab-call",
+      "title": "Ministerstvo školstva vyhlásilo výzvu na národný projekt z Programu Slovensko s názvom SIMULAB - Výskum a vývoj systému pre komplexné zvládanie bezpečnostných hrozieb (AI Security Lab)",
+      "title_en": "Ministry of Education announces a national project call under Programme Slovakia for SIMULAB: research and development of a system for comprehensive management of security threats (AI Security Lab)",
+      "url": "https://www.minedu.sk/ministerstvo-skolstva-vyhlasilo-vyzvu-na-narodny-projekt-z-programu-slovensko-s-nazvom-simulab-vyskum-a-vyvoj-systemu-pre-komplexne-zvladanie-bezpecnostnych-hrozieb-ai-security-lab/",
+      "excerpts": []
+    },
+    {
+      "id": "sk-uniba-apvv-25-0162",
+      "title": "Právne, technické a forenzné aspekty kybernetickej bezpečnosti s prvkom umelej inteligencie, APVV-25-0162",
+      "title_en": "Legal, technical and forensic aspects of cyber security with an artificial intelligence element",
+      "url": "https://www.flaw.uniba.sk/veda/granty-a-projekty/domace-granty-a-projekty/apvv/pravne-technicke-a-forenzne-aspekty-kybernetickej-bezpecnosti-s-prvkom-umelej-inteligencie-apvv-25-0162/",
+      "excerpts": [
+        {
+          "text": "Projekt sa zameriava na systematickú identifikáciu a klasifikáciu incidentov alebo porúch systémov AI vrátane kybernetických bezpečnostných incidentov s prvkom AI",
+          "accessed": "2026-12-30",
+          "gloss": "The project focuses on systematically identifying and classifying incidents or failures of AI systems, including cyber security incidents with an AI element",
+          "anchors": [
+            {
+              "text": "Realizácia: 2026 - 2030",
+              "kind": "provision",
+              "gloss": "Carried out: 2026 to 2030"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

@@ -1,0 +1,1163 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.8.0-dev",
+    "as_of": "2027-01-02",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.8.0-round3",
+      "commit": "09dcd1e5979a243723070ec42ee822d83f910f0e",
+      "built": "2027-01-02T08:14:56Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/17",
+  "record": {
+    "id": "PT",
+    "name": "Portugal",
+    "kind": "state",
+    "europe_scope": true,
+    "eu_member": true,
+    "population": {
+      "value": 11387222,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "institute_id": null,
+    "next_check": {
+      "date": "2027-10-16",
+      "reason": "Routine yearly re-check of a state where an institute is plausible (in Europe, the G20 or the OECD, or a signatory of the Bletchley Declaration)."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. Recorded English and national or official-language queries and retrieved primary governance evidence support medium confidence. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English and Portuguese, with the digital administration ministry's news page (newest 6 November). No qualifying item was found. The government's AI Act overview page is undated and did not show a new Portuguese designation act. No new evaluator, developer safety agreement or Network joining was found, and ANACOM's final legal designation was not newly verified. Partial check, not a full record re-check."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Portugal \"AI safety institute\" government",
+          "source_ids": [
+            "negative-second-pt-2026",
+            "ov-wikipedia",
+            "catalogue-gb-78"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "pt",
+          "national_or_official": true,
+          "query": "Portugal instituto segurança inteligência artificial estratégia nacional",
+          "source_ids": [
+            "negative-second-pt-2026",
+            "ov-wikipedia",
+            "catalogue-gb-78"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded pt query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. Preserved result batches, using 1-based positions in check.searches: PT-search = searches 1, 2 (en, pt). Each multi-query batch has only a combined returned result set; its source_ids cannot be attributed to individual queries. Historical query dates are recorded as 17 October 2026 in the phase6 search-boundary ledger.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "negative-second-pt-2026"
+      ],
+      "governance_note": "The government page sets out the National AI Agenda and its implementation structure. ANACOM's separate proposed market-surveillance role is not an established evaluation mandate.",
+      "why_none": "We found no Portuguese law or government decision that gives a body the task of testing advanced AI models. What we did find: a National AI Agenda (set out in Council of Ministers Resolution 2/2026), with 32 initiatives ranging from strategic computing capacity to responsible AI.",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-30",
+          "languages": [
+            "pt",
+            "en"
+          ],
+          "places": [
+            "the Diário da República",
+            "the government's and authorities' own sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-30"
+    },
+    "source_ids": [
+      "pt-anacom-planned-ai-authority-2025",
+      "negative-second-pt-2026",
+      "ai-act-tracker",
+      "eu-ai-act-authorities-2026",
+      "fr-elysee-paris-call-2026",
+      "pt-arte-guia-2026",
+      "pt-ipq-ct223-sheet",
+      "pt-ipq-ai-standards-consultation-2026",
+      "pt-anacom-art77-authorities",
+      "pt-rcm-2-2026-ai-agenda",
+      "pt-replan-2050-report-2026",
+      "pt-replan-megatrends-2025",
+      "pt-cnecv-ai-white-paper-2024",
+      "r5-eu-ai-act-article74"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "039",
+      "subregion": "Southern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "status_confidence": "medium",
+    "iso3": "PRT",
+    "m49": "620",
+    "wikidata": "Q45",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "related_bodies": [
+      {
+        "name": "ANACOM",
+        "website": "https://www.anacom.pt/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "pt-anacom-planned-ai-authority-2025",
+          "eu-ai-act-authorities-2026",
+          "pt-anacom-art77-authorities"
+        ],
+        "designation_state": "proposed",
+        "authority_roles": [
+          "market_surveillance",
+          "single_point_of_contact"
+        ],
+        "designation_basis": "none_yet",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-c71bf6e1658557c2a9f81e710f1185ac",
+        "role": "",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "authority_roles": [],
+          "designation_basis": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "pt-anacom-planned-ai-authority-2025",
+            "pt-anacom-art77-authorities"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-c0cab4f05dcf4369a05f632dba62abc6",
+        "name": "Instituto Português da Qualidade",
+        "name_en": "Portuguese Institute for Quality",
+        "website": "https://www.ipq.pt/",
+        "counts_as_aisi": false,
+        "kind": "ai_act_authority",
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_basis": "none_yet",
+        "designation_note": "by its own account; no act that names it was found",
+        "source_ids": [
+          "pt-ipq-ai-standards-consultation-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "kind": [],
+          "authority_roles": [
+            "pt-ipq-ai-standards-consultation-2026"
+          ],
+          "designation_basis": [],
+          "designation_note": [
+            "pt-ipq-ai-standards-consultation-2026"
+          ],
+          "role": [],
+          "display": [
+            "pt-ipq-ai-standards-consultation-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "pt-ipq-ai-standards-consultation-2026"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-30",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "searched": "The National AI Agenda in Council of Ministers Resolution 2/2026; the 2027 budget report; searches for national AI model testing.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [
+            {
+              "id": "bodies-95a21c8e6142442fb9c37cf953ef2efb",
+              "name": "Agência para a Reforma Tecnológica do Estado (ARTE)",
+              "name_en": "Agency for the Technological Reform of the State (ARTE)",
+              "website": "https://www.arte.gov.pt/",
+              "basis": "activity",
+              "note": "Its guide of March 2026 offers a questionnaire that scores the risk of an AI system in five areas.",
+              "citations": {
+                "name": [
+                  "pt-arte-guia-2026"
+                ],
+                "note": [
+                  "pt-arte-guia-2026"
+                ],
+                "display": [
+                  "pt-arte-guia-2026"
+                ]
+              }
+            }
+          ],
+          "searched": "The state technology agency ARTE's AI guide for public bodies; Council of Ministers Resolution 2/2026; searches for national AI test methods or benchmarks.",
+          "source_ids": [
+            "pt-arte-guia-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "pt-arte-guia-2026"
+            ],
+            "searched": [],
+            "display": [
+              "pt-arte-guia-2026"
+            ]
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [],
+          "searched": "Council of Ministers Resolution 2/2026; searches for national research on AI safety or AI risks.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-442478e0e8024ef6b71f91e4ae77ecf1",
+              "name": "Instituto Português da Qualidade",
+              "name_en": "Portuguese Institute for Quality",
+              "basis": "mandate",
+              "note": "Its technical committee on AI has the task of drafting or following AI standards and giving opinions on them.",
+              "body_id": "related_bodies-c0cab4f05dcf4369a05f632dba62abc6",
+              "short": "IPQ",
+              "website": "https://www.ipq.pt/",
+              "citations": {
+                "name": [
+                  "pt-ipq-ct223-sheet",
+                  "pt-ipq-ai-standards-consultation-2026"
+                ],
+                "note": [
+                  "pt-ipq-ct223-sheet",
+                  "pt-ipq-ai-standards-consultation-2026"
+                ],
+                "display": [
+                  "pt-ipq-ct223-sheet",
+                  "pt-ipq-ai-standards-consultation-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-b51efc82dbf74446996e1593554dc189",
+              "name": "Agência para a Reforma Tecnológica do Estado (ARTE)",
+              "name_en": "Agency for the Technological Reform of the State (ARTE)",
+              "website": "https://www.arte.gov.pt/",
+              "basis": "activity",
+              "note": "Its guide to responsible AI, updated in March 2026, is written for public bodies and also meant as a reference for companies.",
+              "citations": {
+                "name": [
+                  "pt-arte-guia-2026"
+                ],
+                "note": [
+                  "pt-arte-guia-2026"
+                ],
+                "display": [
+                  "pt-arte-guia-2026"
+                ]
+              }
+            }
+          ],
+          "searched": "ANACOM's draft guidelines on AI literacy and prohibited practices; the quality institute IPQ's technical committee on AI; Council of Ministers Resolution 2/2026.",
+          "source_ids": [
+            "pt-ipq-ct223-sheet",
+            "pt-ipq-ai-standards-consultation-2026",
+            "pt-arte-guia-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "pt-arte-guia-2026",
+              "pt-ipq-ct223-sheet",
+              "pt-ipq-ai-standards-consultation-2026"
+            ],
+            "searched": [],
+            "display": [
+              "pt-arte-guia-2026",
+              "pt-ipq-ct223-sheet",
+              "pt-ipq-ai-standards-consultation-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [],
+          "note": "The communications regulator ANACOM's plan for 2026 to 2028 says it is expected to be named a market surveillance authority under the EU AI Act.",
+          "searched": "The government's announcement of September 2025 on ANACOM; the fourteen authorities under AI Act article 77; searches for an act designating market surveillance authorities.",
+          "source_ids": [
+            "pt-anacom-planned-ai-authority-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "pt-anacom-planned-ai-authority-2025"
+            ],
+            "searched": [],
+            "display": [
+              "pt-anacom-planned-ai-authority-2025"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-ef1d3ed1666a4826876c62d65a141f84",
+              "name": "Instituto Português da Qualidade",
+              "name_en": "Portuguese Institute for Quality",
+              "short": "IPQ",
+              "basis": "mandate",
+              "note": "It says it acts as the notifying authority, telling the European Commission which bodies may check AI systems under the EU AI Act.",
+              "body_id": "related_bodies-c0cab4f05dcf4369a05f632dba62abc6",
+              "website": "https://www.ipq.pt/",
+              "citations": {
+                "name": [
+                  "pt-ipq-ai-standards-consultation-2026"
+                ],
+                "note": [
+                  "pt-ipq-ai-standards-consultation-2026"
+                ],
+                "display": [
+                  "pt-ipq-ai-standards-consultation-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-36be77da7d0a47c3aa30f0d65d8b826e",
+              "body_id": "related_bodies-c71bf6e1658557c2a9f81e710f1185ac",
+              "name": "ANACOM",
+              "basis": "mandate",
+              "note": "It says it coordinates the other national authorities that protect fundamental rights under the EU AI Act.",
+              "website": "https://www.anacom.pt/",
+              "citations": {
+                "name": [
+                  "pt-anacom-art77-authorities"
+                ],
+                "note": [
+                  "pt-anacom-art77-authorities"
+                ],
+                "display": [
+                  "pt-anacom-art77-authorities"
+                ]
+              }
+            }
+          ],
+          "note": "The government's AI plan of January 2026 lists naming the competent authorities and setting how they coordinate as a measure still to be taken.",
+          "source_ids": [
+            "pt-ipq-ai-standards-consultation-2026",
+            "pt-anacom-art77-authorities",
+            "pt-rcm-2-2026-ai-agenda"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "pt-ipq-ai-standards-consultation-2026",
+              "pt-anacom-art77-authorities"
+            ],
+            "note": [
+              "pt-rcm-2-2026-ai-agenda"
+            ],
+            "display": [
+              "pt-ipq-ai-standards-consultation-2026",
+              "pt-anacom-art77-authorities",
+              "pt-rcm-2-2026-ai-agenda"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [],
+          "searched": "The National Cybersecurity Centre's annual risks and conflicts report; the monitoring of the National AI Agenda; searches for national monitoring of AI capabilities or risks.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [
+            {
+              "id": "bodies-a483a897178d433f9d34a14ec9a59d8b",
+              "name": "Centro de Planeamento e de Avaliação de Políticas Públicas (PLANAPP)",
+              "name_en": "Centre for Planning and Evaluation of Public Policies (PLANAPP)",
+              "website": "https://www.planapp.gov.pt/",
+              "basis": "activity",
+              "note": "With other state bodies it published global scenarios for 2050 in December 2026; in one, big technology companies, above all in AI, act beyond states' control.",
+              "citations": {
+                "name": [
+                  "pt-replan-2050-report-2026",
+                  "pt-replan-megatrends-2025"
+                ],
+                "note": [
+                  "pt-replan-2050-report-2026",
+                  "pt-replan-megatrends-2025"
+                ],
+                "display": [
+                  "pt-replan-2050-report-2026",
+                  "pt-replan-megatrends-2025"
+                ]
+              }
+            }
+          ],
+          "searched": "The National Cybersecurity Centre's annual risks and conflicts report; searches for national AI forecasts, scenarios or early-warning indicators.",
+          "source_ids": [
+            "pt-replan-2050-report-2026",
+            "pt-replan-megatrends-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "pt-replan-2050-report-2026",
+              "pt-replan-megatrends-2025"
+            ],
+            "searched": [],
+            "display": [
+              "pt-replan-2050-report-2026",
+              "pt-replan-megatrends-2025"
+            ]
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [],
+          "sector_bodies": [
+            {
+              "id": "bodies-695231ebf0064a7cb4a6d91d5dc9709c",
+              "name": "Conselho Nacional de Ética para as Ciências da Vida",
+              "name_en": "National Council of Ethics for the Life Sciences",
+              "website": "https://www.cnecv.pt/pt",
+              "basis": "activity",
+              "note": "Its white paper on AI of May 2024, with ethical proposals and policy guidance, is addressed to the legislator.",
+              "citations": {
+                "name": [
+                  "pt-cnecv-ai-white-paper-2024"
+                ],
+                "note": [
+                  "pt-cnecv-ai-white-paper-2024"
+                ],
+                "display": [
+                  "pt-cnecv-ai-white-paper-2024"
+                ]
+              }
+            }
+          ],
+          "searched": "The data protection commission's opinions on draft laws; a minister's speech of September 2025 on ANACOM; searches for a national body that advises on AI policy.",
+          "source_ids": [
+            "pt-cnecv-ai-white-paper-2024"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "sector_bodies": [
+              "pt-cnecv-ai-white-paper-2024"
+            ],
+            "searched": [],
+            "display": [
+              "pt-cnecv-ai-white-paper-2024"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [],
+          "searched": "ANACOM's announced market surveillance role; the National Cybersecurity Centre's CERT.PT; searches for a national AI incident role.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "searched": "Council of Ministers Resolution 2/2026; searches for a notified body or national AI certification.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [],
+          "note": "The AI Act requires member states to ensure that their competent authorities establish at least one AI regulatory sandbox at national level, operational by 2 August 2027.",
+          "searched": "Portaria 119/2025 on the Aveiro technology free zone; Council of Ministers Resolution 2/2026; searches for a national AI regulatory sandbox.",
+          "source_ids": [
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "note": [
+              "r5-eu-ai-act-article74"
+            ],
+            "searched": [],
+            "display": [
+              "r5-eu-ai-act-article74"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/09dcd1e597/state/pt.html",
+    "summary": "No qualifying institute identified as of October 2026. ANACOM is proposed as Portugal's AI Act single point of contact and market-surveillance authority. It is one of two AI Act bodies recorded for Portugal.",
+    "notes": "Last full check: by 16 Oct 2026, searching in Portuguese and English.\n\nOn 30 Dec 2026 we searched the web, the Diário da República and the government's and authorities' own sites in Portuguese and English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "kind": [],
+      "europe_scope": [],
+      "eu_member": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "institute_id": [],
+      "next_check": [],
+      "check": [],
+      "region": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "related_bodies": [
+        "eu-ai-act-authorities-2026",
+        "pt-ipq-ai-standards-consultation-2026"
+      ],
+      "function_coverage": [
+        "pt-anacom-planned-ai-authority-2025",
+        "r5-eu-ai-act-article74",
+        "pt-arte-guia-2026",
+        "pt-ipq-ct223-sheet",
+        "pt-ipq-ai-standards-consultation-2026",
+        "pt-anacom-art77-authorities",
+        "pt-rcm-2-2026-ai-agenda",
+        "pt-replan-2050-report-2026",
+        "pt-replan-megatrends-2025",
+        "pt-cnecv-ai-white-paper-2024"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "eu-ai-act-authorities-2026",
+        "pt-anacom-planned-ai-authority-2025",
+        "r5-eu-ai-act-article74",
+        "pt-arte-guia-2026",
+        "pt-ipq-ct223-sheet",
+        "pt-ipq-ai-standards-consultation-2026",
+        "pt-anacom-art77-authorities",
+        "pt-rcm-2-2026-ai-agenda",
+        "pt-replan-2050-report-2026",
+        "pt-replan-megatrends-2025",
+        "pt-cnecv-ai-white-paper-2024"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "eu-ai-act-authorities-2026"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "eu-ai-act-authorities-2026",
+        "pt-anacom-planned-ai-authority-2025",
+        "negative-second-pt-2026",
+        "r5-eu-ai-act-article74",
+        "fr-elysee-paris-call-2026",
+        "pt-arte-guia-2026",
+        "pt-ipq-ct223-sheet",
+        "pt-ipq-ai-standards-consultation-2026",
+        "pt-anacom-art77-authorities",
+        "pt-rcm-2-2026-ai-agenda",
+        "pt-replan-2050-report-2026",
+        "pt-replan-megatrends-2025",
+        "pt-cnecv-ai-white-paper-2024"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "catalogue-gb-78",
+      "title": "AgentHarm: A Benchmark for Measuring Harmfulness of LLM Agents",
+      "url": "https://arxiv.org/abs/2410.09024",
+      "excerpts": []
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": [
+        {
+          "text": "For Single Points of Contact marked with *, the national designation decision is still pending final adoption.",
+          "accessed": "2026-11-10",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state"
+          ]
+        },
+        {
+          "text": "Portugal *ANACOM",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,PT,2025,11387222",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-elysee-paris-call-2026",
+      "title": "Paris Call for AI safety and security",
+      "url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security",
+      "excerpts": []
+    },
+    {
+      "id": "negative-second-pt-2026",
+      "title": "Agenda Nacional de Inteligência Artificial (ANIA)",
+      "title_en": "National Artificial Intelligence Agenda (ANIA)",
+      "url": "https://digital.gov.pt/pt/estrategia-digital/agenda-nacional-de-ia",
+      "excerpts": []
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "pt-anacom-art77-authorities",
+      "title": "Autoridades nacionais de proteção dos direitos fundamentais (artigo 77.º do Regulamento da IA)",
+      "title_en": "National authorities protecting fundamental rights (Article 77 of the AI Act)",
+      "url": "https://anacom.pt/render.jsp?contentId=1800891",
+      "excerpts": [
+        {
+          "text": "A ANACOM assume ainda o papel de articulação transversal das demais entidades nacionais designadas.",
+          "accessed": "2026-12-16",
+          "gloss": "ANACOM also takes on the role of cross-cutting coordination of the other designated national bodies.",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "Nos termos do art. 77.º deste diploma, os Estados-Membros elaboram e tornam pública uma lista da(s) autoridade(s) ou organismo(s) que designem para supervisionar o cumprimento da legislação da União Europeia que protege os direitos fundamentais",
+              "gloss": "Under Article 77 of this regulation, member states draw up and publish a list of the authorities or bodies they designate to supervise compliance with the Union law protecting fundamental rights"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-anacom-planned-ai-authority-2025",
+      "title": "Plano Plurianual de Atividades 2026–2028, page 3 footnote 4",
+      "title_en": "Multiannual Activity Plan 2026-2028, page 3 footnote 4",
+      "url": "https://anacom.pt/streaming/Planodeatividades26_28_final.pdf?contentId=1820850&field=ATTACHED_FILE",
+      "archive_url": "https://web.archive.org/web/20251113044533/https://anacom.pt/streaming/Planodeatividades26_28_final.pdf?contentId=1820850&field=ATTACHED_FILE",
+      "excerpts": [
+        {
+          "text": "Sendo expectável que a ANACOM venha a ser também designada como autoridade de fiscalização do mercado no âmbito do Regulamento da inteligência artificial.",
+          "accessed": "2026-12-30",
+          "gloss": "ANACOM is also expected to be designated as market surveillance authority under the AI Regulation.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-arte-guia-2026",
+      "title": "GuIA – Guia para a Inteligência Artificial, versão 1.3",
+      "title_en": "GuIA: Guide to Artificial Intelligence, version 1.3",
+      "url": "https://bo.digital.gov.pt/api/assets/etic/03da55eb-a8b8-47eb-a221-4a685eb082ea/",
+      "excerpts": [
+        {
+          "text": "Esta ferramenta permite analisar a suscetibilidade dos sistemas de IA em cinco dimensões fundamentais, oferecendo recomendações e sugestões de leitura adaptadas ao nível de maturidade dos utilizadores.",
+          "accessed": "2026-12-30",
+          "gloss": "This tool makes it possible to analyse how susceptible AI systems are in five basic dimensions, with recommendations and reading suggestions suited to the users' level of maturity.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name",
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Conjunto de perguntas do tipo binário, likert ou escolha múltipla, validado anualmente",
+          "accessed": "2026-12-30",
+          "gloss": "A set of yes-or-no, scale or multiple-choice questions, validated every year",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name",
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Pontuação de avaliação",
+          "accessed": "2026-12-30",
+          "gloss": "Evaluation score",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name",
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Data: março de 2026",
+          "accessed": "2026-12-30",
+          "gloss": "Date: March 2026",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name",
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Pretende ainda servir de referência para o Setor Privado, Academia, e todas as pessoas interessadas em aprofundar conhecimentos sobre IA ética, transparente e responsável.",
+          "accessed": "2026-12-30",
+          "gloss": "It is also meant as a reference for the private sector, academia and everyone who wants to learn more about ethical, transparent and responsible AI.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-cnecv-ai-white-paper-2024",
+      "title": "Inteligência Artificial (IA): Inquietações Sociais, Propostas Éticas e Orientações Políticas – Livro Branco",
+      "title_en": "Artificial intelligence: social concerns, ethical proposals and policy guidance (white paper)",
+      "url": "https://www.cnecv.pt/files/1715104301_c3ad59f003de091ee280b6c153182c6b_cnecv-livro-branco-ia-maio-2024.pdf",
+      "excerpts": [
+        {
+          "text": "enriqueceu a visão prospetiva que agora se apresenta ao Legislador",
+          "accessed": "2026-12-30",
+          "gloss": "enriched the forward-looking view that is now presented to the legislator",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/sector_bodies/0/name",
+            "/record/function_coverage/cells/8/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "INQUIETAÇÕES SOCIAIS, PROPOSTAS ÉTICAS E ORIENTAÇÕES POLÍTICAS",
+          "accessed": "2026-12-30",
+          "gloss": "SOCIAL CONCERNS, ETHICAL PROPOSALS AND POLICY GUIDANCE",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/sector_bodies/0/name",
+            "/record/function_coverage/cells/8/sector_bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-ipq-ai-standards-consultation-2026",
+      "title": "Consulta pública aos projetos de norma europeia prEN 18228, prEN 18229-1 e prEN 18282",
+      "title_en": "Public consultation on the draft European standards prEN 18228, prEN 18229-1 and prEN 18282",
+      "url": "https://www.ipq.pt/consulta-publica-aos-projetos-de-norma-europeia-pren-18228-pren-18229-1-e-pren-18282/",
+      "excerpts": [
+        {
+          "text": "acompanhado pelo IPQ através da Comissão Técnica de normalização, CT 223",
+          "accessed": "2026-12-30",
+          "gloss": "followed by IPQ through the technical standardisation committee CT 223",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "O IPQ atua como Autoridade Notificadora, assumindo a responsabilidade nacional de notificar à Comissão Europeia os organismos de avaliação da conformidade que pretendam operar no âmbito do Regulamento de IA.",
+          "accessed": "2026-12-16",
+          "gloss": "IPQ acts as Notifying Authority, taking national responsibility for notifying to the European Commission the conformity assessment bodies that wish to operate under the AI Regulation.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note",
+            "/record/related_bodies/1/designation_note",
+            "/record/related_bodies/1/authority_roles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-ipq-ct223-sheet",
+      "title": "CT 223 - Inteligência Artificial",
+      "title_en": "CT 223, Artificial Intelligence (fact sheet of the technical committee)",
+      "url": "https://storagewebsiteipq.blob.core.windows.net/website/CT-223-8.pdf",
+      "excerpts": [
+        {
+          "text": "Elaboração e/ou acompanhamento de normas/outros documentos normativos e emissão de pareceres no domínio da Inteligência Artificial em geral",
+          "accessed": "2026-12-30",
+          "gloss": "Drafting and/or following standards and other normative documents, and issuing opinions, in the field of artificial intelligence in general",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-rcm-2-2026-ai-agenda",
+      "title": "Resolução do Conselho de Ministros n.º 2/2026, de 8 de janeiro",
+      "title_en": "Council of Ministers Resolution no. 2/2026 of 8 January (National Artificial Intelligence Agenda and its action plan)",
+      "url": "https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/2-2026-1000882016",
+      "excerpts": [
+        {
+          "text": "Definição das autoridades competentes, do modelo de coordenação e do quadro sancionatório.",
+          "gloss": "Definition of the competent authorities, the coordination model and the penalty framework.",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "IV.4 Implementação do Regulamento de IA",
+              "gloss": "IV.4 Implementation of the AI Regulation"
+            }
+          ],
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-replan-2050-report-2026",
+      "title": "Portugal 2050. Relatório de Projeto",
+      "title_en": "Portugal 2050: Project report",
+      "url": "https://www.planapp.gov.pt/wp-content/uploads/2026/12/REPLAN-RelatorioProjeto-PT2050.pdf",
+      "excerpts": [
+        {
+          "text": "Em 2050, as grandes empresas tecnológicas, em particular na área da IA, agem sem controlo dos Estados, influenciando o processo democrático e as políticas públicas em benefício próprio.",
+          "accessed": "2026-12-30",
+          "gloss": "In 2050 the big technology companies, above all in AI, act without control by states and influence the democratic process and public policy to their own benefit.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Em paralelo, construíram-se três cenários de contexto globais, destinados a testar a robustez da visão e das ambições.",
+          "accessed": "2026-12-30",
+          "gloss": "In parallel, three global context scenarios were built to test how robust the vision and the ambitions are.",
+          "anchors": [
+            {
+              "text": "do Centro de Planeamento e de Avaliação de Políticas Públicas (PLANAPP)",
+              "kind": "provision",
+              "gloss": "[coordinated by, among others,] the Centre for Planning and Evaluation of Public Policies (PLANAPP)"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Dezembro de 2026",
+          "accessed": "2026-12-30",
+          "gloss": "December 2026",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-replan-megatrends-2025",
+      "title": "Megatendências 2050. O Mundo em Mudança: Impactos em Portugal",
+      "title_en": "Megatrends 2050: The changing world and its impact on Portugal",
+      "url": "https://www.planapp.gov.pt/wp-content/uploads/2025/06/REPLAN-RelatorioMegatendencias2050.pdf",
+      "excerpts": [
+        {
+          "text": "O seu funcionamento poderá evoluir para níveis de autonomia avançados, tomando decisões sem supervisão humana, ou por via de algoritmos opacos ou refratários ao escrutínio público.",
+          "accessed": "2026-12-30",
+          "gloss": "[AI] could develop to advanced levels of autonomy, taking decisions without human oversight or through algorithms that are opaque or resist public scrutiny.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Member States shall ensure that their competent authorities establish at least one AI regulatory sandbox at national level, which shall be operational by 2 August 2027.",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Article 57 AI regulatory sandboxes",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

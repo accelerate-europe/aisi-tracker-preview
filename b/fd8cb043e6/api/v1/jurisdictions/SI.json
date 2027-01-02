@@ -1,0 +1,3778 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.8.0-dev",
+    "as_of": "2027-01-02",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.8.0-round3",
+      "commit": "fd8cb043e6e3a3d6afbfd1ca08103db15b7bfdcf",
+      "built": "2027-01-02T07:49:28Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/23",
+  "record": {
+    "id": "SI",
+    "name": "Slovenia",
+    "institute_id": null,
+    "related_bodies": [
+      {
+        "name": "AKOS",
+        "website": "https://www.akos-rs.si/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government",
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance",
+          "single_point_of_contact"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-05a7e29f690e539bb5948550af3fa839",
+        "role": "ZIUDHPUI, the act implementing the AI Act, makes AKOS responsible for setting up AI regulatory sandboxes under Article 57 of the AI Act. ZIUDHPUI makes AKOS responsible for supervising high-risk AI systems governed by the EU product laws in Annex I, Section A, of the AI Act (such as toys, lifts and medical devices), those used in critical infrastructure, employment, access to public benefits and emergency calls (Annex III, points 2, 4, 5(a) and 5(d)), and the transparency duties in Article 50.",
+        "citations": {
+          "name": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_state": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_basis": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-ai-authorities-government",
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "name": "AI Competence Centre (KCUI)",
+        "website": "https://kcui.si/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government"
+        ],
+        "kind": "other",
+        "id": "related_bodies-ba64e53e232552089a798a95c7ba687f",
+        "role": "The government says it operates as the central national hub for AI experts, technologies, services and information.",
+        "citations": {
+          "name": [
+            "si-ai-authorities-government"
+          ],
+          "website": [],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-authorities-government"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "si-ai-authorities-government"
+          ]
+        }
+      },
+      {
+        "name": "Informacijski pooblaščenec (IP)",
+        "name_en": "Information Commissioner (IP)",
+        "website": "https://www.ip-rs.si/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government",
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-authorities-2026",
+          "si-ip-ai-data-protection"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-04d58032332f5836b26369b84f13d58d",
+        "role": "ZIUDHPUI makes it responsible for supervising the prohibited practices in Article 5 of the AI Act and high-risk AI systems used in biometrics, education, law enforcement, migration and border control, and justice and democratic processes (Annex III, points 1, 3 and 6 to 8).",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_basis": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-ai-authorities-government",
+            "si-ai-act-ziudhpui-2025",
+            "si-ip-ai-data-protection"
+          ]
+        }
+      },
+      {
+        "name": "Agencija za zavarovalni nadzor (AZN)",
+        "name_en": "Insurance Supervision Agency (AZN)",
+        "website": "https://www.a-zn.si/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government",
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-18c5440d0a695d41ba2b48ccc1c04a07",
+        "role": "ZIUDHPUI makes it responsible for supervising high-risk AI systems used for risk assessment and pricing in life and health insurance (AI Act, Annex III, point 5(c)).",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_basis": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-ai-authorities-government",
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "name": "Banka Slovenije",
+        "name_en": "Bank of Slovenia",
+        "website": "https://www.bsi.si/sl",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government",
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-2b81439e2cba50daa51283cd5ff5ee56",
+        "role": "ZIUDHPUI makes it responsible for supervising high-risk AI systems used to evaluate people's creditworthiness or establish their credit score (AI Act, Annex III, point 5(b)), when credit institutions place them on the market, put them into service or use them.",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_basis": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-ai-authorities-government",
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "name": "Tržni inšpektorat (TIRS)",
+        "name_en": "Market Inspectorate of the Republic of Slovenia",
+        "website": "https://www.gov.si/drzavna-uprava/organi-v-sestavi/trzni-inspektorat/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government",
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-94340d648e665adb9cbda39ca117d586",
+        "role": "ZIUDHPUI makes it responsible for supervising high-risk AI systems used to evaluate people's creditworthiness or establish their credit score (AI Act, Annex III, point 5(b)), when credit providers it supervises under the consumer-credit law use them.",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_basis": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-ai-authorities-government",
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "name": "Ministry responsible for the market",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government",
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-8868e4fb69c75cf8bf341e09fb6469b2",
+        "role": "ZIUDHPUI makes it the notifying authority for high-risk AI systems in machinery, recreational craft, lifts, equipment for explosive atmospheres, radio equipment, pressure equipment, personal protective equipment and gas appliances (AI Act as adopted, Annex I, Section A, points 1, 3 to 7, 9 and 10).",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_basis": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-ai-authorities-government",
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "name": "Ministry responsible for infrastructure",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government",
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-1b1869be03395ec5a3af1b20f391db55",
+        "role": "ZIUDHPUI makes it the notifying authority for high-risk AI systems in cableway installations (AI Act, Annex I, Section A, point 8).",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_basis": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-ai-authorities-government",
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "name": "Ministry responsible for health",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government",
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-8b5d3521b89951c483f1e88b727f2f3d",
+        "role": "ZIUDHPUI makes it the notifying authority for high-risk AI systems in toys (AI Act, Annex I, Section A, point 2).",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_basis": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-ai-authorities-government",
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "name": "Javna agencija Republike Slovenije za zdravila in medicinske pripomočke (JAZMP)",
+        "name_en": "Agency for Medicinal Products and Medical Devices of the Republic of Slovenia",
+        "website": "https://www.jazmp.si/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ai-authorities-government",
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-46e57771fd775b47bb07c62d2b598b8b",
+        "role": "ZIUDHPUI makes it the notifying authority for high-risk AI systems in medical devices and in vitro diagnostic medical devices (AI Act, Annex I, Section A, points 11 and 12).",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "designation_basis": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-ai-authorities-government",
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "name": "Ministry responsible for artificial intelligence",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "si-ziudhpui-consolidated-2026",
+          "si-zdu-1r-2026",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-6aacc17652764fbcb76bba62b4595bcd",
+        "designation_note": "An act of December 2026 moved this role from the ministry responsible for the information society. The Ministry of the Economy, Labour and Sport takes over the tasks within three months.",
+        "role": "ZIUDHPUI, as amended in December 2026, makes it the notifying authority for high-risk AI systems used for biometrics (AI Act, Annex III, point 1).",
+        "citations": {
+          "name": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "si-ziudhpui-consolidated-2026"
+          ],
+          "designation_basis": [
+            "si-ziudhpui-consolidated-2026"
+          ],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "si-zdu-1r-2026"
+          ],
+          "role": [],
+          "display": [
+            "si-zdu-1r-2026",
+            "si-ziudhpui-consolidated-2026"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "si-zdu-1r-2026",
+            "si-ziudhpui-consolidated-2026"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2026-12-31",
+      "reason": "Action plan due within nine months of adoption (by December 2026); check whether measure 3.4 leads to a named testing body."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. No retained English query. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "English searches for a national AI safety, security or evaluation institute, commitment, proposal or study. The English query did not identify a qualifying institute or named institute commitment. The official strategy includes national procedures and safety tests for algorithms and cites international AISI cooperation; the reviewed passages assign work across existing ministries and do not establish a national institute for advanced models. The broader query returned national AI programme and regulatory-sandbox research excerpts; these do not establish a new evaluator of advanced models. Partial check only; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English and Slovenian, with the interior and public administration ministry's news page (newest 23 October, so the listing may be out of date). No qualifying item was found. The official national AI ecosystem page matches the authority framework already in the record. No new evaluator, developer agreement or designation amendment was found. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "Corrections from the country check of December 2026, which compared the texts of this record with their sources and searched for newer acts, were entered. Partial check; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-12-26",
+          "scope": "Added the planned national reference function for AI quality from the National Strategy on AI 2030. Status unchanged. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-30",
+          "scope": "The notifying authority for biometrics after the act of December 2026 amending the State Administration Act. Status unchanged. Partial check; the last full-check date is unchanged."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "sl",
+          "national_or_official": true,
+          "query": "Slovenija inštitut varnost umetne inteligence vrednotenje modelov vlada",
+          "source_ids": [
+            "si-gov-novice-2026-03-05",
+            "si-ai-authorities-government"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "\"Slovenia\" \"AI\" \"safety institute\" government proposal evaluation",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Slovenia national artificial intelligence security evaluation institute proposal study",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded sl query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. English queries were also run on 17 October 2026; the previously recorded national or official-language coverage and its limits are unchanged.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "si-nsai2030",
+        "si-ai-act-ziudhpui-2025"
+      ],
+      "governance_note": "The national strategy describes AI governance and national algorithm safety-test procedures, without establishing an institute to evaluate advanced models in the reviewed provisions.",
+      "why_none": "We found no Slovenian law or government decision that gives a body the task of testing advanced AI models. What we did find: a law implementing the EU AI Act (adopted by the National Assembly, October 2025), and, in the National Strategy on AI 2030, planned national safety tests for algorithms, a planned national reference function for AI quality, with a focus on language and foundation models, and an AI Competence Centre (KCUI), which now operates. The strategy does not say which body would run the reference function.",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-30",
+          "languages": [
+            "sl",
+            "en"
+          ],
+          "places": [
+            "the Official Gazette and PISRS",
+            "the government's and authorities' own sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-30"
+    },
+    "source_ids": [
+      "si-nsai2030",
+      "si-gov-session-2026-03-05",
+      "si-gov-novice-2026-03-05",
+      "si-ai-authorities-government",
+      "ai-act-tracker",
+      "eu-ai-act-authorities-2026",
+      "si-ai-act-ziudhpui-2025",
+      "si-deepfake-dad-project",
+      "si-ip-ai-data-protection",
+      "si-sist-harmonised-ai-standard-2026",
+      "si-mdp-ai-guidelines-2026",
+      "r5-eu-ai-act-article74",
+      "si-decree-ministry-bodies-2026",
+      "si-zdu-1-consolidated",
+      "si-ziudhpui-consolidated-2026",
+      "si-zdu-1r-2026",
+      "si-ursiv-ai-models-notice-2026",
+      "si-ethics-council-appointed-2026",
+      "si-strategic-council-ai",
+      "si-akos-calls"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "039",
+      "subregion": "Southern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "population": {
+      "value": 2130850,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "europe_scope": true,
+    "eu_member": true,
+    "kind": "state",
+    "status_confidence": "medium",
+    "iso3": "SVN",
+    "m49": "705",
+    "wikidata": "Q215",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "claims": [
+      {
+        "id": "claims-ba9ee65e1c6b44608444a9b1a18cf12d",
+        "kind": "development",
+        "code": "testing_duty",
+        "text": "plans national safety-test procedures for algorithms",
+        "act": "the government adopted the national AI strategy to 2030",
+        "date": "2026-03-05",
+        "source_ids": [
+          "si-gov-novice-2026-03-05",
+          "si-nsai2030"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "text": [
+            "si-nsai2030"
+          ],
+          "act": [
+            "si-gov-novice-2026-03-05"
+          ],
+          "date": [
+            "si-gov-novice-2026-03-05"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-nsai2030",
+            "si-gov-novice-2026-03-05"
+          ]
+        }
+      },
+      {
+        "id": "claims-916d8158fe6a4389a0d507e65b5356cd",
+        "kind": "function",
+        "code": "convening",
+        "basis": "mandate",
+        "body_id": "related_bodies-ba64e53e232552089a798a95c7ba687f",
+        "text": "The government says it operates as the central national hub for AI experts, technologies, services and information.",
+        "source_ids": [
+          "si-ai-authorities-government"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-authorities-government"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-authorities-government"
+          ]
+        }
+      },
+      {
+        "id": "claims-363169a200bf4b0dbe5fa0c275fb5ca9",
+        "kind": "function",
+        "code": "sandbox",
+        "basis": "mandate",
+        "body_id": "related_bodies-05a7e29f690e539bb5948550af3fa839",
+        "text": "ZIUDHPUI, the act implementing the AI Act, makes AKOS responsible for setting up AI regulatory sandboxes under Article 57 of the AI Act.",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025"
+        ],
+        "reread": {
+          "state": "blocked_or_failed",
+          "last_found": "2026-11-16",
+          "since": "2026-11-23"
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "id": "claims-eeaee010f4d94825b45e3ae458699504",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-05a7e29f690e539bb5948550af3fa839",
+        "text": "ZIUDHPUI makes AKOS responsible for supervising high-risk AI systems governed by the EU product laws in Annex I, Section A, of the AI Act (such as toys, lifts and medical devices), those used in critical infrastructure, employment, access to public benefits and emergency calls (Annex III, points 2, 4, 5(a) and 5(d)), and the transparency duties in Article 50.",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-2024-1689-adopted"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ]
+        }
+      },
+      {
+        "id": "claims-465dd443f4a942b1989a2dcd813f69b6",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-04d58032332f5836b26369b84f13d58d",
+        "text": "ZIUDHPUI makes it responsible for supervising the prohibited practices in Article 5 of the AI Act and high-risk AI systems used in biometrics, education, law enforcement, migration and border control, and justice and democratic processes (Annex III, points 1, 3 and 6 to 8).",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-2024-1689-adopted"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ]
+        }
+      },
+      {
+        "id": "claims-84ec953429c64172a4b4c30033ab23a5",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-18c5440d0a695d41ba2b48ccc1c04a07",
+        "text": "ZIUDHPUI makes it responsible for supervising high-risk AI systems used for risk assessment and pricing in life and health insurance (AI Act, Annex III, point 5(c)).",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-2024-1689-adopted"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ]
+        }
+      },
+      {
+        "id": "claims-9f69116cc91a42c9b5fb1f6b7cce146b",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-2b81439e2cba50daa51283cd5ff5ee56",
+        "text": "ZIUDHPUI makes it responsible for supervising high-risk AI systems used to evaluate people's creditworthiness or establish their credit score (AI Act, Annex III, point 5(b)), when credit institutions place them on the market, put them into service or use them.",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-2024-1689-adopted"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ]
+        }
+      },
+      {
+        "id": "claims-314cd073f93a4831b5aab472aa2e0d5d",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-94340d648e665adb9cbda39ca117d586",
+        "text": "ZIUDHPUI makes it responsible for supervising high-risk AI systems used to evaluate people's creditworthiness or establish their credit score (AI Act, Annex III, point 5(b)), when credit providers it supervises under the consumer-credit law use them.",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025"
+        ],
+        "reread": {
+          "state": "blocked_or_failed",
+          "last_found": "2026-11-16",
+          "since": "2026-11-23"
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025"
+          ]
+        }
+      },
+      {
+        "id": "claims-4d9378d0dc5c448e9002244b69e6cdc7",
+        "kind": "function",
+        "code": "regulatory_support",
+        "basis": "mandate",
+        "body_id": "related_bodies-8868e4fb69c75cf8bf341e09fb6469b2",
+        "text": "ZIUDHPUI makes it the notifying authority for high-risk AI systems in machinery, recreational craft, lifts, equipment for explosive atmospheres, radio equipment, pressure equipment, personal protective equipment and gas appliances (AI Act as adopted, Annex I, Section A, points 1, 3 to 7, 9 and 10).",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-2024-1689-adopted"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ]
+        }
+      },
+      {
+        "id": "claims-2bb645531479499b905fd47e58a950b6",
+        "kind": "function",
+        "code": "regulatory_support",
+        "basis": "mandate",
+        "body_id": "related_bodies-1b1869be03395ec5a3af1b20f391db55",
+        "text": "ZIUDHPUI makes it the notifying authority for high-risk AI systems in cableway installations (AI Act, Annex I, Section A, point 8).",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-2024-1689-adopted"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ]
+        }
+      },
+      {
+        "id": "claims-e9933ec1eda847638aad835aacf54422",
+        "kind": "function",
+        "code": "regulatory_support",
+        "basis": "mandate",
+        "body_id": "related_bodies-8b5d3521b89951c483f1e88b727f2f3d",
+        "text": "ZIUDHPUI makes it the notifying authority for high-risk AI systems in toys (AI Act, Annex I, Section A, point 2).",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-2024-1689-adopted"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ]
+        }
+      },
+      {
+        "id": "claims-e1cf73abdf6e4b92b21f059090b9d31e",
+        "kind": "function",
+        "code": "regulatory_support",
+        "basis": "mandate",
+        "body_id": "related_bodies-46e57771fd775b47bb07c62d2b598b8b",
+        "text": "ZIUDHPUI makes it the notifying authority for high-risk AI systems in medical devices and in vitro diagnostic medical devices (AI Act, Annex I, Section A, points 11 and 12).",
+        "source_ids": [
+          "si-ai-act-ziudhpui-2025",
+          "eu-ai-act-2024-1689-adopted"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted"
+          ]
+        }
+      },
+      {
+        "id": "claims-dc034473328a4d099dd667fe6e0fab00",
+        "kind": "function",
+        "code": "regulatory_support",
+        "basis": "mandate",
+        "body_id": "related_bodies-6aacc17652764fbcb76bba62b4595bcd",
+        "text": "ZIUDHPUI, as amended in December 2026, makes it the notifying authority for high-risk AI systems used for biometrics (AI Act, Annex III, point 1).",
+        "source_ids": [
+          "si-ziudhpui-consolidated-2026",
+          "eu-ai-act-2024-1689-adopted"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-30",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "eu-ai-act-2024-1689-adopted",
+            "si-ziudhpui-consolidated-2026"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "eu-ai-act-2024-1689-adopted",
+            "si-ziudhpui-consolidated-2026"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-30",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "searched": "The act implementing the AI Act; the national AI strategy 2030; searches for national AI model testing.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [],
+          "searched": "The national AI strategy 2030; searches for its action plan and for national AI test methods.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [
+            {
+              "id": "bodies-ba96572ca85c404099dbd3222ab79931",
+              "name": "Javna agencija za znanstvenoraziskovalno in inovacijsko dejavnost Republike Slovenije (ARIS)",
+              "name_en": "Slovenian Research and Innovation Agency",
+              "website": "https://www.aris-rs.si/",
+              "basis": "activity",
+              "note": "It funded a university research project on detecting deepfakes, which ran from October 2023 to September 2026.",
+              "citations": {
+                "name": [
+                  "si-deepfake-dad-project"
+                ],
+                "note": [
+                  "si-deepfake-dad-project"
+                ],
+                "display": [
+                  "si-deepfake-dad-project"
+                ]
+              }
+            }
+          ],
+          "searched": "The national AI strategy 2030; the information security act; searches for national research on AI safety or AI risks.",
+          "source_ids": [
+            "si-deepfake-dad-project"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "si-deepfake-dad-project"
+            ],
+            "searched": [],
+            "display": [
+              "si-deepfake-dad-project"
+            ]
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-0bc1408b9f1f468db3f6aa3dfa4b5ef8",
+              "body_id": "related_bodies-05a7e29f690e539bb5948550af3fa839",
+              "name": "AKOS",
+              "basis": "mandate",
+              "note": "By law it must set up an entry point that advises small and medium-sized companies, start-ups, organisations that use AI and local authorities on the EU AI Act.",
+              "website": "https://www.akos-rs.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-3195e041c6a4450fa61738bd0aebc99b",
+              "body_id": "related_bodies-04d58032332f5836b26369b84f13d58d",
+              "name": "Informacijski pooblaščenec (IP)",
+              "name_en": "Information Commissioner (IP)",
+              "basis": "both",
+              "note": "It explains data protection rules to developers and users of AI and, when AKOS asks, must give guidance on the EU AI Act for its field.",
+              "website": "https://www.ip-rs.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "si-ip-ai-data-protection"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "si-ip-ai-data-protection"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "si-ip-ai-data-protection"
+                ]
+              }
+            },
+            {
+              "id": "bodies-88c8579398844202b8d93737b0c84d21",
+              "body_id": "related_bodies-2b81439e2cba50daa51283cd5ff5ee56",
+              "name": "Banka Slovenije",
+              "name_en": "Bank of Slovenia",
+              "basis": "mandate",
+              "note": "When AKOS asks, it must provide guidance and advice on the EU AI Act for its field, banks' credit scoring.",
+              "website": "https://www.bsi.si/sl",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-be168a1187554c8cb98c65893e1d902a",
+              "body_id": "related_bodies-18c5440d0a695d41ba2b48ccc1c04a07",
+              "name": "Agencija za zavarovalni nadzor (AZN)",
+              "name_en": "Insurance Supervision Agency (AZN)",
+              "basis": "mandate",
+              "note": "When AKOS asks, it must provide guidance and advice on the EU AI Act for its field, life and health insurance.",
+              "website": "https://www.a-zn.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-c1fe843e40a14a13a3deab2e1047d390",
+              "body_id": "related_bodies-94340d648e665adb9cbda39ca117d586",
+              "name": "Tržni inšpektorat (TIRS)",
+              "name_en": "Market Inspectorate of the Republic of Slovenia",
+              "basis": "mandate",
+              "note": "When AKOS asks, it must provide guidance and advice on the EU AI Act for its field, other lenders' credit scoring.",
+              "website": "https://www.gov.si/drzavna-uprava/organi-v-sestavi/trzni-inspektorat/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-cb7e5139de574bcb90af0643e67b1a09",
+              "name": "Nacionalni svet za etiko v umetni inteligenci",
+              "name_en": "National Council for Ethics in Artificial Intelligence",
+              "website": "https://www.gov.si/zbirke/delovna-telesa/nacionalni-svet-za-etiko-v-umetni-inteligenci/",
+              "basis": "mandate",
+              "note": "Its legal tasks include preparing recommendations and guidelines on the social, democratic and ethical questions AI raises.",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-9eb166ae065f48a69114e23b842f0ed2",
+              "name": "Slovenski inštitut za standardizacijo (SIST)",
+              "name_en": "Slovenian Institute for Standardization",
+              "website": "https://www.sist.si/",
+              "basis": "mandate",
+              "note": "Its technical committee on AI follows European standards work and takes part in preparing standards.",
+              "citations": {
+                "name": [
+                  "si-sist-harmonised-ai-standard-2026"
+                ],
+                "note": [
+                  "si-sist-harmonised-ai-standard-2026"
+                ],
+                "display": [
+                  "si-sist-harmonised-ai-standard-2026"
+                ]
+              }
+            }
+          ],
+          "note": "The then digital ministry's AI guidelines of March 2026 address public administration bodies only.",
+          "source_ids": [
+            "si-ai-act-ziudhpui-2025",
+            "si-ip-ai-data-protection",
+            "si-sist-harmonised-ai-standard-2026",
+            "si-mdp-ai-guidelines-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "si-ai-act-ziudhpui-2025",
+              "si-ip-ai-data-protection",
+              "si-sist-harmonised-ai-standard-2026"
+            ],
+            "note": [
+              "si-mdp-ai-guidelines-2026"
+            ],
+            "display": [
+              "si-ai-act-ziudhpui-2025",
+              "si-ip-ai-data-protection",
+              "si-sist-harmonised-ai-standard-2026",
+              "si-mdp-ai-guidelines-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [
+            {
+              "id": "bodies-2155a80cde154e9ead75abde182b319c",
+              "body_id": "related_bodies-05a7e29f690e539bb5948550af3fa839",
+              "name": "AKOS",
+              "basis": "mandate",
+              "claim_id": "claims-eeaee010f4d94825b45e3ae458699504",
+              "note": "It enforces the EU AI Act's transparency duties and is to check high-risk AI, for example in jobs and critical infrastructure, from December 2027 and in products from August 2028.",
+              "website": "https://www.akos-rs.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "eu-ai-act-2024-1689-adopted"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "eu-ai-act-2024-1689-adopted"
+                ]
+              }
+            },
+            {
+              "id": "bodies-3311d495e5254a09ae00aacba61ccb5e",
+              "body_id": "related_bodies-04d58032332f5836b26369b84f13d58d",
+              "name": "Informacijski pooblaščenec (IP)",
+              "name_en": "Information Commissioner (IP)",
+              "basis": "mandate",
+              "claim_id": "claims-465dd443f4a942b1989a2dcd813f69b6",
+              "note": "The Commissioner enforces the EU AI Act's bans and, from December 2027, its rules for high-risk AI in areas such as biometrics and law enforcement.",
+              "website": "https://www.ip-rs.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "eu-ai-act-2024-1689-adopted"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "eu-ai-act-2024-1689-adopted"
+                ]
+              }
+            },
+            {
+              "id": "bodies-ff912500a6c44672968df1fc9567a8e9",
+              "body_id": "related_bodies-18c5440d0a695d41ba2b48ccc1c04a07",
+              "name": "Agencija za zavarovalni nadzor (AZN)",
+              "name_en": "Insurance Supervision Agency (AZN)",
+              "basis": "mandate",
+              "claim_id": "claims-84ec953429c64172a4b4c30033ab23a5",
+              "note": "It is to check high-risk AI that prices or assesses risks in life and health insurance, under EU rules that apply from December 2027.",
+              "website": "https://www.a-zn.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "eu-ai-act-2024-1689-adopted"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "eu-ai-act-2024-1689-adopted"
+                ]
+              }
+            },
+            {
+              "id": "bodies-d9bcd223c36f47b69e8dde6d3247a997",
+              "body_id": "related_bodies-2b81439e2cba50daa51283cd5ff5ee56",
+              "name": "Banka Slovenije",
+              "name_en": "Bank of Slovenia",
+              "basis": "mandate",
+              "claim_id": "claims-9f69116cc91a42c9b5fb1f6b7cce146b",
+              "note": "It is to check high-risk AI that banks use for credit scoring, under EU rules that apply from December 2027.",
+              "website": "https://www.bsi.si/sl",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "eu-ai-act-2024-1689-adopted"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "eu-ai-act-2024-1689-adopted"
+                ]
+              }
+            },
+            {
+              "id": "bodies-7baab15b30594f729e37342935e6aa15",
+              "body_id": "related_bodies-94340d648e665adb9cbda39ca117d586",
+              "name": "Tržni inšpektorat (TIRS)",
+              "name_en": "Market Inspectorate of the Republic of Slovenia",
+              "basis": "mandate",
+              "claim_id": "claims-314cd073f93a4831b5aab472aa2e0d5d",
+              "note": "The inspectorate, a body within the economy ministry, is to check high-risk AI for credit scoring by the lenders it supervises, from December 2027.",
+              "website": "https://www.gov.si/drzavna-uprava/organi-v-sestavi/trzni-inspektorat/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "si-decree-ministry-bodies-2026"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "si-decree-ministry-bodies-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-2ea59e938a5c4be5a044467c0fff7b1b",
+              "name": "Inšpektorat za javni sektor",
+              "name_en": "Public Sector Inspectorate",
+              "website": "https://www.gov.si/drzavna-uprava/organi-v-sestavi/inspektorat-za-javni-sektor/",
+              "basis": "mandate",
+              "note": "The inspectorate, part of the interior ministry, supervises the bodies that assess high-risk AI and the duty of AI providers and users to support their staff's knowledge of AI.",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "si-decree-ministry-bodies-2026"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "si-decree-ministry-bodies-2026"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "si-decree-ministry-bodies-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted",
+            "r5-eu-ai-act-article74",
+            "si-decree-ministry-bodies-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "si-ai-act-ziudhpui-2025",
+              "r5-eu-ai-act-article74",
+              "si-decree-ministry-bodies-2026"
+            ],
+            "display": [
+              "si-ai-act-ziudhpui-2025",
+              "r5-eu-ai-act-article74",
+              "si-decree-ministry-bodies-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-f723cbbcaa6344279c78fdf1ce8f32c6",
+              "body_id": "related_bodies-05a7e29f690e539bb5948550af3fa839",
+              "name": "AKOS",
+              "basis": "mandate",
+              "note": "It coordinates the council of the AI market surveillance authorities and is the single point of contact for the EU AI Act.",
+              "website": "https://www.akos-rs.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-67b64a8ba8c94814a37a6ab9563d0386",
+              "body_id": "related_bodies-1b1869be03395ec5a3af1b20f391db55",
+              "name": "Ministry responsible for infrastructure",
+              "basis": "mandate",
+              "claim_id": "claims-2bb645531479499b905fd47e58a950b6",
+              "note": "It approves and monitors the bodies that check high-risk AI in cableways.",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "eu-ai-act-2024-1689-adopted"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "eu-ai-act-2024-1689-adopted"
+                ]
+              }
+            },
+            {
+              "id": "bodies-486a2b632d234630a0b4d28179a04ff8",
+              "body_id": "related_bodies-8b5d3521b89951c483f1e88b727f2f3d",
+              "name": "Ministry responsible for health",
+              "basis": "mandate",
+              "claim_id": "claims-e9933ec1eda847638aad835aacf54422",
+              "note": "It approves and monitors the bodies that check high-risk AI in toys.",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "eu-ai-act-2024-1689-adopted"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "eu-ai-act-2024-1689-adopted"
+                ]
+              }
+            },
+            {
+              "id": "bodies-9f1a6c067f96496f99a439f489c84add",
+              "body_id": "related_bodies-46e57771fd775b47bb07c62d2b598b8b",
+              "name": "Javna agencija Republike Slovenije za zdravila in medicinske pripomočke (JAZMP)",
+              "name_en": "Agency for Medicinal Products and Medical Devices of the Republic of Slovenia",
+              "basis": "mandate",
+              "claim_id": "claims-e1cf73abdf6e4b92b21f059090b9d31e",
+              "note": "It approves and monitors the bodies that check high-risk AI in medical devices.",
+              "website": "https://www.jazmp.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "eu-ai-act-2024-1689-adopted"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "eu-ai-act-2024-1689-adopted"
+                ]
+              }
+            },
+            {
+              "id": "bodies-436a3a8fbde34234a1f13a0ae97a7bd8",
+              "body_id": "related_bodies-8868e4fb69c75cf8bf341e09fb6469b2",
+              "name": "Ministry responsible for the market",
+              "basis": "mandate",
+              "claim_id": "claims-4d9378d0dc5c448e9002244b69e6cdc7",
+              "note": "This is the Ministry of the Economy, Labour and Sport; it approves and monitors the bodies that check high-risk AI in products such as lifts and radio equipment.",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "eu-ai-act-2024-1689-adopted"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "si-zdu-1-consolidated"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74",
+                  "eu-ai-act-2024-1689-adopted",
+                  "si-zdu-1-consolidated"
+                ]
+              }
+            },
+            {
+              "id": "bodies-8d77f40934fd4bbda925924e8cd99237",
+              "body_id": "related_bodies-6aacc17652764fbcb76bba62b4595bcd",
+              "name": "Ministry responsible for artificial intelligence",
+              "basis": "mandate",
+              "claim_id": "claims-dc034473328a4d099dd667fe6e0fab00",
+              "note": "This role is moving to the Ministry of the Economy, Labour and Sport, which takes over by March 2027; the ministry approves and monitors the bodies that check high-risk AI for biometrics.",
+              "citations": {
+                "name": [
+                  "eu-ai-act-2024-1689-adopted",
+                  "si-ziudhpui-consolidated-2026"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "si-zdu-1r-2026",
+                  "si-ziudhpui-consolidated-2026",
+                  "si-zdu-1-consolidated"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "eu-ai-act-2024-1689-adopted",
+                  "si-zdu-1r-2026",
+                  "si-ziudhpui-consolidated-2026",
+                  "si-zdu-1-consolidated"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a1f6098bd68f40d8aace8d00b631f7c8",
+              "name": "Slovenska akreditacija",
+              "name_en": "Slovenian Accreditation",
+              "website": "https://www.slo-akreditacija.si/",
+              "basis": "mandate",
+              "note": "It checks and monitors whether the bodies that assess high-risk AI are qualified and independent.",
+              "citations": {
+                "name": [
+                  "si-ai-authorities-government",
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-authorities-government",
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "display": [
+                  "si-ai-authorities-government",
+                  "si-ai-act-ziudhpui-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "si-ai-act-ziudhpui-2025",
+            "eu-ai-act-2024-1689-adopted",
+            "r5-eu-ai-act-article74",
+            "si-zdu-1-consolidated",
+            "si-ziudhpui-consolidated-2026",
+            "si-zdu-1r-2026",
+            "si-ai-authorities-government"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "si-ai-authorities-government",
+              "si-ai-act-ziudhpui-2025",
+              "r5-eu-ai-act-article74",
+              "si-zdu-1r-2026",
+              "si-ziudhpui-consolidated-2026",
+              "si-zdu-1-consolidated"
+            ],
+            "display": [
+              "si-ai-authorities-government",
+              "si-ai-act-ziudhpui-2025",
+              "r5-eu-ai-act-article74",
+              "si-zdu-1r-2026",
+              "si-ziudhpui-consolidated-2026",
+              "si-zdu-1-consolidated"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [
+            {
+              "id": "bodies-5988ef75d5994b49ac46f1595301ef89",
+              "name": "Urad Vlade Republike Slovenije za informacijsko varnost",
+              "name_en": "Government Information Security Office",
+              "short": "URSIV",
+              "website": "https://www.gov.si/drzavna-uprava/vladne-sluzbe/urad-vlade-za-informacijsko-varnost/",
+              "basis": "mandate",
+              "note": "It says it monitors how advanced AI models develop, because they increasingly affect cyber security.",
+              "citations": {
+                "name": [
+                  "si-ursiv-ai-models-notice-2026"
+                ],
+                "note": [
+                  "si-ursiv-ai-models-notice-2026"
+                ],
+                "display": [
+                  "si-ursiv-ai-models-notice-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "si-ursiv-ai-models-notice-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "si-ursiv-ai-models-notice-2026"
+            ],
+            "display": [
+              "si-ursiv-ai-models-notice-2026"
+            ]
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [],
+          "searched": "The national AI strategy 2030; searches for national AI forecasts, scenarios or early-warning indicators.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-9b690f2568924e61acaffc5fb98ead7c",
+              "name": "Nacionalni svet za etiko v umetni inteligenci",
+              "name_en": "National Council for Ethics in Artificial Intelligence",
+              "website": "https://www.gov.si/zbirke/delovna-telesa/nacionalni-svet-za-etiko-v-umetni-inteligenci/",
+              "basis": "mandate",
+              "note": "By law it advises on shaping policy for responsible use of AI in the public sector; the government appointed its members in May 2026.",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025",
+                  "si-ethics-council-appointed-2026"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "si-ethics-council-appointed-2026"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "si-ethics-council-appointed-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-b14ded46eeeb480ca35bd0c5cb98baa3",
+              "name": "Strateški svet za umetno inteligenco in digitalizacijo",
+              "name_en": "Strategic Council for Artificial Intelligence and Digitalisation",
+              "website": "https://www.gov.si/zbirke/delovna-telesa/strateski-svet-za-umetno-inteligenco-in-digitalizacijo/",
+              "basis": "mandate",
+              "note": "It advises the Prime Minister with opinions and proposals for action on AI and digitalisation.",
+              "citations": {
+                "name": [
+                  "si-strategic-council-ai"
+                ],
+                "note": [
+                  "si-strategic-council-ai"
+                ],
+                "display": [
+                  "si-strategic-council-ai"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "si-ethics-council-appointed-2026",
+            "si-ai-act-ziudhpui-2025",
+            "si-strategic-council-ai"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "si-ai-act-ziudhpui-2025",
+              "si-ethics-council-appointed-2026",
+              "si-strategic-council-ai"
+            ],
+            "display": [
+              "si-ai-act-ziudhpui-2025",
+              "si-ethics-council-appointed-2026",
+              "si-strategic-council-ai"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [
+            {
+              "id": "bodies-f8a08aaaa8744f9ea7508b91a701b837",
+              "body_id": "related_bodies-05a7e29f690e539bb5948550af3fa839",
+              "name": "AKOS",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with the high-risk AI it supervises, from December 2027, or August 2028 for AI in products.",
+              "website": "https://www.akos-rs.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ]
+              }
+            },
+            {
+              "id": "bodies-34fa9d84f78147b18e94c10185ebec93",
+              "body_id": "related_bodies-04d58032332f5836b26369b84f13d58d",
+              "name": "Informacijski pooblaščenec (IP)",
+              "name_en": "Information Commissioner (IP)",
+              "basis": "mandate",
+              "note": "The Commissioner is to receive reports of serious incidents with high-risk AI in areas such as biometrics, education and law enforcement, from December 2027.",
+              "website": "https://www.ip-rs.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ]
+              }
+            },
+            {
+              "id": "bodies-9464d0a77aa44345aef321816c649e5c",
+              "body_id": "related_bodies-2b81439e2cba50daa51283cd5ff5ee56",
+              "name": "Banka Slovenije",
+              "name_en": "Bank of Slovenia",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with high-risk AI in banks' credit scoring, from December 2027.",
+              "website": "https://www.bsi.si/sl",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ]
+              }
+            },
+            {
+              "id": "bodies-797763a9e96844e18454853558e099a1",
+              "body_id": "related_bodies-18c5440d0a695d41ba2b48ccc1c04a07",
+              "name": "Agencija za zavarovalni nadzor (AZN)",
+              "name_en": "Insurance Supervision Agency (AZN)",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with high-risk AI in life and health insurance, from December 2027.",
+              "website": "https://www.a-zn.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ]
+              }
+            },
+            {
+              "id": "bodies-25bc21b6c53d48f0b77861678e05edbd",
+              "body_id": "related_bodies-94340d648e665adb9cbda39ca117d586",
+              "name": "Tržni inšpektorat (TIRS)",
+              "name_en": "Market Inspectorate of the Republic of Slovenia",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with high-risk AI in other lenders' credit scoring, from December 2027.",
+              "website": "https://www.gov.si/drzavna-uprava/organi-v-sestavi/trzni-inspektorat/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "r5-eu-ai-act-article74"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "si-ai-act-ziudhpui-2025",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "si-ai-act-ziudhpui-2025",
+              "r5-eu-ai-act-article74"
+            ],
+            "display": [
+              "si-ai-act-ziudhpui-2025",
+              "r5-eu-ai-act-article74"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [],
+          "searched": "The act implementing the AI Act; searches for a Slovenian notified body under the AI Act.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [
+            {
+              "id": "bodies-6859a68438f24b5a912c89ed8c7ba69b",
+              "body_id": "related_bodies-05a7e29f690e539bb5948550af3fa839",
+              "name": "AKOS",
+              "basis": "mandate",
+              "claim_id": "claims-363169a200bf4b0dbe5fa0c275fb5ca9",
+              "note": "It is responsible for setting up AI regulatory sandboxes and in December 2026 chose employment as the priority field.",
+              "website": "https://www.akos-rs.si/",
+              "citations": {
+                "name": [
+                  "si-ai-act-ziudhpui-2025"
+                ],
+                "note": [
+                  "si-ai-act-ziudhpui-2025",
+                  "si-akos-calls"
+                ],
+                "display": [
+                  "si-ai-act-ziudhpui-2025",
+                  "si-akos-calls"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "si-ai-act-ziudhpui-2025",
+            "si-akos-calls"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "si-ai-act-ziudhpui-2025",
+              "si-akos-calls"
+            ],
+            "display": [
+              "si-ai-act-ziudhpui-2025",
+              "si-akos-calls"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/fd8cb043e6/state/si.html",
+    "summary": "No qualifying institute identified as of October 2026. On 5 March 2026 the government adopted the national AI strategy to 2030, which plans national safety-test procedures for algorithms.",
+    "notes": "Last full check: by 16 Oct 2026, searching in Slovenian and English.\n\nOn 30 Dec 2026 we searched the web, the Official Gazette and PISRS and the government's and authorities' own sites in Slovenian and English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "institute_id": [],
+      "related_bodies": [
+        "si-ai-authorities-government",
+        "si-ai-act-ziudhpui-2025",
+        "si-zdu-1r-2026",
+        "si-ziudhpui-consolidated-2026"
+      ],
+      "next_check": [],
+      "check": [
+        "si-nsai2030",
+        "si-ai-authorities-government",
+        "si-ai-act-ziudhpui-2025"
+      ],
+      "region": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "europe_scope": [],
+      "eu_member": [],
+      "kind": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "claims": [
+        "si-nsai2030",
+        "si-gov-novice-2026-03-05",
+        "si-ai-authorities-government",
+        "si-ai-act-ziudhpui-2025",
+        "eu-ai-act-2024-1689-adopted",
+        "si-ziudhpui-consolidated-2026"
+      ],
+      "function_coverage": [
+        "si-ai-authorities-government",
+        "si-ai-act-ziudhpui-2025",
+        "r5-eu-ai-act-article74",
+        "si-zdu-1r-2026",
+        "si-ziudhpui-consolidated-2026",
+        "si-deepfake-dad-project",
+        "si-ip-ai-data-protection",
+        "si-sist-harmonised-ai-standard-2026",
+        "si-mdp-ai-guidelines-2026",
+        "si-decree-ministry-bodies-2026",
+        "si-zdu-1-consolidated",
+        "si-ursiv-ai-models-notice-2026",
+        "si-ethics-council-appointed-2026",
+        "si-strategic-council-ai",
+        "si-akos-calls"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "si-nsai2030",
+        "si-gov-novice-2026-03-05",
+        "si-ai-authorities-government",
+        "si-ai-act-ziudhpui-2025",
+        "r5-eu-ai-act-article74",
+        "eu-ai-act-2024-1689-adopted",
+        "si-zdu-1r-2026",
+        "si-ziudhpui-consolidated-2026",
+        "si-deepfake-dad-project",
+        "si-ip-ai-data-protection",
+        "si-sist-harmonised-ai-standard-2026",
+        "si-mdp-ai-guidelines-2026",
+        "si-decree-ministry-bodies-2026",
+        "si-zdu-1-consolidated",
+        "si-ursiv-ai-models-notice-2026",
+        "si-ethics-council-appointed-2026",
+        "si-strategic-council-ai",
+        "si-akos-calls"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "si-nsai2030",
+        "si-gov-novice-2026-03-05"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": true,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "si-nsai2030",
+        "si-gov-session-2026-03-05",
+        "si-gov-novice-2026-03-05",
+        "eu-ai-act-authorities-2026",
+        "si-ai-authorities-government",
+        "si-ai-act-ziudhpui-2025",
+        "r5-eu-ai-act-article74",
+        "eu-ai-act-2024-1689-adopted",
+        "si-zdu-1r-2026",
+        "si-ziudhpui-consolidated-2026",
+        "si-deepfake-dad-project",
+        "si-ip-ai-data-protection",
+        "si-sist-harmonised-ai-standard-2026",
+        "si-mdp-ai-guidelines-2026",
+        "si-decree-ministry-bodies-2026",
+        "si-zdu-1-consolidated",
+        "si-ursiv-ai-models-notice-2026",
+        "si-ethics-council-appointed-2026",
+        "si-strategic-council-ai",
+        "si-akos-calls"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "eu-ai-act-2024-1689-adopted",
+      "title": "Regulation (EU) 2024/1689, as adopted",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+      "excerpts": [
+        {
+          "text": "2. Directive 2009/48/EC of the European Parliament and of the Council of 18 June 2009 on the safety of toys",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/3/text",
+            "/record/claims/10/text"
+          ]
+        },
+        {
+          "text": "4. Directive 2014/33/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to lifts and safety components for lifts",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/3/text",
+            "/record/claims/8/text"
+          ]
+        },
+        {
+          "text": "11. Regulation (EU) 2017/745 of the European Parliament and of the Council of 5 April 2017 on medical devices",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/3/text",
+            "/record/claims/11/text"
+          ]
+        },
+        {
+          "text": "AI systems intended to be used for risk assessment and pricing in relation to natural persons in the case of life and health insurance;",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/5/text"
+          ]
+        },
+        {
+          "text": "AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score, with the exception of AI systems used for the purpose of detecting financial fraud;",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/6/text"
+          ]
+        },
+        {
+          "text": "1. Directive 2006/42/EC of the European Parliament and of the Council of 17 May 2006 on machinery, and amending Directive 95/16/EC",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/8/text"
+          ]
+        },
+        {
+          "text": "3. Directive 2013/53/EU of the European Parliament and of the Council of 20 November 2013 on recreational craft and personal watercraft and repealing Directive 94/25/EC",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/8/text"
+          ]
+        },
+        {
+          "text": "5. Directive 2014/34/EU of the European Parliament and of the Council of 26 February 2014 on the harmonisation of the laws of the Member States relating to equipment and protective systems intended for use in potentially explosive atmospheres",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/8/text"
+          ]
+        },
+        {
+          "text": "6. Directive 2014/53/EU of the European Parliament and of the Council of 16 April 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/8/text"
+          ]
+        },
+        {
+          "text": "7. Directive 2014/68/EU of the European Parliament and of the Council of 15 May 2014 on the harmonisation of the laws of the Member States relating to the making available on the market of pressure equipment",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/8/text"
+          ]
+        },
+        {
+          "text": "9. Regulation (EU) 2016/425 of the European Parliament and of the Council of 9 March 2016 on personal protective equipment",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/8/text"
+          ]
+        },
+        {
+          "text": "10. Regulation (EU) 2016/426 of the European Parliament and of the Council of 9 March 2016 on appliances burning gaseous fuels",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/8/text"
+          ]
+        },
+        {
+          "text": "8. Regulation (EU) 2016/424 of the European Parliament and of the Council of 9 March 2016 on cableway installations",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/9/text"
+          ]
+        },
+        {
+          "text": "12. Regulation (EU) 2017/746 of the European Parliament and of the Council of 5 April 2017 on in vitro diagnostic medical devices",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "Section A. List of Union harmonisation legislation based on the New Legislative Framework",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/11/text"
+          ]
+        },
+        {
+          "text": "1. Biometrics, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/12/text",
+            "/record/claims/4/text"
+          ]
+        },
+        {
+          "text": "6. Law enforcement, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/4/text"
+          ]
+        },
+        {
+          "text": "7. Migration, asylum and border control management, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/4/text"
+          ]
+        },
+        {
+          "text": "8. Administration of justice and democratic processes:",
+          "accessed": "2026-12-21",
+          "anchors": [
+            {
+              "text": "High-risk AI systems pursuant to Article 6(2) are the AI systems listed in any of the following areas:",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/4/text"
+          ]
+        },
+        {
+          "text": "2. Critical infrastructure:",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/3/text"
+          ]
+        },
+        {
+          "text": "4. Employment, workers’ management and access to self-employment:",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/3/text"
+          ]
+        },
+        {
+          "text": "3. Education and vocational training:",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/4/text"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": []
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,SI,2025,2130850",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "4. Employment, workers’ management and access to self-employment:",
+          "accessed": "2026-12-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/4/bodies/3/note",
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/4/note"
+          ]
+        },
+        {
+          "text": "2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "1. Biometrics, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        },
+        {
+          "text": "‘notifying authority’ means the national authority responsible for setting up and carrying out the necessary procedures for the assessment, designation and notification of conformity assessment bodies and for their monitoring",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/note",
+            "/record/function_coverage/cells/5/bodies/2/note",
+            "/record/function_coverage/cells/5/bodies/3/note",
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        },
+        {
+          "text": "2. Critical infrastructure: AI systems intended to be used as safety components",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Article 50 Transparency obligations for providers and deployers of certain AI systems",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "AI systems intended to be used to evaluate the creditworthiness of natural persons or establish their credit score",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Providers and deployers of AI systems shall take measures to support the development of AI literacy of their staff",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/5/name",
+            "/record/function_coverage/cells/4/bodies/5/note"
+          ]
+        },
+        {
+          "text": "on the harmonisation of the laws of the Member States relating to lifts and safety components for lifts",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/4/note"
+          ]
+        },
+        {
+          "text": "on the harmonisation of the laws of the Member States relating to the making available on the market of radio equipment",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/4/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-ai-act-ziudhpui-2025",
+      "title": "ZIUDHPUI, Uradni list RS 85/2025, item 3035",
+      "title_en": "ZIUDHPUI, Official Gazette of the Republic of Slovenia 85/2025, item 3035",
+      "url": "https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2025-01-3035",
+      "archive_url": "https://web.archive.org/web/20260421223101/https://www.uradni-list.si/glasilo-uradni-list-rs/vsebina/2025-01-3035",
+      "excerpts": [
+        {
+          "text": "Enotna kontaktna točka iz drugega odstavka 70. člena Uredbe 2024/1689/EU je agencija.",
+          "gloss": "The agency is the single point of contact under Article 70(2) of Regulation (EU) 2024/1689.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/0/authority_roles",
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Naloge organov za nadzor trga po Uredbi 2024/1689/EU izvajajo:",
+          "accessed": "2026-10-17",
+          "gloss": "The functions of market-surveillance authorities under Regulation (EU) 2024/1689 are performed by:",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state",
+            "/record/related_bodies/0/designation_basis"
+          ]
+        },
+        {
+          "text": "Agencija za komunikacijska omrežja in storitve Republike Slovenije (v nadaljnjem besedilu: agencija)",
+          "accessed": "2026-10-17",
+          "gloss": "Agency for Communication Networks and Services of the Republic of Slovenia (hereinafter: the agency)",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/0/name",
+            "/record/related_bodies/0/designation_state",
+            "/record/related_bodies/0/designation_basis",
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note",
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Za vzpostavitev regulativnih peskovnikov za UI v skladu s 57. členom Uredbe 2024/1689/EU je odgovorna agencija.",
+          "accessed": "2026-10-17",
+          "gloss": "The agency is responsible for establishing AI regulatory sandboxes under Article 57 of Regulation (EU) 2024/1689.",
+          "anchors": [
+            {
+              "text": "Agencija za komunikacijska omrežja in storitve Republike Slovenije (v nadaljnjem besedilu: agencija)",
+              "kind": "definition",
+              "gloss": "Agency for Communication Networks and Services of the Republic of Slovenia (hereinafter: the agency)"
+            }
+          ],
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/claims/2/text",
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Ta zakon začne veljati petnajsti dan po objavi v Uradnem listu Republike Slovenije.",
+          "accessed": "2026-10-17",
+          "gloss": "This Act enters into force on the fifteenth day after publication in the Official Gazette of the Republic of Slovenia.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state"
+          ]
+        },
+        {
+          "text": "Informacijski pooblaščenec je pristojen za nadzor nad določbami 5. člena Uredbe 2024/1689/EU",
+          "accessed": "2026-10-17",
+          "gloss": "The Information Commissioner is responsible for supervision of Article 5 of Regulation (EU) 2024/1689.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_state",
+            "/record/related_bodies/2/designation_basis"
+          ]
+        },
+        {
+          "text": "Agencija za zavarovalni nadzor je pristojna za nadzor nad skladnostjo visokotveganih sistemov UI pod (c) 5. točke Priloge III Uredbe 2024/1689/EU z zahtevami Uredbe 2024/1689/EU.",
+          "accessed": "2026-10-17",
+          "gloss": "The Insurance Supervision Agency is responsible for supervising high-risk AI systems in Annex III point 5(c) for compliance with Regulation (EU) 2024/1689.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/3/designation_state",
+            "/record/related_bodies/3/designation_basis",
+            "/record/claims/5/text",
+            "/record/function_coverage/cells/4/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/name",
+            "/record/function_coverage/cells/9/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Banka Slovenije je pristojna za nadzor nad skladnostjo visokotveganih sistemov UI pod (b) 5. točke Priloge III Uredbe 2024/1689/EU z zahtevami Uredbe 2024/1689/EU",
+          "accessed": "2026-10-17",
+          "gloss": "The Bank of Slovenia is responsible for supervising high-risk AI systems in Annex III point 5(b) for compliance with Regulation (EU) 2024/1689.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/4/designation_state",
+            "/record/related_bodies/4/designation_basis",
+            "/record/function_coverage/cells/9/bodies/2/name",
+            "/record/function_coverage/cells/9/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Za nadzor nad skladnostjo visokotveganih sistemov UI iz prejšnjega odstavka, ki jih uporabljajo dajalci kredita, za nadzor katerih je po zakonu, ki ureja potrošniške kredite, pristojen Tržni inšpektorat Republike Slovenije, je pristojen Tržni inšpektorat Republike Slovenije.",
+          "accessed": "2026-10-17",
+          "gloss": "The Market Inspectorate of the Republic of Slovenia supervises the compliance of high-risk AI systems from the preceding paragraph used by credit providers under its supervision pursuant to the consumer-credit law.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/5/designation_state",
+            "/record/related_bodies/5/designation_basis",
+            "/record/claims/7/text",
+            "/record/function_coverage/cells/4/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/4/name",
+            "/record/function_coverage/cells/9/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Priglasitveni organ za visokotvegane sisteme UI v proizvodih, ki jih ureja zakonodaja Unije iz 8. točke oddelka A Priloge I Uredbe 2024/1689/EU, je ministrstvo, pristojno za infrastrukturo.",
+          "accessed": "2026-10-17",
+          "gloss": "The notifying authority for high-risk AI systems in products governed by Union legislation in Annex I Section A point 8 is the ministry responsible for infrastructure.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/7/designation_state",
+            "/record/related_bodies/7/designation_basis",
+            "/record/claims/9/text",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Priglasitveni organ za visokotvegane sisteme UI v proizvodih, ki jih ureja zakonodaja Unije iz 2. točke oddelka A Priloge I Uredbe 2024/1689/EU, je ministrstvo, pristojno za zdravje.",
+          "accessed": "2026-10-17",
+          "gloss": "The notifying authority for high-risk AI systems in products governed by Union legislation in Annex I Section A point 2 is the ministry responsible for health.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/8/designation_state",
+            "/record/related_bodies/8/designation_basis",
+            "/record/claims/10/text",
+            "/record/function_coverage/cells/5/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Priglasitveni organ za visokotvegane sisteme UI v proizvodih, ki jih ureja zakonodaja Unije iz 11. in 12. točke oddelka A Priloge I Uredbe 2024/1689/EU, je Javna agencija Republike Slovenije za zdravila in medicinske pripomočke.",
+          "accessed": "2026-10-17",
+          "gloss": "The notifying authority for high-risk AI systems in products governed by Union legislation in Annex I Section A points 11 and 12 is the Republic of Slovenia's Agency for Medicinal Products and Medical Devices.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/9/designation_state",
+            "/record/related_bodies/9/designation_basis",
+            "/record/claims/11/text",
+            "/record/function_coverage/cells/5/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Priglasitveni organ za visokotvegane sisteme umetne inteligence (v nadaljnjem besedilu: UI) v proizvodih",
+          "accessed": "2026-10-17",
+          "gloss": "The notifying authority for high-risk artificial intelligence systems (hereinafter: AI) in products",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/6/designation_basis"
+          ]
+        },
+        {
+          "text": "iz 1., 3. do 7. ter 9. in 10. točke oddelka A Priloge I Uredbe 2024/1689/EU, je ministrstvo, pristojno za trg.",
+          "accessed": "2026-10-17",
+          "gloss": "from points 1, 3 to 7, 9 and 10 of Annex I Section A to Regulation (EU) 2024/1689 is the ministry responsible for the market.",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/related_bodies/6/designation_state",
+            "/record/related_bodies/6/designation_basis",
+            "/record/function_coverage/cells/5/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Banka Slovenije je pristojna za nadzor nad skladnostjo visokotveganih sistemov UI pod (b) 5. točke Priloge III Uredbe 2024/1689/EU z zahtevami Uredbe 2024/1689/EU, kadar jih dajejo na trg ali v uporabo oziroma jih uporabljajo kreditne institucije.",
+          "gloss": "Banka Slovenije is competent to supervise the compliance of high-risk AI systems under point 5(b) of Annex III to Regulation 2024/1689/EU with the requirements of Regulation 2024/1689/EU when credit institutions place them on the market, put them into service or use them.",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/claims/6/text",
+            "/record/function_coverage/cells/4/bodies/3/note"
+          ]
+        },
+        {
+          "text": "Priglasitveni organ za visokotvegane sisteme umetne inteligence (v nadaljnjem besedilu: UI) v proizvodih, ki jih ureja zakonodaja Evropske unije (v nadaljnjem besedilu: Unija) iz 1., 3. do 7. ter 9. in 10. točke oddelka A Priloge I Uredbe 2024/1689/EU, je ministrstvo, pristojno za trg.",
+          "gloss": "The notifying authority for high-risk artificial intelligence systems (AI) in products governed by European Union legislation (the Union) in points 1, 3 to 7, 9 and 10 of Annex I Section A to Regulation (EU) 2024/1689 is the ministry responsible for the market.",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/claims/8/text",
+            "/record/function_coverage/cells/5/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Informacijski pooblaščenec je pristojen za nadzor nad določbami 5. člena Uredbe 2024/1689/EU in nad skladnostjo visokotveganih sistemov UI iz 1. in 3. ter 6. do 8. točke Priloge III Uredbe 2024/1689/EU z zahtevami Uredbe 2024/1689/EU.",
+          "gloss": "The Information Commissioner is responsible for supervising the provisions of Article 5 of Regulation 2024/1689/EU and the compliance of high-risk AI systems in points 1, 3 and 6 to 8 of Annex III to Regulation 2024/1689/EU with the requirements of Regulation 2024/1689/EU.",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-21",
+            "since": "2026-11-16"
+          },
+          "supports": [
+            "/record/claims/4/text",
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/1/name",
+            "/record/function_coverage/cells/9/bodies/1/note"
+          ]
+        },
+        {
+          "text": "nad skladnostjo visokotveganih sistemov UI iz 2. in 4. točke ter pod (a) in (d) 5. točke Priloge III Uredbe 2024/1689/EU z zahtevami Uredbe 2024/1689/EU in nad 50. členom Uredbe 2024/1689/EU.",
+          "gloss": "the compliance of high-risk AI systems in points 2 and 4 and under (a) and (d) of point 5 of Annex III to Regulation 2024/1689/EU with the requirements of that Regulation, and Article 50 of that Regulation.",
+          "accessed": "2026-12-30",
+          "anchors": [
+            {
+              "text": "Agencija je pristojna za nadzor nad skladnostjo visokotveganih sistemov UI, urejenih z zakonodajo Unije iz oddelka A Priloge I Uredbe 2024/1689/EU, z zahtevami Uredbe 2024/1689/EU,",
+              "kind": "provision",
+              "gloss": "The Agency is responsible for supervising the compliance of high-risk AI systems governed by the Union legislation in Section A of Annex I to Regulation 2024/1689/EU with the requirements of that Regulation,"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/3/text",
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "ki ga je sprejel Državni zbor Republike Slovenije na seji dne 23. oktobra 2025",
+          "accessed": "2026-12-23",
+          "gloss": "which was passed by the National Assembly of the Republic of Slovenia at its session of 23 October 2025",
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-10-21",
+            "since": "2026-11-16"
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "Agencija vzpostavi vstopno točko za komunikacijo z malimi in srednjimi podjetji, vključno z zagonskimi podjetji, uvajalci, drugimi inovatorji in organi lokalne samouprave, za svetovanje in odgovarjanje na vprašanja o izvajanju Uredbe 2024/1689/EU",
+          "accessed": "2026-12-30",
+          "gloss": "The agency sets up an entry point for communication with small and medium-sized enterprises, including start-ups, deployers, other innovators and local authorities, to advise and answer questions on implementing Regulation (EU) 2024/1689",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Naloge organov za nadzor trga po Uredbi 2024/1689/EU izvajajo: – Agencija za komunikacijska omrežja in storitve Republike Slovenije (v nadaljnjem besedilu: agencija), – Informacijski pooblaščenec, – Banka Slovenije, – Agencija za zavarovalni nadzor in – Tržni inšpektorat Republike Slovenije.",
+          "accessed": "2026-12-17",
+          "gloss": "The tasks of market surveillance authorities under Regulation (EU) 2024/1689 are carried out by: the Agency for Communication Networks and Services of the Republic of Slovenia (the agency), the Information Commissioner, the Bank of Slovenia, the Insurance Supervision Agency and the Market Inspectorate of the Republic of Slovenia.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note",
+            "/record/function_coverage/cells/3/bodies/2/name",
+            "/record/function_coverage/cells/3/bodies/2/note",
+            "/record/function_coverage/cells/3/bodies/3/name",
+            "/record/function_coverage/cells/3/bodies/3/note",
+            "/record/function_coverage/cells/3/bodies/4/name",
+            "/record/function_coverage/cells/3/bodies/4/note",
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/1/name",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/name",
+            "/record/function_coverage/cells/9/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/name",
+            "/record/function_coverage/cells/9/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/4/name",
+            "/record/function_coverage/cells/9/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Drugi organi za nadzor trga iz 6. člena tega zakona na zaprosilo agencije zagotovijo smernice in svetovanje za področje, za katerega so po tem zakonu pristojni.",
+          "accessed": "2026-12-17",
+          "gloss": "The other market surveillance authorities referred to in Article 6 of this Act provide guidance and advice, at the agency's request, for the area for which they are competent under this Act.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note",
+            "/record/function_coverage/cells/3/bodies/2/name",
+            "/record/function_coverage/cells/3/bodies/2/note",
+            "/record/function_coverage/cells/3/bodies/3/name",
+            "/record/function_coverage/cells/3/bodies/3/note",
+            "/record/function_coverage/cells/3/bodies/4/name",
+            "/record/function_coverage/cells/3/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Za obravnavanje etičnih vprašanj in odgovorno rabo UI se vzpostavi Nacionalni svet za etiko v umetni inteligenci (v nadaljnjem besedilu: svet).",
+          "accessed": "2026-12-17",
+          "gloss": "A National Council for Ethics in Artificial Intelligence (the council) is set up to deal with ethical questions and the responsible use of AI.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/5/name",
+            "/record/function_coverage/cells/3/bodies/5/note",
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "priprava mnenj, priporočil in smernic o družbenih, demokratičnih in etičnih vprašanjih UI",
+          "accessed": "2026-12-30",
+          "gloss": "preparing opinions, recommendations and guidelines on the social, democratic and ethical questions of AI",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/5/name",
+            "/record/function_coverage/cells/3/bodies/5/note"
+          ]
+        },
+        {
+          "text": "Agencija je pristojna za nadzor nad skladnostjo visokotveganih sistemov UI, urejenih z zakonodajo Unije iz oddelka A Priloge I Uredbe 2024/1689/EU, z zahtevami Uredbe 2024/1689/EU",
+          "accessed": "2026-10-17",
+          "gloss": "The agency is responsible for supervising the compliance of high-risk AI systems governed by the Union legislation in Section A of Annex I to Regulation 2024/1689/EU with the requirements of Regulation 2024/1689/EU",
+          "anchors": [
+            {
+              "text": "Agencija za komunikacijska omrežja in storitve Republike Slovenije (v nadaljnjem besedilu: agencija)",
+              "kind": "definition",
+              "gloss": "Agency for Communication Networks and Services of the Republic of Slovenia (hereinafter: the agency)"
+            }
+          ],
+          "reread": {
+            "state": "blocked_or_failed",
+            "last_found": "2026-11-16",
+            "since": "2026-11-23"
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "visokotveganih sistemov UI pod (b) 5. točke Priloge III Uredbe 2024/1689/EU z zahtevami Uredbe 2024/1689/EU, kadar jih dajejo na trg ali v uporabo",
+          "accessed": "2026-12-30",
+          "gloss": "high-risk AI systems under (b) of point 5 of Annex III to Regulation 2024/1689/EU with the requirements of that Regulation, where they are placed on the market or put into service",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/note"
+          ]
+        },
+        {
+          "text": "Nadzor nad zahtevami in obveznostmi priglašenih organov iz 31. člena, prvega, tretjega in četrtega odstavka 33. člena, 34. in 45. člena Uredbe 2024/1689/EU, nad določbo 4. člena Uredbe 2024/1689/EU in določbo 21. člena tega zakona izvaja inšpekcija za informacijsko družbo.",
+          "accessed": "2026-12-17",
+          "gloss": "Supervision of the requirements and obligations of notified bodies under Articles 31, 33(1), (3) and (4), 34 and 45 of Regulation (EU) 2024/1689, of Article 4 of Regulation (EU) 2024/1689 and of Article 21 of this Act is carried out by the information society inspection.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/5/name",
+            "/record/function_coverage/cells/4/bodies/5/note"
+          ]
+        },
+        {
+          "text": "Za sodelovanje med organi za nadzor trga se ustanovi poseben koordinacijski sosvet, v katerem sodelujejo predstavniki vseh organov za nadzor trga. Koordinator koordinacijskega sosveta je agencija.",
+          "accessed": "2026-12-17",
+          "gloss": "A special coordination council, in which representatives of all market surveillance authorities take part, is set up for cooperation between market surveillance authorities. The agency coordinates the coordination council.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Ocenjevanje organov za ugotavljanje skladnosti in njihovo spremljanje izvaja organ, ki opravlja naloge nacionalne akreditacijske službe iz zakona, ki ureja akreditacijo.",
+          "accessed": "2026-12-17",
+          "gloss": "The assessment and monitoring of conformity assessment bodies is carried out by the body performing the tasks of the national accreditation service under the act governing accreditation.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/6/name",
+            "/record/function_coverage/cells/5/bodies/6/note"
+          ]
+        },
+        {
+          "text": "2. svetovanje pri oblikovanju politik za odgovorno rabo UI v javnem sektorju,",
+          "accessed": "2026-12-17",
+          "gloss": "2. advice on shaping policies for the responsible use of AI in the public sector,",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "(5) Naloge sveta so:",
+              "gloss": "(5) The council's tasks are:"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "18. ne poroča organom za nadzor trga o močno razširjeni kršitvi ali resnem incidentu nemudoma oziroma najpozneje v dveh dneh, ko je izvedela za ta incident (tretji odstavek 73. člena Uredbe 2024/1689/EU);",
+          "accessed": "2026-12-17",
+          "gloss": "18. does not report a widespread infringement or serious incident to the market surveillance authorities immediately, and at the latest two days after becoming aware of it (Article 73(3) of Regulation (EU) 2024/1689);",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/1/name",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/2/name",
+            "/record/function_coverage/cells/9/bodies/2/note",
+            "/record/function_coverage/cells/9/bodies/3/name",
+            "/record/function_coverage/cells/9/bodies/3/note",
+            "/record/function_coverage/cells/9/bodies/4/name",
+            "/record/function_coverage/cells/9/bodies/4/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-ai-authorities-government",
+      "title": "Nacionalni ekosistem za umetno inteligenco",
+      "title_en": "National artificial intelligence ecosystem",
+      "url": "https://www.gov.si/teme/nacionalni-ekosistem-za-umetno-inteligenco/",
+      "excerpts": [
+        {
+          "text": "Kompetenčni center za umetno inteligenco (KCUI)",
+          "gloss": "Artificial Intelligence Competence Centre (KCUI)",
+          "accessed": "2026-11-13",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/name"
+          ]
+        },
+        {
+          "text": "KCUI deluje kot osrednje nacionalno stičišče strokovnjakov, tehnologij, storitev in informacij s področja umetne inteligence.",
+          "gloss": "KCUI operates as the central national hub of experts, technologies, services and information in the field of artificial intelligence.",
+          "accessed": "2026-11-13",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/1/text",
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "Slovenska akreditacija ob tem preverja in spremlja, ali so organi za ugotavljanje skladnosti oziroma bodoči priglašeni organi ustrezno usposobljeni, neodvisni ter ali delujejo v skladu z mednarodnimi standardi.",
+          "accessed": "2026-12-17",
+          "gloss": "Slovenian Accreditation checks and monitors whether conformity assessment bodies, or future notified bodies, are suitably qualified and independent and operate in line with international standards.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/6/name",
+            "/record/function_coverage/cells/5/bodies/6/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-akos-calls",
+      "title": "Javna posvetovanja in razpisi",
+      "title_en": "Public consultations and calls",
+      "url": "https://www.akos-rs.si/javna-posvetovanja-in-razpisi",
+      "excerpts": [
+        {
+          "text": "Za prednostno področje regulativnega peskovnika za UI izbrano zaposlovanje, upravljanje delavcev in dostop do samozaposlitve",
+          "accessed": "2026-12-30",
+          "gloss": "Employment, workers' management and access to self-employment chosen as the priority field of the AI regulatory sandbox",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-decree-ministry-bodies-2026",
+      "title": "Uredba o organih v sestavi ministrstev",
+      "title_en": "Decree on bodies within ministries",
+      "url": "https://pisrs.si/pregledPredpisa?sop=2026-01-1742",
+      "excerpts": [
+        {
+          "text": "V sestavi Ministrstva za gospodarstvo, delo in šport so:",
+          "accessed": "2026-12-30",
+          "gloss": "The bodies within the Ministry of the Economy, Labour and Sport are:",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/note"
+          ]
+        },
+        {
+          "text": "3. Tržni inšpektorat Republike Slovenije",
+          "accessed": "2026-12-30",
+          "gloss": "3. Market Inspectorate of the Republic of Slovenia",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/4/note"
+          ]
+        },
+        {
+          "text": "druge naloge inšpekcije za informacijsko družbo, ki jih določa zakon",
+          "accessed": "2026-12-30",
+          "gloss": "other tasks of the information society inspection laid down by law",
+          "anchors": [
+            {
+              "text": "Inšpektorat za javni sektor:",
+              "kind": "provision",
+              "gloss": "Public Sector Inspectorate:"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/5/name",
+            "/record/function_coverage/cells/4/bodies/5/note"
+          ]
+        },
+        {
+          "text": "V sestavi Ministrstva za notranje zadeve in javno upravo so:",
+          "accessed": "2026-12-30",
+          "gloss": "The bodies within the Ministry of the Interior and Public Administration are:",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/5/name",
+            "/record/function_coverage/cells/4/bodies/5/note"
+          ]
+        },
+        {
+          "text": "Inšpektorat za javni sektor",
+          "accessed": "2026-12-30",
+          "gloss": "Public Sector Inspectorate",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/5/name",
+            "/record/function_coverage/cells/4/bodies/5/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-deepfake-dad-project",
+      "title": "DeepFake detection using anomaly detection methods (DeepFake DAD)",
+      "url": "https://lmi.fe.uni-lj.si/en/research/projects/deepfake-detection-using-anomaly-detection-methods-deepfake-dad/",
+      "excerpts": [
+        {
+          "text": "DeepFake DAD (ARIS: J2-50065) is a fundamental research project funded by the Slovenian Research and Innovation Agency (ARIS) in the period: 1.10.2023 – 30.9.2026",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "The Laboratory for Machine Intelligence (LMI), Faculty of Electrical Engineering, University of Ljubljana",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-ethics-council-appointed-2026",
+      "title": "Ustanovljen Nacionalni svet za etiko v umetni inteligenci",
+      "title_en": "National Council for Ethics in Artificial Intelligence set up",
+      "url": "https://www.gov.si/novice/2026-05-29-ustanovljen-nacionalni-svet-za-etiko-v-umetni-inteligenci/",
+      "excerpts": [
+        {
+          "text": "Vlada Republike Slovenije je 21. maja 2026 imenovala članice in člane Nacionalnega sveta za etiko v umetni inteligenci.",
+          "accessed": "2026-12-17",
+          "gloss": "On 21 May 2026 the Government of the Republic of Slovenia appointed the members of the National Council for Ethics in Artificial Intelligence.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-gov-novice-2026-03-05",
+      "title": "Vlada sprejela nacionalno strategijo umetne inteligence do 2030 - za suvereno in zaupanja vredno UI",
+      "title_en": "Government adopted national artificial intelligence strategy to 2030 for sovereign and trustworthy AI",
+      "url": "https://www.gov.si/novice/2026-03-05-vlada-sprejela-nacionalno-strategijo-umetne-inteligence-do-2030-za-suvereno-in-zaupanja-vredno-ui/",
+      "archive_url": "https://web.archive.org/web/20261017015154/https://www.gov.si/novice/2026-03-05-vlada-sprejela-nacionalno-strategijo-umetne-inteligence-do-2030-za-suvereno-in-zaupanja-vredno-ui/",
+      "excerpts": [
+        {
+          "text": "Vlada Republike Slovenije je na današnji seji sprejela Nacionalno strategijo za umetno inteligenco do leta 2030 (NsUI 2030).",
+          "gloss": "At today's session the Government of the Republic of Slovenia adopted the National Strategy for Artificial Intelligence to 2030 (NsUI 2030).",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/0/act",
+            "/record/claims/0/date"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-gov-session-2026-03-05",
+      "title": "193rd regular session of the Government of the Republic of Slovenia",
+      "url": "https://www.gov.si/en/news/2026-03-05-193rd-regular-session-of-the-government-of-the-republic-of-slovenia/",
+      "archive_url": "https://web.archive.org/web/20261017014945/https://www.gov.si/en/news/2026-03-05-193rd-regular-session-of-the-government-of-the-republic-of-slovenia/",
+      "excerpts": []
+    },
+    {
+      "id": "si-ip-ai-data-protection",
+      "title": "Umetna inteligenca in varstvo osebnih podatkov",
+      "title_en": "Artificial intelligence and the protection of personal data",
+      "url": "https://www.ip-rs.si/varstvo-osebnih-podatkov/klju%C4%8Dna-podro%C4%8Dja-uredbe/umetna-inteligenca-in-varstvo-osebnih-podatkov",
+      "excerpts": [
+        {
+          "text": "Zato je ključno, da razvijalec ali uvajalec sistema UI pravilno presodi, kakšno vlogo - in s tem tudi odgovornosti - ima v okviru varstva osebnih podatkov.",
+          "accessed": "2026-12-30",
+          "gloss": "It is therefore crucial that a developer or deployer of an AI system correctly assesses which role, and so which responsibilities, it has under data protection rules.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-mdp-ai-guidelines-2026",
+      "title": "Ministrstvo za digitalno preobrazbo sprejelo smernice za podatke in umetno inteligenco",
+      "title_en": "Ministry of Digital Transformation adopts guidelines on data and artificial intelligence",
+      "url": "https://www.gov.si/novice/2026-03-17-ministrstvo-za-digitalno-preobrazbo-sprejelo-smernice-za-podatke-in-umetno-inteligenco/",
+      "excerpts": [
+        {
+          "text": "Drugi dokument, Smernice za razvoj, uvedbo in uporabo umetne inteligence v javni upravi, je namenjen organom javne uprave kot uvajalcem in ponudnikom sistemov UI.",
+          "accessed": "2026-12-17",
+          "gloss": "The second document, the Guidelines for the development, introduction and use of artificial intelligence in public administration, is intended for public administration bodies as deployers and providers of AI systems.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-nsai2030",
+      "title": "National Strategy on Artificial Intelligence 2030 (NSAI 2030), final text",
+      "url": "https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf",
+      "archive_url": "https://web.archive.org/web/20261017011333if_/https://www.gov.si/assets/ministrstva/MNZJU/MDP/Dokumenti/Umetna-inteligenca/NsUI2030_ang.pdf",
+      "excerpts": [
+        {
+          "text": "Introduction of national procedures and safety tests for the review, testing and updating of algorithms, along with response mechanisms for cases of violations, bias or misuse of AI systems.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/0/text"
+          ]
+        },
+        {
+          "text": "a national reference function for AI quality will be established within the framework of NSAI 2030, with a particular focus on language and foundational models.",
+          "accessed": "2026-12-26",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "This function will serve as an expert and operational support mechanism for the public sector, regulators and contracting authorities in assessing the quality, reliability, transparency and appropriateness of AI use",
+          "accessed": "2026-12-26",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-sist-harmonised-ai-standard-2026",
+      "title": "V podporo Uredbi 2024/1689 o umetni inteligenci (UI) objavljen prvi harmonizirani standard",
+      "title_en": "First harmonised standard in support of the AI Act published",
+      "url": "https://www.sist.si/image/catalog/ENISA/NOVI%C4%8CKE%20IZ%20EU/Objavljen%20prvi%20standard%20UI.pdf",
+      "excerpts": [
+        {
+          "text": "Na SIST aktivno deluje tehnični odbor TC UMI Umetna inteligenca, ki spremlja razvoj evropske standardizacije, sodeluje pri pripravi standardov",
+          "accessed": "2026-12-30",
+          "gloss": "SIST has an active technical committee, TC UMI Artificial Intelligence, which follows European standardisation and takes part in preparing standards",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/6/name",
+            "/record/function_coverage/cells/3/bodies/6/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-strategic-council-ai",
+      "title": "Strateški svet za umetno inteligenco in digitalizacijo",
+      "title_en": "Strategic Council for Artificial Intelligence and Digitalisation",
+      "url": "https://www.gov.si/zbirke/delovna-telesa/strateski-svet-za-umetno-inteligenco-in-digitalizacijo/",
+      "excerpts": [
+        {
+          "text": "Strateški svet je posvetovalno telo predsednika vlade, katerega poslanstvo je prispevati k pospešenemu razvoju in uporabi umetne inteligence ter digitalni preobrazbi Republike Slovenije,",
+          "accessed": "2026-12-17",
+          "gloss": "The Strategic Council is an advisory body to the Prime Minister whose mission is to contribute to the faster development and use of artificial intelligence and to the digital transformation of the Republic of Slovenia,",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Strateški svet proučuje vprašanja s področja umetne inteligence in digitalizacije, oblikuje strateške usmeritve ter pripravlja mnenja, pobude in predloge ukrepov,",
+          "accessed": "2026-12-17",
+          "gloss": "The Strategic Council studies questions of artificial intelligence and digitalisation, shapes strategic directions and prepares opinions, initiatives and proposals for measures,",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Naloge in delovno področje strateškega sveta",
+              "gloss": "Tasks and remit of the Strategic Council"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-ursiv-ai-models-notice-2026",
+      "title": "Obvestilo o vplivih modelov umetne inteligence na kibernetsko varnost: primer modela Mythos",
+      "title_en": "Notice on the impact of AI models on cyber security: the case of the Mythos model",
+      "url": "https://www.gov.si/novice/2026-04-23-obvestilo-o-vplivih-modelov-umetne-inteligence-na-kibernetsko-varnost-primer-modela-mythos/",
+      "excerpts": [
+        {
+          "text": "Urad Vlade Republike Slovenije za informacijsko varnost (URSIV) spremlja razvoj naprednih modelov umetne inteligence (UI), ki imajo vse večji vpliv na področje kibernetske varnosti,",
+          "accessed": "2026-12-17",
+          "gloss": "The Government Information Security Office (URSIV) monitors the development of advanced artificial intelligence (AI) models, which have a growing impact on cyber security,",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/bodies/0/name",
+            "/record/function_coverage/cells/6/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-zdu-1-consolidated",
+      "title": "Zakon o državni upravi (ZDU-1), neuradno prečiščeno besedilo št. 26",
+      "title_en": "State Administration Act, unofficial consolidated text No. 26",
+      "url": "https://pisrs.si/pregledNpb?idPredpisa=ZAKO3225&idPredpisaChng=ZAKO9697",
+      "excerpts": [
+        {
+          "text": "umetne inteligence, naprednih digitalnih tehnologij in podatkovnega gospodarstva, vesolja, socialne ekonomije, lesarstva, spodbujanja razvoja turizma, gospodarskih odnosov s tujino, ekonomskega sistema, notranjega trga, tehnične zakonodaje",
+          "accessed": "2026-12-30",
+          "gloss": "artificial intelligence, advanced digital technologies and the data economy, space, the social economy, the wood industry, promoting tourism, economic relations with other countries, the economic system, the internal market, technical legislation",
+          "anchors": [
+            {
+              "text": "Ministrstvo za gospodarstvo, delo in šport opravlja naloge na področjih",
+              "kind": "provision",
+              "gloss": "The Ministry of the Economy, Labour and Sport carries out tasks in the fields of"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/4/note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-zdu-1r-2026",
+      "title": "Zakon o spremembah in dopolnitvah Zakona o državni upravi (ZDU-1R)",
+      "title_en": "Act amending the State Administration Act",
+      "url": "https://pisrs.si/pregledPredpisa?sop=2026-01-3335",
+      "excerpts": [
+        {
+          "text": "v 4. členu besedilo »ministrstvo, pristojno za informacijsko družbo« nadomesti z besedilom »ministrstvo, pristojno za umetno inteligenco«;",
+          "gloss": "in Article 4, the words \"ministry responsible for the information society\" are replaced by \"ministry responsible for artificial intelligence\";",
+          "anchors": [
+            {
+              "text": "V Zakonu o izvajanju uredbe (EU) o določitvi harmoniziranih pravil o umetni inteligenci",
+              "kind": "provision",
+              "gloss": "In the act implementing the EU regulation laying down harmonised rules on artificial intelligence"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/10/designation_note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        },
+        {
+          "text": "Akti o notranji organizaciji in sistemizaciji delovnih mest Ministrstva za notranje zadeve in javno upravo, Ministrstva za gospodarstvo, delo in šport ter Urada Vlade Republike Slovenije za informacijsko varnost se s tem zakonom uskladijo v treh mesecih od njegove uveljavitve.",
+          "gloss": "The acts on the internal organisation and posts of the Ministry of the Interior and Public Administration, the Ministry of the Economy, Labour and Sport and the Government Information Security Office are brought into line with this act within three months of its entry into force.",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/10/designation_note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        },
+        {
+          "text": "V tem roku Ministrstvo za gospodarstvo, delo in šport ter Urad Vlade Republike Slovenije za informacijsko varnost od Ministrstva za notranje zadeve in javno upravo prevzameta naloge v skladu s tem zakonom",
+          "gloss": "Within this period the Ministry of the Economy, Labour and Sport and the Government Information Security Office take over the tasks under this act from the Ministry of the Interior and Public Administration",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/10/designation_note",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "si-ziudhpui-consolidated-2026",
+      "title": "Zakon o izvajanju uredbe (EU) o določitvi harmoniziranih pravil o umetni inteligenci (ZIUDHPUI), neuradno prečiščeno besedilo št. 1",
+      "title_en": "Act implementing the EU AI Act (ZIUDHPUI), unofficial consolidated text No. 1",
+      "url": "https://pisrs.si/pregledNpb?idPredpisa=ZAKO9225&idPredpisaChng=ZAKO9697",
+      "excerpts": [
+        {
+          "text": "je ministrstvo, pristojno za umetno inteligenco (v nadaljnjem besedilu: ministrstvo).",
+          "gloss": "[the notifying authority for the high-risk AI systems in point 1 of Annex III to Regulation (EU) 2024/1689] is the ministry responsible for artificial intelligence (hereinafter: the ministry).",
+          "anchors": [
+            {
+              "text": "Priglasitveni organ za visokotvegane sisteme UI iz 1. točke",
+              "kind": "provision",
+              "gloss": "The notifying authority for the high-risk AI systems in point 1 [of Annex III to Regulation (EU) 2024/1689]"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/10/designation_state",
+            "/record/related_bodies/10/designation_basis",
+            "/record/claims/12/text",
+            "/record/function_coverage/cells/5/bodies/5/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

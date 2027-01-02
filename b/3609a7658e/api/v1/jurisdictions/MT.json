@@ -1,0 +1,1407 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.8.0-dev",
+    "as_of": "2027-01-02",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.8.0-pages",
+      "commit": "3609a7658e23f573b63a8433b8af883c61ef4cdf",
+      "built": "2027-01-02T15:49:22Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/31",
+  "record": {
+    "id": "MT",
+    "name": "Malta",
+    "institute_id": null,
+    "related_bodies": [
+      {
+        "name": "Malta Digital Innovation Authority",
+        "website": "https://mdia.gov.mt/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "mt-ai-regulations-ln226-2025",
+          "mt-mdia-ai-authorities",
+          "mt-regulations-ln226",
+          "eu-ai-act-authorities-2026"
+        ],
+        "authority_roles": [
+          "market_surveillance",
+          "notifying",
+          "single_point_of_contact"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-0d7ba905bff754c7b2d682718d6218d8",
+        "role": "Legal Notice 226 of 2025 makes the Malta Digital Innovation Authority the national authority responsible for the establishment and functioning of a national AI regulatory sandbox.",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "designation_basis": [
+            "mt-ai-regulations-ln226-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "mt-ai-regulations-ln226-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "mt-regulations-ln226",
+            "eu-ai-act-authorities-2026",
+            "mt-mdia-ai-authorities",
+            "mt-ai-regulations-ln226-2025"
+          ]
+        }
+      },
+      {
+        "name": "Information and Data Protection Commissioner (IDPC)",
+        "website": "https://idpc.org.mt/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "mt-mdia-ai-authorities",
+          "mt-idpc-ai-regulations-ln227-2025",
+          "eu-ai-act-authorities-2026",
+          "mt-sl-586-14"
+        ],
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "ministerial_act",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-d5ac427a128a5f599eb55bb15a23c283",
+        "role": "Legal Notice 227 of 2025 makes it the market-surveillance authority for listed high-risk AI systems, among them high-risk systems used for law enforcement in so far as their use is permitted by law.",
+        "citations": {
+          "name": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "authority_roles": [
+            "mt-idpc-ai-regulations-ln227-2025"
+          ],
+          "designation_state": [
+            "mt-idpc-ai-regulations-ln227-2025"
+          ],
+          "designation_basis": [
+            "mt-idpc-ai-regulations-ln227-2025"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "mt-idpc-ai-regulations-ln227-2025"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "mt-mdia-ai-authorities",
+            "mt-idpc-ai-regulations-ln227-2025",
+            "mt-sl-586-14"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2026-12-31",
+      "reason": "Read the full realigned strategy and its measures list for any assurance or evaluation body."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. Recorded English and national or official-language queries and retrieved primary governance evidence support medium confidence. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English and Maltese, with the Department of Information press release listing (newest 10 November). Left for review: the ministry release of 29 October announcing an updated national AI strategy to 2030 for the following month, distinct from the strategy page of November 2025 already in the record. The revised strategy itself had not been found by 10 November. No new evaluator, access arrangement or change to the MDIA designation was found. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "Corrections from the country check of December 2026, which compared the texts of this record with their sources and searched for newer acts, were entered. Partial check; the last full-check date is unchanged."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": true,
+          "query": "Malta AI safety institute advanced model evaluation government",
+          "source_ids": [
+            "gb-approach-2024",
+            "mt-mdia-ai-authorities",
+            "depth-gb-inspect",
+            "ov-wikipedia"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "English is an official language or an official language of national administration; it is a practical national search language for this check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "mt-mdia-ai-authorities",
+        "mt-ai-regulations-ln226-2025"
+      ],
+      "governance_note": "MDIA describes its lead AI Act market-surveillance and single-contact responsibilities, consistent with an authority rather than a qualifying evaluation institute.",
+      "why_none": "We found no Maltese law or government decision that gives a body the task of testing advanced AI models. What we did find: the Malta Digital Innovation Authority (designated in 2025 as lead market surveillance authority and single point of contact for the EU AI Act), which is also responsible for setting up and running a national AI regulatory sandbox under a rule in force since 2 August 2026.",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-30",
+          "languages": [
+            "en"
+          ],
+          "places": [
+            "the Laws of Malta",
+            "the authorities' own sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-30"
+    },
+    "source_ids": [
+      "mt-mdia-strategy-2025",
+      "mt-ai-regulations-ln226-2025",
+      "mt-mdia-ai-authorities",
+      "mt-regulations-ln226",
+      "ai-act-tracker",
+      "mt-mfsa-dear-ceo-ai-2026",
+      "mt-mga-ai-gaming-charter-2026",
+      "mt-idpc-ai-regulations-ln227-2025",
+      "mt-sl-586-14",
+      "r5-eu-ai-act-article74",
+      "mt-sl-591-05"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "039",
+      "subregion": "Southern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "population": {
+      "value": 574250,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "europe_scope": true,
+    "eu_member": true,
+    "kind": "state",
+    "status_confidence": "medium",
+    "iso3": "MLT",
+    "m49": "470",
+    "wikidata": "Q233",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "claims": [
+      {
+        "id": "claims-d7029e85995e4469a0c9bfe7c61c7d36",
+        "kind": "function",
+        "code": "sandbox",
+        "basis": "mandate",
+        "body_id": "related_bodies-0d7ba905bff754c7b2d682718d6218d8",
+        "text": "Legal Notice 226 of 2025 makes the Malta Digital Innovation Authority the national authority responsible for the establishment and functioning of a national AI regulatory sandbox.",
+        "source_ids": [
+          "mt-ai-regulations-ln226-2025"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "mt-ai-regulations-ln226-2025"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "mt-ai-regulations-ln226-2025"
+          ]
+        }
+      },
+      {
+        "id": "claims-d0eb3be864b3449696cc6a0783a412e5",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-d5ac427a128a5f599eb55bb15a23c283",
+        "text": "Legal Notice 227 of 2025 makes it the market-surveillance authority for listed high-risk AI systems, among them high-risk systems used for law enforcement in so far as their use is permitted by law.",
+        "source_ids": [
+          "mt-idpc-ai-regulations-ln227-2025"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "mt-idpc-ai-regulations-ln227-2025"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "mt-idpc-ai-regulations-ln227-2025"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-30",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "searched": "The Malta Digital Innovation Authority Act; the AI Regulations of 2025; searches for national AI model testing.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [],
+          "searched": "The Malta Digital Innovation Authority's AI control objectives of 2019; searches for national AI test methods.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [],
+          "searched": "The Malta Digital Innovation Authority's 2025 annual report; Xjenza Malta's Digital Innovation Programme 2026; the national AI strategy; searches for national research on AI safety or AI risks.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-010aa871a35245eea09475d0b299b697",
+              "body_id": "related_bodies-0d7ba905bff754c7b2d682718d6218d8",
+              "name": "Malta Digital Innovation Authority",
+              "basis": "activity",
+              "note": "It publishes practical tools that guide AI providers, deployers and users step by step through classifying AI systems and complying with the rules.",
+              "website": "https://mdia.gov.mt/",
+              "citations": {
+                "name": [
+                  "mt-mdia-ai-authorities"
+                ],
+                "note": [
+                  "mt-mdia-ai-authorities"
+                ],
+                "display": [
+                  "mt-mdia-ai-authorities"
+                ]
+              }
+            }
+          ],
+          "sector_bodies": [
+            {
+              "id": "bodies-9d0f493cc82f4454b9bfcb74c4827a8a",
+              "name": "Malta Financial Services Authority",
+              "short": "MFSA",
+              "website": "https://www.mfsa.mt/",
+              "basis": "activity",
+              "note": "Its June 2026 letter tells the financial firms it supervises to support their adoption of AI with clear governance arrangements.",
+              "citations": {
+                "name": [
+                  "mt-mfsa-dear-ceo-ai-2026"
+                ],
+                "note": [
+                  "mt-mfsa-dear-ceo-ai-2026"
+                ],
+                "display": [
+                  "mt-mfsa-dear-ceo-ai-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-356337410adc4ad5875bfd0f26ed587e",
+              "name": "Malta Gaming Authority",
+              "website": "https://www.mga.org.mt/",
+              "basis": "activity",
+              "note": "Its voluntary charter of September 2026 guides gambling companies on using AI ethically and responsibly.",
+              "citations": {
+                "name": [
+                  "mt-mga-ai-gaming-charter-2026"
+                ],
+                "note": [
+                  "mt-mga-ai-gaming-charter-2026"
+                ],
+                "display": [
+                  "mt-mga-ai-gaming-charter-2026"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "mt-mdia-ai-authorities",
+            "mt-mfsa-dear-ceo-ai-2026",
+            "mt-mga-ai-gaming-charter-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "mt-mdia-ai-authorities"
+            ],
+            "sector_bodies": [
+              "mt-mfsa-dear-ceo-ai-2026",
+              "mt-mga-ai-gaming-charter-2026"
+            ],
+            "display": [
+              "mt-mdia-ai-authorities",
+              "mt-mfsa-dear-ceo-ai-2026",
+              "mt-mga-ai-gaming-charter-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [
+            {
+              "id": "bodies-f82a858bd0e74bb6a4d672deed409e34",
+              "body_id": "related_bodies-0d7ba905bff754c7b2d682718d6218d8",
+              "name": "Malta Digital Innovation Authority",
+              "basis": "mandate",
+              "note": "It is the general market surveillance authority for the EU AI Act and brings proceedings against those who breach it.",
+              "website": "https://mdia.gov.mt/",
+              "citations": {
+                "name": [
+                  "mt-ai-regulations-ln226-2025"
+                ],
+                "note": [
+                  "mt-ai-regulations-ln226-2025"
+                ],
+                "display": [
+                  "mt-ai-regulations-ln226-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-aae98c4b92f7418596a6c97d15073de5",
+              "body_id": "related_bodies-d5ac427a128a5f599eb55bb15a23c283",
+              "name": "Information and Data Protection Commissioner (IDPC)",
+              "basis": "mandate",
+              "claim_id": "claims-d0eb3be864b3449696cc6a0783a412e5",
+              "note": "The Commissioner supervises several of the EU AI Act's bans and, from December 2027, is to check high-risk AI in areas such as law enforcement.",
+              "website": "https://idpc.org.mt/",
+              "citations": {
+                "name": [
+                  "mt-idpc-ai-regulations-ln227-2025"
+                ],
+                "note": [
+                  "mt-idpc-ai-regulations-ln227-2025",
+                  "r5-eu-ai-act-article74",
+                  "mt-sl-586-14"
+                ],
+                "display": [
+                  "mt-idpc-ai-regulations-ln227-2025",
+                  "r5-eu-ai-act-article74",
+                  "mt-sl-586-14"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "mt-ai-regulations-ln226-2025",
+            "mt-idpc-ai-regulations-ln227-2025",
+            "mt-sl-586-14",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "mt-ai-regulations-ln226-2025",
+              "mt-idpc-ai-regulations-ln227-2025",
+              "r5-eu-ai-act-article74",
+              "mt-sl-586-14"
+            ],
+            "display": [
+              "mt-ai-regulations-ln226-2025",
+              "mt-idpc-ai-regulations-ln227-2025",
+              "r5-eu-ai-act-article74",
+              "mt-sl-586-14"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-bc82a033312742eea645c18be39bba33",
+              "body_id": "related_bodies-0d7ba905bff754c7b2d682718d6218d8",
+              "name": "Malta Digital Innovation Authority",
+              "basis": "mandate",
+              "note": "It is the notifying authority and single point of contact for the EU AI Act and must help coordinate the authorities that supervise AI in regulated products.",
+              "website": "https://mdia.gov.mt/",
+              "citations": {
+                "name": [
+                  "mt-ai-regulations-ln226-2025"
+                ],
+                "note": [
+                  "mt-ai-regulations-ln226-2025"
+                ],
+                "display": [
+                  "mt-ai-regulations-ln226-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-8fa539445fae47f6a04f2baaae1b134f",
+              "name": "National Accreditation Board (Malta)",
+              "short": "NAB-Malta",
+              "website": "https://nabmalta.org.mt/",
+              "basis": "mandate",
+              "note": "It assesses and monitors the bodies that check whether AI systems meet the EU AI Act.",
+              "citations": {
+                "name": [
+                  "mt-ai-regulations-ln226-2025"
+                ],
+                "note": [
+                  "mt-ai-regulations-ln226-2025"
+                ],
+                "display": [
+                  "mt-ai-regulations-ln226-2025"
+                ]
+              }
+            }
+          ],
+          "searched": "Legal Notice 226 of 2025, including the financial services authority's duty to give information; searches for other support to AI regulators.",
+          "source_ids": [
+            "mt-ai-regulations-ln226-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "mt-ai-regulations-ln226-2025"
+            ],
+            "searched": [],
+            "display": [
+              "mt-ai-regulations-ln226-2025"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [],
+          "searched": "The national AI strategy; the financial services authority's pages on AI; searches for national monitoring of AI risks.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [],
+          "searched": "The Malta Digital Innovation Authority's announcement of its strategic plan 2026 to 2030; searches for national AI foresight.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [],
+          "searched": "Legal Notice 226 of 2025; the Malta Digital Innovation Authority Act; searches for national advice on AI policy.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [
+            {
+              "id": "bodies-da7b3d968dc848189af51aaeafc18a40",
+              "body_id": "related_bodies-0d7ba905bff754c7b2d682718d6218d8",
+              "name": "Malta Digital Innovation Authority",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with high-risk AI, once EU rules for it apply from December 2027 or August 2028.",
+              "website": "https://mdia.gov.mt/",
+              "citations": {
+                "name": [
+                  "mt-ai-regulations-ln226-2025"
+                ],
+                "note": [
+                  "mt-ai-regulations-ln226-2025",
+                  "r5-eu-ai-act-article74",
+                  "mt-mga-ai-gaming-charter-2026"
+                ],
+                "display": [
+                  "mt-ai-regulations-ln226-2025",
+                  "r5-eu-ai-act-article74",
+                  "mt-mga-ai-gaming-charter-2026"
+                ]
+              }
+            },
+            {
+              "id": "bodies-89bc22a34faf41098d87570d1bd40d69",
+              "body_id": "related_bodies-d5ac427a128a5f599eb55bb15a23c283",
+              "name": "Information and Data Protection Commissioner (IDPC)",
+              "basis": "mandate",
+              "note": "The Commissioner is to receive reports of serious incidents with the high-risk AI the office supervises, from December 2027.",
+              "website": "https://idpc.org.mt/",
+              "citations": {
+                "name": [
+                  "mt-sl-586-14"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "mt-mga-ai-gaming-charter-2026",
+                  "mt-sl-586-14"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "mt-mga-ai-gaming-charter-2026",
+                  "mt-sl-586-14"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "mt-ai-regulations-ln226-2025",
+            "mt-mga-ai-gaming-charter-2026",
+            "r5-eu-ai-act-article74",
+            "mt-sl-586-14"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "mt-ai-regulations-ln226-2025",
+              "r5-eu-ai-act-article74",
+              "mt-mga-ai-gaming-charter-2026",
+              "mt-sl-586-14"
+            ],
+            "display": [
+              "mt-ai-regulations-ln226-2025",
+              "r5-eu-ai-act-article74",
+              "mt-mga-ai-gaming-charter-2026",
+              "mt-sl-586-14"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [
+            {
+              "id": "bodies-319eb18c69524420adce5f708849f244",
+              "body_id": "related_bodies-d5ac427a128a5f599eb55bb15a23c283",
+              "name": "Information and Data Protection Commissioner (IDPC)",
+              "basis": "mandate",
+              "note": "Where an outside check is needed, the Commissioner is to assess high-risk biometric AI meant for law enforcement, immigration or asylum authorities, from December 2027.",
+              "website": "https://idpc.org.mt/",
+              "citations": {
+                "name": [
+                  "mt-sl-586-14"
+                ],
+                "note": [
+                  "r5-eu-ai-act-article74",
+                  "mt-sl-586-14"
+                ],
+                "display": [
+                  "r5-eu-ai-act-article74",
+                  "mt-sl-586-14"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "mt-sl-586-14",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "r5-eu-ai-act-article74",
+              "mt-sl-586-14"
+            ],
+            "display": [
+              "r5-eu-ai-act-article74",
+              "mt-sl-586-14"
+            ]
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [
+            {
+              "id": "bodies-b72bf56c375b4b5fabf88523f7030c41",
+              "body_id": "related_bodies-0d7ba905bff754c7b2d682718d6218d8",
+              "name": "Malta Digital Innovation Authority",
+              "basis": "mandate",
+              "claim_id": "claims-d7029e85995e4469a0c9bfe7c61c7d36",
+              "note": "It is to set up and run a national AI regulatory sandbox.",
+              "website": "https://mdia.gov.mt/",
+              "citations": {
+                "name": [
+                  "mt-ai-regulations-ln226-2025"
+                ],
+                "note": [
+                  "mt-ai-regulations-ln226-2025"
+                ],
+                "display": [
+                  "mt-ai-regulations-ln226-2025"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "mt-ai-regulations-ln226-2025"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "mt-ai-regulations-ln226-2025"
+            ],
+            "display": [
+              "mt-ai-regulations-ln226-2025"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/3609a7658e/state/mt.html",
+    "summary": "No qualifying institute identified as of October 2026. Malta Digital Innovation Authority is Malta's AI Act single point of contact, market-surveillance authority and notifying authority, designated by ministerial act. It is one of two AI Act bodies recorded for Malta.",
+    "notes": "Last full check: by 16 Oct 2026, searching in English.\n\nOn 30 Dec 2026 we searched the web, the Laws of Malta and the authorities' own sites in English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "institute_id": [],
+      "related_bodies": [
+        "eu-ai-act-authorities-2026",
+        "mt-ai-regulations-ln226-2025",
+        "mt-idpc-ai-regulations-ln227-2025"
+      ],
+      "next_check": [],
+      "check": [
+        "mt-mdia-ai-authorities",
+        "mt-ai-regulations-ln226-2025",
+        "mt-sl-591-05"
+      ],
+      "region": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "europe_scope": [],
+      "eu_member": [],
+      "kind": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "claims": [
+        "mt-ai-regulations-ln226-2025",
+        "mt-idpc-ai-regulations-ln227-2025"
+      ],
+      "function_coverage": [
+        "mt-mdia-ai-authorities",
+        "mt-ai-regulations-ln226-2025",
+        "mt-idpc-ai-regulations-ln227-2025",
+        "r5-eu-ai-act-article74",
+        "mt-mfsa-dear-ceo-ai-2026",
+        "mt-mga-ai-gaming-charter-2026",
+        "mt-sl-586-14"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "eu-ai-act-authorities-2026",
+        "mt-mdia-ai-authorities",
+        "mt-ai-regulations-ln226-2025",
+        "mt-idpc-ai-regulations-ln227-2025",
+        "r5-eu-ai-act-article74",
+        "mt-mfsa-dear-ceo-ai-2026",
+        "mt-mga-ai-gaming-charter-2026",
+        "mt-sl-586-14"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "eu-ai-act-authorities-2026",
+        "mt-ai-regulations-ln226-2025"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": true,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "mt-regulations-ln226",
+        "mt-mdia-strategy-2025",
+        "eu-ai-act-authorities-2026",
+        "mt-mdia-ai-authorities",
+        "mt-ai-regulations-ln226-2025",
+        "mt-idpc-ai-regulations-ln227-2025",
+        "r5-eu-ai-act-article74",
+        "mt-mfsa-dear-ceo-ai-2026",
+        "mt-mga-ai-gaming-charter-2026",
+        "mt-sl-586-14",
+        "mt-sl-591-05"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "depth-gb-inspect",
+      "title": "AI Safety Institute releases new AI safety evaluations platform",
+      "url": "https://www.gov.uk/government/news/ai-safety-institute-releases-new-ai-safety-evaluations-platform",
+      "excerpts": []
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": [
+        {
+          "text": "Malta L-Awtorità Maltija għall-Innovazzjoni Diġitali",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,MT,2025,574250",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gb-approach-2024",
+      "title": "AI Safety Institute approach to evaluations",
+      "url": "https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations",
+      "archive_url": "https://web.archive.org/web/20261017042410/https://www.gov.uk/government/publications/ai-safety-institute-approach-to-evaluations/ai-safety-institute-approach-to-evaluations",
+      "excerpts": []
+    },
+    {
+      "id": "mt-ai-regulations-ln226-2025",
+      "title": "Artificial Intelligence Regulations, S.L.591.05, Legal Notice 226 of 2025",
+      "url": "https://legislation.mt/getpdf/69036141d91c8321f4b77dfb",
+      "excerpts": [
+        {
+          "text": "The Malta Digital Innovation Authority shall be the national authority responsible for the establishment and functioning of a national AI regulatory sandbox",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/0/text",
+            "/record/check/why_none",
+            "/record/function_coverage/cells/11/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Designation of Notifying Authority. 7. (1) The Malta Digital Innovation Authority shall be designated as the Notifying Authority for the purpose of Regulation (EU) 2024/1689",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_basis",
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "The Malta Digital Innovation Authority shall, unless otherwise provided in these regulations or any other law, be designated as a market surveillance authority for the purpose of Regulation (EU) 2024/1689",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Unless otherwise specified in these regulations, proceedings in relation to an infringement of these regulations and of Regulation (EU) 2024/1689 shall be instituted by the Malta Digital Innovation Authority",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/name",
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "the Malta Digital Innovation Authority shall facilitate coordination between market surveillance authorities and other relevant national authorities or bodies which supervise the application of Union harmonisation legislation listed in Annex I",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/name",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "designated as the single point of contact",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Provided that the assessment and monitoring referred to in Article 28(1) of Regulation (EU) 2024/1689 shall be carried out by the National Accreditation Board (Malta).",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "the Malta Digital Innovation Authority shall have all the responsibilities, duties, powers and functions granted to the market surveillance authorities",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/name"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-idpc-ai-regulations-ln227-2025",
+      "title": "Legal Notice 227 of 2025: AI Act designation of the Information and Data Protection Commissioner",
+      "url": "https://legislation.mt/getpdf/6901d197afa59620bca3388a",
+      "excerpts": [
+        {
+          "text": "The Commissioner shall be designated as the market surveillance authority for the purpose of Regulation (EU) 2024/1689",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_state",
+            "/record/related_bodies/1/authority_roles"
+          ]
+        },
+        {
+          "text": "high-risk systems used for law enforcement, in so far as their use is permitted by law",
+          "accessed": "2026-10-17",
+          "anchors": [
+            {
+              "text": "3. The Commissioner shall be designated as the market surveillance authority for the purpose of Regulation (EU) 2024/1689 for the following high-risk AI systems:",
+              "kind": "heading"
+            },
+            {
+              "text": "\"Commissioner\" means the Information and Data Protection Commissioner",
+              "kind": "definition"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/1/text",
+            "/record/function_coverage/cells/4/bodies/1/note"
+          ]
+        },
+        {
+          "text": "the Minister responsible for data protection after consultation with the Information and Data Protection Commissioner, has made the following regulations:-",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/designation_basis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-mdia-ai-authorities",
+      "title": "Artificial Intelligence",
+      "url": "https://mdia.gov.mt/services/artificial-intelligence/",
+      "archive_url": "https://web.archive.org/web/20261013194657/https://mdia.gov.mt/services/artificial-intelligence/",
+      "excerpts": [
+        {
+          "text": "By virtue of Legal Notice 226 of 2025 (Artificial Intelligence Regulations), the MDIA is designated as Malta’s lead market surveillance authority, the single point of contact",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "The MDIA has developed a set of practical tools to support stakeholders in understanding, classifying, and responsibly deploying Artificial Intelligence in line with EU and national requirements.",
+          "accessed": "2026-12-17",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Compliance Tools for Responsible Artificial Intelligence"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "These tools provide step-by-step guidance for providers, deployers, and users to strengthen compliance, build trust, and encourage responsible innovation in AI.",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-21",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-mdia-strategy-2025",
+      "title": "2025 Strategy and Vision",
+      "url": "https://mdia.gov.mt/?p=7326",
+      "excerpts": []
+    },
+    {
+      "id": "mt-mfsa-dear-ceo-ai-2026",
+      "title": "Dear CEO letter: Artificial Intelligence (AI) – Governance, Risk and Prudential Expectations",
+      "url": "https://www.mfsa.mt/wp-content/uploads/2026/06/Dear-CEO-letter-Artificial-Intelligence-AI-Governance-Risk-and-Prudential-Expectations.pdf",
+      "excerpts": [
+        {
+          "text": "You are receiving this letter as a licence holder supervised by the Malta Financial Services Authority (the “MFSA” or the “Authority”) in light of the increasing adoption of Artificial Intelligence (“AI”) across financial services.",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/sector_bodies/0/name",
+            "/record/function_coverage/cells/3/sector_bodies/0/note"
+          ]
+        },
+        {
+          "text": "The Authority expects licence holders to ensure that AI adoption is supported by clear governance arrangements.",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/sector_bodies/0/name",
+            "/record/function_coverage/cells/3/sector_bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-mga-ai-gaming-charter-2026",
+      "title": "AI Gaming Charter",
+      "url": "https://www.mga.org.mt/app/uploads/AI-Gaming-Charter-2026.pdf",
+      "excerpts": [
+        {
+          "text": "The purpose of the AI Gaming Charter is to provide clear, practical best-practice guidance for the ethical and responsible use of AI within gaming operations.",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/sector_bodies/1/name",
+            "/record/function_coverage/cells/3/sector_bodies/1/note"
+          ]
+        },
+        {
+          "text": "In Malta, such reports must be submitted by the Provider to the market surveillance authorities designated under the EU AI Act, i.e. the MDIA and the IDPC in Malta.",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-regulations-ln226",
+      "title": "Malta - Artificial Intelligence Regulations (LN 226/2025)",
+      "url": "https://regulations.ai/regulations/RAI-MT-NA-22AIRXX-2025",
+      "archive_url": "https://web.archive.org/web/20261017013018/https://regulations.ai/regulations/RAI-MT-NA-22AIRXX-2025",
+      "excerpts": []
+    },
+    {
+      "id": "mt-sl-586-14",
+      "title": "Artificial Intelligence (Designation of the Information and Data Protection Commissioner for the purposes of Regulation (EU) 2024/1689) Regulations, S.L. 586.14",
+      "url": "https://legislation.mt/eli/sl/586.14/eng/pdf",
+      "excerpts": [
+        {
+          "text": "The Commissioner shall be designated as the market surveillance authority for the purpose of Regulation (EU) 2024/1689 for the following high-risk AI systems:",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/1/name",
+            "/record/function_coverage/cells/9/bodies/1/note"
+          ]
+        },
+        {
+          "text": "4. The Commissioner shall exercise his tasks and powers in terms of Regulation (EU) 2024/1689 in respect of the following prohibited AI practices:",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note"
+          ]
+        },
+        {
+          "text": "For the purposes of the conformity assessment procedure referred to in Annex VII of Regulation (EU) 2024/1689, where the high-risk AI system is intended to be put into service by law enforcement, immigration or asylum authorities, the Commissioner shall act as a notified body.",
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/name",
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mt-sl-591-05",
+      "title": "Artificial Intelligence Regulations, S.L. 591.05",
+      "url": "https://legislation.mt/eli/sl/591.5/eng/pdf",
+      "excerpts": [
+        {
+          "text": "by virtue of which regulations 4, 5, 6, 8, 9 came into force on 2nd August 2026",
+          "accessed": "2026-12-31",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-31",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "The Malta Digital Innovation Authority shall be the national authority responsible for the establishment and functioning of a national AI regulatory sandbox",
+          "accessed": "2026-12-31",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-31",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ov-wikipedia",
+      "title": "Artificial intelligence safety institute",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "archive_url": "https://web.archive.org/web/20261017040903/https://en.wikipedia.org/wiki/Artificial_intelligence_safety_institute",
+      "excerpts": []
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred.",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Article 73 Reporting of serious incidents"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/1/note"
+          ]
+        },
+        {
+          "text": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/1/note",
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/1/note",
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        },
+        {
+          "text": "2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "1. Biometrics, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        },
+        {
+          "text": "For high-risk AI systems listed in point 1 of Annex III",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        },
+        {
+          "text": "with the involvement of a notified body, referred to in Annex VII",
+          "accessed": "2026-12-30",
+          "anchors": [
+            {
+              "text": "the provider shall opt for one of the following conformity assessment procedures based on:",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        },
+        {
+          "text": "For high-risk AI systems listed in point 1 of Annex III, where, in demonstrating the compliance of a high-risk AI system with the requirements set out in Section 2, the provider has applied harmonised standards",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}

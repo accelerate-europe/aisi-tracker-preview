@@ -1,0 +1,211 @@
+{
+  "folders": {
+    "next": {
+      "branch": "next",
+      "run_id": 53314174550,
+      "run_attempt": 1,
+      "attempt": {
+        "commit": "f19dd4afda1bb4f13ac4a4fc1a057e3f884ee339",
+        "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53314174550",
+        "time": "2027-01-02T15:05:47Z",
+        "status": "built"
+      },
+      "current": {
+        "notice": "This build is unpublished. Do not cite it.",
+        "branch": "next",
+        "commit": "f19dd4afda1bb4f13ac4a4fc1a057e3f884ee339",
+        "built": "2027-01-02T15:02:21Z",
+        "as_of": "2027-01-02",
+        "version": "1.8.0-dev",
+        "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53314174550",
+        "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+        "run_id": 53314174550,
+        "run_attempt": 1,
+        "size": 66189698
+      },
+      "size": 66189698
+    },
+    "code-1.8.0-pages": {
+      "branch": "code-1.8.0-pages",
+      "run_id": 53319592058,
+      "run_attempt": 1,
+      "attempt": {
+        "commit": "3609a7658e23f573b63a8433b8af883c61ef4cdf",
+        "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53319592058",
+        "time": "2027-01-02T15:53:50Z",
+        "status": "built"
+      },
+      "current": {
+        "notice": "This build is unpublished. Do not cite it.",
+        "branch": "code-1.8.0-pages",
+        "commit": "3609a7658e23f573b63a8433b8af883c61ef4cdf",
+        "built": "2027-01-02T15:49:22Z",
+        "as_of": "2027-01-02",
+        "version": "1.8.0-dev",
+        "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53319592058",
+        "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+        "run_id": 53319592058,
+        "run_attempt": 1,
+        "size": 70009161
+      },
+      "size": 70009161
+    },
+    "data-1.8.0-uae": {
+      "branch": "data-1.8.0-uae",
+      "run_id": 53320118174,
+      "run_attempt": 1,
+      "attempt": {
+        "commit": "98df69850b4def50263e26570c631c1b58fd09b4",
+        "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53320118174",
+        "time": "2027-01-02T15:55:52Z",
+        "status": "built"
+      },
+      "current": {
+        "notice": "This build is unpublished. Do not cite it.",
+        "branch": "data-1.8.0-uae",
+        "commit": "98df69850b4def50263e26570c631c1b58fd09b4",
+        "built": "2027-01-02T15:52:38Z",
+        "as_of": "2027-01-02",
+        "version": "1.8.0-dev",
+        "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53320118174",
+        "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+        "run_id": 53320118174,
+        "run_attempt": 1,
+        "size": 66244433
+      },
+      "size": 66244433
+    }
+  },
+  "frozen": {
+    "e3b9366dbe": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.8.0-pages",
+      "commit": "e3b9366dbe041ae37ca65c3bbdae34041fe96f97",
+      "built": "2026-12-31T16:59:41Z",
+      "as_of": "2026-12-31",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53003864071",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53003864071,
+      "run_attempt": 1,
+      "size": 67672092
+    },
+    "a955947382": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.8.0-pages",
+      "commit": "a9559473827120ccca8bf8c50dfa594810e3670f",
+      "built": "2026-12-31T17:43:45Z",
+      "as_of": "2026-12-31",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53010208693",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53010208693,
+      "run_attempt": 1,
+      "size": 67720544
+    },
+    "9cb7ca25ac": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.8.0-pages",
+      "commit": "9cb7ca25ac942e33924f24909a2d03ae49cf47bf",
+      "built": "2026-12-31T18:17:03Z",
+      "as_of": "2026-12-31",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53014957956",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53014957956,
+      "run_attempt": 1,
+      "size": 67737754
+    },
+    "fd8cb043e6": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.8.0-round3",
+      "commit": "fd8cb043e6e3a3d6afbfd1ca08103db15b7bfdcf",
+      "built": "2027-01-02T07:49:28Z",
+      "as_of": "2027-01-02",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53268166711",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53268166711,
+      "run_attempt": 1,
+      "size": 64009613
+    },
+    "efc3e2f88d": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.8.0-round3",
+      "commit": "efc3e2f88d94e7a75512db6206782b2e220490d9",
+      "built": "2027-01-02T08:06:33Z",
+      "as_of": "2027-01-02",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53269751591",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53269751591,
+      "run_attempt": 1,
+      "size": 64003809
+    },
+    "09dcd1e597": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.8.0-round3",
+      "commit": "09dcd1e5979a243723070ec42ee822d83f910f0e",
+      "built": "2027-01-02T08:14:56Z",
+      "as_of": "2027-01-02",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53270601608",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53270601608,
+      "run_attempt": 1,
+      "size": 64010366
+    },
+    "f19dd4afda": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "next",
+      "commit": "f19dd4afda1bb4f13ac4a4fc1a057e3f884ee339",
+      "built": "2027-01-02T15:02:21Z",
+      "as_of": "2027-01-02",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53314174550",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53314174550,
+      "run_attempt": 1,
+      "size": 66189698
+    },
+    "f8bf8d6bdc": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.8.0-uae",
+      "commit": "f8bf8d6bdc072321695289aebcf74286494ddccd",
+      "built": "2027-01-02T15:03:39Z",
+      "as_of": "2027-01-02",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53314430813",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53314430813,
+      "run_attempt": 1,
+      "size": 63970523
+    },
+    "3609a7658e": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "code-1.8.0-pages",
+      "commit": "3609a7658e23f573b63a8433b8af883c61ef4cdf",
+      "built": "2027-01-02T15:49:22Z",
+      "as_of": "2027-01-02",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53319592058",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53319592058,
+      "run_attempt": 1,
+      "size": 70009161
+    },
+    "98df69850b": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.8.0-uae",
+      "commit": "98df69850b4def50263e26570c631c1b58fd09b4",
+      "built": "2027-01-02T15:52:38Z",
+      "as_of": "2027-01-02",
+      "version": "1.8.0-dev",
+      "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53320118174",
+      "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/",
+      "run_id": 53320118174,
+      "run_attempt": 1,
+      "size": 66244433
+    }
+  }
+}

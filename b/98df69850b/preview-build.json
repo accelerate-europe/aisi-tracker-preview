@@ -1,0 +1,10 @@
+{
+  "notice": "This build is unpublished. Do not cite it.",
+  "branch": "data-1.8.0-uae",
+  "commit": "98df69850b4def50263e26570c631c1b58fd09b4",
+  "built": "2027-01-02T15:52:38Z",
+  "as_of": "2027-01-02",
+  "version": "1.8.0-dev",
+  "run_url": "https://github.com/accelerate-europe/aisi-tracker/actions/runs/53320118174",
+  "preview_url": "https://accelerate-europe.github.io/aisi-tracker-preview/"
+}

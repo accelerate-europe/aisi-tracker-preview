@@ -1,0 +1,2435 @@
+{
+  "dataset": {
+    "name": "aisi-tracker",
+    "version": "1.8.0-dev",
+    "as_of": "2027-01-02",
+    "license": "CC BY 4.0",
+    "license_note": "The licence covers our own compilation, text and data. Quotations from sources remain with their rights holders.",
+    "citation": "This build is unpublished. Do not cite it.",
+    "preview": {
+      "notice": "This build is unpublished. Do not cite it.",
+      "branch": "data-1.8.0-round3",
+      "commit": "fd8cb043e6e3a3d6afbfd1ca08103db15b7bfdcf",
+      "built": "2027-01-02T07:49:28Z"
+    }
+  },
+  "aisi_json_pointer": "/jurisdictions/21",
+  "record": {
+    "id": "GR",
+    "name": "Greece",
+    "institute_id": null,
+    "related_bodies": [
+      {
+        "name": "Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (HDPA)",
+        "name_en": "Hellenic Data Protection Authority (HDPA)",
+        "website": "https://www.dpa.gr/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "gr-law5321-2026-authorities",
+          "gr-ey-law-5321",
+          "eu-ai-act-authorities-2026",
+          "r5-eu-ai-act-article74"
+        ],
+        "designation_state": "designated",
+        "authority_roles": [
+          "market_surveillance",
+          "single_point_of_contact"
+        ],
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-851be243ec5957c69be5f448ac4026cb",
+        "designation_note": "also the notified body that assesses high-risk biometric AI for law-enforcement, migration and asylum authorities",
+        "role": "Law 5321/2026 designates the Hellenic Data Protection Authority, with EETT, as competent authority for operating the AI regulatory sandbox. Law 5321/2026 makes the Hellenic Data Protection Authority the market-surveillance authority for AI systems in the AI Act's prohibited practices, high-risk systems in Annex III and systems with transparency obligations under Article 50.",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "authority_roles": [],
+          "designation_basis": [
+            "gr-law5321-2026-authorities"
+          ],
+          "kind": [],
+          "id": [],
+          "designation_note": [
+            "gr-law5321-2026-authorities",
+            "r5-eu-ai-act-article74"
+          ],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "gr-law5321-2026-authorities",
+            "r5-eu-ai-act-article74"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "gr-ey-law-5321",
+            "eu-ai-act-authorities-2026",
+            "gr-law5321-2026-authorities",
+            "r5-eu-ai-act-article74"
+          ]
+        }
+      },
+      {
+        "name": "EETT AI Coordination and Expertise Centre",
+        "counts_as_aisi": false,
+        "kind": "other",
+        "id": "related_bodies-2a370f5ee5335a2aa31850984ddfa244",
+        "source_ids": [
+          "gr-law5321-2026-authorities"
+        ],
+        "role": "Law 5321/2026 tasks it with supporting the data protection authority and the market-surveillance authorities named in Article 3(2) of the law.",
+        "citations": {
+          "name": [
+            "gr-law5321-2026-authorities"
+          ],
+          "counts_as_aisi": [],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "gr-law5321-2026-authorities"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "gr-law5321-2026-authorities"
+          ]
+        }
+      },
+      {
+        "name": "Εθνική Επιτροπή Τηλεπικοινωνιών και Ταχυδρομείων (EETT)",
+        "name_en": "Hellenic Telecommunications and Post Commission (EETT)",
+        "website": "https://www.eett.gr/",
+        "counts_as_aisi": false,
+        "source_ids": [
+          "gr-law5321-2026-authorities",
+          "eu-ai-act-authorities-2026"
+        ],
+        "designation_state": "designated",
+        "authority_roles": [
+          "notifying"
+        ],
+        "designation_basis": "law",
+        "kind": "ai_act_authority",
+        "id": "related_bodies-80d6cf3c0de758a8929addc5fe775650",
+        "role": "Law 5321/2026 designates it, with the data protection authority, as competent authority for operating the AI regulatory sandbox.",
+        "citations": {
+          "name": [],
+          "name_en": [],
+          "website": [],
+          "counts_as_aisi": [],
+          "designation_state": [
+            "eu-ai-act-authorities-2026"
+          ],
+          "authority_roles": [],
+          "designation_basis": [
+            "gr-law5321-2026-authorities"
+          ],
+          "kind": [],
+          "id": [],
+          "role": [],
+          "display": [
+            "eu-ai-act-authorities-2026",
+            "gr-law5321-2026-authorities"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "gr-law5321-2026-authorities"
+          ]
+        }
+      },
+      {
+        "id": "related_bodies-897e7846843c50278c87420ccac24dd7",
+        "name": "Existing sectoral market-surveillance authorities",
+        "kind": "ai_act_authority",
+        "counts_as_aisi": false,
+        "authority_roles": [
+          "market_surveillance"
+        ],
+        "designation_state": "designated",
+        "designation_basis": "law",
+        "designation_note": "high-risk AI in products covered by EU harmonisation law",
+        "source_ids": [
+          "gr-law5321-2026-authorities",
+          "eu-ai-act-authorities-2026"
+        ],
+        "role": "",
+        "citations": {
+          "id": [],
+          "name": [],
+          "kind": [],
+          "counts_as_aisi": [],
+          "authority_roles": [],
+          "designation_state": [
+            "gr-law5321-2026-authorities"
+          ],
+          "designation_basis": [
+            "gr-law5321-2026-authorities"
+          ],
+          "designation_note": [
+            "gr-law5321-2026-authorities"
+          ],
+          "role": [],
+          "display": [
+            "gr-law5321-2026-authorities"
+          ]
+        },
+        "display": {
+          "source_links": [
+            "eu-ai-act-authorities-2026",
+            "gr-law5321-2026-authorities"
+          ]
+        }
+      }
+    ],
+    "next_check": {
+      "date": "2027-03-31",
+      "reason": "Article 6 was read on 17 October 2026. Check for later acts or published work extending the Centre's advisory and sandbox-support remit to evaluation of advanced models."
+    },
+    "check": {
+      "last_checked": "2026-10-16",
+      "method": "individual",
+      "partial": [
+        {
+          "date": "2026-10-17",
+          "scope": "Negative-status confidence, preserved query provenance, national/official-language search coverage and source-independence audit; this is not a full recheck of all record fields."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Reassessed negative confidence under the revised rule using saved research. No retained English query. No new search or full recheck."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "Attempted preservation of cited source copies and checked saved-copy hashes; failures remain in source access notes. This source-evidence work is not a full factual recheck of the record."
+        },
+        {
+          "date": "2026-10-17",
+          "scope": "English searches for a national AI safety, security or evaluation institute, commitment, proposal or study. The English query returned AI Act implementation and governance material but no qualifying national evaluation institute or institute-specific commitment. The selected Greek law could not be re-retrieved in this pass, including the fallback text copy; the retained complete law copy was then validated and Article 6 read. It establishes advisory, coordination, training and sandbox-support functions, not the required mandate to evaluate advanced models. The broader query found the official AI Blueprint. Retrieved Proposal 5.1, printed page 81, proposes an AI Act supervisory authority, including regulatory-sandbox oversight; the passage does not establish a frontier-model evaluation institute. Partial check only; the last full-check date is unchanged."
+        },
+        {
+          "date": "2026-11-10",
+          "scope": "News search from 17 October 2026 in English and Greek, with the digital governance ministry's homepage (newest 6 November). No qualifying item was found. Nothing identified a new evaluator, developer safety or access agreement or Network joining beyond the Law 5321/2026 framework of July already in the record. The ministry's page on the government directory could not be read for news. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-15",
+          "scope": "Read Article 58 of Law 5321/2026 in the Government Gazette (the law enters into force on publication unless individual provisions state otherwise) and Part A, the part that implements the AI Act, for a later date: none was found there. Part B, which amends other laws, was only partly read. The statement that the law has been in force since its publication on 20 July 2026 is now bound to the article. Partial check, not a full record re-check."
+        },
+        {
+          "date": "2026-12-23",
+          "scope": "Corrections from the country check of December 2026, which compared the texts of this record with their sources and searched for newer acts, were entered. Partial check; the last full-check date is unchanged."
+        }
+      ],
+      "last_checked_basis": "historical_upper_bound",
+      "searches": [
+        {
+          "date": "2026-10-17",
+          "language": "el",
+          "national_or_official": true,
+          "query": "Ελλάδα ινστιτούτο ασφάλειας τεχνητής νοημοσύνης αξιολόγηση μοντέλων κυβέρνηση",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "\"Greece\" \"AI\" \"safety institute\" government proposal evaluation",
+          "source_ids": [],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        },
+        {
+          "date": "2026-10-17",
+          "language": "en",
+          "national_or_official": false,
+          "query": "Greece national artificial intelligence security evaluation institute proposal study",
+          "source_ids": [
+            "gr-r4-ai-blueprint-2024"
+          ],
+          "citations": {
+            "date": [],
+            "language": [],
+            "national_or_official": [],
+            "query": [],
+            "display": []
+          }
+        }
+      ],
+      "independent_source_ids": [],
+      "language_note": "The recorded el query uses a national or official language selected for this country-specific check. Other national or official languages were not exhaustively searched. Search source_ids identify registered source URLs matched in the retrieved result set, which may include irrelevant hits. An empty list means no registered source URL was matched, not that the web response was empty. The earlier audit used independent_source_ids for substantive corroboration; governance_source_ids, where present, identifies the selected primary governance evidence. English queries were also run on 17 October 2026; the previously recorded national or official-language coverage and its limits are unchanged.",
+      "independence_note": "Historical audit under the superseded two-independent-sources rule: Two substantively independent evidence origins were not established. Multiple pages from one owner, mirrors, reports of the same underlying announcement and general regional coverage are not counted as independent corroboration.",
+      "governance_source_ids": [
+        "gr-law5321-2026-authorities"
+      ],
+      "governance_note": "The retrieved law allocates AI Act supervision, notification and coordination roles. The separate Kodiko table of contents is not relied upon as substantive legal text.",
+      "why_none": "We found no Greek law or government decision that gives a body the task of testing advanced AI models. What we did find: a 2026 law implementing the EU AI Act, in force since its publication on 20 July 2026, which makes the Data Protection Authority the single point of contact and sets up an AI coordination centre at the telecoms and post regulator.",
+      "log": [],
+      "passes": [
+        {
+          "date": "2026-12-30",
+          "languages": [
+            "el",
+            "en"
+          ],
+          "places": [
+            "the Government Gazette",
+            "the ministries' and authorities' own sites",
+            "web search"
+          ],
+          "fields": [
+            "functions"
+          ]
+        }
+      ],
+      "last_searched": "2026-12-30"
+    },
+    "source_ids": [
+      "gr-kodiko-law-5321",
+      "gr-law5321-2026-authorities",
+      "gr-ey-law-5321",
+      "ai-act-tracker",
+      "gr-r4-ai-blueprint-2024",
+      "gr-certh-xtrust-6g",
+      "gr-demokritos-tai-scan-2025",
+      "gr-athena-ariadne",
+      "gr-certh-detector",
+      "gr-athena-aixpert",
+      "gr-demokritos-iit-report-2024",
+      "gr-bioethics-remit",
+      "gr-elot-iso42001-2026",
+      "r5-eu-ai-act-article74",
+      "gr-special-secretariat-remit",
+      "gr-pm-decision-y4-2024-ai-committee",
+      "gr-foresight-genai-greece-2030"
+    ],
+    "region": {
+      "id": "150",
+      "name": "Europe",
+      "subregion_id": "039",
+      "subregion": "Southern Europe",
+      "source_ids": [
+        "un-m49"
+      ],
+      "citations": {
+        "id": [],
+        "name": [],
+        "subregion_id": [],
+        "subregion": [],
+        "display": []
+      }
+    },
+    "population": {
+      "value": 10372335,
+      "year": 2025,
+      "source_ids": [
+        "eurostat-pop"
+      ],
+      "citations": {
+        "value": [
+          "eurostat-pop"
+        ],
+        "year": [
+          "eurostat-pop"
+        ],
+        "display": [
+          "eurostat-pop"
+        ]
+      }
+    },
+    "europe_scope": true,
+    "eu_member": true,
+    "kind": "state",
+    "status_confidence": "medium",
+    "iso3": "GRC",
+    "m49": "300",
+    "wikidata": "Q41",
+    "identifier_source_ids": [
+      "un-m49",
+      "wikidata-jurisdiction-identifiers"
+    ],
+    "claims": [
+      {
+        "id": "claims-73617b3c388d49f4b3bd4cedb83428eb",
+        "kind": "development",
+        "code": "public_body",
+        "text": "sets up a Coordination and Expertise Centre for AI within EETT",
+        "act": "the Government Gazette published Law 5321/2026 implementing the AI Act",
+        "date": "2026-07-20",
+        "source_ids": [
+          "gr-law5321-2026-authorities"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "text": [
+            "gr-law5321-2026-authorities"
+          ],
+          "act": [
+            "gr-law5321-2026-authorities"
+          ],
+          "date": [
+            "gr-law5321-2026-authorities"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "gr-law5321-2026-authorities"
+          ]
+        }
+      },
+      {
+        "id": "claims-a364e2d5dc35478ba71490ca6f1bf20d",
+        "kind": "function",
+        "code": "regulatory_support",
+        "basis": "mandate",
+        "body_id": "related_bodies-2a370f5ee5335a2aa31850984ddfa244",
+        "text": "Law 5321/2026 tasks it with supporting the data protection authority and the market-surveillance authorities named in Article 3(2) of the law.",
+        "source_ids": [
+          "gr-law5321-2026-authorities"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "gr-law5321-2026-authorities"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "gr-law5321-2026-authorities"
+          ]
+        }
+      },
+      {
+        "id": "claims-937754dac58c41fd8be1c81a4d10b256",
+        "kind": "function",
+        "code": "sandbox",
+        "basis": "mandate",
+        "body_id": "related_bodies-80d6cf3c0de758a8929addc5fe775650",
+        "text": "Law 5321/2026 designates it, with the data protection authority, as competent authority for operating the AI regulatory sandbox.",
+        "source_ids": [
+          "gr-law5321-2026-authorities"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "gr-law5321-2026-authorities"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "gr-law5321-2026-authorities"
+          ]
+        }
+      },
+      {
+        "id": "claims-c335cfa549414f77a520b2b7e86ac20f",
+        "kind": "function",
+        "code": "sandbox",
+        "basis": "mandate",
+        "body_id": "related_bodies-851be243ec5957c69be5f448ac4026cb",
+        "text": "Law 5321/2026 designates the Hellenic Data Protection Authority, with EETT, as competent authority for operating the AI regulatory sandbox.",
+        "source_ids": [
+          "gr-law5321-2026-authorities"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "gr-law5321-2026-authorities"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "gr-law5321-2026-authorities"
+          ]
+        }
+      },
+      {
+        "id": "claims-849f3e3340a547c4a87e069cf04a1d7a",
+        "kind": "function",
+        "code": "regulatory_enforcement",
+        "basis": "mandate",
+        "body_id": "related_bodies-851be243ec5957c69be5f448ac4026cb",
+        "text": "Law 5321/2026 makes the Hellenic Data Protection Authority the market-surveillance authority for AI systems in the AI Act's prohibited practices, high-risk systems in Annex III and systems with transparency obligations under Article 50.",
+        "source_ids": [
+          "gr-law5321-2026-authorities"
+        ],
+        "reread": {
+          "state": "confirmed",
+          "last_found": "2026-12-28",
+          "since": null
+        },
+        "expired": false,
+        "citations": {
+          "id": [],
+          "kind": [],
+          "code": [],
+          "basis": [],
+          "body_id": [],
+          "text": [
+            "gr-law5321-2026-authorities"
+          ],
+          "reread": [],
+          "expired": [],
+          "display": [
+            "gr-law5321-2026-authorities"
+          ]
+        }
+      }
+    ],
+    "function_coverage": {
+      "date": "2026-12-30",
+      "cells": [
+        {
+          "code": "model_testing",
+          "bodies": [],
+          "searched": "Law 5321/2026 on the AI Act; the advisory committee's blueprint of November 2024; searches for national AI model testing.",
+          "source_ids": [],
+          "citations": {
+            "code": [],
+            "bodies": [],
+            "searched": [],
+            "display": []
+          }
+        },
+        {
+          "code": "evaluation_methods",
+          "bodies": [
+            {
+              "id": "bodies-278317699e0343b58f58a8e5e2f5cf2e",
+              "name": "Εθνικό Κέντρο Έρευνας και Τεχνολογικής Ανάπτυξης (ΕΚΕΤΑ)",
+              "name_en": "Centre for Research and Technology Hellas (CERTH)",
+              "website": "https://www.certh.gr/",
+              "basis": "activity",
+              "note": "It leads work on a framework for evaluating how robust AI systems are, with test attacks, in a project on 6G networks begun in January 2025.",
+              "citations": {
+                "name": [
+                  "gr-certh-xtrust-6g"
+                ],
+                "note": [
+                  "gr-certh-xtrust-6g"
+                ],
+                "display": [
+                  "gr-certh-xtrust-6g"
+                ]
+              }
+            },
+            {
+              "id": "bodies-79d53b69c7694a9ba3a04c1b7f807b40",
+              "name": "Εθνικό Κέντρο Έρευνας Φυσικών Επιστημών «Δημόκριτος»",
+              "name_en": "National Centre for Scientific Research “Demokritos”",
+              "website": "https://www.demokritos.gr/",
+              "basis": "activity",
+              "note": "In October 2025 its researchers presented a self-assessment tool that helps check AI systems against the EU AI Act and indicates their risk level.",
+              "citations": {
+                "name": [
+                  "gr-demokritos-tai-scan-2025"
+                ],
+                "note": [
+                  "gr-demokritos-tai-scan-2025"
+                ],
+                "display": [
+                  "gr-demokritos-tai-scan-2025"
+                ]
+              }
+            },
+            {
+              "id": "bodies-a96e31393f834cd4bef325319d673d88",
+              "name": "Ερευνητικό Κέντρο «Αθηνά»",
+              "name_en": "Athena Research Center",
+              "website": "https://www.athenarc.gr/",
+              "basis": "mandate",
+              "note": "Its Ariadne AI Lab, joint with the digital ministry, builds AI tools for public agencies and develops methods to detect bias in AI models and assess their robustness.",
+              "citations": {
+                "name": [
+                  "gr-athena-ariadne"
+                ],
+                "note": [
+                  "gr-athena-ariadne"
+                ],
+                "display": [
+                  "gr-athena-ariadne"
+                ]
+              }
+            }
+          ],
+          "searched": "Law 5321/2026; the remit of the Special Secretariat for AI and Data Governance; searches for national AI test methods or benchmarks.",
+          "source_ids": [
+            "gr-certh-xtrust-6g",
+            "gr-demokritos-tai-scan-2025",
+            "gr-athena-ariadne"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-certh-xtrust-6g",
+              "gr-demokritos-tai-scan-2025",
+              "gr-athena-ariadne"
+            ],
+            "searched": [],
+            "display": [
+              "gr-certh-xtrust-6g",
+              "gr-demokritos-tai-scan-2025",
+              "gr-athena-ariadne"
+            ]
+          }
+        },
+        {
+          "code": "research",
+          "bodies": [
+            {
+              "id": "bodies-6d97eb45b5294ebeb6dece604a63d00f",
+              "name": "Εθνικό Κέντρο Έρευνας και Τεχνολογικής Ανάπτυξης (ΕΚΕΤΑ)",
+              "name_en": "Centre for Research and Technology Hellas (CERTH)",
+              "website": "https://www.certh.gr/",
+              "basis": "activity",
+              "note": "It coordinates a research project on deepfakes, begun in September 2025, and develops algorithms that detect them.",
+              "citations": {
+                "name": [
+                  "gr-certh-detector"
+                ],
+                "note": [
+                  "gr-certh-detector"
+                ],
+                "display": [
+                  "gr-certh-detector"
+                ]
+              }
+            },
+            {
+              "id": "bodies-952f3891b2dc4b37b9c1e1eee4b0a9eb",
+              "name": "Ερευνητικό Κέντρο «Αθηνά»",
+              "name_en": "Athena Research Center",
+              "website": "https://www.athenarc.gr/",
+              "basis": "activity",
+              "note": "Its language institute plays a central role in a European project on bias, lack of transparency and robustness of AI systems.",
+              "citations": {
+                "name": [
+                  "gr-athena-aixpert"
+                ],
+                "note": [
+                  "gr-athena-aixpert"
+                ],
+                "display": [
+                  "gr-athena-aixpert"
+                ]
+              }
+            },
+            {
+              "id": "bodies-39f23ca32311451cbadd555a24bb9111",
+              "name": "Εθνικό Κέντρο Έρευνας Φυσικών Επιστημών «Δημόκριτος»",
+              "name_en": "National Centre for Scientific Research “Demokritos”",
+              "website": "https://www.demokritos.gr/",
+              "basis": "activity",
+              "note": "Its 2024 annual report describes research on attacks against AI that recognises sounds, and on ways to detect them.",
+              "citations": {
+                "name": [
+                  "gr-demokritos-iit-report-2024"
+                ],
+                "note": [
+                  "gr-demokritos-iit-report-2024"
+                ],
+                "display": [
+                  "gr-demokritos-iit-report-2024"
+                ]
+              }
+            }
+          ],
+          "searched": "The remit of the Special Secretariat for AI and Data Governance; the institute IRISE announced in October 2026; searches for other national research on AI safety or AI risks.",
+          "source_ids": [
+            "gr-certh-detector",
+            "gr-athena-aixpert",
+            "gr-demokritos-iit-report-2024"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-certh-detector",
+              "gr-athena-aixpert",
+              "gr-demokritos-iit-report-2024"
+            ],
+            "searched": [],
+            "display": [
+              "gr-certh-detector",
+              "gr-athena-aixpert",
+              "gr-demokritos-iit-report-2024"
+            ]
+          }
+        },
+        {
+          "code": "standards_guidance",
+          "bodies": [
+            {
+              "id": "bodies-92118cd7f53c41cb99c6136c353d7d52",
+              "body_id": "related_bodies-2a370f5ee5335a2aa31850984ddfa244",
+              "name": "EETT AI Coordination and Expertise Centre",
+              "basis": "mandate",
+              "note": "It is to inform and guide businesses on applying the EU AI Act, small and medium-sized companies and start-ups above all.",
+              "citations": {
+                "name": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "note": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "display": [
+                  "gr-law5321-2026-authorities"
+                ]
+              }
+            },
+            {
+              "id": "bodies-59759162af334984843547ff75a28972",
+              "name": "Εθνική Επιτροπή Βιοηθικής και Τεχνοηθικής",
+              "name_en": "National Commission for Bioethics and Technoethics",
+              "website": "https://bioethics.gr/",
+              "basis": "mandate",
+              "note": "It issues guidelines on matters within its mission, which covers the ethical, social and legal side of new technologies such as AI.",
+              "citations": {
+                "name": [
+                  "gr-bioethics-remit"
+                ],
+                "note": [
+                  "gr-bioethics-remit"
+                ],
+                "display": [
+                  "gr-bioethics-remit"
+                ]
+              }
+            }
+          ],
+          "note": "The standards body ELOT has adopted the international standard on AI management as a Greek standard; it is not listed, as it was not found to work on AI standards itself.",
+          "source_ids": [
+            "gr-law5321-2026-authorities",
+            "gr-bioethics-remit",
+            "gr-elot-iso42001-2026"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-law5321-2026-authorities",
+              "gr-bioethics-remit"
+            ],
+            "note": [
+              "gr-elot-iso42001-2026"
+            ],
+            "display": [
+              "gr-law5321-2026-authorities",
+              "gr-bioethics-remit",
+              "gr-elot-iso42001-2026"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_enforcement",
+          "bodies": [
+            {
+              "id": "bodies-bbb9ae5b2155411f89b5c92b78ff65eb",
+              "body_id": "related_bodies-851be243ec5957c69be5f448ac4026cb",
+              "name": "Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (HDPA)",
+              "name_en": "Hellenic Data Protection Authority (HDPA)",
+              "basis": "mandate",
+              "claim_id": "claims-849f3e3340a547c4a87e069cf04a1d7a",
+              "note": "It enforces the EU AI Act's bans and transparency duties and, from December 2027, its rules for high-risk AI in areas such as jobs, education and policing.",
+              "website": "https://www.dpa.gr/",
+              "citations": {
+                "name": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "note": [
+                  "gr-law5321-2026-authorities",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "gr-law5321-2026-authorities",
+                  "r5-eu-ai-act-article74"
+                ]
+              }
+            }
+          ],
+          "note": "The existing market surveillance authorities for regulated products are to check high-risk AI linked to those products, under EU rules that apply from August 2028.",
+          "source_ids": [
+            "gr-law5321-2026-authorities",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74"
+            ],
+            "note": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74"
+            ],
+            "display": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74"
+            ]
+          }
+        },
+        {
+          "code": "regulatory_support",
+          "bodies": [
+            {
+              "id": "bodies-4ea4d50f480d4497b2a4ef1f670a98e7",
+              "body_id": "related_bodies-2a370f5ee5335a2aa31850984ddfa244",
+              "name": "EETT AI Coordination and Expertise Centre",
+              "basis": "mandate",
+              "claim_id": "claims-a364e2d5dc35478ba71490ca6f1bf20d",
+              "note": "It is to support the authorities that enforce the EU AI Act when they ask, and to give the data protection authority technical advice on coordinating their cooperation.",
+              "citations": {
+                "name": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "note": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "display": [
+                  "gr-law5321-2026-authorities"
+                ]
+              }
+            },
+            {
+              "id": "bodies-f7b5d10c57b441f289529ee747a80596",
+              "body_id": "related_bodies-851be243ec5957c69be5f448ac4026cb",
+              "name": "Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (HDPA)",
+              "name_en": "Hellenic Data Protection Authority (HDPA)",
+              "basis": "mandate",
+              "note": "It is the single point of contact for the EU AI Act and passes complaints on to the other authorities they concern.",
+              "website": "https://www.dpa.gr/",
+              "citations": {
+                "name": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "note": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "display": [
+                  "gr-law5321-2026-authorities"
+                ]
+              }
+            },
+            {
+              "id": "bodies-e3eb513b629e4e089523bebed84456ab",
+              "body_id": "related_bodies-80d6cf3c0de758a8929addc5fe775650",
+              "name": "Εθνική Επιτροπή Τηλεπικοινωνιών και Ταχυδρομείων (EETT)",
+              "name_en": "Hellenic Telecommunications and Post Commission (EETT)",
+              "basis": "mandate",
+              "note": "It is the notifying authority, which assesses, designates and monitors the bodies that check whether AI systems meet the EU AI Act.",
+              "website": "https://www.eett.gr/",
+              "citations": {
+                "name": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "note": [
+                  "gr-law5321-2026-authorities",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "gr-law5321-2026-authorities",
+                  "r5-eu-ai-act-article74"
+                ]
+              }
+            },
+            {
+              "id": "bodies-ef47994e633b44f8a46e8bb267f4b805",
+              "name": "Υπουργείο Ψηφιακής Διακυβέρνησης",
+              "name_en": "Ministry of Digital Governance",
+              "website": "https://mindigital.gr/",
+              "basis": "mandate",
+              "note": "Its Special Secretariat for AI coordinates bodies and authorities in applying national and European rules on AI.",
+              "citations": {
+                "name": [
+                  "gr-special-secretariat-remit"
+                ],
+                "note": [
+                  "gr-special-secretariat-remit"
+                ],
+                "display": [
+                  "gr-special-secretariat-remit"
+                ]
+              }
+            }
+          ],
+          "note": "The ministries of education, infrastructure and transport, development, labour and justice are to help the data protection authority with complaints and inspections when it asks.",
+          "source_ids": [
+            "gr-law5321-2026-authorities",
+            "r5-eu-ai-act-article74",
+            "gr-special-secretariat-remit"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74",
+              "gr-special-secretariat-remit"
+            ],
+            "note": [
+              "gr-law5321-2026-authorities"
+            ],
+            "display": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74",
+              "gr-special-secretariat-remit"
+            ]
+          }
+        },
+        {
+          "code": "risk_monitoring",
+          "bodies": [
+            {
+              "id": "bodies-7752425249d845d69ad9bdc1f049be51",
+              "name": "Συμβουλευτική Επιτροπή για την Τεχνητή Νοημοσύνη",
+              "name_en": "Advisory Committee on Artificial Intelligence to the Prime Minister",
+              "website": "https://www.primeminister.gr/",
+              "basis": "mandate",
+              "note": "Its founding decision has it track AI trends and analyse emerging challenges, and report to the Prime Minister at regular intervals.",
+              "citations": {
+                "name": [
+                  "gr-pm-decision-y4-2024-ai-committee"
+                ],
+                "note": [
+                  "gr-pm-decision-y4-2024-ai-committee"
+                ],
+                "display": [
+                  "gr-pm-decision-y4-2024-ai-committee"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "gr-pm-decision-y4-2024-ai-committee"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-pm-decision-y4-2024-ai-committee"
+            ],
+            "display": [
+              "gr-pm-decision-y4-2024-ai-committee"
+            ]
+          }
+        },
+        {
+          "code": "foresight",
+          "bodies": [
+            {
+              "id": "bodies-258ae3250fc9412cab2ff8197ec5bc42",
+              "name": "Προεδρία της Κυβέρνησης",
+              "name_en": "Presidency of the Government",
+              "website": "https://foresight.gov.gr/",
+              "basis": "activity",
+              "note": "Its Special Secretariat of Foresight published a 2024 study by two public research centres with four scenarios for generative AI in Greece by 2030.",
+              "citations": {
+                "name": [
+                  "gr-foresight-genai-greece-2030"
+                ],
+                "note": [
+                  "gr-foresight-genai-greece-2030"
+                ],
+                "display": [
+                  "gr-foresight-genai-greece-2030"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "gr-foresight-genai-greece-2030"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-foresight-genai-greece-2030"
+            ],
+            "display": [
+              "gr-foresight-genai-greece-2030"
+            ]
+          }
+        },
+        {
+          "code": "policy_advice",
+          "bodies": [
+            {
+              "id": "bodies-7425504790774aa29bdd3c7c08019b69",
+              "name": "Συμβουλευτική Επιτροπή για την Τεχνητή Νοημοσύνη",
+              "name_en": "Advisory Committee on Artificial Intelligence to the Prime Minister",
+              "website": "https://www.primeminister.gr/",
+              "basis": "mandate",
+              "note": "It is an interdisciplinary advisory body that submits proposals, reports and analyses on AI to the Prime Minister; no meeting in 2026 was found.",
+              "citations": {
+                "name": [
+                  "gr-pm-decision-y4-2024-ai-committee"
+                ],
+                "note": [
+                  "gr-pm-decision-y4-2024-ai-committee"
+                ],
+                "display": [
+                  "gr-pm-decision-y4-2024-ai-committee"
+                ]
+              }
+            },
+            {
+              "id": "bodies-2e4e1d2d41b541a6948db8cbb248c77b",
+              "name": "Εθνική Επιτροπή Βιοηθικής και Τεχνοηθικής",
+              "name_en": "National Commission for Bioethics and Technoethics",
+              "website": "https://bioethics.gr/",
+              "basis": "mandate",
+              "note": "It advises the state on policy for new technologies such as AI, with proposals and opinions on their ethical, social and legal effects.",
+              "citations": {
+                "name": [
+                  "gr-bioethics-remit"
+                ],
+                "note": [
+                  "gr-bioethics-remit"
+                ],
+                "display": [
+                  "gr-bioethics-remit"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "gr-pm-decision-y4-2024-ai-committee",
+            "gr-bioethics-remit"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-bioethics-remit",
+              "gr-pm-decision-y4-2024-ai-committee"
+            ],
+            "display": [
+              "gr-bioethics-remit",
+              "gr-pm-decision-y4-2024-ai-committee"
+            ]
+          }
+        },
+        {
+          "code": "incident_response",
+          "bodies": [
+            {
+              "id": "bodies-72f198a98c574e98994cf574435bd02c",
+              "body_id": "related_bodies-851be243ec5957c69be5f448ac4026cb",
+              "name": "Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (HDPA)",
+              "name_en": "Hellenic Data Protection Authority (HDPA)",
+              "basis": "mandate",
+              "note": "It is to receive reports of serious incidents with high-risk AI in areas such as jobs, education and policing, once EU rules for it apply from December 2027.",
+              "website": "https://www.dpa.gr/",
+              "citations": {
+                "name": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "note": [
+                  "gr-law5321-2026-authorities",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "gr-law5321-2026-authorities",
+                  "r5-eu-ai-act-article74"
+                ]
+              }
+            }
+          ],
+          "note": "Existing product authorities are to receive reports of serious incidents with high-risk AI linked to regulated products from August 2028; for medical devices, no text read shows whom Greece has chosen.",
+          "source_ids": [
+            "gr-law5321-2026-authorities",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74"
+            ],
+            "note": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74"
+            ],
+            "display": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74"
+            ]
+          }
+        },
+        {
+          "code": "certification",
+          "bodies": [
+            {
+              "id": "bodies-f2a8f1c7de1543f38c633134f855d246",
+              "body_id": "related_bodies-851be243ec5957c69be5f448ac4026cb",
+              "name": "Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (HDPA)",
+              "name_en": "Hellenic Data Protection Authority (HDPA)",
+              "basis": "mandate",
+              "note": "It is the notified body for high-risk biometric AI that law enforcement, migration or asylum authorities plan to use, where an outside check is needed, from December 2027.",
+              "website": "https://www.dpa.gr/",
+              "citations": {
+                "name": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "note": [
+                  "gr-law5321-2026-authorities",
+                  "r5-eu-ai-act-article74"
+                ],
+                "display": [
+                  "gr-law5321-2026-authorities",
+                  "r5-eu-ai-act-article74"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "gr-law5321-2026-authorities",
+            "r5-eu-ai-act-article74"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74"
+            ],
+            "display": [
+              "gr-law5321-2026-authorities",
+              "r5-eu-ai-act-article74"
+            ]
+          }
+        },
+        {
+          "code": "sandbox",
+          "bodies": [
+            {
+              "id": "bodies-36cf15be3f5047ed8755baf6d6997be4",
+              "body_id": "related_bodies-80d6cf3c0de758a8929addc5fe775650",
+              "name": "Εθνική Επιτροπή Τηλεπικοινωνιών και Ταχυδρομείων (EETT)",
+              "name_en": "Hellenic Telecommunications and Post Commission (EETT)",
+              "basis": "mandate",
+              "claim_id": "claims-937754dac58c41fd8be1c81a4d10b256",
+              "note": "It is to run the AI regulatory sandbox with the data protection authority.",
+              "website": "https://www.eett.gr/",
+              "citations": {
+                "name": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "note": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "display": [
+                  "gr-law5321-2026-authorities"
+                ]
+              }
+            },
+            {
+              "id": "bodies-c90fcb96ff244af7a4d2a0603b932faf",
+              "body_id": "related_bodies-851be243ec5957c69be5f448ac4026cb",
+              "name": "Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (HDPA)",
+              "name_en": "Hellenic Data Protection Authority (HDPA)",
+              "basis": "mandate",
+              "claim_id": "claims-c335cfa549414f77a520b2b7e86ac20f",
+              "note": "It is to run the AI regulatory sandbox with the telecommunications and post regulator.",
+              "website": "https://www.dpa.gr/",
+              "citations": {
+                "name": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "note": [
+                  "gr-law5321-2026-authorities"
+                ],
+                "display": [
+                  "gr-law5321-2026-authorities"
+                ]
+              }
+            }
+          ],
+          "source_ids": [
+            "gr-law5321-2026-authorities"
+          ],
+          "citations": {
+            "code": [],
+            "bodies": [
+              "gr-law5321-2026-authorities"
+            ],
+            "display": [
+              "gr-law5321-2026-authorities"
+            ]
+          }
+        }
+      ]
+    },
+    "status": "none_identified",
+    "page": "https://accelerate-europe.github.io/aisi-tracker-preview/b/fd8cb043e6/state/gr.html",
+    "summary": "No qualifying institute identified as of October 2026. On 20 July 2026 the Government Gazette published Law 5321/2026 implementing the AI Act, which sets up a Coordination and Expertise Centre for AI within EETT.",
+    "notes": "Last full check: by 16 Oct 2026, searching in Greek and English.\n\nOn 30 Dec 2026 we searched the web, the Government Gazette and the ministries' and authorities' own sites in Greek and English, for information on who covers each function.",
+    "citations": {
+      "id": [],
+      "name": [],
+      "institute_id": [],
+      "related_bodies": [
+        "eu-ai-act-authorities-2026",
+        "gr-law5321-2026-authorities",
+        "r5-eu-ai-act-article74"
+      ],
+      "next_check": [],
+      "check": [
+        "gr-law5321-2026-authorities"
+      ],
+      "region": [],
+      "population": [
+        "eurostat-pop"
+      ],
+      "europe_scope": [],
+      "eu_member": [],
+      "kind": [],
+      "status_confidence": [],
+      "iso3": [],
+      "m49": [],
+      "wikidata": [],
+      "claims": [
+        "gr-law5321-2026-authorities"
+      ],
+      "function_coverage": [
+        "gr-law5321-2026-authorities",
+        "r5-eu-ai-act-article74",
+        "gr-certh-xtrust-6g",
+        "gr-demokritos-tai-scan-2025",
+        "gr-athena-ariadne",
+        "gr-certh-detector",
+        "gr-athena-aixpert",
+        "gr-demokritos-iit-report-2024",
+        "gr-bioethics-remit",
+        "gr-elot-iso42001-2026",
+        "gr-special-secretariat-remit",
+        "gr-pm-decision-y4-2024-ai-committee",
+        "gr-foresight-genai-greece-2030"
+      ],
+      "status": [],
+      "page": [],
+      "summary": [],
+      "notes": [],
+      "display": [
+        "eurostat-pop",
+        "eu-ai-act-authorities-2026",
+        "gr-law5321-2026-authorities",
+        "r5-eu-ai-act-article74",
+        "gr-certh-xtrust-6g",
+        "gr-demokritos-tai-scan-2025",
+        "gr-athena-ariadne",
+        "gr-certh-detector",
+        "gr-athena-aixpert",
+        "gr-demokritos-iit-report-2024",
+        "gr-bioethics-remit",
+        "gr-elot-iso42001-2026",
+        "gr-special-secretariat-remit",
+        "gr-pm-decision-y4-2024-ai-committee",
+        "gr-foresight-genai-greece-2030"
+      ],
+      "since": [],
+      "status_since": [],
+      "finding": [
+        "gr-law5321-2026-authorities"
+      ],
+      "inst": []
+    },
+    "display": {
+      "small_state": false,
+      "advisory": false,
+      "source_links": [
+        "ai-act-tracker",
+        "gr-ey-law-5321",
+        "gr-kodiko-law-5321",
+        "eu-ai-act-authorities-2026",
+        "gr-law5321-2026-authorities",
+        "gr-r4-ai-blueprint-2024",
+        "r5-eu-ai-act-article74",
+        "gr-certh-xtrust-6g",
+        "gr-demokritos-tai-scan-2025",
+        "gr-athena-ariadne",
+        "gr-certh-detector",
+        "gr-athena-aixpert",
+        "gr-demokritos-iit-report-2024",
+        "gr-bioethics-remit",
+        "gr-elot-iso42001-2026",
+        "gr-special-secretariat-remit",
+        "gr-pm-decision-y4-2024-ai-committee",
+        "gr-foresight-genai-greece-2030"
+      ],
+      "latest_development": null
+    }
+  },
+  "institute": null,
+  "sources": [
+    {
+      "id": "ai-act-tracker",
+      "title": "National implementation plans",
+      "url": "https://artificialintelligenceact.eu/national-implementation-plans/",
+      "archive_url": "https://web.archive.org/web/20260928103758/https://artificialintelligenceact.eu/national-implementation-plans/",
+      "excerpts": []
+    },
+    {
+      "id": "eu-ai-act-authorities-2026",
+      "title": "Market surveillance authorities under the AI Act",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/market-surveillance-authorities-under-ai-act",
+      "excerpts": [
+        {
+          "text": "Greece Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα",
+          "accessed": "2026-11-14",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_state",
+            "/record/related_bodies/2/designation_state"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eurostat-pop",
+      "title": "Population on 1 January (tps00001), 2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/tps00001/?format=SDMX-CSV&startPeriod=2025&endPeriod=2025",
+      "excerpts": [
+        {
+          "text": "A,JAN,EL,2025,10372335",
+          "accessed": "2026-10-21",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/population/value",
+            "/record/population/year"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-athena-aixpert",
+      "title": "An agentic, multi-layer, GenAI-powered backbone to make an AI system explainable, accountable, and transparent",
+      "url": "https://www.athenarc.gr/el/institoyto-epexergasias-toy-logoy/projects/agentic-multi-layer-genai-powered-backbone-make-ai-system",
+      "excerpts": [
+        {
+          "text": "Το ΙΕΛ διαδραματίζει κεντρικό ρόλο στο AIXPERT.",
+          "accessed": "2026-12-30",
+          "gloss": "The Institute for Language and Speech Processing plays a central role in AIXPERT.",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/name",
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Τύπος Ευρωπαϊκό έργο",
+          "accessed": "2026-12-30",
+          "gloss": "Type: European project",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/name",
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        },
+        {
+          "text": "ικανό να αντιμετωπίσει κρίσιμες προκλήσεις που σχετίζονται με τη μεροληψία, την αδιαφάνεια, την αυτονομία και την ανθεκτικότητα των συστημάτων",
+          "accessed": "2026-12-30",
+          "gloss": "able to address critical challenges relating to the bias, opacity, autonomy and robustness of the systems",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/1/name",
+            "/record/function_coverage/cells/2/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-athena-ariadne",
+      "title": "Ariadne AI Lab",
+      "url": "https://ariadne.archimedeslabs.athenarc.gr/",
+      "excerpts": [
+        {
+          "text": "Ariadne AI Lab is a joint lab of the Archimedes Unit of the Athena Research Center with the Ministry of Digital Governance and partner public agencies.",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/2/name",
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        },
+        {
+          "text": "It develops and evaluates AI tools for the public sphere and civic services, so that public agencies handle their work faster",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/2/name",
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        },
+        {
+          "text": "The lab develops methods that explain why a model produced an output, detect bias in model decisions, and assess robustness.",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/2/name",
+            "/record/function_coverage/cells/1/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-bioethics-remit",
+      "title": "Αρμοδιότητες",
+      "title_en": "Remit",
+      "url": "https://bioethics.gr/page/armodiothtes-13",
+      "excerpts": [
+        {
+          "text": "Διατυπώνει προτάσεις συνολικής πολιτικής και συγκεκριμένων ενεργειών, καθώς και σχετικές κατευθυντήριες οδηγίες και γνωμοδοτεί για θέματα σχετικά με την αποστολή της",
+          "accessed": "2026-12-30",
+          "gloss": "It makes proposals for overall policy and specific actions, issues related guidelines and gives opinions on matters within its mission",
+          "anchors": [
+            {
+              "text": "Η Εθνική Επιτροπή Βιοηθικής και Tεχνοηθικής αποτελεί συμβουλευτικό όργανο της Πολιτείας",
+              "kind": "definition",
+              "gloss": "The National Commission for Bioethics and Technoethics is an advisory body of the State"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note",
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Έχει ως αποστολή τη διερεύνηση των ηθικών, κοινωνικών και νομικών διαστάσεων και συνεπειών στους τομείς ιδίως της βιολογίας",
+          "accessed": "2026-12-30",
+          "gloss": "Its mission is to examine the ethical, social and legal dimensions and consequences in the fields, in particular, of biology",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note",
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        },
+        {
+          "text": "καθώς και των νέων τεχνολογιών, όπως της τεχνητής νοημοσύνης",
+          "accessed": "2026-12-30",
+          "gloss": "and of new technologies, such as artificial intelligence",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/1/name",
+            "/record/function_coverage/cells/3/bodies/1/note",
+            "/record/function_coverage/cells/8/bodies/1/name",
+            "/record/function_coverage/cells/8/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-certh-detector",
+      "title": "DETECTOR",
+      "url": "https://www.iti.gr/iti/en/project/detector-en/",
+      "excerpts": [
+        {
+          "text": "Our team was tasked with: 1) Project coordination. 2) Head Avatar reconstruction for fake data creation through reenactment, 3) Explainable Deepfake detection algorithms.",
+          "accessed": "2026-12-30",
+          "anchors": [
+            {
+              "text": "Deepfake Evidence and Technology for Forensic Content Oversight and Research",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Start Date 01/09/2025",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/0/name",
+            "/record/function_coverage/cells/2/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-certh-xtrust-6g",
+      "title": "XTRUST-6G",
+      "url": "https://www.iti.gr/iti/en/project/xtrust-6g-en/",
+      "excerpts": [
+        {
+          "text": "ITI/CERTH is responsible for the overall coordination of the project",
+          "accessed": "2026-12-30",
+          "anchors": [
+            {
+              "text": "Extended zero-trust and intelligent security for resilient and quantum-safe 6G networks and services",
+              "kind": "heading"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name",
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Start Date 01/01/2025",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name",
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        },
+        {
+          "text": "It leads the development of a novel framework for evaluating and enhancing the robustness of AI systems, while designing and executing the appropriate adversarial AI attacks.",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/0/name",
+            "/record/function_coverage/cells/1/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-demokritos-iit-report-2024",
+      "title": "Institute of Informatics & Telecommunications: Annual Report 2024",
+      "url": "https://www.demokritos.gr/wp-content/uploads/2025/09/IIT_Annual_Report_EN.pdf",
+      "excerpts": [
+        {
+          "text": "adversarial attacks in the audio domain by developing defensive mechanisms for detecting these attacks that increase the robustness of sound event detectors in various surveillance use cases.",
+          "accessed": "2026-12-30",
+          "anchors": [
+            {
+              "text": "Currently IIT is active in basic research activities within EDF, focusing on AI and Cybersecurity",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/2/bodies/2/name",
+            "/record/function_coverage/cells/2/bodies/2/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-demokritos-tai-scan-2025",
+      "title": "IIT researchers participate in ECAI 2025 in Bologna",
+      "url": "https://www.iit.demokritos.gr/newsevents/iit-researchers-participate-in-ecai-2025-in-bologna/",
+      "excerpts": [
+        {
+          "text": "Ten researchers from the Institute of Informatics & Telecommunications (IIT) at NCSR Demokritos took part in the 28th European Conference on Artificial Intelligence (ECAI 2025), held in Bologna, Italy, from 25–30 October 2025.",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/name",
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        },
+        {
+          "text": "The TAI Scan Tool is a RAG-based self-assessment tool that helps evaluate AI systems against the EU AI Act, indicating risk levels and pointing to relevant regulatory articles.",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/name",
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        },
+        {
+          "text": "at the Trust-AI: European Workshop on Trustworthy AI (TRUST-AI), Athanasios Davvetas presented: TAI Scan Tool",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/1/bodies/1/name",
+            "/record/function_coverage/cells/1/bodies/1/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-elot-iso42001-2026",
+      "title": "ΕΛΟΤ EN ISO/IEC 42001:2026 Τεχνολογία πληροφοριών - Τεχνητή νοημοσύνη - Σύστημα διαχείρισης",
+      "title_en": "ELOT EN ISO/IEC 42001:2026 Information technology: Artificial intelligence: Management system",
+      "url": "https://eshop.elot.gr/el/product/112980",
+      "excerpts": [
+        {
+          "text": "ΕΛΟΤ EN ISO/IEC 42001:2026 Τεχνολογία πληροφοριών - Τεχνητή νοημοσύνη - Σύστημα διαχείρισης",
+          "accessed": "2026-12-30",
+          "gloss": "ELOT EN ISO/IEC 42001:2026 Information technology - Artificial intelligence - Management system",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-ey-law-5321",
+      "title": "Act no. 5321/2026: The Greek Legal Framework for the Supervision of Artificial Intelligence Systems",
+      "url": "https://www.ey.com/en_gr/technical/tax/tax-alerts/ai-act-greek-legal-framework-for-the-supervision-of-artificial-intelligence-systems",
+      "archive_url": "https://web.archive.org/web/20261017011244/https://www.ey.com/en_gr/technical/tax/tax-alerts/ai-act-greek-legal-framework-for-the-supervision-of-artificial-intelligence-systems",
+      "excerpts": []
+    },
+    {
+      "id": "gr-foresight-genai-greece-2030",
+      "title": "Generative AI Greece 2030: Futures of Generative AI in Greece",
+      "url": "https://foresight.gov.gr/wp-content/uploads/2024/01/GenAI_Greece-2030-%CE%95%CE%9D.pdf",
+      "excerpts": [
+        {
+          "text": "The study, conducted by the National Centre for Social Research (EKKE) and the NCSR “Demokritos”, with the support of the Special Secretariat of Foresight, presents trends, opportunities, challenges, uncertainties and possible options that will shape the future of the Gen AI ecosystem in Greece.",
+          "accessed": "2026-12-16",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "This research presents four scenarios of possible alternative future images of Gen AI in Greece by 2030.",
+          "accessed": "2026-12-16",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Tsekeris, C., & Karkaletsis, V. (2024). Generative AI Greece 2030: Greece's possible GenAI futures. Athens: Special Secretariat of Foresight, Hellenic Republic.",
+          "accessed": "2026-12-16",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        },
+        {
+          "text": "With the support of the Special Secretariat of Foresight Presidency of the Greek Government",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/7/bodies/0/name",
+            "/record/function_coverage/cells/7/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-kodiko-law-5321",
+      "title": "Νόμος 5321/2026 (Κωδικοποιημένος) - ΦΕΚ Α 114/20.07.2026",
+      "title_en": "Law 5321/2026 (consolidated), Government Gazette A 114/20.07.2026",
+      "url": "https://www.kodiko.gr/nomothesia/document/1341611/nomos-5321-2026",
+      "archive_url": "https://web.archive.org/web/20261017015751/https://www.kodiko.gr/nomothesia/document/1341611/nomos-5321-2026",
+      "excerpts": []
+    },
+    {
+      "id": "gr-law5321-2026-authorities",
+      "title": "Νόμος 5321/2026, άρθρα 3–6, 11, 12 και 58",
+      "title_en": "Law 5321/2026, Articles 3–6, 11, 12 and 58",
+      "url": "https://ia37rg02wpsa01.blob.core.windows.net/fek/01/2026/20260100114.pdf",
+      "excerpts": [
+        {
+          "text": "Στην Ε.Ε.Τ.Τ. συστήνεται Κέντρο συντονισμού και τεχνογνωσίας για την ΤΝ",
+          "accessed": "2026-11-14",
+          "gloss": "A Coordination and Expertise Centre for AI is set up within EETT",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/1/name",
+            "/record/claims/0/text"
+          ]
+        },
+        {
+          "text": "υποστηρίζει την Α.Π.Δ.Π.Χ. και τις αρμόδιες αρχές εποπτείας της αγοράς της παρ. 2 του άρθρου 3",
+          "accessed": "2026-11-14",
+          "gloss": "supports the data protection authority and the competent market-surveillance authorities of Article 3(2)",
+          "anchors": [
+            {
+              "text": "Στην Ε.Ε.Τ.Τ. συστήνεται Κέντρο συντονισμού και τεχνογνωσίας για την ΤΝ (εφεξής: «Κέντρο»), το οποίο ασκεί τις ακόλουθες αρμοδιότητες:",
+              "kind": "heading",
+              "gloss": "A Coordination and Expertise Centre for AI (the Centre) is set up within EETT, which has the following powers:"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/1/text",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "ΕΦΗΜΕΡΙΔΑ ΤΗΣ ΚΥΒΕΡΝΗΣΕΩΣ ΤΗΣ ΕΛΛΗΝΙΚΗΣ ΔΗΜΟΚΡΑΤΙΑΣ E 20 Ιουλίου 2026 ΤΕΥΧΟΣ ΠΡΩΤΟ Αρ. Φύλλου 114 5471 NOMOΣ ΥΠ' ΑΡΙΘΜ. 5321 Μέτρα εφαρμογής του Κανονισμού(ΕΕ) 2024/1689 του Ευρωπαϊκού Κοινοβουλίου και του Συμβουλίου της 13ης Ιουνίου 2024 (Κανονισμός για την τεχνητή νοημοσύνη)",
+          "gloss": "GOVERNMENT GAZETTE OF THE HELLENIC REPUBLIC, 20 July 2026, ISSUE ONE, Sheet No. 114, [page] 5471, LAW No. 5321, Measures implementing Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 (Artificial Intelligence Act)",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/0/act",
+            "/record/claims/0/date"
+          ]
+        },
+        {
+          "text": "Η Ε.Ε.Τ.Τ. και η Α.Π.Δ.Π.Χ. ορίζονται ως αρμόδιες αρχές για τη λειτουργία του ρυθμιστικού δοκιμα- στηρίου ΤΝ.",
+          "gloss": "EETT and the data protection authority are designated as the competent authorities for operating the AI regulatory sandbox.",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/2/text",
+            "/record/claims/3/text",
+            "/record/function_coverage/cells/11/bodies/0/note",
+            "/record/function_coverage/cells/11/bodies/1/note"
+          ]
+        },
+        {
+          "text": "α) τα συστήματα ΤΝ που εντάσσονται στις απαγορευμένες πρακτικές του άρθρου 5 του Κανονισμού για την ΤΝ, β) τα συστήματα ΤΝ υψηλού κινδύνου που αναφέρονται στο Παράρτημα ΙΙΙ του Κανονισμού για την ΤΝ και γ) τα συστήματα ΤΝ για τα οποία προβλέπονται υποχρεώσεις διαφάνειας, σύμφωνα με το άρθρο 50",
+          "gloss": "(a) AI systems falling under the prohibited practices of Article 5 of the AI Act, (b) the high-risk AI systems referred to in Annex III of the AI Act and (c) AI systems subject to transparency obligations under Article 50",
+          "anchors": [
+            {
+              "text": "Η Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (εφεξής: Α.Π.Δ.Π.Χ.) ορίζεται ως αρμόδια αρχή εποπτείας της αγοράς, σύμφωνα με την παρ. 1 του άρθρου 70 του Κανονισμού για την ΤΝ, για:",
+              "kind": "heading",
+              "gloss": "The Hellenic Data Protection Authority (the HDPA) is designated as competent market-surveillance authority under Article 70(1) of the AI Act for:"
+            }
+          ],
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/claims/4/text",
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Η Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (εφεξής: Α.Π.Δ.Π.Χ.) ορίζεται ως αρμόδια αρχή εποπτείας της αγοράς, σύμφωνα με την παρ. 1 του άρθρου 70 του Κανονισμού για την ΤΝ",
+          "gloss": "The Hellenic Data Protection Authority (hereinafter: HDPA) is designated as the competent market surveillance authority, in accordance with paragraph 1 of Article 70 of the AI Regulation",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_basis",
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/0/name",
+            "/record/function_coverage/cells/9/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Η Εθνική Επιτροπή Τηλεπικοινωνιών και Ταχυδρομείων (εφεξής: Ε.Ε.Τ.Τ.) ορίζεται ως κοινοποιούσα αρχή, σύμφωνα με την παρ. 1 του άρθρου 28 του Κανονισμού για την ΤΝ",
+          "gloss": "The National Telecommunications and Post Commission (hereinafter: EETT) is designated as notifying authority, in accordance with paragraph 1 of Article 28 of the AI Regulation",
+          "accessed": "2026-10-17",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/2/designation_basis",
+            "/record/function_coverage/cells/5/bodies/2/name",
+            "/record/function_coverage/cells/5/bodies/2/note"
+          ]
+        },
+        {
+          "text": "Η ισχύς του παρόντος νόμου αρχίζει από τη δημοσίευσή του στην Εφημερίδα της Κυβερνήσεως, εκτός αν ορίζεται διαφορετικά σε επιμέρους διατάξεις.",
+          "gloss": "This law enters into force on its publication in the Government Gazette, unless individual provisions state otherwise.",
+          "accessed": "2026-12-15",
+          "anchors": [
+            {
+              "text": "Άρθρο 58",
+              "kind": "heading",
+              "gloss": "Article 58"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "Τεύχος A’ 114/20.07.2026",
+          "gloss": "Issue A 114 of 20 July 2026",
+          "accessed": "2026-12-15",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/check/why_none"
+          ]
+        },
+        {
+          "text": "ορίζονται ως αρχές εποπτείας της αγοράς για τα συστήματα ΤΝ υψηλού κινδύνου που συνδέονται με τα προϊόντα που καλύπτονται από την εν λόγω νομοθεσία εναρμόνισης",
+          "gloss": "[the existing market-surveillance authorities] are designated as market-surveillance authorities for high-risk AI systems related to the products covered by that harmonisation legislation",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/3/designation_basis",
+            "/record/related_bodies/3/designation_note",
+            "/record/related_bodies/3/designation_state",
+            "/record/function_coverage/cells/4/note",
+            "/record/function_coverage/cells/9/note"
+          ]
+        },
+        {
+          "text": "ως κοινοποιημένος οργανισμός, αρμόδιος για την αξιολόγηση της συμμόρφωσης",
+          "gloss": "[The Data Protection Authority is designated] as notified body, responsible for assessing the conformity",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note"
+          ]
+        },
+        {
+          "text": "των συστημάτων ΤΝ υψηλού κινδύνου που πρόκειται να τεθούν σε λειτουργία από αρχές που είναι αρμόδιες για την επιβολή του νόμου, τη μετανάστευση και το άσυλο",
+          "gloss": "of high-risk AI systems to be put into service by authorities responsible for law enforcement, migration and asylum",
+          "accessed": "2026-12-23",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/related_bodies/0/designation_note"
+          ]
+        },
+        {
+          "text": "πληροφόρηση και καθοδήγηση σχετικά με την εφαρμογή του Κανονισμού για την ΤΝ, ιδίως προς τις μικρομεσαίες και τις νεοφυείς επιχειρήσεις.",
+          "accessed": "2026-12-16",
+          "gloss": "information and guidance on applying the AI Act, in particular to small and medium-sized and start-up enterprises.",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Στην Ε.Ε.Τ.Τ. συστήνεται Κέντρο συντονισμού και τεχνογνωσίας για την ΤΝ (εφεξής: «Κέντρο»), το οποίο ασκεί τις ακόλουθες αρμοδιότητες:",
+              "gloss": "A Coordination and Expertise Centre for AI (the Centre) is set up within EETT, which has the following powers:"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Στην Ε.Ε.Τ.Τ. συστήνεται Κέντρο συντονισμού και τεχνογνωσίας για την ΤΝ (εφεξής: «Κέντρο»), το οποίο ασκεί τις ακόλουθες αρμοδιότητες",
+          "accessed": "2026-12-30",
+          "gloss": "A Coordination and Expertise Centre for AI (the Centre) is set up in EETT, with the following tasks",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/3/bodies/0/name",
+            "/record/function_coverage/cells/3/bodies/0/note",
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "β) παρέχει συμβουλευτική και τεχνική υποστήριξη στην Α.Π.Δ.Π.Χ. ως προς τον συντονισμό της συνεργασίας μεταξύ των αρχών εποπτείας της αγοράς της παρ. 2 του άρθρου 3",
+          "gloss": "(b) [the Centre] gives the HDPA advisory and technical support on the coordination of cooperation between the market surveillance authorities of Article 3(2)",
+          "accessed": "2026-12-17",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "Η Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (εφεξής: Α.Π.Δ.Π.Χ.)",
+              "gloss": "The Hellenic Data Protection Authority (the HDPA)"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/note",
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "κατόπιν αιτήματός τους, επί ζητημάτων που αφορούν στην εφαρμογή του Κανονισμού για την ΤΝ",
+          "accessed": "2026-12-30",
+          "gloss": "at their request, on matters concerning the application of the AI Regulation",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Εφόσον η καταγγελία αφορά σε αρμοδιότητα άλλης αρχής εποπτείας της αγοράς της παρ. 2 του άρθρου 3, η Α.Π.Δ.Π.Χ. διαβιβάζει την καταγγελία στην αρμόδια αρχή και ενημερώνει τον καταγγέλλοντα για τη διαβίβαση αυτή.",
+          "gloss": "Where the complaint concerns the competence of another market surveillance authority of Article 3(2), the HDPA forwards the complaint to the competent authority and informs the complainant of the forwarding.",
+          "anchors": [
+            {
+              "kind": "definition",
+              "text": "Η Αρχή Προστασίας Δεδομένων Προσωπικού Χαρακτήρα (εφεξής: Α.Π.Δ.Π.Χ.)",
+              "gloss": "The Hellenic Data Protection Authority (the HDPA)"
+            }
+          ],
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "Η Α.Π.Δ.Π.Χ. ορίζεται ως το ενιαίο σημείο επαφής, σύμφωνα με την παρ. 2 του άρθρου 70 του Κανονισμού για την ΤΝ.",
+          "accessed": "2026-12-30",
+          "gloss": "The HDPA is designated as the single point of contact, in accordance with paragraph 2 of Article 70 of the AI Regulation.",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/1/name",
+            "/record/function_coverage/cells/5/bodies/1/note"
+          ]
+        },
+        {
+          "text": "α) το Υπουργείο Παιδείας, Θρησκευμάτων και Αθλητισμού, β) το Υπουργείο Υποδομών και Μεταφορών, γ) το Υπουργείο Ανάπτυξης, δ) το Υπουργείο Εργασίας και Κοινωνικής Ασφάλισης, ε) το Υπουργείο Δικαιοσύνης, καθώς και στ) οι εποπτευόμενοι φορείς τους, συνεργάζονται με την Α.Π.Δ.Π.Χ.",
+          "gloss": "(a) the Ministry of Education, Religious Affairs and Sports, (b) the Ministry of Infrastructure and Transport, (c) the Ministry of Development, (d) the Ministry of Labour and Social Security, (e) the Ministry of Justice, and (f) the bodies they supervise, cooperate with the data protection authority",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "Συνεργασία της Αρχής Προστασίας Δεδομένων",
+              "gloss": "Cooperation of the Data Protection Authority"
+            }
+          ],
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/note"
+          ]
+        },
+        {
+          "text": "Στο πλαίσιο αυτό παρέχουν, κατόπιν αιτήματος της Α.Π.Δ.Π.Χ., τη συνδρομή τους, συμπεριλαμβανομένων πληροφοριών που κρίνονται αναγκαίες για την εκπλήρωση των σκοπών του Κανονισμού για την ΤΝ και του παρόντος νόμου, ιδίως για τη διαχείριση καταγγελιών και τη διενέργεια ελέγχων.",
+          "gloss": "To that end they give, at the data protection authority's request, their assistance, including information deemed necessary to fulfil the purposes of the AI Regulation and of this law, in particular for handling complaints and carrying out inspections.",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "Συνεργασία της Αρχής Προστασίας Δεδομένων",
+              "gloss": "Cooperation of the Data Protection Authority"
+            }
+          ],
+          "accessed": "2026-12-17",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/note"
+          ]
+        },
+        {
+          "text": "ως κοινοποιημένος οργανισμός, αρμόδιος για την αξιολόγηση της συμμόρφωσης, σύμφωνα με το Παράρτημα VII του Κανονισμού για την ΤΝ, των συστημάτων ΤΝ υψηλού κινδύνου που πρόκειται να τεθούν σε λειτουργία από αρχές που είναι αρμόδιες για την επιβολή του νόμου, τη μετανάστευση και το άσυλο.",
+          "accessed": "2026-12-16",
+          "gloss": "as notified body competent for conformity assessment, under Annex VII of the AI Act, of high-risk AI systems to be put into service by authorities competent for law enforcement, migration and asylum.",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "Η Α.Π.Δ.Π.Χ. ορίζεται, σύμφωνα με την παρ. 1 του άρθρου 43 και την παρ. 8 του άρθρου 74 του Κανονι- σμού για την ΤΝ,",
+              "gloss": "The HDPA is designated, under Article 43(1) and Article 74(8) of the AI Act,"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/name",
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Η Α.Π.Δ.Π.Χ. ορίζεται, σύμφωνα με την παρ. 1 του άρθρου 43 και την παρ. 8 του άρθρου 74 του Κανονισμού για την ΤΝ, ως κοινοποιημένος οργανισμός",
+          "accessed": "2026-12-30",
+          "gloss": "The HDPA is designated, in accordance with Article 43(1) and Article 74(8) of the AI Regulation, as notified body",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-pm-decision-y4-2024-ai-committee",
+      "title": "Απόφαση Υ 4/2024: Σύσταση Συμβουλευτικής Επιτροπής για την Τεχνητή Νοημοσύνη",
+      "title_en": "Decision Y 4/2024 setting up the Advisory Committee on Artificial Intelligence",
+      "url": "https://www.dsanet.gr/Epikairothta/Nomothesia/280.PDF",
+      "excerpts": [
+        {
+          "text": "Η Επιτροπή υποβάλλει και παρουσιάζει στον Πρωθυπουργό, σε τακτά χρονικά διαστήματα που η ίδια καθορίζει, ή οποτεδήποτε ύστερα από σχετικό αίτημα του Πρωθυπουργού, προτάσεις, εισηγήσεις, εκθέσεις και αναλύσεις, σχετικά με τα ζητήματα που έχει πραγματευτεί",
+          "accessed": "2026-12-16",
+          "gloss": "The Committee submits and presents to the Prime Minister, at regular intervals that it sets itself, or whenever the Prime Minister asks, proposals, recommendations, reports and analyses, on the matters it has dealt with",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/bodies/0/name",
+            "/record/function_coverage/cells/6/bodies/0/note",
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        },
+        {
+          "text": "α) την καταγραφή των δυναμικών τάσεων, τη διερεύνηση των προοπτικών της τεχνητής νοημοσύνης και την εν γένει χαρτογράφηση και ανάλυση των αναδυόμενων προκλήσεων από την εφαρμογή νέων τεχνολογιών και εργαλείων τεχνητής νοημοσύνης",
+          "gloss": "(a) recording dynamic trends, exploring the prospects of artificial intelligence and, in general, mapping and analysing the emerging challenges from the application of new artificial intelligence technologies and tools",
+          "accessed": "2026-12-17",
+          "anchors": [
+            {
+              "kind": "provision",
+              "text": "2. Για την υλοποίηση των στόχων της παρ. 1, η Επιτροπή έχει τις εξής αρμοδιότητες:",
+              "gloss": "2. To achieve the aims of para. 1, the Committee has the following powers:"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/6/bodies/0/name",
+            "/record/function_coverage/cells/6/bodies/0/note"
+          ]
+        },
+        {
+          "text": "Συστήνεται Συμβουλευτική Επιτροπή για την Τεχνητή Νοημοσύνη, ως διεπιστημονικό συμβουλευτικό όργανο του Πρωθυπουργού",
+          "accessed": "2026-12-16",
+          "gloss": "An Advisory Committee on Artificial Intelligence is set up as an interdisciplinary advisory body of the Prime Minister",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-12-16",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/8/bodies/0/name",
+            "/record/function_coverage/cells/8/bodies/0/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gr-r4-ai-blueprint-2024",
+      "title": "A Blueprint for Greece’s AI Transformation",
+      "url": "https://foresight.gov.gr/wp-content/uploads/2024/11/Blueprint_GREECES_AI_TRANSFORMATION.pdf",
+      "excerpts": []
+    },
+    {
+      "id": "gr-special-secretariat-remit",
+      "title": "Ειδική Γραμματεία Τεχνητής Νοημοσύνης και Διακυβέρνησης Δεδομένων",
+      "title_en": "Special Secretariat for Artificial Intelligence and Data Governance",
+      "url": "https://data.gov.gr/pages/special-secretariat",
+      "excerpts": [
+        {
+          "text": "Συντονισμός φορέων και αρχών για την εφαρμογή του εθνικού και ευρωπαϊκού πλαισίου ΤΝ και δεδομένων",
+          "accessed": "2026-12-30",
+          "gloss": "Coordination of bodies and authorities for applying the national and European framework on AI and data",
+          "anchors": [
+            {
+              "text": "Η Ειδική Γραμματεία Τεχνητής Νοημοσύνης και Διακυβέρνησης Δεδομένων συστάθηκε με απόφαση Πρωθυπουργού και Υπουργού Ψηφιακής Διακυβέρνησης",
+              "kind": "definition",
+              "gloss": "The Special Secretariat for AI and Data Governance was set up by decision of the Prime Minister and the Minister of Digital Governance"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-30",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/3/name",
+            "/record/function_coverage/cells/5/bodies/3/note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "r5-eu-ai-act-article74",
+      "title": "Regulation (EU) 2024/1689, consolidated text",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02024R1689-20260727",
+      "excerpts": [
+        {
+          "text": "Providers of high-risk AI systems placed on the Union market shall report any serious incident to the market surveillance authorities of the Member States where that incident occurred.",
+          "anchors": [
+            {
+              "kind": "heading",
+              "text": "Article 73 Reporting of serious incidents"
+            }
+          ],
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/9/note"
+          ]
+        },
+        {
+          "text": "4. Employment, workers’ management and access to self-employment:",
+          "accessed": "2026-12-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "6. Law enforcement, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-19",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "2 December 2027 as regards AI systems classified as high-risk pursuant to Article 6(2) and Annex III",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note",
+            "/record/function_coverage/cells/9/bodies/0/note",
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        },
+        {
+          "text": "2 August 2028 as regards AI systems classified as high-risk pursuant to Article 6(1) and Annex I",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/note",
+            "/record/function_coverage/cells/9/note"
+          ]
+        },
+        {
+          "text": "1. Biometrics, in so far as their use is permitted under relevant Union or national law:",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/note",
+            "/record/related_bodies/0/designation_note"
+          ]
+        },
+        {
+          "text": "‘notifying authority’ means the national authority responsible for setting up and carrying out the necessary procedures for the assessment, designation and notification of conformity assessment bodies and for their monitoring",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/5/bodies/2/note"
+          ]
+        },
+        {
+          "text": "For high-risk AI systems listed in point 1 of Annex III",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/note"
+          ]
+        },
+        {
+          "text": "10. For high-risk AI systems which are safety components of devices, or are themselves devices, covered by Regulations (EU) 2017/745 and (EU) 2017/746, the notification of serious incidents shall be limited to those referred to in Article 3, point (49)(c) of this Regulation",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/note"
+          ]
+        },
+        {
+          "text": "and shall be made to the national competent authority chosen for that purpose by the Member States where the incident occurred",
+          "accessed": "2026-12-22",
+          "reread": {
+            "state": "confirmed",
+            "last_found": "2026-12-28",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/9/note"
+          ]
+        },
+        {
+          "text": "3. Education and vocational training:",
+          "accessed": "2026-12-30",
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/4/bodies/0/note"
+          ]
+        },
+        {
+          "text": "with the involvement of a notified body, referred to in Annex VII",
+          "accessed": "2026-12-30",
+          "anchors": [
+            {
+              "text": "the provider shall opt for one of the following conformity assessment procedures based on:",
+              "kind": "provision"
+            }
+          ],
+          "reread": {
+            "state": "not_attempted",
+            "last_found": "2026-10-17",
+            "since": null
+          },
+          "supports": [
+            "/record/function_coverage/cells/10/bodies/0/note",
+            "/record/related_bodies/0/designation_note"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "un-m49",
+      "title": "Standard country or area codes for statistical use (M49): overview",
+      "url": "https://unstats.un.org/unsd/methodology/m49/overview/",
+      "archive_url": "https://web.archive.org/web/20261004085234/https://unstats.un.org/unsd/methodology/m49/overview/",
+      "excerpts": []
+    },
+    {
+      "id": "wikidata-jurisdiction-identifiers",
+      "title": "Wikidata jurisdiction ISO codes, labels and instance types",
+      "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemLabel+%3FitemDescription+%3Fiso2+%3Fiso3+%3Fm49+%3Ftype+%3FtypeLabel+WHERE+%7B+%3Fitem+wdt%3AP297+%3Fiso2.+OPTIONAL+%7B+%3Fitem+wdt%3AP298+%3Fiso3+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP299+%3Fm49+%7D+OPTIONAL+%7B+%3Fitem+wdt%3AP31+%3Ftype+%7D+SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%22+%7D+%7D&format=json",
+      "excerpts": []
+    }
+  ]
+}
